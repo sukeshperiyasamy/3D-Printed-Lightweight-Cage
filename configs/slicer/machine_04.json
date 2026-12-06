@@ -1,0 +1,53 @@
+﻿{
+    "type":  "machine",
+    "name":  "ICAMC_Generic_04",
+    "from":  "system",
+    "nozzle_diameter":  [
+                            "0.4"
+                        ],
+    "printable_area":  [
+                           "0x0",
+                           "256x0",
+                           "256x256",
+                           "0x256"
+                       ],
+    "printable_height":  "256",
+    "use_relative_e_distances":  "1",
+    "layer_gcode":  "G92 E0\n",
+    "machine_start_gcode":  "G28\nG92 E0\n",
+    "machine_end_gcode":  "M104 S0\nM140 S0\nM84\n",
+    "gcode_flavor":  "marlin2",
+    "machine_max_acceleration_x":  [
+                                       "10000",
+                                       "10000"
+                                   ],
+    "machine_max_acceleration_y":  [
+                                       "10000",
+                                       "10000"
+                                   ],
+    "machine_max_acceleration_z":  [
+                                       "500",
+                                       "500"
+                                   ],
+    "machine_max_acceleration_e":  [
+                                       "5000",
+                                       "5000"
+                                   ],
+    "machine_max_speed_x":  [
+                                "500",
+                                "500"
+                            ],
+    "machine_max_speed_y":  [
+                                "500",
+                                "500"
+                            ],
+    "machine_max_speed_z":  [
+                                "20",
+                                "20"
+                            ],
+    "machine_max_speed_e":  [
+                                "45",
+                                "45"
+                            ],
+    "before_layer_change_gcode":  "G92 E0\n"
+}

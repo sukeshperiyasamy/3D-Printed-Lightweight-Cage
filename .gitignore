@@ -24,9 +24,26 @@ meshes/*.inp
 meshes/*.stl
 meshes/*.ply
 outputs/stl/*.stl
+outputs/stl/task*/
 !outputs/stl/baseline_*.stl
 outputs/step/*.step
+outputs/top5_candidates/*.step
+outputs/slicer/**/*.3mf
+outputs/slicer/*.3mf
+outputs/slicer_audit/*.3mf
 outputs/videos/*
+*T01
+*_[0-9][0-9][0-9][0-9].rst
+*.rad
+*.tmp
+fort.*
+spooles.out
+simulations/compression/audit/
+simulations/compression/task*/
+simulations/nonlinear/
+simulations/impact/oc_smoke*/
+simulations/impact/oc_lattice_test/
+simulations/impact/opencourant_runs/
 
 # Local databases & logs
 *.sqlite

@@ -1,0 +1,35 @@
+{
+  "type": "filament",
+  "name": "ICAMC_TPU_95A",
+  "from": "system",
+  "filament_type": [
+    "TPU"
+  ],
+  "filament_density": [
+    "1.21"
+  ],
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_flow_ratio": [
+    "0.98"
+  ],
+  "nozzle_temperature": [
+    "225"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "225"
+  ],
+  "hot_plate_temp": [
+    "50"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "50"
+  ],
+  "fan_max_speed": [
+    "20"
+  ],
+  "fan_min_speed": [
+    "20"
+  ]
+}

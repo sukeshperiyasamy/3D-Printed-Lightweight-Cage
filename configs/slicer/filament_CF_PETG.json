@@ -1,0 +1,35 @@
+{
+  "type": "filament",
+  "name": "ICAMC_CF_PETG",
+  "from": "system",
+  "filament_type": [
+    "PETG-CF"
+  ],
+  "filament_density": [
+    "1.29"
+  ],
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_flow_ratio": [
+    "0.98"
+  ],
+  "nozzle_temperature": [
+    "255"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "255"
+  ],
+  "hot_plate_temp": [
+    "80"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "80"
+  ],
+  "fan_max_speed": [
+    "40"
+  ],
+  "fan_min_speed": [
+    "40"
+  ]
+}

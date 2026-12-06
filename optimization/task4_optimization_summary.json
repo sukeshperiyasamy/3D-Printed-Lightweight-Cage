@@ -1,0 +1,1138 @@
+{
+  "n_candidates_screened": 270,
+  "n_valid": 266,
+  "n_failed": 0,
+  "surrogate_feature_importance": {
+    "architecture": 0.0559,
+    "n_cells": 0.1663,
+    "d_vert_mm": 0.5861,
+    "d_diag_mm": 0.0682,
+    "d_horiz_mm": 0.0484,
+    "radial_grade": 0.0162,
+    "mass_g": 0.0589
+  },
+  "mass_bracket_pareto_winners": [
+    {
+      "design_id": "PARETO-60G-BCCZ",
+      "failed": false,
+      "params": {
+        "architecture": "bccz",
+        "n_cells": [
+          4,
+          4,
+          4
+        ],
+        "strut_diameter_mm": 1.8753634169383324,
+        "d_vert_mm": 3.788712098630959,
+        "d_diag_mm": 1.8753634169383324,
+        "d_horiz_mm": 1.2031754501138145,
+        "radial_grade": 0.09760328604355206,
+        "plate_style": "ribbed_ring",
+        "add_vertical_columns": true,
+        "include_mid_horiz_frame": true,
+        "hier_sub_strut_mm": 2.0837916542470274,
+        "hier_offset_mm": 2.0
+      },
+      "mass_g": 71.72,
+      "checks_ok": true,
+      "min_strut_mm": 1.2,
+      "overhang_pct": 16.94,
+      "stiffness_N_per_mm": 6624.96,
+      "coupled_buckle_N": 11390.3,
+      "euler_pin_K1_N": 8569.92,
+      "comp_yield_N": 13493.04,
+      "interlayer_tens_N": 10455.81,
+      "limiting_onset_N": 10455.8,
+      "spec_onset_N_per_g": 145.79,
+      "robust_spec_onset_N_per_g": 89.53,
+      "cavity_intrusion_1mm_mm": 0.2476,
+      "defect_retention": 0.614,
+      "mass_target_g": 60.0
+    },
+    {
+      "design_id": "PARETO-80G-BCCZ",
+      "failed": false,
+      "params": {
+        "architecture": "bccz",
+        "n_cells": [
+          4,
+          4,
+          4
+        ],
+        "strut_diameter_mm": 1.972534722766767,
+        "d_vert_mm": 3.9974590703660815,
+        "d_diag_mm": 1.972534722766767,
+        "d_horiz_mm": 1.3795028292710962,
+        "radial_grade": 0.10028135469622904,
+        "junction_node_scale": 1.2472360993644152,
+        "plate_style": "ribbed_ring",
+        "add_vertical_columns": true,
+        "include_mid_horiz_frame": true
+      },
+      "mass_g": 77.61,
+      "checks_ok": true,
+      "min_strut_mm": 1.29,
+      "overhang_pct": 16.88,
+      "stiffness_N_per_mm": 7409.64,
+      "coupled_buckle_N": 14202.8,
+      "euler_pin_K1_N": 10076.89,
+      "comp_yield_N": 14974.62,
+      "interlayer_tens_N": 12188.95,
+      "limiting_onset_N": 12189.0,
+      "spec_onset_N_per_g": 157.05,
+      "robust_spec_onset_N_per_g": 99.98,
+      "cavity_intrusion_1mm_mm": 0.2418,
+      "defect_retention": 0.637,
+      "mass_target_g": 80.0
+    },
+    {
+      "design_id": "PARETO-100G-FCC",
+      "failed": false,
+      "params": {
+        "architecture": "fcc",
+        "n_cells": [
+          5,
+          5,
+          5
+        ],
+        "strut_diameter_mm": 1.8101160273099348,
+        "d_vert_mm": 3.8920468469573652,
+        "d_diag_mm": 1.8101160273099348,
+        "d_horiz_mm": 1.367690682920033,
+        "radial_grade": 0.017841171933494417,
+        "junction_node_scale": 1.2009572701587674,
+        "plate_style": "ribbed_ring",
+        "add_vertical_columns": true,
+        "include_mid_horiz_frame": true
+      },
+      "mass_g": 103.09,
+      "checks_ok": true,
+      "min_strut_mm": 1.35,
+      "overhang_pct": 6.89,
+      "stiffness_N_per_mm": 11623.4,
+      "coupled_buckle_N": 23954.66,
+      "euler_pin_K1_N": 24363.69,
+      "comp_yield_N": 20727.59,
+      "interlayer_tens_N": 21227.35,
+      "limiting_onset_N": 20727.6,
+      "spec_onset_N_per_g": 201.06,
+      "robust_spec_onset_N_per_g": 130.79,
+      "cavity_intrusion_1mm_mm": 0.4119,
+      "defect_retention": 0.651,
+      "mass_target_g": 100.0
+    },
+    {
+      "design_id": "PARETO-120G-FCC",
+      "failed": false,
+      "params": {
+        "architecture": "fcc",
+        "n_cells": [
+          5,
+          5,
+          5
+        ],
+        "strut_diameter_mm": 1.8101160273099348,
+        "d_vert_mm": 3.8920468469573652,
+        "d_diag_mm": 1.8101160273099348,
+        "d_horiz_mm": 1.367690682920033,
+        "radial_grade": 0.017841171933494417,
+        "junction_node_scale": 1.2009572701587674,
+        "plate_style": "ribbed_ring",
+        "add_vertical_columns": true,
+        "include_mid_horiz_frame": true
+      },
+      "mass_g": 103.09,
+      "checks_ok": true,
+      "min_strut_mm": 1.35,
+      "overhang_pct": 6.89,
+      "stiffness_N_per_mm": 11623.4,
+      "coupled_buckle_N": 23954.66,
+      "euler_pin_K1_N": 24363.69,
+      "comp_yield_N": 20727.59,
+      "interlayer_tens_N": 21227.35,
+      "limiting_onset_N": 20727.6,
+      "spec_onset_N_per_g": 201.06,
+      "robust_spec_onset_N_per_g": 130.79,
+      "cavity_intrusion_1mm_mm": 0.4119,
+      "defect_retention": 0.651,
+      "mass_target_g": 120.0
+    },
+    {
+      "design_id": "PARETO-150G-BCCZ",
+      "failed": false,
+      "params": {
+        "architecture": "bccz",
+        "n_cells": [
+          5,
+          5,
+          5
+        ],
+        "strut_diameter_mm": 2.4440661244325326,
+        "d_vert_mm": 3.635444442812399,
+        "d_diag_mm": 2.4440661244325326,
+        "d_horiz_mm": 1.7259340910390182,
+        "radial_grade": 0.3075207266817004,
+        "plate_style": "ribbed_ring",
+        "add_vertical_columns": true,
+        "include_mid_horiz_frame": true,
+        "hier_sub_strut_mm": 1.9994944435468196,
+        "hier_offset_mm": 2.0
+      },
+      "mass_g": 135.43,
+      "checks_ok": true,
+      "min_strut_mm": 1.34,
+      "overhang_pct": 18.2,
+      "stiffness_N_per_mm": 11526.6,
+      "coupled_buckle_N": 36595.81,
+      "euler_pin_K1_N": 20298.1,
+      "comp_yield_N": 23366.1,
+      "interlayer_tens_N": 25906.39,
+      "limiting_onset_N": 23366.1,
+      "spec_onset_N_per_g": 172.53,
+      "robust_spec_onset_N_per_g": 111.9,
+      "cavity_intrusion_1mm_mm": 0.5671,
+      "defect_retention": 0.649,
+      "mass_target_g": 150.0
+    },
+    {
+      "design_id": "PARETO-180G-OCTET_GRADED",
+      "failed": false,
+      "params": {
+        "architecture": "octet_graded",
+        "n_cells": [
+          5,
+          5,
+          5
+        ],
+        "strut_diameter_mm": 2.195532826915775,
+        "d_vert_mm": 3.605887777170173,
+        "d_diag_mm": 2.195532826915775,
+        "d_horiz_mm": 1.5671862257303624,
+        "radial_grade": 0.148987196430558,
+        "plate_style": "ribbed_ring",
+        "add_vertical_columns": true,
+        "include_mid_horiz_frame": true,
+        "hier_sub_strut_mm": 1.9832382774435955,
+        "hier_offset_mm": 2.0
+      },
+      "mass_g": 167.72,
+      "checks_ok": true,
+      "min_strut_mm": 1.38,
+      "overhang_pct": 6.54,
+      "stiffness_N_per_mm": 13466.99,
+      "coupled_buckle_N": 39000.4,
+      "euler_pin_K1_N": 21336.79,
+      "comp_yield_N": 22140.04,
+      "interlayer_tens_N": 20674.33,
+      "limiting_onset_N": 20674.3,
+      "spec_onset_N_per_g": 123.27,
+      "robust_spec_onset_N_per_g": 81.01,
+      "cavity_intrusion_1mm_mm": 0.4152,
+      "defect_retention": 0.657,
+      "mass_target_g": 180.0
+    }
+  ],
+  "nonlinear_shortlist_results": [
+    {
+      "job_name": "PARETO-80G-BCCZ",
+      "symmetry_mode": "quarter_1_4",
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_elements": 17950,
+      "meshed_full_volume_mm3": 71800.0,
+      "mesh_time_s": 0.16,
+      "lin_solve_time_s": 2.54,
+      "lin_stiffness_N_per_mm": 7747.16,
+      "lin_p99_vm_mpa": 30.35,
+      "lin_max_vm_mpa": 43.456,
+      "lin_scf": 1.43,
+      "lin_max_principal_tensile_mpa": 23.171,
+      "lin_load_p99_yield_N": 14805.1,
+      "lin_load_interlayer_tens_N": 10030.4,
+      "cavity_inward_disp_at_1mm_mm": 0.4528,
+      "nonlinear": {
+        "converged_rc": 0,
+        "solve_time_s": 265.74,
+        "imperfection_amp_mm": 0.18,
+        "max_disp_reached_mm": 4.0,
+        "peak_nonlinear_load_N": 13110.9,
+        "peak_nonlinear_load_kgf": 1336.9,
+        "specific_peak_load_N_per_g": 168.93,
+        "specific_peak_load_kgf_per_g": 17.226,
+        "energy_absorbed_J": 33.1,
+        "max_cavity_inward_disp_mm": 2.817,
+        "load_disp_curve": [
+          {
+            "disp_mm": 0.4,
+            "load_N": 3104.8
+          },
+          {
+            "disp_mm": 0.8,
+            "load_N": 6230.0
+          },
+          {
+            "disp_mm": 1.4,
+            "load_N": 10950.9
+          },
+          {
+            "disp_mm": 1.55,
+            "load_N": 12123.8
+          },
+          {
+            "disp_mm": 1.587,
+            "load_N": 12401.0
+          },
+          {
+            "disp_mm": 1.625,
+            "load_N": 12623.6
+          },
+          {
+            "disp_mm": 1.681,
+            "load_N": 12915.8
+          },
+          {
+            "disp_mm": 1.702,
+            "load_N": 13002.3
+          },
+          {
+            "disp_mm": 1.723,
+            "load_N": 13069.5
+          },
+          {
+            "disp_mm": 1.731,
+            "load_N": 13089.4
+          },
+          {
+            "disp_mm": 1.739,
+            "load_N": 13102.2
+          },
+          {
+            "disp_mm": 1.751,
+            "load_N": 13110.9
+          },
+          {
+            "disp_mm": 1.769,
+            "load_N": 13058.7
+          },
+          {
+            "disp_mm": 1.787,
+            "load_N": 12981.5
+          },
+          {
+            "disp_mm": 1.805,
+            "load_N": 12912.6
+          },
+          {
+            "disp_mm": 1.831,
+            "load_N": 12792.2
+          },
+          {
+            "disp_mm": 1.871,
+            "load_N": 12622.3
+          },
+          {
+            "disp_mm": 1.931,
+            "load_N": 12338.6
+          },
+          {
+            "disp_mm": 2.021,
+            "load_N": 11897.7
+          },
+          {
+            "disp_mm": 2.157,
+            "load_N": 11341.4
+          },
+          {
+            "disp_mm": 2.359,
+            "load_N": 10656.0
+          },
+          {
+            "disp_mm": 2.562,
+            "load_N": 10086.5
+          },
+          {
+            "disp_mm": 2.765,
+            "load_N": 9588.2
+          },
+          {
+            "disp_mm": 3.069,
+            "load_N": 8970.3
+          },
+          {
+            "disp_mm": 3.525,
+            "load_N": 8230.5
+          },
+          {
+            "disp_mm": 3.639,
+            "load_N": 8073.2
+          },
+          {
+            "disp_mm": 3.753,
+            "load_N": 7923.8
+          },
+          {
+            "disp_mm": 3.924,
+            "load_N": 7709.0
+          },
+          {
+            "disp_mm": 4.0,
+            "load_N": 7616.6
+          }
+        ],
+        "vtu_note": "PARETO-80G-BCCZ_nl.frd"
+      },
+      "design_id": "PARETO-80G-BCCZ",
+      "architecture": "bccz",
+      "cad_mass_g": 77.61,
+      "all_checks_passed": true,
+      "overhang_pct": 16.88
+    },
+    {
+      "job_name": "PARETO-100G-FCC",
+      "symmetry_mode": "quarter_1_4",
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_elements": 23437,
+      "meshed_full_volume_mm3": 93748.0,
+      "mesh_time_s": 0.35,
+      "lin_solve_time_s": 3.56,
+      "lin_stiffness_N_per_mm": 12250.57,
+      "lin_p99_vm_mpa": 33.176,
+      "lin_max_vm_mpa": 47.559,
+      "lin_scf": 1.43,
+      "lin_max_principal_tensile_mpa": 25.934,
+      "lin_load_p99_yield_N": 21417.1,
+      "lin_load_interlayer_tens_N": 14171.2,
+      "cavity_inward_disp_at_1mm_mm": 0.6091,
+      "nonlinear": {
+        "converged_rc": 0,
+        "solve_time_s": 311.38,
+        "imperfection_amp_mm": 0.18,
+        "max_disp_reached_mm": 4.0,
+        "peak_nonlinear_load_N": 20217.8,
+        "peak_nonlinear_load_kgf": 2061.6,
+        "specific_peak_load_N_per_g": 196.12,
+        "specific_peak_load_kgf_per_g": 19.998,
+        "energy_absorbed_J": 57.23,
+        "max_cavity_inward_disp_mm": 3.078,
+        "load_disp_curve": [
+          {
+            "disp_mm": 0.4,
+            "load_N": 4904.2
+          },
+          {
+            "disp_mm": 0.8,
+            "load_N": 9825.1
+          },
+          {
+            "disp_mm": 1.4,
+            "load_N": 17094.2
+          },
+          {
+            "disp_mm": 1.55,
+            "load_N": 18582.3
+          },
+          {
+            "disp_mm": 1.7,
+            "load_N": 19564.2
+          },
+          {
+            "disp_mm": 1.738,
+            "load_N": 19701.1
+          },
+          {
+            "disp_mm": 1.775,
+            "load_N": 19816.9
+          },
+          {
+            "disp_mm": 1.831,
+            "load_N": 19960.8
+          },
+          {
+            "disp_mm": 1.916,
+            "load_N": 20110.8
+          },
+          {
+            "disp_mm": 2.042,
+            "load_N": 20217.8
+          },
+          {
+            "disp_mm": 2.169,
+            "load_N": 20102.7
+          },
+          {
+            "disp_mm": 2.295,
+            "load_N": 19906.8
+          },
+          {
+            "disp_mm": 2.485,
+            "load_N": 19371.7
+          },
+          {
+            "disp_mm": 2.77,
+            "load_N": 18305.3
+          },
+          {
+            "disp_mm": 2.877,
+            "load_N": 17896.5
+          },
+          {
+            "disp_mm": 2.983,
+            "load_N": 17471.7
+          },
+          {
+            "disp_mm": 3.144,
+            "load_N": 16840.8
+          },
+          {
+            "disp_mm": 3.304,
+            "load_N": 16210.5
+          },
+          {
+            "disp_mm": 3.344,
+            "load_N": 16056.3
+          },
+          {
+            "disp_mm": 3.384,
+            "load_N": 15904.8
+          },
+          {
+            "disp_mm": 3.444,
+            "load_N": 15682.4
+          },
+          {
+            "disp_mm": 3.534,
+            "load_N": 15359.9
+          },
+          {
+            "disp_mm": 3.669,
+            "load_N": 14899.3
+          },
+          {
+            "disp_mm": 3.872,
+            "load_N": 14269.2
+          },
+          {
+            "disp_mm": 4.0,
+            "load_N": 13915.1
+          }
+        ],
+        "vtu_note": "PARETO-100G-FCC_nl.frd"
+      },
+      "design_id": "PARETO-100G-FCC",
+      "architecture": "fcc",
+      "cad_mass_g": 103.09,
+      "all_checks_passed": true,
+      "overhang_pct": 6.89
+    },
+    {
+      "job_name": "PARETO-120G-FCC",
+      "symmetry_mode": "quarter_1_4",
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_elements": 23437,
+      "meshed_full_volume_mm3": 93748.0,
+      "mesh_time_s": 0.37,
+      "lin_solve_time_s": 3.56,
+      "lin_stiffness_N_per_mm": 12250.57,
+      "lin_p99_vm_mpa": 33.176,
+      "lin_max_vm_mpa": 47.559,
+      "lin_scf": 1.43,
+      "lin_max_principal_tensile_mpa": 25.934,
+      "lin_load_p99_yield_N": 21417.1,
+      "lin_load_interlayer_tens_N": 14171.2,
+      "cavity_inward_disp_at_1mm_mm": 0.6091,
+      "nonlinear": {
+        "converged_rc": 0,
+        "solve_time_s": 309.09,
+        "imperfection_amp_mm": 0.18,
+        "max_disp_reached_mm": 4.0,
+        "peak_nonlinear_load_N": 20217.8,
+        "peak_nonlinear_load_kgf": 2061.6,
+        "specific_peak_load_N_per_g": 196.12,
+        "specific_peak_load_kgf_per_g": 19.998,
+        "energy_absorbed_J": 57.23,
+        "max_cavity_inward_disp_mm": 3.078,
+        "load_disp_curve": [
+          {
+            "disp_mm": 0.4,
+            "load_N": 4904.2
+          },
+          {
+            "disp_mm": 0.8,
+            "load_N": 9825.1
+          },
+          {
+            "disp_mm": 1.4,
+            "load_N": 17094.2
+          },
+          {
+            "disp_mm": 1.55,
+            "load_N": 18582.3
+          },
+          {
+            "disp_mm": 1.7,
+            "load_N": 19564.2
+          },
+          {
+            "disp_mm": 1.738,
+            "load_N": 19701.1
+          },
+          {
+            "disp_mm": 1.775,
+            "load_N": 19816.9
+          },
+          {
+            "disp_mm": 1.831,
+            "load_N": 19960.8
+          },
+          {
+            "disp_mm": 1.916,
+            "load_N": 20110.8
+          },
+          {
+            "disp_mm": 2.042,
+            "load_N": 20217.8
+          },
+          {
+            "disp_mm": 2.169,
+            "load_N": 20102.7
+          },
+          {
+            "disp_mm": 2.295,
+            "load_N": 19906.8
+          },
+          {
+            "disp_mm": 2.485,
+            "load_N": 19371.7
+          },
+          {
+            "disp_mm": 2.77,
+            "load_N": 18305.3
+          },
+          {
+            "disp_mm": 2.877,
+            "load_N": 17896.5
+          },
+          {
+            "disp_mm": 2.983,
+            "load_N": 17471.7
+          },
+          {
+            "disp_mm": 3.144,
+            "load_N": 16840.8
+          },
+          {
+            "disp_mm": 3.304,
+            "load_N": 16210.5
+          },
+          {
+            "disp_mm": 3.344,
+            "load_N": 16056.3
+          },
+          {
+            "disp_mm": 3.384,
+            "load_N": 15904.8
+          },
+          {
+            "disp_mm": 3.444,
+            "load_N": 15682.4
+          },
+          {
+            "disp_mm": 3.534,
+            "load_N": 15359.9
+          },
+          {
+            "disp_mm": 3.669,
+            "load_N": 14899.3
+          },
+          {
+            "disp_mm": 3.872,
+            "load_N": 14269.2
+          },
+          {
+            "disp_mm": 4.0,
+            "load_N": 13915.1
+          }
+        ],
+        "vtu_note": "PARETO-120G-FCC_nl.frd"
+      },
+      "design_id": "PARETO-120G-FCC",
+      "architecture": "fcc",
+      "cad_mass_g": 103.09,
+      "all_checks_passed": true,
+      "overhang_pct": 6.89
+    },
+    {
+      "job_name": "PARETO-150G-BCCZ",
+      "symmetry_mode": "quarter_1_4",
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_elements": 31759,
+      "meshed_full_volume_mm3": 127036.0,
+      "mesh_time_s": 0.23,
+      "lin_solve_time_s": 5.33,
+      "lin_stiffness_N_per_mm": 12793.46,
+      "lin_p99_vm_mpa": 33.225,
+      "lin_max_vm_mpa": 46.436,
+      "lin_scf": 1.4,
+      "lin_max_principal_tensile_mpa": 37.111,
+      "lin_load_p99_yield_N": 22333.2,
+      "lin_load_interlayer_tens_N": 10342.0,
+      "cavity_inward_disp_at_1mm_mm": 0.5289,
+      "nonlinear": {
+        "converged_rc": 0,
+        "solve_time_s": 343.59,
+        "imperfection_amp_mm": 0.18,
+        "max_disp_reached_mm": 4.0,
+        "peak_nonlinear_load_N": 25391.2,
+        "peak_nonlinear_load_kgf": 2589.2,
+        "specific_peak_load_N_per_g": 187.49,
+        "specific_peak_load_kgf_per_g": 19.118,
+        "energy_absorbed_J": 73.23,
+        "max_cavity_inward_disp_mm": 2.533,
+        "load_disp_curve": [
+          {
+            "disp_mm": 0.4,
+            "load_N": 5124.4
+          },
+          {
+            "disp_mm": 0.8,
+            "load_N": 10278.4
+          },
+          {
+            "disp_mm": 1.4,
+            "load_N": 18027.3
+          },
+          {
+            "disp_mm": 1.55,
+            "load_N": 19845.4
+          },
+          {
+            "disp_mm": 1.7,
+            "load_N": 21296.9
+          },
+          {
+            "disp_mm": 1.925,
+            "load_N": 22524.1
+          },
+          {
+            "disp_mm": 2.263,
+            "load_N": 23752.6
+          },
+          {
+            "disp_mm": 2.347,
+            "load_N": 24033.1
+          },
+          {
+            "disp_mm": 2.431,
+            "load_N": 24302.4
+          },
+          {
+            "disp_mm": 2.516,
+            "load_N": 24547.7
+          },
+          {
+            "disp_mm": 2.6,
+            "load_N": 24766.4
+          },
+          {
+            "disp_mm": 2.684,
+            "load_N": 24961.7
+          },
+          {
+            "disp_mm": 2.811,
+            "load_N": 25197.3
+          },
+          {
+            "disp_mm": 3.001,
+            "load_N": 25391.2
+          },
+          {
+            "disp_mm": 3.286,
+            "load_N": 25218.3
+          },
+          {
+            "disp_mm": 3.57,
+            "load_N": 24720.0
+          },
+          {
+            "disp_mm": 3.855,
+            "load_N": 24060.1
+          },
+          {
+            "disp_mm": 4.0,
+            "load_N": 23692.9
+          }
+        ],
+        "vtu_note": "PARETO-150G-BCCZ_nl.frd"
+      },
+      "design_id": "PARETO-150G-BCCZ",
+      "architecture": "bccz",
+      "cad_mass_g": 135.43,
+      "all_checks_passed": true,
+      "overhang_pct": 18.2
+    },
+    {
+      "job_name": "PARETO-180G-OCTET_GRADED",
+      "symmetry_mode": "quarter_1_4",
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_elements": 39127,
+      "meshed_full_volume_mm3": 156508.0,
+      "mesh_time_s": 0.54,
+      "lin_solve_time_s": 7.28,
+      "lin_stiffness_N_per_mm": 15387.89,
+      "lin_p99_vm_mpa": 33.158,
+      "lin_max_vm_mpa": 55.482,
+      "lin_scf": 1.67,
+      "lin_max_principal_tensile_mpa": 44.903,
+      "lin_load_p99_yield_N": 26916.5,
+      "lin_load_interlayer_tens_N": 10280.8,
+      "cavity_inward_disp_at_1mm_mm": 0.6452,
+      "nonlinear": {
+        "error": "Command '['C:\\\\Users\\\\LOKIKENDE\\\\miniconda3\\\\envs\\\\icamc\\\\Library\\\\bin\\\\ccx.exe', '-i', 'PARETO-180G-OCTET_GRADED_nl']' timed out after 360 seconds"
+      },
+      "design_id": "PARETO-180G-OCTET_GRADED",
+      "architecture": "octet_graded",
+      "cad_mass_g": 167.72,
+      "all_checks_passed": true,
+      "overhang_pct": 6.54
+    },
+    {
+      "job_name": "OPT-SCHWARZP-135G",
+      "symmetry_mode": "quarter_1_4",
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_elements": 38025,
+      "meshed_full_volume_mm3": 152100.0,
+      "mesh_time_s": 0.04,
+      "lin_solve_time_s": 7.73,
+      "lin_stiffness_N_per_mm": 4474.35,
+      "lin_p99_vm_mpa": 24.232,
+      "lin_max_vm_mpa": 50.168,
+      "lin_scf": 2.07,
+      "lin_max_principal_tensile_mpa": 35.352,
+      "lin_load_p99_yield_N": 10709.5,
+      "lin_load_interlayer_tens_N": 3797.0,
+      "cavity_inward_disp_at_1mm_mm": 0.6945,
+      "nonlinear": {
+        "converged_rc": 0,
+        "solve_time_s": 126.55,
+        "imperfection_amp_mm": 0.18,
+        "max_disp_reached_mm": 4.0,
+        "peak_nonlinear_load_N": 12879.1,
+        "peak_nonlinear_load_kgf": 1313.3,
+        "specific_peak_load_N_per_g": 73.49,
+        "specific_peak_load_kgf_per_g": 7.494,
+        "energy_absorbed_J": 30.06,
+        "max_cavity_inward_disp_mm": 2.795,
+        "load_disp_curve": [
+          {
+            "disp_mm": 0.4,
+            "load_N": 1765.8
+          },
+          {
+            "disp_mm": 0.8,
+            "load_N": 3477.7
+          },
+          {
+            "disp_mm": 1.4,
+            "load_N": 5945.1
+          },
+          {
+            "disp_mm": 2.0,
+            "load_N": 8254.3
+          },
+          {
+            "disp_mm": 2.6,
+            "load_N": 10207.6
+          },
+          {
+            "disp_mm": 3.2,
+            "load_N": 11634.6
+          },
+          {
+            "disp_mm": 3.8,
+            "load_N": 12628.5
+          },
+          {
+            "disp_mm": 4.0,
+            "load_N": 12879.1
+          }
+        ],
+        "vtu_note": "OPT-SCHWARZP-135G_nl.frd"
+      },
+      "design_id": "OPT-SCHWARZP-135G",
+      "architecture": "schwarz_p_tpms",
+      "cad_mass_g": 175.25,
+      "all_checks_passed": true,
+      "overhang_pct": 11.39
+    },
+    {
+      "job_name": "OPT-HYBRID-135G",
+      "symmetry_mode": "quarter_1_4",
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_elements": 11862,
+      "meshed_full_volume_mm3": 47448.0,
+      "mesh_time_s": 0.02,
+      "lin_solve_time_s": 1.62,
+      "lin_stiffness_N_per_mm": 3095.8,
+      "lin_p99_vm_mpa": 32.299,
+      "lin_max_vm_mpa": 40.394,
+      "lin_scf": 1.25,
+      "lin_max_principal_tensile_mpa": 22.474,
+      "lin_load_p99_yield_N": 5559.2,
+      "lin_load_interlayer_tens_N": 4132.5,
+      "cavity_inward_disp_at_1mm_mm": 0.4334,
+      "nonlinear": {
+        "converged_rc": 0,
+        "solve_time_s": 112.92,
+        "imperfection_amp_mm": 0.18,
+        "max_disp_reached_mm": 4.0,
+        "peak_nonlinear_load_N": 603.7,
+        "peak_nonlinear_load_kgf": 61.6,
+        "specific_peak_load_N_per_g": 9.98,
+        "specific_peak_load_kgf_per_g": 1.017,
+        "energy_absorbed_J": 2.13,
+        "max_cavity_inward_disp_mm": 1.41,
+        "load_disp_curve": [
+          {
+            "disp_mm": 0.1,
+            "load_N": 304.9
+          },
+          {
+            "disp_mm": 0.125,
+            "load_N": 368.1
+          },
+          {
+            "disp_mm": 0.15,
+            "load_N": 415.0
+          },
+          {
+            "disp_mm": 0.175,
+            "load_N": 450.8
+          },
+          {
+            "disp_mm": 0.212,
+            "load_N": 479.8
+          },
+          {
+            "disp_mm": 0.269,
+            "load_N": 505.8
+          },
+          {
+            "disp_mm": 0.353,
+            "load_N": 538.5
+          },
+          {
+            "disp_mm": 0.438,
+            "load_N": 568.9
+          },
+          {
+            "disp_mm": 0.522,
+            "load_N": 595.8
+          },
+          {
+            "disp_mm": 0.648,
+            "load_N": 603.7
+          },
+          {
+            "disp_mm": 0.838,
+            "load_N": 599.9
+          },
+          {
+            "disp_mm": 1.028,
+            "load_N": 594.8
+          },
+          {
+            "disp_mm": 1.218,
+            "load_N": 591.0
+          },
+          {
+            "disp_mm": 1.408,
+            "load_N": 585.3
+          },
+          {
+            "disp_mm": 1.598,
+            "load_N": 578.8
+          },
+          {
+            "disp_mm": 1.882,
+            "load_N": 567.9
+          },
+          {
+            "disp_mm": 2.31,
+            "load_N": 549.9
+          },
+          {
+            "disp_mm": 2.737,
+            "load_N": 532.2
+          },
+          {
+            "disp_mm": 3.164,
+            "load_N": 515.1
+          },
+          {
+            "disp_mm": 3.591,
+            "load_N": 498.6
+          },
+          {
+            "disp_mm": 4.0,
+            "load_N": 484.4
+          }
+        ],
+        "vtu_note": "OPT-HYBRID-135G_nl.frd"
+      },
+      "design_id": "OPT-HYBRID-135G",
+      "architecture": "hybrid_truss_shell",
+      "cad_mass_g": 60.51,
+      "all_checks_passed": true,
+      "overhang_pct": 16.51
+    },
+    {
+      "job_name": "OPT-TOPOSIMP-135G",
+      "symmetry_mode": "quarter_1_4",
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_elements": 28608,
+      "meshed_full_volume_mm3": 114432.0,
+      "mesh_time_s": 0.03,
+      "lin_solve_time_s": 4.85,
+      "lin_stiffness_N_per_mm": 13355.63,
+      "lin_p99_vm_mpa": 37.976,
+      "lin_max_vm_mpa": 56.251,
+      "lin_scf": 1.48,
+      "lin_max_principal_tensile_mpa": 24.295,
+      "lin_load_p99_yield_N": 20397.8,
+      "lin_load_interlayer_tens_N": 16491.8,
+      "cavity_inward_disp_at_1mm_mm": 0.108,
+      "nonlinear": {
+        "converged_rc": 0,
+        "solve_time_s": 200.97,
+        "imperfection_amp_mm": 0.18,
+        "max_disp_reached_mm": 4.0,
+        "peak_nonlinear_load_N": 20011.1,
+        "peak_nonlinear_load_kgf": 2040.6,
+        "specific_peak_load_N_per_g": 156.48,
+        "specific_peak_load_kgf_per_g": 15.957,
+        "energy_absorbed_J": 57.36,
+        "max_cavity_inward_disp_mm": -1.752,
+        "load_disp_curve": [
+          {
+            "disp_mm": 0.4,
+            "load_N": 5349.6
+          },
+          {
+            "disp_mm": 0.8,
+            "load_N": 10731.4
+          },
+          {
+            "disp_mm": 1.4,
+            "load_N": 18405.9
+          },
+          {
+            "disp_mm": 1.55,
+            "load_N": 19471.3
+          },
+          {
+            "disp_mm": 1.7,
+            "load_N": 20011.1
+          },
+          {
+            "disp_mm": 1.925,
+            "load_N": 19664.5
+          },
+          {
+            "disp_mm": 2.263,
+            "load_N": 18519.2
+          },
+          {
+            "disp_mm": 2.6,
+            "load_N": 17614.4
+          },
+          {
+            "disp_mm": 2.938,
+            "load_N": 16826.1
+          },
+          {
+            "disp_mm": 3.275,
+            "load_N": 16131.2
+          },
+          {
+            "disp_mm": 3.781,
+            "load_N": 15213.3
+          },
+          {
+            "disp_mm": 4.0,
+            "load_N": 14857.2
+          }
+        ],
+        "vtu_note": "OPT-TOPOSIMP-135G_nl.frd"
+      },
+      "design_id": "OPT-TOPOSIMP-135G",
+      "architecture": "topo_optimized",
+      "cad_mass_g": 127.88,
+      "all_checks_passed": true,
+      "overhang_pct": 19.71
+    }
+  ],
+  "material_uncertainty_sensitivity": [
+    {
+      "material_id": "PLA_STD",
+      "case": "nominal",
+      "mass_g": 103.09,
+      "E_z_used_mpa": 2600.0,
+      "peak_nonlinear_load_N": 20217.8,
+      "specific_peak_N_per_g": 196.12,
+      "lin_interlayer_tens_N": 14171.2
+    },
+    {
+      "material_id": "PLA_STD",
+      "case": "defect_low_20pct",
+      "mass_g": 103.09,
+      "E_z_used_mpa": 2080.0,
+      "peak_nonlinear_load_N": 16174.4,
+      "specific_peak_N_per_g": 156.9,
+      "lin_interlayer_tens_N": 10628.5
+    },
+    {
+      "material_id": "PLA_PLUS",
+      "case": "nominal",
+      "mass_g": 102.26,
+      "E_z_used_mpa": 2400.0,
+      "peak_nonlinear_load_N": 18764.6,
+      "specific_peak_N_per_g": 183.5,
+      "lin_interlayer_tens_N": 16060.8
+    },
+    {
+      "material_id": "PETG",
+      "case": "nominal",
+      "mass_g": 105.58,
+      "E_z_used_mpa": 1700.0,
+      "peak_nonlinear_load_N": 15269.7,
+      "specific_peak_N_per_g": 144.63,
+      "lin_interlayer_tens_N": 13237.9
+    },
+    {
+      "material_id": "CF_PETG",
+      "case": "nominal",
+      "mass_g": 107.25,
+      "E_z_used_mpa": 2200.0,
+      "peak_nonlinear_load_N": 20243.1,
+      "specific_peak_N_per_g": 188.75,
+      "lin_interlayer_tens_N": 11764.6
+    },
+    {
+      "material_id": "CF_PA",
+      "case": "nominal",
+      "mass_g": 98.1,
+      "E_z_used_mpa": 2600.0,
+      "peak_nonlinear_load_N": 24357.0,
+      "specific_peak_N_per_g": 248.29,
+      "lin_interlayer_tens_N": 15686.5
+    }
+  ],
+  "sample_failed_records": []
+}

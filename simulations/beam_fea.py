@@ -112,6 +112,29 @@ def _transform_12x12(R: np.ndarray) -> np.ndarray:
     return T
 
 
+def _subdivide_graph(graph: LatticeGraph, n_sub: int) -> LatticeGraph:
+    """Subdivide each strut into n_sub elements to resolve mid-span buckling modes."""
+    if n_sub <= 1:
+        return graph
+    nodes = list(graph.nodes)
+    tags = list(graph.node_tags)
+    edges, radii = [], []
+    for (u, v), r in zip(graph.edges, graph.radii):
+        prev = int(u)
+        for s in range(1, n_sub):
+            t = s / n_sub
+            pt = (1.0 - t) * graph.nodes[u] + t * graph.nodes[v]
+            idx = len(nodes)
+            nodes.append(pt)
+            tags.append("interior")
+            edges.append([prev, idx])
+            radii.append(float(r))
+            prev = idx
+        edges.append([prev, int(v)])
+        radii.append(float(r))
+    return LatticeGraph(np.asarray(nodes, dtype=np.float64), np.asarray(edges, dtype=np.int64), np.asarray(radii, dtype=np.float64), tags)
+
+
 def run_beam_compression_fea(
     graph: LatticeGraph,
     E_mpa: float,
@@ -123,8 +146,13 @@ def run_beam_compression_fea(
     platen_friction: str = "frictionless",
     n_buckling_modes: int = 4,
     estimated_mass_g: float | None = None,
+    subdivide_per_strut: int = 2,
 ) -> dict[str, Any]:
     """Run 3D frame static + eigenvalue buckling FEA on lattice graph."""
+    orig_nodes = len(graph.nodes)
+    orig_edges = len(graph.edges)
+    # Audit fix: subdivide each strut into >=2 segments so coupled local-global buckling is resolved
+    graph = _subdivide_graph(graph, subdivide_per_strut)
     n_nodes = len(graph.nodes)
     n_edges = len(graph.edges)
     n_dof = 6 * n_nodes
@@ -202,7 +230,9 @@ def run_beam_compression_fea(
     K_fc = K_glob[free_dofs, :][:, fixed_dofs]
     rhs = -K_fc @ u_fixed
 
-    u_free = spsolve(K_ff, rhs)
+    from scipy.sparse.linalg import splu, eigs
+    lu_k = splu(K_ff) if n_buckling_modes > 0 else None
+    u_free = lu_k.solve(rhs) if lu_k is not None else spsolve(K_ff, rhs)
     u_vec = np.zeros(n_dof, dtype=np.float64)
     u_vec[free_dofs] = u_free
     u_vec[fixed_dofs] = u_fixed
@@ -249,8 +279,9 @@ def run_beam_compression_fea(
         max_tens_stress = max(max_tens_stress, s_tens)
 
         if N_axial < -1e-9:
-            P_eul_pin = (math.pi**2) * E_mpa * Iy / (L**2)
-            P_eul_k07 = (math.pi**2) * E_mpa * Iy / ((0.7 * L) ** 2)
+            L_unbraced = L * max(1, subdivide_per_strut)
+            P_eul_pin = (math.pi**2) * E_mpa * Iy / (L_unbraced**2)
+            P_eul_k07 = (math.pi**2) * E_mpa * Iy / ((0.7 * L_unbraced) ** 2)
             min_euler_sf_pin = min(min_euler_sf_pin, P_eul_pin / (-N_axial))
             min_euler_sf_k07 = min(min_euler_sf_k07, P_eul_k07 / (-N_axial))
 
@@ -267,24 +298,19 @@ def run_beam_compression_fea(
     # Linear buckling eigenvalue solve: K_ff phi = lambda * (-Kg_ff) phi -> invert: (-Kg_ff) phi = (1/lambda) K_ff phi
     # Solve standard M^-1 (-Kg_ff) via shift-invert or smallest positive eigenvalues
     buckling_factors: list[float] = []
-    try:
-        # Use shift-invert around sigma=0 on (K_ff, -Kg_ff)
-        # Note: eigsh(A, M=B, sigma=1e-4) requires B positive-definite, which -Kg is NOT in tension members.
-        # Instead convert to standard operator via pre-factorized sparse LU on K_ff: (-K_ff^-1 Kg_ff) phi = (1/lambda) phi
-        from scipy.sparse.linalg import splu, eigs
+    if n_buckling_modes > 0 and lu_k is not None:
+        try:
+            neg_Kg = -Kg_ff
 
-        lu_k = splu(K_ff)
-        neg_Kg = -Kg_ff
+            def matvec(x: np.ndarray) -> np.ndarray:
+                return lu_k.solve(neg_Kg @ x)
 
-        def matvec(x: np.ndarray) -> np.ndarray:
-            return lu_k.solve(neg_Kg @ x)
-
-        lin_op = sparse.linalg.LinearOperator(K_ff.shape, matvec=matvec, dtype=np.float64)
-        eigvals, _ = eigs(lin_op, k=min(n_buckling_modes + 2, K_ff.shape[0] - 2), which="LR")
-        pos_real = sorted([1.0 / ev.real for ev in eigvals if ev.real > 1e-8 and abs(ev.imag) < 1e-5])
-        buckling_factors = [round(float(val), 4) for val in pos_real[:n_buckling_modes]]
-    except Exception as exc:
-        buckling_factors = []
+            lin_op = sparse.linalg.LinearOperator(K_ff.shape, matvec=matvec, dtype=np.float64)
+            eigvals, _ = eigs(lin_op, k=min(n_buckling_modes + 2, K_ff.shape[0] - 2), which="LR")
+            pos_real = sorted([1.0 / ev.real for ev in eigvals if ev.real > 1e-8 and abs(ev.imag) < 1e-5])
+            buckling_factors = [round(float(val), 4) for val in pos_real[:n_buckling_modes]]
+        except Exception:
+            buckling_factors = []
 
     # Scaling to physical failure estimates from linear reference state
     stiffness_n_per_mm = applied_load_ref_n / abs(applied_disp_mm)
@@ -321,8 +347,11 @@ def run_beam_compression_fea(
     result: dict[str, Any] = {
         "solver": "python_3d_euler_bernoulli_frame",
         "platen_friction": platen_friction,
-        "n_nodes": n_nodes,
-        "n_elements": n_edges,
+        "n_nodes": orig_nodes,
+        "n_elements": orig_edges,
+        "n_mesh_nodes": n_nodes,
+        "n_mesh_elements": n_edges,
+        "subdivide_per_strut": subdivide_per_strut,
         "n_dofs": n_dof,
         "E_mpa": E_mpa,
         "poisson": poisson,

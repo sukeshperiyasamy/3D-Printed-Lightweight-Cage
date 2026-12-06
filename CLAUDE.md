@@ -32,17 +32,18 @@
 - **Prototype 2 (Egg Protector Cage):** Same fundamental load-bearing architecture as Prototype 1; outer shape/size open; at least 2 identical cages required; raw chicken egg (`40–60 g`) held snugly (internal cushioning allowed); drop onto concrete from `4 ft` (+`2 ft`/round), no parachutes/slowing devices; scored by $P = \text{drop height (ft)} / \text{complete assembly mass (g)}$.
 - See `rules/ICAMC_2027_RULE_MATRIX.md` for confirmed rules vs. unverified assumptions and organizer questions.
 
-## 5. Key Commands (Update as Pipeline Matures)
+## 5. Key Commands (Phase 2 Updated)
 ```powershell
-# Activate project venv (Windows)
-.\.venv\Scripts\Activate.ps1
+# Smoke & Phase 1+2 regression tests
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/smoke_test.py
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe -m unittest tests/test_baseline_pipeline.py tests/test_phase2_pipeline.py -v
 
-# Generate baseline octet-truss CAD & check rules
-python scripts/generate_baseline_octet.py
-
-# View STL in local 3D viewer
-python scripts/view_geometry.py outputs/stl/baseline_octet_truss.stl
-
-# Mesh & run compression FEA
-python scripts/run_baseline_fea.py
+# Task 1-7 reproducible Phase 2 workflow
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/audit_phase1.py
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/task2_octet_sensitivity.py
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/task3_compare_architectures.py
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe optimization/multi_objective_opt.py
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/run_task5_manufacturing.py
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/task6_egg_drop_campaign.py
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/task7_rank_candidates.py
 ```

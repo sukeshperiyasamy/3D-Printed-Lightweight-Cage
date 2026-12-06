@@ -1,0 +1,35 @@
+{
+  "type": "filament",
+  "name": "ICAMC_PLA_STD",
+  "from": "system",
+  "filament_type": [
+    "PLA"
+  ],
+  "filament_density": [
+    "1.24"
+  ],
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_flow_ratio": [
+    "0.98"
+  ],
+  "nozzle_temperature": [
+    "210"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "210"
+  ],
+  "hot_plate_temp": [
+    "60"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "60"
+  ],
+  "fan_max_speed": [
+    "100"
+  ],
+  "fan_min_speed": [
+    "100"
+  ]
+}

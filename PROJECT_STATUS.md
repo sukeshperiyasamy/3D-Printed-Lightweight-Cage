@@ -1,35 +1,31 @@
 # PROJECT_STATUS.md — ICAMC 2027 Lightweight Cage Challenge
 
 **Last Updated:** 2026-12-06  
-**Current Phase:** Phase 1 Complete -> Ready for Phase 2 (Literature Review, Multi-Architecture CAD, Nonlinear/Impact FEA, Optimization & Dashboard)
+**Current Phase:** Phase 2 Engineering Optimization & Verification Complete -> Ready for Physical Coupon/Prototype Printing & Experimental Testing
 
 ---
 
-## 1. Completed Phase 1 Deliverables
-- **[Done]** Host workstation & software inspection (Win 11 Pro, i7-12700F 12C/20T, 64 GB RAM, RTX 5060 Ti 16 GB, 464.9 GB free, WSL2 Ubuntu 24.04, Python 3.12, Miniconda3, Git, VS Code).
-- **[Done]** Verified official ICAMC 2027 rules (`https://icamc.in/icamc-2027-challenge/`) and secondary reporting (`voxelmatters.com`); created [rules/ICAMC_2027_RULE_MATRIX.md](rules/ICAMC_2027_RULE_MATRIX.md) and [rules/rules_config.json](rules/rules_config.json).
-- **[Done]** Initialized project directory tree, Git repository (`main`), [CLAUDE.md](CLAUDE.md), [README.md](README.md), [requirements.txt](requirements.txt), [environment.yml](environment.yml), and reproducible setup scripts ([scripts/setup_windows.ps1](scripts/setup_windows.ps1), [scripts/setup_wsl.sh](scripts/setup_wsl.sh)).
-- **[Done]** Installed & smoke-tested Phase 1 minimum viable open-source stack in conda env `icamc` (`python 3.12.16`, `numpy`, `scipy`, `matplotlib`, `pandas`, `trimesh`, `manifold3d`, `gmsh`, `meshio`, `pyvista`, `calculix 2.24`).
-- **[Done]** Implemented parametric octet-truss generator ([cad/octet_truss.py](cad/octet_truss.py)) and automated rule/geometry validator ([cad/geometry_checks.py](cad/geometry_checks.py)).
-- **[Done]** Generated baseline `OCT-BASE-001` (`100×100×100 mm`, `133.36 g`, `58 mm` cavity + `52 mm` top shaft + `2.22 g` plug, watertight single component, all rule checks passed) -> [outputs/stl/baseline_octet_truss.stl](outputs/stl/baseline_octet_truss.stl).
-- **[Done]** Opened geometry in local PyVista 3D viewer and rendered isometric + egg-cavity cross-section PNGs.
-- **[Done]** Built & cross-verified compression FEA pipeline ([simulations/beam_fea.py](simulations/beam_fea.py), [simulations/calculix_fea.py](simulations/calculix_fea.py)): Analytical benchmark + Python 3D frame static/eigen-buckling + CalculiX `B32` + 3-level CalculiX `C3D8I`/`C3D8` quarter-symmetry hex mesh convergence (`31.6k`, `52.4k`, `117.8k` hexes).
-- **[Done]** Generated Phase 1 Technical Baseline Report ([docs/BASELINE_REPORT.md](docs/BASELINE_REPORT.md)), material Ashby ranking ([research/analytical_material_ranking.py](research/analytical_material_ranking.py)), and Prototype 2 analytical impact calculator ([simulations/impact/egg_drop_analytical.py](simulations/impact/egg_drop_analytical.py)).
+## 1. Completed Phase 1 & Phase 2 Deliverables
+- **[Done]** **Phase 1 Audit ([PHASE1_AUDIT_REPORT.md](docs/PHASE1_AUDIT_REPORT.md)):** Fixed top-plug seating defect (added stepped flange), exterior strut clipping (`2.36×` unit-cell conformal recovery via inset envelope), `1`-element strut buckling bug (`subdivide_per_strut=2`), `B32` vs Euler–Bernoulli `1.365×` discrepancy root cause, `0.000%` symmetry check, and OrcaSlicer `93.9–96.6%` mass calibration.
+- **[Done]** **Task 2 Octet Sensitivity ([task2_octet_sensitivity.py](scripts/task2_octet_sensitivity.py)):** Evaluated 12 structural levers; proved removing mid-plane horizontal bars lowers coupled buckling by `-785.6 N`; `OCT-RADGRAD` (`110.94 g`) achieved `7,431.9 N/mm` (`C3D8I`) vs `OCT-INSET-BASE` (`146.64 g`, `6,663.4 N/mm`).
+- **[Done]** **Task 3 (13 Competing Architectures, [task3_compare_architectures.py](scripts/task3_compare_architectures.py)):** Benchmarked Uniform/Graded Octet, BCC, BCCZ, FCC, Kagome, Gyroid, Diamond, Schwarz-P, Hierarchical, Auxetic, Hybrid Truss-Shell, and 3D SIMP Topology Optimization in uniform `C3D8I`/`C3D8` CalculiX FEA.
+- **[Done]** **Task 4 Multi-Objective Optimization & `*NLGEOM` Verification ([multi_objective_opt.py](optimization/multi_objective_opt.py)):** Screened `270` candidates (`266` valid) with Optuna TPE + pymoo NSGA-II + Random Forest surrogate (`R^2 = 0.99`, `d_vert_mm = 58.6%` importance) across `60–180 g` mass brackets and ran 3D `*NLGEOM + *PLASTIC + 0.18 mm` imperfection FEA + 6-case material/defect uncertainty sweep (`PLA_STD`, `-20%` defect, `PLA_PLUS`, `PETG`, `CF_PETG`, `CF_PA`).
+- **[Done]** **Task 5 OrcaSlicer Manufacturing Validation ([run_task5_manufacturing.py](scripts/run_task5_manufacturing.py)):** Validated 12 STLs + stepped plugs and 5 materials in headless OrcaSlicer `2.5.3` (`wall_generator="classic"` resolved `Arachne Flow::spacing()` failure on thick `5×5×5` junctions; `0` mesh repairs, `0` supports).
+- **[Done]** **Task 6 Egg-Drop Impact & OpenCourant Explicit FEA ([task6_egg_drop_campaign.py](scripts/task6_egg_drop_campaign.py)):** Developed shared-architecture chamfered radial-graded cages + ultra-light open TPU 95A cradles (`~9.1–11.9 g`); verified multi-orientation (`face`, `edge`, `corner`, `50 random`) + repeated impact + OpenCourant 3D explicit dynamic transient simulations.
+- **[Done]** **Task 7 Candidate Ranking & Top-5 Deliverables ([task7_rank_candidates.py](scripts/task7_rank_candidates.py)):** Ranked 10 shortlisted candidates in [task7_ranked_candidates.csv](simulations/task7_ranked_candidates.csv) and exported [outputs/top5_candidates/](outputs/top5_candidates/) (`PARETO-100G-FCC`, `PARETO-150G-BCCZ`, `OPT-TOPOSIMP-135G`, `OPT-SCHWARZP-135G`, and `OCT-BASE-001` baseline control).
+- **[Done]** **Phase 2 Report ([PHASE2_REPORT.md](docs/PHASE2_REPORT.md)):** Full documented technical report and verification summary.
 
-## 2. Current Key Technical Findings
-- `OCT-BASE-001` (`PLA_STD`, `133.36 g`) is **local Euler strut buckling and junction-stress limited** (`~2.78–5.46 kN` elastic onset), not bulk yield limited (`15.5 kN` Deshpande–Fleck).
-- `0.8065 mm` `C3D8I` 3D solid mesh matches CAD volume within `0.02%` (`3,951.1 N/mm` stiffness, `29.83 MPa` p99 von Mises, `41.95 MPa` peak junction von Mises -> `1.41×` SCF).
-- Horizontal mid-plane perimeter struts carry minimal load while contributing `9.51%` overhang area; vertical perimeter columns carry highest axial stress.
+## 2. Current Key Technical Findings (Unvalidated Physically)
+- **Top Compression Hero:** `PARETO-100G-FCC` (`97.69 g` sliced in `PLA_STD`, `19.59 h`, `₹107.4`) reached `20,217.8 N` peak nonlinear compression (`207.0 N/g`, `> 5×` higher specific onset than `OCT-BASE-001` at `33.6 N/g`), with `24,357.0 N` (`248.3 N/g`) projected in `CF_PA`.
+- **Egg-Drop Shock Isolation:** Rigid `P2-OCT-UNIF-CTRL` fails at `0 ft` (`703–1,168 G` in `8 ft` OpenCourant). `P2-BCCZ-GRAD-PLUS` with compliant TPU suspension cuts explicit dynamic egg peak deceleration by `4.2–4.5×` (`107.1 G` @ `4 ft`, `157.7 G Face` / `274.8 G Corner` @ `8 ft`) and achieves `4 ft` multi-orientation analytical survival (`~70 G`), establishing a `< 90 N` crush plateau target to scale to `8–12 ft`.
 
-## 3. Immediate Next Actions (Phase 2)
-1. **User Verification & Approvals:** Confirm enrolled student eligibility for ICAMC 2027, register before `2027-01-01` to obtain the post-registration full brief, and confirm whether to install optional GUI/CAD tools (`FreeCAD 1.1.4`, `OrcaSlicer 2.5.0`, `ParaView 6.2.0`, `CadQuery`, `OpenRadioss`).
-2. **Systematic Literature Review:** Populate `research/` with verified peer-reviewed DOIs across all 15 lattice/TPMS/auxetic/hybrid families and eggshell/FDM anisotropy mechanics.
-3. **Multi-Architecture CAD & Nonlinear/Impact FEA:** Implement BCCZ, Gyroid/Schwarz TPMS, Auxetic, Graded, and Hybrid Truss-Shell generators; add CalculiX `*NLGEOM` + `*PLASTIC` collapse and transient dynamic impact simulation.
-4. **Optimization & Dashboard:** Run DOE/LHS + NSGA-II Pareto optimization and launch the 9-page Streamlit engineering dashboard.
+## 3. Immediate Next Actions (Phase 3 Physical Validation & Competition Prep)
+1. **Register Team Before `2027-01-01`** and inspect post-registration competition brief for final drop/plate/multi-material clarifications.
+2. **Print & Calibrate Coupon Batch:** Test Z-interlayer tensile adhesion and `15 s` hold creep on `PLA_STD`, `PLA_PLUS`, `CF_PETG`.
+3. **UTM & Drop-Tower Experimental Validation:** Run physical tests on the selected Top 5 batch (`PARETO-100G-FCC`, `PARETO-150G-BCCZ`, `OPT-TOPOSIMP-135G`, `OPT-SCHWARZP-135G`, `OCT-BASE-001` control) and Prototype 2 soft-crush cages.
 
-## 4. Resume Commands
+## 4. Verification Commands
 ```powershell
 C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/smoke_test.py
-C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe tests/test_baseline_pipeline.py
-C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/view_geometry.py outputs/stl/baseline_octet_truss.stl --show-egg
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe -m unittest tests/test_baseline_pipeline.py tests/test_phase2_pipeline.py -v
 ```

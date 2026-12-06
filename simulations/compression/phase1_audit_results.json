@@ -1,0 +1,154 @@
+{
+  "unit_and_cantilever_audit": {
+    "cantilever_L_mm": 17.6777,
+    "cantilever_analytical_EB_stiffness_N_per_mm": 2.3,
+    "cantilever_ccx_B32_stiffness_N_per_mm": 3.139,
+    "cantilever_ratio_ccx_over_EB": 1.3649,
+    "unit_cell_nodes": 14,
+    "unit_cell_struts": 48,
+    "unit_cell_python_fric_N_per_mm": 3465.98,
+    "unit_cell_python_bond_N_per_mm": 3694.79,
+    "unit_cell_ccx_B32_N_per_mm": 3939.61
+  },
+  "buckling_audit": {
+    "ref_total_load_N": 1000.0,
+    "ccx_B32_1elem_cload_buckling_factors": [
+      74.3919,
+      76.0051,
+      79.7262,
+      87.1667
+    ],
+    "ccx_B32_1elem_cload_critical_N": 74391.9,
+    "python_1elem_per_strut_buckle_N": 21523.93,
+    "python_2elem_per_strut_buckle_N": 8904.24,
+    "python_3elem_per_strut_buckle_N": 8984.29
+  },
+  "full_vs_quarter_symmetry_audit": {
+    "pitch_mm": 1.6666666666666667,
+    "quarter_hex_elements": 4819,
+    "full_hex_elements": 19276,
+    "quarter_times_4_N": 3854.271,
+    "actual_full_cube_N": 3854.271,
+    "symmetry_error_pct": 0.0,
+    "full_solve_time_s": 2.86
+  },
+  "consistent_mesh_convergence": [
+    {
+      "element_type": "C3D8I",
+      "pitch_mm": 1.6667,
+      "n_hex_quarter": 4819,
+      "meshed_vol_mm3": 89240.7,
+      "vol_error_pct": -18.15,
+      "reaction_N": 3854.271,
+      "stiffness_normalized_to_cad_vol_N_per_mm": 4709.1,
+      "p99_vm_mpa": 31.535,
+      "max_vm_mpa": 34.847,
+      "solve_s": 0.72
+    },
+    {
+      "element_type": "C3D8I",
+      "pitch_mm": 1.25,
+      "n_hex_quarter": 18121,
+      "meshed_vol_mm3": 141570.3,
+      "vol_error_pct": 29.84,
+      "reaction_N": 6945.588,
+      "stiffness_normalized_to_cad_vol_N_per_mm": 5349.28,
+      "p99_vm_mpa": 31.872,
+      "max_vm_mpa": 45.676,
+      "solve_s": 3.17
+    },
+    {
+      "element_type": "C3D8I",
+      "pitch_mm": 1.0,
+      "n_hex_quarter": 31584,
+      "meshed_vol_mm3": 126336.0,
+      "vol_error_pct": 15.87,
+      "reaction_N": 4901.332,
+      "stiffness_normalized_to_cad_vol_N_per_mm": 4230.05,
+      "p99_vm_mpa": 30.069,
+      "max_vm_mpa": 39.968,
+      "solve_s": 5.56
+    },
+    {
+      "element_type": "C3D8I",
+      "pitch_mm": 0.8065,
+      "n_hex_quarter": 50408,
+      "meshed_vol_mm3": 105753.4,
+      "vol_error_pct": -3.01,
+      "reaction_N": 3836.827,
+      "stiffness_normalized_to_cad_vol_N_per_mm": 3955.82,
+      "p99_vm_mpa": 29.257,
+      "max_vm_mpa": 38.289,
+      "solve_s": 9.51
+    },
+    {
+      "element_type": "C3D8",
+      "pitch_mm": 1.25,
+      "n_hex_quarter": 18121,
+      "meshed_vol_mm3": 141570.3,
+      "vol_error_pct": 29.84,
+      "reaction_N": 7068.6,
+      "stiffness_normalized_to_cad_vol_N_per_mm": 5444.02,
+      "p99_vm_mpa": 31.575,
+      "max_vm_mpa": 41.892,
+      "solve_s": 2.09
+    },
+    {
+      "element_type": "C3D8",
+      "pitch_mm": 1.0,
+      "n_hex_quarter": 31584,
+      "meshed_vol_mm3": 126336.0,
+      "vol_error_pct": 15.87,
+      "reaction_N": 4954.324,
+      "stiffness_normalized_to_cad_vol_N_per_mm": 4275.78,
+      "p99_vm_mpa": 30.14,
+      "max_vm_mpa": 38.057,
+      "solve_s": 3.57
+    },
+    {
+      "element_type": "C3D8",
+      "pitch_mm": 0.8065,
+      "n_hex_quarter": 50408,
+      "meshed_vol_mm3": 105753.4,
+      "vol_error_pct": -3.01,
+      "reaction_N": 3870.702,
+      "stiffness_normalized_to_cad_vol_N_per_mm": 3990.74,
+      "p99_vm_mpa": 29.153,
+      "max_vm_mpa": 36.711,
+      "solve_s": 5.89
+    },
+    {
+      "element_type": "C3D8",
+      "pitch_mm": 0.625,
+      "n_hex_quarter": 117758,
+      "meshed_vol_mm3": 114998.0,
+      "vol_error_pct": 5.47,
+      "reaction_N": 4420.276,
+      "stiffness_normalized_to_cad_vol_N_per_mm": 4191.0,
+      "p99_vm_mpa": 30.026,
+      "max_vm_mpa": 40.735,
+      "solve_s": 19.52
+    }
+  ],
+  "cavity_and_plug_audit": {
+    "cavity_3d_solid": {
+      "min_undeformed_radius_mm": 28.336,
+      "min_deformed_radius_at_1mm_comp_mm": 28.119,
+      "max_inward_radial_disp_at_1mm_comp_mm": 0.3459,
+      "gauge_sphere_50_5mm_clearance_at_1mm_mm": 2.869,
+      "min_egg_ellipsoid_normalized_dist_at_1mm": 1.254,
+      "egg_clearance_safe_at_1mm": true
+    },
+    "plug_audit": {
+      "plug_z_bounds_mm": [
+        98.0,
+        100.0
+      ],
+      "plug_outer_radius_mm": 25.75,
+      "shaft_radius_mm": 26.0,
+      "radial_gap_mm": 0.25,
+      "has_seating_ledge_or_flange": false,
+      "audit_finding": "DEFECT FOUND: Plug outer radius (25.75 mm) < shaft radius (26.00 mm) with NO seating shoulder/flange \u2014 would drop straight into cavity unless rested on egg or redesigned with bayonet/stepped flange!"
+    }
+  }
+}

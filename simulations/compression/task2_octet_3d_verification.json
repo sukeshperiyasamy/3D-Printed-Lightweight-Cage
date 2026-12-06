@@ -1,0 +1,38 @@
+{
+  "OCT-INSET-BASE": {
+    "job_name": "OCT-INSET-BASE_090",
+    "symmetry_mode": "quarter_1_4",
+    "element_type": "C3D8I",
+    "pitch_mm": 0.8929,
+    "n_hex_elements": 45335,
+    "meshed_full_volume_mm3": 130237.1,
+    "mesh_time_s": 0.75,
+    "lin_solve_time_s": 10.45,
+    "lin_stiffness_N_per_mm": 6663.36,
+    "lin_p99_vm_mpa": 31.07,
+    "lin_max_vm_mpa": 46.705,
+    "lin_scf": 1.5,
+    "lin_max_principal_tensile_mpa": 25.373,
+    "lin_load_p99_yield_N": 12438.8,
+    "lin_load_interlayer_tens_N": 7878.5,
+    "cavity_inward_disp_at_1mm_mm": 0.4009
+  },
+  "OCT-RADGRAD": {
+    "job_name": "OCT-RADGRAD_090",
+    "symmetry_mode": "quarter_1_4",
+    "element_type": "C3D8I",
+    "pitch_mm": 0.8929,
+    "n_hex_elements": 33920,
+    "meshed_full_volume_mm3": 97444.4,
+    "mesh_time_s": 0.6,
+    "lin_solve_time_s": 6.84,
+    "lin_stiffness_N_per_mm": 7431.93,
+    "lin_p99_vm_mpa": 31.097,
+    "lin_max_vm_mpa": 52.47,
+    "lin_scf": 1.69,
+    "lin_max_principal_tensile_mpa": 45.512,
+    "lin_load_p99_yield_N": 13861.5,
+    "lin_load_interlayer_tens_N": 4898.9,
+    "cavity_inward_disp_at_1mm_mm": 0.3582
+  }
+}
