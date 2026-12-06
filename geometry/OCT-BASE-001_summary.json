@@ -1,0 +1,53 @@
+{
+  "design_id": "OCT-BASE-001",
+  "is_watertight": true,
+  "n_vertices": 28167,
+  "n_faces": 61082,
+  "connected_components": 1,
+  "bounding_box_min_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "bounding_box_max_mm": [
+    100.0,
+    100.0,
+    100.0
+  ],
+  "dimensions_mm": [
+    100.0,
+    100.0,
+    100.0
+  ],
+  "volume_body_mm3": 109033.12,
+  "volume_plug_mm3": 1842.8,
+  "total_volume_mm3": 110875.91,
+  "relative_density": 0.109,
+  "material_density_g_cm3": 1.24,
+  "print_fill_factor": 0.97,
+  "estimated_mass_body_g": 131.15,
+  "estimated_mass_plug_g": 2.22,
+  "estimated_total_mass_g": 133.36,
+  "steep_overhang_area_mm2": 17237.73,
+  "steep_overhang_pct": 9.51,
+  "checks": {
+    "watertight": true,
+    "single_connected_body": true,
+    "envelope_le_100mm": true,
+    "mass_lt_200g": true,
+    "cavity_gt_50mm_sphere": true,
+    "cavity_fits_raw_egg": true,
+    "min_printable_feature_ok": true,
+    "tolerance_margin_mm": 0.25
+  },
+  "all_checks_passed": true,
+  "graph_stats": {
+    "n_nodes": 325,
+    "n_struts": 1592,
+    "total_strut_length_mm": 29431.58,
+    "strut_diameter_mm": 2.4
+  },
+  "stl_body_path": "outputs\\stl\\baseline_octet_truss.stl",
+  "stl_plug_path": "outputs\\stl\\baseline_octet_truss_plug.stl",
+  "generation_time_s": 1.16
+}

@@ -1,0 +1,104 @@
+{
+  "_metadata": {
+    "description": "Preliminary engineering material database for ICAMC 2027 (FDM/FFF & AM polymers). Values reflect bulk/printed datasheet ranges; printed anisotropy and interlayer shear reductions must be calibrated via coupon tests.",
+    "units": {
+      "density_g_cm3": "g/cm^3",
+      "modulus_mpa": "MPa",
+      "strength_mpa": "MPa",
+      "elongation_pct": "%",
+      "cost_inr_per_kg": "INR/kg (indicative Indian market estimate)"
+    }
+  },
+  "materials": {
+    "PLA_STD": {
+      "name": "Polylactic Acid (Standard PLA)",
+      "process": "FDM/FFF",
+      "density_g_cm3": {"nominal": 1.24, "min": 1.21, "max": 1.26},
+      "youngs_modulus_xy_mpa": {"nominal": 3200.0, "min": 2700.0, "max": 3600.0},
+      "youngs_modulus_z_mpa": {"nominal": 2600.0, "min": 2100.0, "max": 3100.0},
+      "yield_strength_compression_mpa": {"nominal": 58.0, "min": 45.0, "max": 75.0},
+      "tensile_strength_xy_mpa": {"nominal": 52.0, "min": 42.0, "max": 62.0},
+      "tensile_strength_z_mpa": {"nominal": 30.0, "min": 18.0, "max": 42.0},
+      "elongation_at_break_pct": {"nominal": 4.0, "min": 2.0, "max": 7.0},
+      "poisson_ratio": 0.35,
+      "cost_inr_per_kg": {"min": 800, "max": 1400},
+      "printability_score_10": 9.5,
+      "notes": "High specific compressive stiffness and low warp; brittle fracture under sharp impact; good baseline for Prototype 1 compression."
+    },
+    "PLA_PLUS": {
+      "name": "Modified Tough PLA (PLA+)",
+      "process": "FDM/FFF",
+      "density_g_cm3": {"nominal": 1.23, "min": 1.20, "max": 1.25},
+      "youngs_modulus_xy_mpa": {"nominal": 2900.0, "min": 2500.0, "max": 3400.0},
+      "youngs_modulus_z_mpa": {"nominal": 2400.0, "min": 1950.0, "max": 2900.0},
+      "yield_strength_compression_mpa": {"nominal": 54.0, "min": 42.0, "max": 68.0},
+      "tensile_strength_xy_mpa": {"nominal": 50.0, "min": 40.0, "max": 60.0},
+      "tensile_strength_z_mpa": {"nominal": 34.0, "min": 22.0, "max": 45.0},
+      "elongation_at_break_pct": {"nominal": 8.0, "min": 5.0, "max": 15.0},
+      "poisson_ratio": 0.35,
+      "cost_inr_per_kg": {"min": 1000, "max": 1700},
+      "printability_score_10": 9.5,
+      "notes": "Improved impact toughness and layer bonding over standard PLA."
+    },
+    "PETG": {
+      "name": "Polyethylene Terephthalate Glycol (PETG)",
+      "process": "FDM/FFF",
+      "density_g_cm3": {"nominal": 1.27, "min": 1.25, "max": 1.29},
+      "youngs_modulus_xy_mpa": {"nominal": 2050.0, "min": 1700.0, "max": 2400.0},
+      "youngs_modulus_z_mpa": {"nominal": 1700.0, "min": 1350.0, "max": 2100.0},
+      "yield_strength_compression_mpa": {"nominal": 46.0, "min": 38.0, "max": 55.0},
+      "tensile_strength_xy_mpa": {"nominal": 46.0, "min": 38.0, "max": 53.0},
+      "tensile_strength_z_mpa": {"nominal": 32.0, "min": 22.0, "max": 42.0},
+      "elongation_at_break_pct": {"nominal": 15.0, "min": 8.0, "max": 35.0},
+      "poisson_ratio": 0.38,
+      "cost_inr_per_kg": {"min": 1000, "max": 1800},
+      "printability_score_10": 8.0,
+      "notes": "Lower buckling modulus than PLA, but much higher ductility and energy absorption."
+    },
+    "CF_PETG": {
+      "name": "Carbon-Fiber Reinforced PETG (15-20% chopped CF)",
+      "process": "FDM/FFF",
+      "density_g_cm3": {"nominal": 1.29, "min": 1.26, "max": 1.34},
+      "youngs_modulus_xy_mpa": {"nominal": 4800.0, "min": 3800.0, "max": 6000.0},
+      "youngs_modulus_z_mpa": {"nominal": 2200.0, "min": 1600.0, "max": 2900.0},
+      "yield_strength_compression_mpa": {"nominal": 62.0, "min": 48.0, "max": 78.0},
+      "tensile_strength_xy_mpa": {"nominal": 58.0, "min": 45.0, "max": 72.0},
+      "tensile_strength_z_mpa": {"nominal": 24.0, "min": 15.0, "max": 34.0},
+      "elongation_at_break_pct": {"nominal": 4.0, "min": 2.0, "max": 7.0},
+      "poisson_ratio": 0.34,
+      "cost_inr_per_kg": {"min": 2200, "max": 3800},
+      "printability_score_10": 7.5,
+      "notes": "Strong anisotropy: high XY modulus resists strut buckling, but Z-layer adhesion can limit off-axis junction strength; requires hardened nozzle."
+    },
+    "CF_PA": {
+      "name": "Carbon-Fiber Nylon (PA6/PA12-CF)",
+      "process": "FDM/FFF",
+      "density_g_cm3": {"nominal": 1.18, "min": 1.12, "max": 1.24},
+      "youngs_modulus_xy_mpa": {"nominal": 6200.0, "min": 4500.0, "max": 8500.0},
+      "youngs_modulus_z_mpa": {"nominal": 2600.0, "min": 1800.0, "max": 3600.0},
+      "yield_strength_compression_mpa": {"nominal": 75.0, "min": 55.0, "max": 95.0},
+      "tensile_strength_xy_mpa": {"nominal": 78.0, "min": 60.0, "max": 100.0},
+      "tensile_strength_z_mpa": {"nominal": 32.0, "min": 20.0, "max": 45.0},
+      "elongation_at_break_pct": {"nominal": 5.0, "min": 2.5, "max": 9.0},
+      "poisson_ratio": 0.34,
+      "cost_inr_per_kg": {"min": 3500, "max": 6500},
+      "printability_score_10": 6.5,
+      "notes": "Outstanding specific modulus and strength; requires dry box, enclosure, and hardened steel nozzle."
+    },
+    "TPU_95A": {
+      "name": "Thermoplastic Polyurethane (Shore 95A)",
+      "process": "FDM/FFF",
+      "density_g_cm3": {"nominal": 1.21, "min": 1.19, "max": 1.23},
+      "youngs_modulus_xy_mpa": {"nominal": 26.0, "min": 18.0, "max": 40.0},
+      "youngs_modulus_z_mpa": {"nominal": 24.0, "min": 16.0, "max": 36.0},
+      "yield_strength_compression_mpa": {"nominal": 15.0, "min": 10.0, "max": 22.0},
+      "tensile_strength_xy_mpa": {"nominal": 35.0, "min": 25.0, "max": 45.0},
+      "tensile_strength_z_mpa": {"nominal": 28.0, "min": 18.0, "max": 38.0},
+      "elongation_at_break_pct": {"nominal": 450.0, "min": 300.0, "max": 600.0},
+      "poisson_ratio": 0.48,
+      "cost_inr_per_kg": {"min": 1500, "max": 2600},
+      "printability_score_10": 6.8,
+      "notes": "Ideal for Prototype 2 internal egg suspension/cushioning; unsuitable alone for rigid high-load Prototype 1 cube."
+    }
+  }
+}

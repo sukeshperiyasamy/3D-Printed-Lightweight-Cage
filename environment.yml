@@ -1,0 +1,22 @@
+name: icamc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - trimesh
+  - manifold3d
+  - meshio
+  - python-gmsh
+  - calculix
+  - pyvista
+  - pip
+  # Optional Phase 2+ CAD / Optimization / Dashboard:
+  # - cadquery
+  # - streamlit
+  # - plotly
+  # - scikit-learn
+  # - pytest

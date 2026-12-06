@@ -1,0 +1,36 @@
+# Python / Conda / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large binary CAD/Mesh/Solver outputs (keep configs, JSON summaries, and selected baseline assets)
+*.frd
+*.dat
+*.cvg
+*.sta
+*.odb
+*.vtu
+*.pvtu
+*.12d
+*.out
+simulations/**/*.inp
+meshes/*.msh
+meshes/*.inp
+meshes/*.stl
+meshes/*.ply
+outputs/stl/*.stl
+!outputs/stl/baseline_*.stl
+outputs/step/*.step
+outputs/videos/*
+
+# Local databases & logs
+*.sqlite
+*.db
+*.log
+.DS_Store
+Thumbs.db

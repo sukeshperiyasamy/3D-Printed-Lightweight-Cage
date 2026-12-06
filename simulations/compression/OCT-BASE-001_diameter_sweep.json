@@ -1,0 +1,72 @@
+[
+  {
+    "d_mm": 1.6,
+    "mass_g": 44.39,
+    "euler_pin_n": 542.9,
+    "euler_k07_n": 1107.96,
+    "comp_yield_n": 4618.56,
+    "global_buckle_n": 4220.35,
+    "conservative_onset_n": 542.9,
+    "specific_onset_n_per_g": 12.23
+  },
+  {
+    "d_mm": 2.0,
+    "mass_g": 84.43,
+    "euler_pin_n": 1333.11,
+    "euler_k07_n": 2720.64,
+    "comp_yield_n": 7189.25,
+    "global_buckle_n": 10338.21,
+    "conservative_onset_n": 1333.11,
+    "specific_onset_n_per_g": 15.79
+  },
+  {
+    "d_mm": 2.2,
+    "mass_g": 107.78,
+    "euler_pin_n": 1958.34,
+    "euler_k07_n": 3996.62,
+    "comp_yield_n": 8669.32,
+    "global_buckle_n": 15165.55,
+    "conservative_onset_n": 1958.34,
+    "specific_onset_n_per_g": 18.17
+  },
+  {
+    "d_mm": 2.4,
+    "mass_g": 133.36,
+    "euler_pin_n": 2783.7,
+    "euler_k07_n": 5681.02,
+    "comp_yield_n": 10285.86,
+    "global_buckle_n": 21523.93,
+    "conservative_onset_n": 2783.7,
+    "specific_onset_n_per_g": 20.87
+  },
+  {
+    "d_mm": 2.6,
+    "mass_g": 159.36,
+    "euler_pin_n": 3812.03,
+    "euler_k07_n": 7779.65,
+    "comp_yield_n": 11882.01,
+    "global_buckle_n": 29271.36,
+    "conservative_onset_n": 3812.03,
+    "specific_onset_n_per_g": 23.92
+  },
+  {
+    "d_mm": 2.8,
+    "mass_g": 189.1,
+    "euler_pin_n": 5149.6,
+    "euler_k07_n": 10509.4,
+    "comp_yield_n": 13747.91,
+    "global_buckle_n": 39467.63,
+    "conservative_onset_n": 5149.6,
+    "specific_onset_n_per_g": 27.23
+  },
+  {
+    "d_mm": 3.0,
+    "mass_g": 221.04,
+    "euler_pin_n": 6817.57,
+    "euler_k07_n": 13913.4,
+    "comp_yield_n": 15750.68,
+    "global_buckle_n": 52146.06,
+    "conservative_onset_n": 6817.57,
+    "specific_onset_n_per_g": 30.84
+  }
+]

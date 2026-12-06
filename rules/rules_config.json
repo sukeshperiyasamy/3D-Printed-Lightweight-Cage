@@ -1,0 +1,51 @@
+{
+  "competition": {
+    "name": "ICAMC 2027 Design Challenge 01: A 3D Printed Lightweight Cage",
+    "host": "IIT Guwahati",
+    "organiser": "ISAMC",
+    "official_url": "https://icamc.in/icamc-2027-challenge/",
+    "registration_fee_inr": 590,
+    "dates": {
+      "registration_open": "2026-11-20",
+      "registration_close": "2027-01-01",
+      "stage1_report_due": "2027-01-15",
+      "stage2_video_due": "2027-01-25",
+      "finalists_announced": "2027-01-27",
+      "live_final_window": ["2027-02-24", "2027-02-25"],
+      "conference_dates": ["2027-02-25", "2027-02-27"]
+    },
+    "scoring": {
+      "stage1_total": 25,
+      "stage1_breakdown": {"rigour": 10, "design_for_am": 10, "presentation": 5},
+      "stage2_total": 50,
+      "stage2_breakdown": {"load_to_mass_efficiency": 35, "video": 10, "plan_for_final": 5},
+      "stage3_formula": "drop_height_ft / complete_assembly_mass_g"
+    },
+    "prizes_inr": {
+      "1st": 100000,
+      "2nd": 50000,
+      "3rd": 25000,
+      "4th_to_10th": 5000
+    }
+  },
+  "prototype_1_cube": {
+    "outer_envelope_mm": [100.0, 100.0, 100.0],
+    "min_cavity_sphere_diameter_mm": 50.0,
+    "egg_inside_during_compression": true,
+    "egg_mass_range_g": [40.0, 60.0],
+    "max_mass_g": 200.0,
+    "hold_time_per_load_step_s": 15.0,
+    "objective": "maximize_valid_load_per_gram"
+  },
+  "prototype_2_egg_cage": {
+    "min_identical_units": 2,
+    "egg_mass_range_g": [40.0, 60.0],
+    "internal_cushioning_allowed": true,
+    "parachutes_or_slowing_devices_allowed": false,
+    "initial_drop_height_ft": 4.0,
+    "initial_drop_attempts": 2,
+    "height_increment_ft": 2.0,
+    "impact_surface": "concrete",
+    "objective": "maximize_drop_height_ft_per_assembly_mass_g"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "design_id": "OCT-BASE-001",
+  "architecture": "octet_truss",
+  "complexity_level": "baseline",
+  "prototype": "prototype_1_compression_cube",
+  "material_id": "PLA_STD",
+  "external_size_mm": [100.0, 100.0, 100.0],
+  "n_cells": [4, 4, 4],
+  "unit_cell_size_mm": [25.0, 25.0, 25.0],
+  "strut_diameter_mm": 2.4,
+  "strut_cross_section": "circular",
+  "strut_segments": 12,
+  "junction_node_scale": 1.18,
+  "gradient_distribution": "uniform",
+  "egg_cavity": {
+    "shape": "sphere",
+    "sphere_diameter_mm": 58.0,
+    "center_mm": [50.0, 50.0, 50.0],
+    "required_min_sphere_mm": 50.5,
+    "egg_clearance_ellipsoid_mm": [45.0, 45.0, 58.0]
+  },
+  "egg_insertion_opening": {
+    "mode": "top_access_shaft",
+    "opening_diameter_mm": 52.0,
+    "plug_clearance_mm": 0.25,
+    "note": "52 mm top shaft permits inserting a >50 mm gauge sphere or raw chicken egg; removable top plug restores top bearing area."
+  },
+  "top_plate_thickness_mm": 1.6,
+  "bottom_plate_thickness_mm": 1.6,
+  "plate_inner_hole_diameter_mm": 52.0,
+  "outer_boundary_frame": true,
+  "prune_dangling_struts": true,
+  "print_orientation": "Z_up",
+  "nozzle_diameter_mm": 0.4,
+  "min_printable_feature_mm": 1.2,
+  "manufacturing_tolerance_mm": 0.25,
+  "print_fill_factor": 0.97
+}

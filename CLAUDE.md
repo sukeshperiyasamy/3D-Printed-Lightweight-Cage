@@ -1,0 +1,48 @@
+# CLAUDE.md — ICAMC 2027 Lightweight Cage Engineering Project
+
+## 1. Project Identity
+- **Competition:** ICAMC 2027 Design Challenge 01 — *A 3D Printed Lightweight Cage* (IIT Guwahati & ISAMC)
+- **Official URL:** <https://icamc.in/icamc-2027-challenge/>
+- **Deadlines:**
+  - Team registration: **2027-01-01** (₹590) — full competition brief sent within 2 working days after verification
+  - Stage 1 (3-page concept report, 25 marks): **2027-01-15**
+  - Stage 2 (compression test video, 50 marks): **2027-01-25**
+  - Top 10 finalists announced: **2027-01-27**
+  - Stage 3 (live egg drop final at IIT Guwahati): **2027-02-24 or 2027-02-25**
+
+## 2. Verified Hardware & Environment
+- **OS:** Windows 11 Pro 64-bit (`10.0.26200`)
+- **CPU:** 12th Gen Intel Core i7-12700F (12 cores / 20 threads)
+- **RAM:** ~64 GB (`66,882,564 KB`)
+- **GPU:** NVIDIA GeForce RTX 5060 Ti (16 GB VRAM, Driver 610.88 / CUDA 13.3)
+- **Disk:** ~465 GB free on `C:\`
+- **WSL2:** `Ubuntu-24.04` (`Ubuntu 24.04.5 LTS`), `gcc`, `g++`, `cmake`, `python3` installed; `gmsh` (`4.12.1`) and `calculix-ccx` (`2.21`) available via `apt`
+- **Python:** Native Python `3.12.10` + Miniconda3 (`conda 26.9.4`)
+- **Other Tools:** Git, VS Code
+
+## 3. Token & Compute Discipline
+1. **Never load large `.stl`, `.step`, `.msh`, `.inp`, `.frd`, `.dat`, or `.vtu` files into LLM context.** Always write/run Python scripts in `scripts/` or `simulations/` to parse outputs and print compact JSON/CSV summaries.
+2. **Run parameter sweeps and optimization loops locally** via Python scripts, persisting all candidate metadata, geometry checks, and solver summaries to structured JSON/SQLite/CSV in `datasets/` and `simulations/`.
+3. **Preserve failed runs:** Every candidate gets a unique ID (e.g. `OCT-BASE-001`) and failure reason recorded rather than discarded.
+4. **Update `PROJECT_STATUS.md` after each milestone.**
+5. **Engineering integrity:** Clearly distinguish analytical estimates, beam FEA, solid FEA, and physical measurements. Never claim load capacity from linear stress alone; check buckling, cavity intrusion, manufacturability, and egg survival.
+
+## 4. Architecture & Design Rules Summary
+- **Prototype 1 (Compression Cube):** `100 × 100 × 100 mm` outer envelope; mass `< 200 g` (including fittings/auxiliaries); central cavity fits a sphere `> 50 mm` diameter; **raw egg (40–60 g) kept inside during step-wise compression (15 s hold per weight step)**; scored by highest valid load per gram.
+- **Prototype 2 (Egg Protector Cage):** Same fundamental load-bearing architecture as Prototype 1; outer shape/size open; at least 2 identical cages required; raw chicken egg (`40–60 g`) held snugly (internal cushioning allowed); drop onto concrete from `4 ft` (+`2 ft`/round), no parachutes/slowing devices; scored by $P = \text{drop height (ft)} / \text{complete assembly mass (g)}$.
+- See `rules/ICAMC_2027_RULE_MATRIX.md` for confirmed rules vs. unverified assumptions and organizer questions.
+
+## 5. Key Commands (Update as Pipeline Matures)
+```powershell
+# Activate project venv (Windows)
+.\.venv\Scripts\Activate.ps1
+
+# Generate baseline octet-truss CAD & check rules
+python scripts/generate_baseline_octet.py
+
+# View STL in local 3D viewer
+python scripts/view_geometry.py outputs/stl/baseline_octet_truss.stl
+
+# Mesh & run compression FEA
+python scripts/run_baseline_fea.py
+```
