@@ -1,0 +1,1032 @@
+Effect of Geometrical Parameters on the Mechanical Performance of Bamboo-Inspired Gradient Hollow-Strut Octet Lattice Structure Fabricated by Additive Manufacturing - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Micromachines (Basel)
+. 2024 Apr 28;15(5):583. doi:
+10.3390/mi15050583
+Effect of Geometrical Parameters on the Mechanical Performance of Bamboo-Inspired Gradient Hollow-Strut Octet Lattice Structure Fabricated by Additive Manufacturing
+Junxian Ge
+Junxian Ge
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+Formal analysis, Investigation, Data curation
+Find articles by
+Junxian Ge
+1,
+†
+,
+Yu Song
+Yu Song
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+Software, Formal analysis, Investigation, Data curation
+Find articles by
+Yu Song
+1,
+†
+,
+Zhenyu Chen
+Zhenyu Chen
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+Formal analysis, Investigation
+Find articles by
+Zhenyu Chen
+1
+,
+Yuhao Zhuo
+Yuhao Zhuo
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+Formal analysis, Investigation
+Find articles by
+Yuhao Zhuo
+1
+,
+Tongzheng Wei
+Tongzheng Wei
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+Formal analysis, Investigation
+Find articles by
+Tongzheng Wei
+1
+,
+Chen Ge
+Chen Ge
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+Investigation, Data curation
+Find articles by
+Chen Ge
+1
+,
+Yuang Cheng
+Yuang Cheng
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+Formal analysis, Investigation
+Find articles by
+Yuang Cheng
+1
+,
+Ming Liu
+Ming Liu
+2
+State Key Laboratory of Electromechanical Integrated Manufacturing of High-Performance Electronic Equipments, Xidian University, Xi’an 710071, China
+Methodology, Formal analysis, Investigation, Data curation, Writing – review & editing
+Find articles by
+Ming Liu
+2,
+*
+,
+Qingbo Jia
+Qingbo Jia
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+Conceptualization, Methodology, Resources, Writing – review & editing, Supervision, Funding acquisition
+Find articles by
+Qingbo Jia
+1,
+*
+Editor:
+Chang-Hwan Choi
+Author information
+Article notes
+Copyright and License information
+1
+School of Mechanical and Electrical Engineering, Soochow University, Suzhou 215131, China
+2
+State Key Laboratory of Electromechanical Integrated Manufacturing of High-Performance Electronic Equipments, Xidian University, Xi’an 710071, China
+*
+Correspondence:
+ming.liu@xidian.edu.cn
+(M.L.);
+qbjia@suda.edu.cn
+(Q.J.)
+†
+These authors contributed equally to this work.
+Roles
+Junxian Ge
+:
+Formal analysis, Investigation, Data curation
+Yu Song
+:
+Software, Formal analysis, Investigation, Data curation
+Zhenyu Chen
+:
+Formal analysis, Investigation
+Yuhao Zhuo
+:
+Formal analysis, Investigation
+Tongzheng Wei
+:
+Formal analysis, Investigation
+Chen Ge
+:
+Investigation, Data curation
+Yuang Cheng
+:
+Formal analysis, Investigation
+Ming Liu
+:
+Methodology, Formal analysis, Investigation, Data curation, Writing – review & editing
+Qingbo Jia
+:
+Conceptualization, Methodology, Resources, Writing – review & editing, Supervision, Funding acquisition
+Chang-Hwan Choi
+:
+Academic Editor
+Received 2024 Apr 18; Revised 2024 Apr 23; Accepted 2024 Apr 25; Collection date 2024 May.
+© 2024 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (
+https://creativecommons.org/licenses/by/4.0/
+).
+PMC Copyright notice
+PMCID: PMC11122779  PMID:
+38793156
+Abstract
+Hollow-strut metal lattice structures are currently attracting extensive attention due to their excellent mechanical performance. Inspired by the node structure of bamboo, this study aimed to investigate the mechanical performance of the gradient hollow-strut octet lattice structure fabricated by laser powder bed fusion (LPBF). The effect of geometrical parameters on the yield strength, Young’s modulus and energy absorption of the designed octet unit cells were studied and optimized by FEA analysis. The hollow-strut geometrical parameters that deliver the best mechanical property combinations were identified, and the corresponding unit cells were then redesigned into the 3 × 3 × 3 type lattice structures for experimental evaluations. Compression tests confirmed that the designed gradient hollow-strut octet lattice structures demonstrated superior mechanical properties and deformation stability than their solid-strut lattice structure counterparts. The underlying deformation mechanism analysis revealed that the remarkably enhanced bending strength of the gradient hollow-strut lattice structure made significant contributions to its mechanical performance improvement. This study is envisaged to shed light on future hollow-strut metal lattice structure design for lightweight applications, with the final aim of enhancing the component’s mechanical properties and/or lowering its density as compared with the solid-strut lattice structures.
+Keywords:
+additive manufacturing, laser powder bed fusion, gradient hollow-strut lattice structure, compression strength, energy absorption
+1. Introduction
+Natural cellular materials, such as wood, cork and bone, have been used for centuries, and their structures were mimicked and applied in modern structural materials, including honeycomb and foam structures [
+1
+]. The lattice structure is one form of cellular material that differs from (a) trusses or frames due to its millimeter or micrometer scales and (b) foams due to the regular repeating of the unit cell structures [
+2
+,
+3
+]. As a typical example, strut-based lattice structures have been widely used in various fields, including aerospace, automobile, biomedical implants and acoustic parts, due to their excellent mechanical strength and energy absorption capabilities [
+4
+,
+5
+,
+6
+].
+Generally, the mechanical response of lattice structures can be divided into two types, i.e., the stretching-dominated and the bending-dominated [
+7
+]. Under the applied force, the structure dominated by stretching bears the tension and compression of the struts, while the structure dominated by bending experiences the bending of the struts. Therefore, the structures dominated by stretching usually show a high stiffness-to-weight ratio, while structures dominated by bending have good energy absorption characteristics [
+8
+,
+9
+]. The octet structure belongs to the former, which endows the octet-truss lattice structure with exceptionally high specific energy absorption, constant plateau stress (the stress between the initial yield and densification stage) as well as zero plastic Poisson ratio [
+10
+]. On such basis, the possibility of enhancing the octet topology by adjusting the nodal fillets and geometries of edges, corners and faces on external boundary layers has been extensively explored by previous researchers [
+11
+,
+12
+,
+13
+].
+As a unique subset of lattice materials, the hollow-strut lattice materials provide a new design space to further tailor the mechanical and/or functional properties of the lattice structures [
+14
+,
+15
+]. For example, Zhao et al. developed a hollow prismatic strut for the BCC lattice structure, which achieved significantly enhanced elastic modulus (~598–1460% improvement) and changed its deformation modes from bending-dominated to stretching-dominated by tailoring the inner hollow parameters [
+16
+]. Moreover, the hollow-strut lattice structure design had little influence on its shear deformation behaviors. Noronha et al. studied the hollow-strut FCC lattice structure with a relative density of about 8–16%, and it exhibited yield strength and elastic modulus at the upper empirical limits of its solid-strut counterparts [
+17
+]. Though the density of the hollow-strut lattice materials is significantly lower than the solid-strut counterparts with similar mechanical performance, the reduced wall thickness and the high geometrical complexity of the hollow-strut octet structure become a serious issue for the traditional manufacturing processes.
+With the widespread application of additive manufacturing (AM), the fabrication of complex structures with high mechanical performances is now becoming realistic. As one of the commonly studied AM techniques, laser powder bed fusion (LPBF) utilizes high laser energy to melt and consolidate metal powder beds according to a certain cross-section of the part CAD model in a layer-by-layer manner [
+18
+,
+19
+,
+20
+]. To date, LPBF has been regarded as the most preferable technology for metal lattice structure manufacturing, which is normally not easy to achieve by traditional manufacturing methods [
+21
+]. Specifically, one of the fascinating developments is that the aforementioned lightweight lattice structures can be fabricated in high-fidelity by LPBF with the unit cell length scale down to micrometers [
+22
+,
+23
+]. Moreover, the successful application of low-density aluminum and titanium alloys to the LPBF process also expanded the exploration space for lightweight and high mechanical performance lattice structure manufacturing [
+24
+,
+25
+,
+26
+].
+As one of the most studied biological organisms, bamboo with hollow and node structure characteristics have stimulated numerous advanced engineering structure design and application [
+27
+,
+28
+]. Herein, the hollow structure of bamboo normally enhances the inertia moment while the bamboo node resists lateral shear and improves stress dissipation, which eventually elevates the axial and lateral strength as well as the energy absorption capabilities of the thin-walled tubes during compressive loading. Inspired by the natural characteristics of bamboo, this study proposed a gradient hollow-strut octet lattice structure design to achieve improved strength-to-weight ratio and energy absorption capability. The effect of geometrical parameters of the gradient hollow-strut design on the unit cell mechanical strength was firstly optimized by numerical simulations. The compressive stress–strain relationships and energy absorption behaviors of the optimized lattice structures were then evaluated by experimental studies, while the inherent deformation modes and failure characteristics were systematically discussed. The current study is envisaged to provide a new pathway towards high performance lightweight structure design and application.
+2. Structure Design, Materials and Methods
+2.1. The Structure Design Strategy
+As schematically illustrated in
+Figure 1
+, the typical bamboo structure mainly consists of a hollow pillar connected by nodes at a certain distance. Herein, the node structure provides strong mechanical support to resist high bending stress induced by wind or snow. Inspired by the bamboo node, we designed two types of gradient solid struts to mimic the outer and the inner cross-section shapes of the node structure. Herein, the radii of the top and middle of the gradient solid strut were set as
+m
+and
+n
+, respectively. The top radius (
+m
+) is smaller for the TTN (tapered away from the node) strut and larger for the TAN (tapered towards the node) strut as compared with the middle radius (
+n
+). The gradient hollow-strut octet unit cells (named TAN and TTN) were obtained by subtracting the uniform cross-section of the solid-strut octet unit cells (named OCTET) from their TAN and TTN equivalents. It is worth noting the designed unit cell size was kept constant at 8 × 8 × 8 mm
+3
+, while the respective relative density was all set as 20%. This was determined by considering the lightweight design principles, the LPBF processability as well as the sample size requirements for experimental evaluations.
+Figure 1.
+Open in a new tab
+Schematic illustration of the gradient hollow-strut octet structure design strategy.
+The LPBF processability of the gradient hollow struts has greater complexity compared to the solid struts, as the former requires the external topology to be uniform and structurally robust while the internal profiles must also be uniform and large enough to avoid powder occlusion. Moreover, the effective hollow-strut wall thickness of no less than 0.3 mm must also be guaranteed due to the LPBF manufacturing limits. To simultaneously satisfy such requirements, we set the top and middle radius of the gradient hollow struts as shown in
+Table 1
+and
+Table 2
+for TTN and TAN unit cells, respectively. The listed architectures have different shape parameter (
+k
+) values ranging from 0.1 to 0.3, and
+k
+is defined as the absolute value difference between
+m
+and
+n
+. Furthermore, we purposely added a 0.32 mm radius arc at the strut node area to further enhance the deformation stability and mechanical properties of the designed structure. The optimized unit cells were then redesigned into the 3 × 3 × 3 type lattice structures for experimental studies.
+Table 1.
+Geometrical parameters of the developed TTN strut unit cell structures.
+Unit Cell
+m
+(mm)
+n
+(mm)
+|
+m
+−
+n
+|
+TTN-1
+0.9
+1.0
+0.1
+TTN-2
+0.8
+0.9
+0.1
+TTN-3
+0.7
+0.9
+0.2
+TTN-4
+0.6
+0.9
+0.3
+TTN-5
+0.7
+0.8
+0.1
+TTN-6
+0.6
+0.8
+0.2
+TTN-7
+0.5
+0.8
+0.3
+TTN-8
+0.6
+0.7
+0.1
+TTN-9
+0.5
+0.7
+0.2
+Open in a new tab
+Table 2.
+Geometrical parameters of the developed TAN strut unit cell structures.
+Unit Cell
+m
+(mm)
+n
+(mm)
+|
+m
+−
+n
+|
+TAN-1
+1.0
+0.9
+0.1
+TAN-2
+0.9
+0.8
+0.1
+TAN-3
+0.9
+0.7
+0.2
+TAN-4
+0.9
+0.6
+0.3
+TAN-5
+0.8
+0.7
+0.1
+TAN-6
+0.8
+0.6
+0.2
+TAN-7
+0.8
+0.5
+0.3
+TAN-8
+0.7
+0.6
+0.1
+TAN-9
+0.7
+0.5
+0.2
+Open in a new tab
+2.2. Finite Element Analysis
+The finite element analysis (FEA) was utilized to analyze the compressive stress–strain behaviors and the resultant energy absorption characteristics of the developed unit cells and lattice structures using the ABAQUS software (version 2021). During the compression process simulation, the samples were placed between two rigid plates, and the load was applied by pressing the plates toward the sample center plane. The contact region between the plate and the sample was set as a hard contact property. Herein, the material elastic modulus and yield strength were determined by experimental tensile tests. A mesh convergence study was carried out to select the appropriate mesh size for modeling and a triangle mesh element with a size of 0.1 mm was chosen. Such mesh size can capture the geometric details of the designed gradient hollow-strut structures and provide accurate solutions without prolonging the calculation time.
+2.3. Sample Preparation and Microstructural Observation
+The fabrication of the studied lattice structure samples was conducted on a commercial EP-M150 LPBF machine (E-Plus-3D, China), using the gas-atomized AlSi10Mg alloy powders as the raw materials. The optimized laser process parameters, including laser power of 370 W, laser scanning speed of 1300 mm/s, hatch distance of 110 μm and layer thickness of 30 μm, were applied to fabricate the bulk tensile samples as well as the developed lattice structures. The above parameters can guarantee fabricated samples with a porosity level below 0.5%.
+The surface morphology of the prepared lattice structure was observed using a VHX-7000 3D optical microscope (OM) (Keyence, Japan). Before observation, the lattice structure samples were cleaned by an ultrasonic vibrator in water several times until no powder was observed. The microstructure of the printed bulk sample was characterized by an advanced Symmetry S (Oxford, UK), electron backscattered diffraction (EBSD) detector installed in the Gemini 300 (Zeiss, Germany), scanning electron microscope (SEM), and the sample was etched using a solution containing 30 mL alcohol,16 mL hydrochloric acid and 5 mL nitric acid.
+2.4. Mechanical Property Evaluation
+An AG-IS 50 kN (Shimadzu, Japan) universal mechanical testing machine was used for uniaxial tensile and compression tests to obtain the mechanical properties of the bulk samples and the designed lattice structures, respectively. Two repeated tests of each sample condition were conducted to verify the data repeatability. The tensile and compression tests were performed under a constant cross-head moving velocity of 0.5 mm/min and 2 mm/min, respectively, and the corresponding load-displacement data were recorded to calculate the stress–strain curves. For the lattice structure compression tests, the deformation process was recorded by a digital camera analyzing its deformation modes and failure behaviors.
+3. Results and Discussion
+3.1. AlSi10Mg Sample Microstructure and Tensile Properties
+Figure 2
+presents the microstructure and tensile properties of the LPBFed AlSi10Mg alloy sample. During the LPBF process, the sample is built by stacking the molten pools in a track-by-track and layer-by-layer manner, in which the ultrafast cooling rate normally triggers the formation of unique microstructures. The alloy mainly consists of columnar grain structures due to the epitaxial grain growth, and this is induced by the directional heat dissipation towards the molten pool boundary areas [
+29
+]. Thanks to the ultrafast cooling rate, fine cellular structures were observed within the columnar grains in
+Figure 2
+b, differing the microstructures of LPBFed AlSi10Mg samples from their conventional casting counterparts (typically with long eutectic Si needles) [
+30
+]. Higher magnification image revealed three distinct microstructure zones within a single molten pool, including the molten pool core areas with fine cellular structures (FCSs), the melt pool boundary areas with relatively coarse cellular structures (CCSs) and the heat-affected zone (HAZ) areas with fractured cellular structures (
+Figure 2
+c). Such microstructure variance within the individual molten pools can be attributed to the local solidification condition and/or the intrinsic heat treatment effect induced by the layer-by-layer building process. The readers are suggested to refer to [
+29
+] for more details.
+Figure 2
+d shows the tensile stress–strain curves of the LPBFed AlSi10Mg alloy sample. The LPBFed AlSi10Mg alloy sample demonstrated outstanding tensile properties with a measured yield strength of 258.88 ± 3.48 MPa, surpassing its casting counterparts with typical yield strength of only about 100 MPa. Moreover, the elongation to fracture and the Young’s modulus of the fabricated sample were determined as 2.98 ± 0.1 % and 73.63 ± 2.43 GPa, respectively. Obviously, the extraordinarily fine microstructure within the melt pool contributed to its high mechanical strength, and the above properties were utilized for the following numerical studies.
+Figure 2.
+Open in a new tab
+Microstructure and tensile properties of the LPBFed AlSi10Mg alloy sample. (
+a
+) The columnar grain structures revealed by EBSD, (
+b
+) fine cellular structures, (
+c
+) different microstructure regions within a molten pool and (
+d
+) engineering stress–strain curves of the LPBFed AlSi10Mg sample. The inserted picture in (
+d
+) illustrates the geometrical parameters of the tensile sample.
+3.2. Structural Parameter Optimization of the Designed Unit Cells
+To achieve the most balanced mechanical property combinations between strength, Young’s modulus and energy absorption, the designed unit cells were subjected to FEA simulations. The simulated stress–strain curves as a function of the geometric parameter (
+m
+and
+n
+) values of the gradient hollow strut are presented in
+Figure 3
+. Obviously, all the studied TTN and TAN structures exhibited higher strength values than their solid-strut counterparts under the same relative density. Moreover, it can also be found that the geometric parameter variance in the hollow-strut topology design played an important role in the mechanical performance of the developed TTN and TAN unit cells. The stress basically decreased with the decrement of the hollow-strut radius for both types of unit cells.
+Figure 3.
+Open in a new tab
+The FEA-simulated stress–strain curves of the developed (
+a
+) TTN and (
+b
+) TAN gradient hollow-strut unit cells and the solid-strut counterparts.
+To gain intuitive understanding of the property variance between the developed unit cells, the mechanical performance, including elastic modulus, yield stress and the energy absorption, was derived from the above stress–strain curves and displayed in
+Figure 4
+. Herein, it is worth noting that the yield strength is chosen as the stress at a compression strain of 0.2%, while the energy absorption (
+EA
+) that represents the ability of a material to withstand load without catastrophic failure can be expressed as [
+31
+]
+E
+A
+(
+ε
+)
+=
+∫
+0
+ε
+1
+σ
+d
+ε
+(1)
+where
+ε
+is the compression strain,
+σ
+is the compression stress, and
+ε
+1
+is the onset strain of densification. As shown in
+Figure 4
+, the mechanical performance of the developed unit cells exhibited up-and-down trends with the change in the hollow-strut geometrical parameters. Specifically, the maximum values were harvested when the shape parameter
+k
+equals 0.1 for all the studied octet unit cells. On the other hand, the TTN hollow-strut structure demonstrated relatively higher strength values than the TAN hollow-strut structure, except those at both larger
+m
+and
+n
+values. Nevertheless, we can easily find that the TTN-2 and TAN-2 structures showed the highest yield strength, Young’s modulus and energy absorption among all the studied unit cells.
+Figure 4.
+Open in a new tab
+The derived compressive mechanical performance from
+Figure 3
+of (
+a
+) yield strength, (
+b
+) Young’s modulus and (
+c
+) energy absorption of the developed TTN and TAN unit cells.
+3.3. Experimental Evaluations of the LPBFed Lattice Structures
+The above optimized TTN-2 and TAN-2 unit cells were then redesigned into 3 × 3 × 3 type lattice structures and subjected to LPBF manufacturing. The overall and local surface morphology features of the fabricated lattice structures are shown in
+Figure 5
+. The LPBFed TTN-2 and TAN-2 lattice structures basically demonstrated sound consistency and integrity as compared with the CAD model (
+Figure 5
+a,b). The inserted pictures in
+Figure 5
+a,b confirmed the low porosity level (typically below 0.5%) of the solid material of the strut structure. Moreover, the node area showed good formability, while the gradient size change of the hollow struts was also captured, confirming the high manufacturing fidelity of the LPBF process (
+Figure 5
+c,d). However, as indicated by the triangle symbols, careful observation revealed that the partially melted metal powders were bonded to the down-surface areas in both lattice structures. For the unsupported overhang structure, part of the strut down-surface is built on the loose powders, which is easy to cause the unstable molten pool and the adhesion of the partially melted powder to the strut down-surface areas. In addition, as indicated by the arrows, the step-like features were also observed on both the inner and outer surfaces of the hollow strut. The above surface defects can cause mechanical property inconsistency to the LPBFed lattice structures, and future surface quality improvement needs to be conducted by either tailoring the process parameters or applying post-surface treatment processes.
+Figure 5.
+Open in a new tab
+Surface characteristics of the fabricated (
+a
+,
+c
+,
+e
+) TTN-2 and (
+b
+,
+d
+,
+f
+) TAN-2 lattice structure samples. (
+a
+,
+b
+) The overall morphology and the respective porosity level of the strut, (
+c
+,
+d
+) the magnified view of the node area and (
+e
+,
+f
+) the magnified view of the hollow-strut area.
+Figure 6
+shows the experimentally determined compressive stress–strain curves of the LPBF fabricated octet lattice structures. Herein, the mechanical performance of the gradient hollow-strut octet lattice structures was compared with their solid-strut counterparts under the same relative density. It is worth noting that the slight curve deviation during the initial compression testing (at a stress level of about 10 MPa) may be caused by the uneven surface of the lattice structures. All the studied samples exhibited three deformation stages, including the linear elastic stage I, the plateau stage II (characterized by multiple damage collapse mechanisms) and the densification stage III (where the stress–strain curve rises sharply) [
+32
+]. As can be seen in
+Figure 6
+, the optimized gradient hollow-strut lattice structures exhibited remarkably higher yield stress than the solid-strut sample. The compression stress of the solid-strut lattice structure dropped rapidly after the initial yielding, indicating the local severe fracture or collapse of the lattice structure, while it subsequently experienced significant fluctuations until the onset of the densification strain. On the contrary, the gradient hollow-strut TTN-2 and TAN-2 lattice structures demonstrated relatively stable deformation behavior with only slight stress oscillation during the plateau deformation stage. Furthermore, the TTN-2 lattice structure exhibited relatively higher yield stress and plateau stress than the TAN-2 structure.
+Figure 6.
+Open in a new tab
+The experimental compressive stress–strain curves of the studied lattice structures.
+Figure 7
+displays the calculated mechanical properties of the LPBFed lattice structures. The statistical results showed that the yield strength of the TTN-2 structures is 36 ± 4 MPa, which is almost two times of the solid-strut OCTET sample of 18.2 ± 1.5 MPa. Moreover, the TTN-2 lattice structure also demonstrated slightly higher yield strength than the TAN-2 (32.4 ± 3 MPa) lattice structure. On the other hand, the TTN-2 and TAN-2 lattice structures showed similar Young’s modulus of 0.92 ± 0.04 GPa and 0.88 ± 0.03 GPa, respectively, which both surpassed the solid-strut sample (0.55 ± 0.02 GPa) with the same relative density. Consequently, the gradient hollow-strut lattice structure delivered much higher energy absorption values than that of the solid-strut sample, as the yield stress and the plateau stress of the TTN-2 and TAN-2 lattice structures are much more constant and higher.
+Figure 7.
+Open in a new tab
+The calculated (
+a
+) yield strength, (
+b
+) Young’s modulus and (
+c
+) energy absorption of the LPBFed lattice structures.
+To understand the underlying reasons for the strength enhancement of the gradient hollow-strut lattice structures, a TTN-type strut with a unit length of
+L
+is analyzed to study its deformation behavior under an externally applied compressive force of
+F
+, as illustrated in
+Figure 8
+. Generally, the deformation is influenced by multiple mechanisms, including stretching, bending and shear modes [
+33
+]. The respective displacement of the strut caused by stretching and shear can be expressed as Equations (2) and (3):
+δ
+s
+t
+r
+e
+c
+h
+i
+n
+g
+=
+L
+F
+sin
+2
+θ
+A
+E
+s
+.
+(2)
+δ
+S
+h
+e
+a
+r
+=
+L
+F
+(
+2
++
+2
+v
+)
+cos
+2
+θ
+A
+k
+E
+s
+.
+(3)
+where
+A
+is the cross-sectional area,
+k
+is the shear coefficient,
+v
+is the Poisson’s ratio, and
+E
+s
+is the Young’s modulus of the material. The cross-sectional area of the solid strut remains constant, while it varies slightly with the change of the geometrical parameters of the gradient hollow strut. Since the strut length and relative density of the lattice structures are fixed, the cross-sectional areas show minimal variance between the solid-strut and the gradient hollow-strut lattice structures; thus, the displacement difference caused by stretching deformation can be considered negligible. On the other hand, the shear coefficient is calculated as 0.8886 for the solid strut, while it ranges from 0.561 to 0.580 with the changes in the cross-sectional area of the gradient hollow strut. However, such a modest decrease in shear coefficient from solid strut to gradient hollow strut only results in a small increase in shear deformation, which has a negligible impact on shear strength [
+34
+].
+Figure 8.
+Open in a new tab
+Schematic drawing of the deformation of gradient hollow strut under (
+a
+) stretching, (
+b
+) bending and (
+c
+) shear.
+The displacement of the strut induced by bending deformation can be written as:
+δ
+B
+e
+n
+d
+i
+n
+g
+=
+L
+3
+F
+cos
+2
+θ
+12
+E
+s
+I
+(4)
+wherein the second moment inertia
+I
+for solid (
+I
+s
+) and hollow (
+I
+h
+) struts can be calculated by:
+I
+s
+=
+π
+d
+s
+o
+l
+i
+d
+4
+64
+(5)
+I
+h
+=
+π
+(
+d
+o
+u
+t
+e
+r
+4
+−
+d
+i
+n
+n
+e
+r
+4
+)
+64
+(6)
+Take the TTN-2 as an example; the
+I
+s
+is determined as 0.425 mm
+4
+, while the calculated
+I
+h
+ranged from 1.727 to 1.921 mm
+4
+with the changes of the cross-sectional areas. The substantial increment in the moment of inertia from solid strut to gradient hollow strut will result in a significant decrease in bending deformation, leading to a remarkable increase in the bending strength of the gradient hollow-strut lattice structures. On such basis, we can conclude that the gradient hollow-strut lattice structures are considerably stronger (higher yield strength) and stiffer (higher Young’s modulus) than the solid strut counterpart, primarily due to the significantly increased bending strength. Additionally, the yield strength difference between the TTN-2 and TAN-2 structures is due to the reversal of the maximum and minimum cross-sectional area positions as increments can bear more load. Given the stress concentration at the node areas, the larger thickness of the TTN-2 structure at the node region provides higher load-bearing capacity as compared with the TAN-2 structure, leading to the TTN-2 structure with slightly higher yield strength.
+3.4. Deformation Mode Analysis
+Figure 9
+shows the recorded deformation process from the initial state to the 50% compression strain of the LPBFed lattice structure samples. The solid-strut OCTET sample experienced obvious shearing deformation at a plastic strain of only 20%, and local fracture and collapse were observed afterward (
+Figure 9
+a). The solid-strut metal lattice structures deform via global fracture along the 45° shear plane under uniaxial compression, which was frequently reported [
+35
+]. This is primarily due to severe stress concentration at the node area, triggering the 45° direction as the most vulnerable plane for part of the lattice structure slipping. On the other hand, the TTN-2 and TAN-2 octet lattice structures with gradient hollow struts demonstrated significantly enhanced deformation stability, and no obvious shear and/or local fracture was observed for at least 40% compression strain. As indicated by the triangle symbols, it is suggested that the distortion and tilting of the hollow struts successfully enhanced the deformation resistance and stability due to the improved cross-sectional material areas (
+Figure 9
+b,c). As the deformation strain increased to 50%, the TAN-2 sample exhibited slight shearing behavior at the bottom left corner, while the TTN-2 maintained the best shape integrity.
+Figure 9.
+Open in a new tab
+The recorded compression deformation process from 0 to 0.5 strain of the LPBFed (
+a
+) OCTET, (
+b
+) TTN-2 and (
+c
+) TAN-2 lattice structure samples.
+To understand the inherent compression deformation mechanisms, we performed FEA simulations of the studied lattice structure samples.
+Figure 10
+shows the experimentally tested and the FEA-simulated engineering stress–strain curves and mechanical properties of TTN-2 and TAN-2 samples. Due to the uneven surface and hard contact between the lattice structure and the cross-heads of the testing machine, non-linear deformation behavior was observed in the elastic deformation stage. The respective numerical yield strength values of the TTN-2 and TAN-2 samples were determined to be about 32 and 28 MPa, which was close enough to the experimental results of 36 ± 4 MPa and 32.4 ± 3 MPa. The property discrepancy can result from the inconsistency between the manufactured samples and the CAD model, as well as the surface defects observed in
+Figure 5
+. Overall, the reasonable agreements between the simulated and measured yield strength validated our numerical model.
+Figure 10.
+Open in a new tab
+Comparison of the simulation and experimental results of the TTN-2 and TAN-2 lattice structures. (
+a
+) The stress–strain curves and (
+b
+) the derived yield strength.
+The Von Mises stress distribution maps at a compression strain of 5% of the studied lattice structures are presented in
+Figure 11
+. It is evident that the stress is mainly concentrated at the node regions for all types of lattice structures. However, as compared with the solid-strut lattice structure, a significant amount of stress was observed on the struts of the TTN-2 and TAN-2 lattice structures, which demonstrated improved stress distribution uniformity (
+Figure 11
+b,c). Such observation highlighted the effectiveness of the designed gradient hollow strut in enhancing the loading bearing capacity, which can be attributed to the enhanced bending strength of the gradient hollow struts. Moreover, the designed gradient hollow struts also reduced the risk of buckling due to the increased slenderness ratio as compared to the solid struts. Therefore, the gradient hollow-strut lattice structures exhibited superior performance in terms of structural integrity, whereas the solid lattice was prone to collapse and fracture (
+Figure 9
+).
+Figure 11.
+Open in a new tab
+The FEA-predicted stress distribution and the local enlarged view of the studied (
+a
+) OCTET, (
+b
+) TTN-2 and (
+c
+) TAN-2 lattice structures.
+On the other hand, the inner hollow diameter of the TTN-2 strut decreased from the center towards both two ends, and the cross-sectional solid areas of the TTN strut increased towards the two ends. As for the TAN-2 strut structure, it exhibited the opposite trends, i.e., its inner hollow strut diameter increased from the center towards both two ends, and the cross-sectional solid areas decreased towards the two ends. Consequently, as shown in the magnified views of
+Figure 11
+b,c, the stress on the middle cross-section of the TTN-2 strut is slightly larger than that of the TAN-2 strut due to the decreased wall thickness at the strut middle area. According to Equations (2)–(4), the increased cross-section area enhanced the stretching, bending and shear strength of the TTN-2 structure at the node regions. These lead to a reasonable improvement in load-bearing capacity and deformation stability of the TTN-2 lattice structure compared to the TAN-2 lattice structure.
+4. Conclusions
+In this study, the bamboo node-inspired hollow-strut octet lattice structures were designed and fabricated by LPBF. The effect of the geometrical parameters of the gradient hollow strut on mechanical properties, deformation modes and energy absorption characteristics was systematically investigated by experimental compression tests and FEA analysis. The main findings of this study can be summarized as follows:
+(1)
+FEA analysis revealed that the higher yield strength, Young’s modulus and energy absorption for the designed octet unit cells were obtained when the shape parameter
+k
+equals 0.1. The optimized octet unit cells of TTN-2 and TAN-2 were redesigned into lattice structures for experimental studies.
+(2)
+The gradient hollow-strut lattice structure design significantly enhanced its mechanical properties as compared with the solid-strut lattice structures under the same relative density, while the TTN-2 structure exhibited slightly higher yield strength than the TAN-2 structure.
+(3)
+The deformation stability of the TTN-2 and TAN-2 structures was markedly enhanced by suppressing the typical shearing and local failure issues observed in the solid-strut octet lattice structure. Specifically, the TTN-2 structure displayed the best shape integrity even after 50% compression strain.
+(4)
+Deformation modes analysis revealed that the enhanced bending strength due to the gradient hollow strut design enhanced its mechanical performance as compared with the solid strut counterparts. On the other hand, the slight strut cross-section configuration variance contributed to the reasonable improvement in load-bearing capacity and deformation stability of the TTN-2 lattice structure.
+The current study confirmed that the mechanical properties and deformation stability of the octet lattice structure can be enhanced by tailoring the geometrical parameters of the hollow strut. The current design strategy can be extended to other strut-based lattice structure designs and optimization for LPBF fabrication. Moreover, significantly enhanced mechanical properties are also expected if the LPBF manufacturing fidelity and/or the surface quality can be further improved, as local stress concentration issues induced by surface roughness can be reduced or even avoided. These will be explored in future studies.
+Author Contributions
+J.G.: Investigation, Formal analysis, Data curation. Y.S.: Investigation, Data curation, Formal analysis, Software. Z.C.: Investigation, Formal analysis. Y.Z.: Investigation, Formal analysis. T.W.: Investigation, Formal analysis. C.G.: Investigation, Data curation. Y.C.: Investigation, Formal analysis. M.L.: Writing—review and editing, Investigation, Formal analysis, Data curation, Methodology. Q.J.: Writing—review and editing, Resources, Funding acquisition, Supervision, Methodology, Conceptualization. All authors have read and agreed to the published version of the manuscript.
+Data Availability Statement
+The data that support the findings of this study are available from the corresponding authors upon reasonable request.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Funding Statement
+This research was funded by the National Natural Science Foundation of China (No. 52201046), Natural Science Foundation of Jiangsu Province (No. BK20210727), the fellowship of China Postdoctoral Science Foundation (No. 2021M692337) and the Fundamental Research Program for Prospective Application of Suzhou City (No. SYG202126). This study is supported by the undergraduate training program for innovation and entrepreneurship of Soochow University (No. 202210285049Z).
+Footnotes
+Disclaimer/Publisher’s Note:
+The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+References
+1.
+Crupi V., Epasto G., Guglielmino E. Comparison of aluminium sandwiches for lightweight ship structures: Honeycomb vs. foam. Mar. Struct. 2013;30:74–96. doi: 10.1016/j.marstruc.2012.11.002.
+[
+DOI
+] [
+Google Scholar
+]
+2.
+Basha H.S., Goel S.C. Special truss moment frames with Vierendeel middle panel. Eng. Struct. 1995;17:352–358. doi: 10.1016/0141-0296(95)00018-3.
+[
+DOI
+] [
+Google Scholar
+]
+3.
+Deshmukh S., Kumar S., Wagh A., Krishnan S., Ramamoorthy S. Selection of periodic cellular structures for multifunctional applications directly based on their unit cell geometry. Int. J. Mech. Sci. 2022;220:107133. doi: 10.1016/j.ijmecsci.2022.107133.
+[
+DOI
+] [
+Google Scholar
+]
+4.
+Sahariah B.J., Namdeo A., Khanikar P. Composite-inspired multilattice metamaterial structure: An auxetic lattice design with improved strength and energy absorption. Mater. Today Commun. 2022;30:103159. doi: 10.1016/j.mtcomm.2022.103159.
+[
+DOI
+] [
+Google Scholar
+]
+5.
+Wang C., Zhu J., Wu M., Hou J., Zhou H., Meng L., Li C., Zhang W. Multi-scale design and optimization for solid-lattice hybrid structures and their application to aerospace vehicle components. Chin. J. Aeronaut. 2021;34:386–398. doi: 10.1016/j.cja.2020.08.015.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Zhao M., Zhang D.Z., Li Z., Zhang T., Zhou H., Ren Z. Design, mechanical properties, and optimization of BCC lattice structures with taper struts. Compos. Struct. 2022;295:115830. doi: 10.1016/j.compstruct.2022.115830.
+[
+DOI
+] [
+Google Scholar
+]
+7.
+Deshpande V.S., Ashby M.F., Fleck N.A. Foam topology: Bending versus stretching dominated architectures. Acta Mater. 2001;49:1035–1040. doi: 10.1016/S1359-6454(00)00379-7.
+[
+DOI
+] [
+Google Scholar
+]
+8.
+Maconachie T., Leary M., Lozanovski B., Zhang X., Qian M., Faruque O., Brandt M. SLM lattice structures: Properties, performance, applications and challenges. Mater. Des. 2019;183:108137. doi: 10.1016/j.matdes.2019.108137.
+[
+DOI
+] [
+Google Scholar
+]
+9.
+Maconachie T., Leary M., Tran P., Harris J., Liu Q., Lu G., Ruan D., Faruque O., Brandt M. The effect of topology on the quasi-static and dynamic behaviour of SLM AlSi10Mg lattice structures. Int. J. Adv. Manuf. Technol. 2022;118:4085–4104. doi: 10.1007/s00170-021-08203-y.
+[
+DOI
+] [
+Google Scholar
+]
+10.
+Tancogne-Dejean T., Spierings A.B., Mohr D. Additively-manufactured metallic micro-lattice materials for high specific energy absorption under static and dynamic loading. Acta Mater. 2016;116:14–28. doi: 10.1016/j.actamat.2016.05.054.
+[
+DOI
+] [
+Google Scholar
+]
+11.
+Korshunova N., Alaimo G., Hosseini S., Carraturo M., Reali A., Niiranen J., Auricchio F., Rank E., Kollmannsberger S. Image-based numerical characterization and experimental validation of tensile behavior of octet-truss lattice structures. Addit. Manuf. 2021;41:101949. doi: 10.1016/j.addma.2021.101949.
+[
+DOI
+] [
+Google Scholar
+]
+12.
+Dong L., Deshpande V., Wadley H. Mechanical response of Ti–6Al–4V octet-truss lattice structures. Int. J. Solids Struct. 2015;60:107–124. doi: 10.1016/j.ijsolstr.2015.02.020.
+[
+DOI
+] [
+Google Scholar
+]
+13.
+Elsayed M.S.A., Pasini D. Multiscale structural design of columns made of regular octet-truss lattice material. Int. J. Solids Struct. 2010;47:1764–1774. doi: 10.1016/j.ijsolstr.2010.03.003.
+[
+DOI
+] [
+Google Scholar
+]
+14.
+Noronha J., Qian M., Leary M., Kyriakou E., Brandt M. Hollow-walled lattice materials by additive manufacturing: Design, manufacture, properties, applications and challenges. Curr. Opin. Solid State Mater. Sci. 2021;25:100940. doi: 10.1016/j.cossms.2021.100940.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Watts S. Elastic response of hollow truss lattice micro-architectures. Int. J. Solids Struct. 2020;206:472–564. doi: 10.1016/j.ijsolstr.2020.08.018.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Zhao M., Li X., Zhang D.Z., Zhai W. Design, mechanical properties and optimization of lattice structures with hollow prismatic struts. Int. J. Mech. Sci. 2023;238:107842. doi: 10.1016/j.ijmecsci.2022.107842.
+[
+DOI
+] [
+Google Scholar
+]
+17.
+Noronha J., Rogers J., Leary M., Kyriakou E., Inverarity S., Das R., Brandt M., Qian M. Ti-6Al-4V hollow-strut lattice materials by laser powder bed fusion. Addit. Manuf. 2023;72:103637. doi: 10.1016/j.addma.2023.103637.
+[
+DOI
+] [
+Google Scholar
+]
+18.
+Oliveira J.P., LaLonde A.D., Ma J. Processing parameters in laser powder bed fusion metal additive manufacturing. Mater. Des. 2020;193:108762. doi: 10.1016/j.matdes.2020.108762.
+[
+DOI
+] [
+Google Scholar
+]
+19.
+King W.E., Anderson A.T., Ferencz R.M., Hodge N.E., Kamath C., Khairallah S.A., Rubenchik A.M. Laser powder bed fusion additive manufacturing of metals; physics, computational, and materials challenges. Appl. Phys. Rev. 2015;2:041304. doi: 10.1063/1.4937809.
+[
+DOI
+] [
+Google Scholar
+]
+20.
+Wang X., Jiang M., Zhou Z.W., Gou J.H., Hui D. 3D printing of polymer matrix composites: A review and prospective. Compos. Part B Eng. 2017;110:442–458. doi: 10.1016/j.compositesb.2016.11.034.
+[
+DOI
+] [
+Google Scholar
+]
+21.
+du Plessis A., Yadroitsava I., Yadroitsev I. Ti6Al4V lightweight lattice structures manufactured by laser powder bed fusion for load-bearing applications. Opt. Laser Technol. 2018;108:521–528. doi: 10.1016/j.optlastec.2018.07.050.
+[
+DOI
+] [
+Google Scholar
+]
+22.
+Yang Y., Großmann A., Kühn P., Mölleney J., Kropholler L., Mittelstedt C., Xu B.-X. Validated dimensionless scaling law for melt pool width in laser powder bed fusion. J. Am. Acad. Dermatol. 2022;299:117316. doi: 10.1016/j.jmatprotec.2021.117316.
+[
+DOI
+] [
+Google Scholar
+]
+23.
+Großmann A., Mölleney J., Frölich T., Merschroth H., Felger J., Weigold M., Sielaff A., Mittelstedt C. Dimensionless process development for lattice structure design in laser powder bed fusion. Mater. Des. 2020;194:108952. doi: 10.1016/j.matdes.2020.108952.
+[
+DOI
+] [
+Google Scholar
+]
+24.
+Sun S.-B., Zheng L.-J., Liu J.-H., Zhang H. Microstructure, cracking behavior and control of Al-Fe-V-Si alloy produced by selective laser melting. Rare Met. 2023;42:1353–1362. doi: 10.1007/s12598-016-0846-9.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Wang J., Zhu R., Liu Y., Zhang L. Understanding melt pool characteristics in laser powder bed fusion: An overview of single- and multi-track melt pools for process optimization. Adv. Powder Mater. 2023;2:100137. doi: 10.1016/j.apmate.2023.100137.
+[
+DOI
+] [
+Google Scholar
+]
+26.
+Wu Z.Y., Liu Y.J., Wu X., Liu X., Wang J.C., Wang Q. Fatigue performance of beta titanium alloy topological porous structures fabricated by laser powder bed fusion. J. Mater. Res. Technol. 2024;29:4772–4780. doi: 10.1016/j.jmrt.2024.02.190.
+[
+DOI
+] [
+Google Scholar
+]
+27.
+Chen H., Liu Y., Lu Y., Zhang A., Yang W., Han Q., Wang J. Bamboo-Inspired Porous Scaffolds for Advanced Orthopedic Implants: Design, Mechanical Properties, and Fluid Characteristics. ACS Biomater. Sci. Eng. 2024;10:1173–1189. doi: 10.1021/acsbiomaterials.3c01690.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Sun H., Li H., Dauletbek A., Lorenzo R., Corbi I., Corbi O., Ashraf M. Review on materials and structures inspired by bamboo. Constr. Build. Mater. 2022;325:126656. doi: 10.1016/j.conbuildmat.2022.126656.
+[
+DOI
+] [
+Google Scholar
+]
+29.
+Hadadzadeh A., Amirkhiz B.S., Li J., Mohammadi M. Columnar to equiaxed transition during direct metal laser sintering of AlSi10Mg alloy: Effect of building direction. Addit. Manuf. 2018;23:121–131. doi: 10.1016/j.addma.2018.08.001.
+[
+DOI
+] [
+Google Scholar
+]
+30.
+Rosenthal I., Stern A., Frage N. Microstructure and mechanical properties of AlSi10Mg parts produced by the laser beam additive manufacturing (AM) technology. Met. Microstruct. Anal. 2014;3:448–453. doi: 10.1007/s13632-014-0168-y.
+[
+DOI
+] [
+Google Scholar
+]
+31.
+Chen S., Tan X., Hu J., Zhu S., Wang B., Wang L., Jin Y., Wu L. A novel gradient negative stiffness honeycomb for recoverable energy absorption. Compos. Part B Eng. 2021;215:108745. doi: 10.1016/j.compositesb.2021.108745.
+[
+DOI
+] [
+Google Scholar
+]
+32.
+Xiao L., Song W., Wang C., Tang H., Fan Q., Liu N., Wang J. Mechanical properties of open-cell rhombic dodecahedron titanium alloy lattice structure manufactured using electron beam melting under dynamic loading. Int. J. Impact Eng. 2017;100:75–89. doi: 10.1016/j.ijimpeng.2016.10.006.
+[
+DOI
+] [
+Google Scholar
+]
+33.
+Zhong H., Song T., Li C., Das R., Gu J., Qian M. The Gibson-Ashby model for additively manufactured metal lattice materials: Its theoretical basis, limitations and new insights from remedies. Curr. Opin. Solid State Mater. Sci. 2023;27:101081. doi: 10.1016/j.cossms.2023.101081.
+[
+DOI
+] [
+Google Scholar
+]
+34.
+Zhong H.Z., Song T., Li C.W., Das R., Gu J.F., Qian M. Understanding the superior mechanical properties of hollow-strut metal lattice materials. Scr. Mater. 2023;228:115341. doi: 10.1016/j.scriptamat.2023.115341.
+[
+DOI
+] [
+Google Scholar
+]
+35.
+Kotzem D., Arold T., Bleicher K., Raveendran R., Niendorf T., Walther F. Ti6Al4V lattice structures manufactured by electron beam powder bed fusion—Microstructural and mechanical characterization based on advanced in situ techniques. J. Mater. Res. Technol. 2023;22:2111–2130. doi: 10.1016/j.jmrt.2022.12.075.
+[
+DOI
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+The data that support the findings of this study are available from the corresponding authors upon reasonable request.
+ACTIONS
+View on publisher site
+PDF (6.7 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

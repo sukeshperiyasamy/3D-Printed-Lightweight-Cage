@@ -99,6 +99,51 @@
       "cost_inr_per_kg": {"min": 1500, "max": 2600},
       "printability_score_10": 6.8,
       "notes": "Ideal for Prototype 2 internal egg suspension/cushioning; unsuitable alone for rigid high-load Prototype 1 cube."
+    },
+    "PA12_SLS": {
+      "name": "Polyamide 12 (SLS, EOS PA2200)",
+      "process": "SLS",
+      "density_g_cm3": {"nominal": 0.93, "min": 0.90, "max": 0.95},
+      "youngs_modulus_xy_mpa": {"nominal": 1700.0, "min": 1500.0, "max": 1900.0},
+      "youngs_modulus_z_mpa": {"nominal": 1550.0, "min": 1350.0, "max": 1750.0},
+      "yield_strength_compression_mpa": {"nominal": 48.0, "min": 42.0, "max": 54.0},
+      "tensile_strength_xy_mpa": {"nominal": 48.0, "min": 42.0, "max": 52.0},
+      "tensile_strength_z_mpa": {"nominal": 42.0, "min": 36.0, "max": 48.0},
+      "elongation_at_break_pct": {"nominal": 20.0, "min": 12.0, "max": 28.0},
+      "poisson_ratio": 0.39,
+      "cost_inr_per_kg": {"min": 5500, "max": 9500},
+      "printability_score_10": 9.2,
+      "notes": "Self-supporting powder bed enables overhang-free complex lattices and isotropic junctions; requires drain holes >= 2.5 mm for hollow cells/TPMS (P04 powder entrapment risk)."
+    },
+    "PA12_MJF": {
+      "name": "Polyamide 12 (MJF, HP 3D HR PA12)",
+      "process": "MJF",
+      "density_g_cm3": {"nominal": 1.01, "min": 0.98, "max": 1.03},
+      "youngs_modulus_xy_mpa": {"nominal": 1800.0, "min": 1600.0, "max": 2000.0},
+      "youngs_modulus_z_mpa": {"nominal": 1700.0, "min": 1500.0, "max": 1900.0},
+      "yield_strength_compression_mpa": {"nominal": 50.0, "min": 44.0, "max": 56.0},
+      "tensile_strength_xy_mpa": {"nominal": 48.0, "min": 44.0, "max": 52.0},
+      "tensile_strength_z_mpa": {"nominal": 46.0, "min": 40.0, "max": 50.0},
+      "elongation_at_break_pct": {"nominal": 18.0, "min": 12.0, "max": 24.0},
+      "poisson_ratio": 0.39,
+      "cost_inr_per_kg": {"min": 6000, "max": 11000},
+      "printability_score_10": 9.4,
+      "notes": "Higher sintered density and Z-isotropy (~94% Exy) than SLS PA12; clean thin-strut resolution down to ~0.8-1.0 mm with no support scars."
+    },
+    "TPU_SLS_MJF": {
+      "name": "Powder-Bed Elastomeric TPU (EOS TPU 1301 / HP TPU01)",
+      "process": "SLS/MJF",
+      "density_g_cm3": {"nominal": 1.11, "min": 1.08, "max": 1.14},
+      "youngs_modulus_xy_mpa": {"nominal": 32.0, "min": 24.0, "max": 42.0},
+      "youngs_modulus_z_mpa": {"nominal": 30.0, "min": 22.0, "max": 40.0},
+      "yield_strength_compression_mpa": {"nominal": 16.0, "min": 12.0, "max": 22.0},
+      "tensile_strength_xy_mpa": {"nominal": 12.0, "min": 8.0, "max": 18.0},
+      "tensile_strength_z_mpa": {"nominal": 10.0, "min": 7.0, "max": 16.0},
+      "elongation_at_break_pct": {"nominal": 280.0, "min": 180.0, "max": 380.0},
+      "poisson_ratio": 0.47,
+      "cost_inr_per_kg": {"min": 7000, "max": 12000},
+      "printability_score_10": 8.8,
+      "notes": "Used successfully by CIRP GmbH in MOAMMM European Egg Drop Challenge (EOS TPU 1301); zero stringing vs FDM TPU."
     }
   }
 }

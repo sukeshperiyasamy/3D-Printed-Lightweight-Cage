@@ -54,6 +54,8 @@ def simulate_analytical_single_and_repeated_drop(
     drop_heights_ft: tuple[float, ...] = (4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0),
     n_random_orientations: int = 50,
     egg_g_limit: float = 85.0,
+    tpu_plateau_n: float = 29.0,
+    bay_clearance_mm: float = 28.0,
     seed: int = 42,
 ) -> dict[str, Any]:
     """Run coupled 2-DOF elastoplastic outer cage + compliant TPU inner cradle across orientations & cumulative drops."""
@@ -87,9 +89,9 @@ def simulate_analytical_single_and_repeated_drop(
         k_c = k_cage_eff * 1000.0  # N/m
         k_tpu = tpu_stiffness_n_per_mm * 1000.0  # N/m
         c_tpu = 2.0 * 0.06 * math.sqrt(k_tpu * m_egg_kg)
-        # Compliant buckling serpentine TPU arm plateau (~29-31 N = ~53-57 G mean on 55 g egg+cradle)
-        f_tpu_plat = 29.0 if tpu_stiffness_n_per_mm < 10.0 else 1.0e5
-        bay_clear_m = 0.028 if tpu_stiffness_n_per_mm < 10.0 else 0.008
+        # Compliant buckling serpentine TPU arm plateau (default 29 N baseline; 36-39 N tuned serpentine cradle)
+        f_tpu_plat = float(tpu_plateau_n) if tpu_stiffness_n_per_mm < 10.0 else 1.0e5
+        bay_clear_m = (float(bay_clearance_mm) / 1000.0) if tpu_stiffness_n_per_mm < 10.0 else 0.008
         stroke_m = max(0.004, avail_stroke_mm / 1000.0)
         u_y = f_plat_eff / max(1.0, k_c)
         u_pl = 0.0
@@ -293,8 +295,9 @@ def run_opencourant_lattice_drop(
     # Mass balancing: beam self-mass from density rho + junction/rim mass on cage nodes so total cage equals cage_mass_g
     rho_raw = float(mat["density_g_cm3"]["nominal"])
     rho_mg_mm3 = rho_raw * 1.0e-9
+    inner_radii = graph.inner_radii if graph.inner_radii is not None else np.zeros_like(radii)
     beam_len = np.linalg.norm(nodes[edges[:, 1]] - nodes[edges[:, 0]], axis=1)
-    beam_vol = np.sum(math.pi * (radii**2) * beam_len)
+    beam_vol = np.sum(math.pi * np.maximum(1e-4, radii**2 - inner_radii**2) * beam_len)
     beam_mass_g = beam_vol * rho_raw * 1e-3
     # Add lumped node + rim mass adjustment so structural mass matches CAD target cleanly
     extra_cage_g = max(2.0, cage_mass_g - beam_mass_g)
@@ -331,12 +334,17 @@ def run_opencourant_lattice_drop(
         f"{1.0:20.1f}{0.0:20.1f}{0.0:20.1f}{0.0:20.1f}",
     ]
 
-    # 3 beam property bins (IDs 1..3)
+    # 3 beam property bins (IDs 1..3), accounting for optional hollow annular tubes
     for b_id in range(3):
         mask = bins == b_id
         r_m = float(np.mean(radii[mask])) if np.any(mask) else float(np.mean(radii))
-        A = math.pi * (r_m**2)
-        I = 0.25 * math.pi * (r_m**4)
+        ri_m = float(np.mean(inner_radii[mask])) if np.any(mask) else float(np.mean(inner_radii))
+        if ri_m > 0.1 and ri_m < r_m - 0.1:
+            A = math.pi * (r_m**2 - ri_m**2)
+            I = 0.25 * math.pi * (r_m**4 - ri_m**4)
+        else:
+            A = math.pi * (r_m**2)
+            I = 0.25 * math.pi * (r_m**4)
         J = 2.0 * I
         pid = b_id + 1
         lines.extend([

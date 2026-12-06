@@ -1,0 +1,910 @@
+--- PAGE 1 ---
+Publisher’s version  /   Version de l'éditeur: 
+Vous avez des questions? Nous pouvons vous aider. Pour communiquer directement avec un auteur, consultez la 
+première page de la revue dans laquelle son article a été publié afin de trouver ses coordonnées. Si vous n’arrivez 
+pas à les repérer, communiquez avec nous à PublicationsArchive-ArchivesPublications@nrc-cnrc.gc.ca.
+Questions? Contact the NRC Publications Archive team at 
+PublicationsArchive-ArchivesPublications@nrc-cnrc.gc.ca. If you wish to email the authors directly, please see the 
+first page of the publication for their contact information. 
+https://publications-cnrc.canada.ca/fra/droits
+L’accès à ce site Web et l’utilisation de son contenu sont assujettis aux conditions présentées dans le site
+LISEZ CES CONDITIONS ATTENTIVEMENT AVANT D’UTILISER CE SITE WEB.
+Materials & Design, 228, C, 2023-03-27
+READ THESE TERMS AND CONDITIONS CAREFULLY BEFORE USING THIS WEBSITE. 
+https://nrc-publications.canada.ca/eng/copyright
+NRC Publications Archive Record / Notice des Archives des publications du CNRC :
+https://nrc-publications.canada.ca/eng/view/object/?id=07aee881-9535-444e-985e-67a3c76bd0fb
+https://publications-cnrc.canada.ca/fra/voir/objet/?id=07aee881-9535-444e-985e-67a3c76bd0fb
+NRC Publications Archive
+Archives des publications du CNRC
+This publication could be one of several versions: author’s original, accepted manuscript or the publisher’s version. / 
+La version de cette publication peut être l’une des suivantes : la version prépublication de l’auteur, la version 
+acceptée du manuscrit ou la version de l’éditeur.
+For the publisher’s version, please access the DOI link below./ Pour consulter la version de l’éditeur, utilisez le lien 
+DOI ci-dessous.
+https://doi.org/10.1016/j.matdes.2023.111835
+Access and use of this website and the material on it  are subject to the Terms and Conditions set forth at
+3D printed octet plate-lattices for tunable energy absorption
+Nam, Ryan; Jakubinek, Michael; Niknam, Hamed; Rahmat, Meysam; 
+Ashrafi, Behnam; Naguib, Hani E.
+
+--- PAGE 2 ---
+3D printed octet plate-lattices for tunable energy absorption
+Ryan Nam a, Michael Jakubinek b, Hamed Niknam c,1, Meysam Rahmat d, Behnam Ashraﬁ c,
+Hani E. Naguib a,⇑
+a Toronto Smart Materials and Structures, Mechanical and Industrial Engineering, University of Toronto, Toronto, ON, Canada
+b Division of Emerging Technologies, National Research Council Canada, Ottawa, ON, Canada
+c Aerospace Research Centre, National Research Council Canada, Montreal, QC, Canada
+d Aerospace Research Centre, National Research Council Canada, Ottawa, ON, Canada
+highlights
+/C15 Multi-material and structurally
+graded lattices are designed and
+fabricated, via additive
+manufacturing, to improve
+compressive mechanical properties.
+/C15 The inﬂuence of lattice unit cell
+gradient and multi-material
+properties on the overall energy
+absorption capabilities is identiﬁed.
+/C15 Finite element modeling of the
+graded octet lattice structure displays
+the effect of individual unit cell
+design parameters on speciﬁc energy
+absorption.
+graphical abstract
+article info
+Article history:
+Received 11 June 2022
+Revised 27 February 2023
+Accepted 15 March 2023
+Available online 27 March 2023
+Keywords:
+Energy absorption
+Additive manufacturing
+Lattice structures
+Finite element analysis
+abstract
+Tunable energy absorption achieved through grading of lattice structures shows high potential to be used
+in lightweight cellular cores for energy absorbing structures. This study investigates structurally graded
+and multi-material lattices consisting of plate-based octet unit cells, under quasi-static compression, to
+assess their energy absorption ability. Variations in the structure and material compositions of the plate-
+lattice structures are achieved through changing the plate thickness and through changing the ﬁlament
+material along the lattice in the direction of applied compressive force. The compressive stress–strain
+behavior reveals a near 10% increase of speciﬁc energy absorption (SEA) in the plate thickness graded
+designs at higher strain compared to the baseline octet lattices. The multi-material arrangements signif-
+icantly modiﬁed onset location of the structure collapse. Finite element models of the structures were
+developed, and good agreements with experimental results were observed. Effects of varying each of
+the unit cell geometric parameters were analyzed, and the high sensitivity to the plate inclination angle,
+which resulted in greater changes to the maximum stress values and control of the overall SEA, was iden-
+tiﬁed. The results demonstrate the capacity to adapt the octet lattice structure design through additive
+manufacturing to better suit the expected load and application.
+Crown Copyright /C211 2023 Published by Elsevier Ltd. This is an open access article under the CC BY license
+(http://creativecommons.org/licenses/by/4.0/).
+1. Introduction
+Cellular lattice structures offer many multifunctional advan-
+tages, including high speciﬁc energy absorption (SEA) capabilities
+and ﬂexural stiffness [1], and are widely used in engineering ﬁelds
+such as aerospace [2–4]. In a sandwich structure, the lightweight
+https://doi.org/10.1016/j.matdes.2023.111835
+0264-1275/Crown Copyright /C211 2023 Published by Elsevier Ltd.
+This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+⇑ Corresponding author.
+E-mail address: naguib@mie.utoronto.ca (H.E. Naguib).
+1 Present address: Laboratory for MultiScale Mechanics, Department of Mechanical
+Engineering, Ecole Polytechnique Montreal, Montreal, QC, Canada
+Materials & Design 228 (2023) 111835
+Contents lists available at ScienceDirect
+Materials & Design
+journal homepage: www.elsevier.com/locate/matdes
+
+--- PAGE 3 ---
+core is attached to face-sheets on either side and contributes to the
+increased ﬂexural stiffness, as well as impact and vibration absorp-
+tion capabilities [5,6]. These core structures have been fabricated,
+tested and employed using foams, polymers, ceramics, metals,
+and composites [7]. In general, honeycomb cores are the most fre-
+quent design for sandwich structures due to the high stiffness-to-
+weight and strength-to-weight ratios, but they are susceptible to
+crushing [8]. Various research groups have studied the effects of
+different core angles [9], cell shapes [10], and material composi-
+tions [11] to further optimize the core design. The properties of dif-
+ferent lattice structure designs are directly linked to their
+geometries, and the enhancement of mechanical properties these
+structures provide is used in the development of low-weight,
+high-strength structural applications, lightweight sandwich core
+panels, and personal safety equipment [12–16].
+Recent studies have shown that energy absorption properties
+can be tailored through grading of the density or hierarchical struc-
+ture to signiﬁcantly improve the response to quasi-static and
+dynamic loads [17–21]. Continuous density graded honeycomb
+structures have shown greater energy absorption efﬁciency when
+subject to low and high drop-tower impact loads compared to
+the uniform density version [22]. Structures combining grading
+variations can be used to improve the resistance to a range of
+impact energies [23,24]. In an experimental and numerical study,
+density grading of 3D printed architected lattices was shown to
+increase their stiffness and energy absorption capabilities [25].
+Varying the relative density normal to the direction of compressive
+force of a cubic truss lattice led to a 60% increase in the quasi-static
+energy absorption compared to the equivalent uniform density
+structure. A study on geometrically tailored honeycomb structures
+varied the governing unit cell parameters (cell wall thickness, rel-
+ative density, and aspect ratio) and found the optimal energy
+absorption efﬁciency ranges [26]. At a relative density of 0.33,
+90% energy absorption efﬁciency could be exhibited in the archi-
+tected honeycombs. The energy absorption capability was
+improved by 125% in the bio-inspired honeycomb sandwich panel
+when compared to a conventional one with the same core thick-
+ness [27]. It was shown that the changes in the honeycomb geom-
+etry inﬂuences the type of deformation mode and the resulting
+SEA. Research on graded strut-lattice structures was conducted
+through FE simulations investigating the optimized variations in
+strut diameter [28]. The applied stiffness-based size optimization
+found considerable enhancements in energy absorption of up to
+20% from the uniform lattice. Through characterization of the
+geometry, experimental testing, and FE simulations, the properties
+of unit cell and lattice conﬁgurations can be optimized and tuned
+[29–35]. Many of these studies make use of additive manufactur-
+ing to produce varied and customized structure designs. Most com-
+monly, these involve 3D printing by fused deposition modeling
+(FDM) or stereolithography (SLA), which facilitate the production
+of complex geometries that are difﬁcult or inefﬁcient to produce
+with conventional manufacturing processes [36–39].
+This study employs 3D printing to investigate the effects of
+structural and material property grading on the speciﬁc energy
+absorption capabilities of cellular lattice core structures based on
+plate-based octet unit cells. Although less common than truss-
+lattices, recent work has shown that plate-lattices are both stiffer
+and stronger the same relative density [40]. The closed wall octet
+unit cell geometry has high energy absorption capacity under
+quasi-static compression [41,42]; as a result, we vary the proper-
+ties of octet unit cell across structure to control and enhance its
+energy absorption performance in uniaxial compression tests. In
+addition, designs that incorporate multiple materials have shown
+to enable greater variations to the overall properties beyond the
+capabilities possible through structural grading alone [43,44].To
+initiate and investigate distinct failure behaviors, the outer and
+central layers of a multilayered octet plate-lattice will be fabri-
+cated with a difference in mechanical properties. Through the test-
+ing and analysis of the combination of structural and material
+property grading, this study will further broaden the range of
+speciﬁc energy absorption capabilities for cellular lattice core
+structures. A FEM model, validated in comparison to the experi-
+ment, is developed to examine the effect of grading on the stress
+distributions, simulate the effect of changing structural parameters
+on the compression of octet unit cells, and is employed to evaluate
+trends in alternative grading design choices.
+2. Design and methodology
+2.1. Unit cell geometry and design
+The plate-based octet lattice structures examined in this study
+are composed of stacked arrays of single octet cells. Each octet cell
+consists of repeating sets of inclined plates intersecting at a center
+point. As illustrated in Fig. 1(a), a single octet cell has an equivalent
+outer length, width, and height denoted by the geometric parame-
+ter, l. The remaining geometric parameters, t and a, are used to
+deﬁne the plate thickness and inclination from the primary axes,
+respectively. The baseline octet cell was designed with a length,
+l = 20 mm, plate thickness, t = 1.0 mm, and an inclination,
+a = 54.74/C176.
+Several octet lattice structures were designed by using the octet
+unit cell geometry in SolidWorks CAD software. In the baseline lat-
+tice, three stacked layers of identical octet cells in a 3 /C2 3 array
+form the lattice containing 27 individual cells and with a nominal
+outer dimension of 60 mm (Fig. 1(b)). The unit cell sizes and
+designs were selected based on the ASTM C365 standard to ensure
+that the effect of neighboring cells and deformation are captured
+both horizontally and vertically. Variations of structurally graded
+octet lattices were designed by altering the plate thickness of all
+the cells in individual lattice layers, thus altering the relative den-
+sity of the layer. This is shown in the stacked cells visualization in
+Fig. 1(c) for the graded octet lattice labeled ‘‘Cell Graded”. From top
+to bottom, the plate thickness increases in increments of 0.5 mm,
+beginning from 0.5 mm to end with 1.5 mm, resulting in a graded
+structure with the similar total mass (or relative density) as the
+baseline cell with 1.0 mm walls. The values of the plate thickness
+changes were in comparison to the baseline octet cell with
+1.0 mm thickness to evaluate the compression behavior for a 50%
+decrease and increase in thickness. The ‘‘Half-Cell Graded” model
+was designed with a greater frequency of the step changes for
+the plate thickness as the grading increments were every half of
+a cell, as displayed in Fig. 1(d). Descending from the top, the plate
+thickness increases by 0.25 mm for each half-cell from 0.5 mm to
+1.75 mm. This choice in grading results in lattice structures with
+different masses and relative density, thus the comparisons were
+normalized according to the mass. Fig. 1(e) shows a third struc-
+turally graded lattice model that was produced by scaling the
+height of a baseline cell and the inclination angle, a. The cell was
+stretched or compressed by 50% of the original size and stacked
+from shortest to tallest. The new octet lattice was formed with
+the same overall height as the baseline but with different plate
+angles as a result of the scaling. The impact of varying the struc-
+ture’s angles and size without changing the total volume would
+be assessed in this design.
+2.2. 3D printing fabrication and material properties
+The octet lattices were fabricated via fused deposition modeling
+(FDM) 3D printing using an Original Prusa i3 MK3S 3D printer held
+in a ventilated safety enclosure. The pre-dried 1.75 mm diameter
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+2
+--- PAGE 4 ---
+ﬁlament was heated to 270 /C176C before being extruded through a
+0.4 mm printer nozzle. The head printing speed was set at
+20 mm/s for the initial layer and 25 mm/s for the subsequent lay-
+ers, with a layer height of 0.15 mm, 100% inﬁll, and a bed temper-
+ature of 100 /C176C. All samples were printed using Tough Nylon or
+Onyx ﬁlaments produced by Markforged. The Onyx ﬁlament is
+noted to be a composite ﬁlament ﬁlled with short carbon ﬁbers
+randomly orientated and equally distributed along the ﬁlament.
+It is expected to display less anisotropy than a continuous ﬁber
+reinforced ﬁlament due to the orientation of the short ﬁbers sup-
+porting loads in all directions.
+Using the ﬁlaments with differing material properties, multi-
+material octet lattices were fabricated by changing the ﬁlament
+before the fabrication of the subsequent lattice layer. A baseline
+octet lattice was designed with a single cell layer, either the top
+or middle layer, printed using Tough Nylon and the remaining
+structure printed with Onyx ﬁlament. The difference in ﬁlament
+stiffness and yield point will cause the onset of structural collapse
+to initiate from distinct regions and inﬂuence the compression
+behavior. The multi-material was also extended to fabrication
+and characterization of structurally graded lattices with differing
+material properties in individual cell layers. Filaments sharing a
+chemically similar plastic matrix (nylon and chopped ﬁber ﬁlled
+nylon) were chosen to minimize any effect on interlayer welding
+on the interface between the material changes. In addition to the
+adhesion of material at the layer transitions being less critical in
+compression testing, the similar plastic matrix allowed for better
+tailoring of printing parameters to enhance material joining during
+ﬁlament solidiﬁcation.
+To determine suitable material properties (elastic modulus and
+yield point), which were required as modeling inputs, dogbone
+tensile coupons (ASTM D638 type IV) were printed. To limit the
+inﬂuence of wall thickness on tensile properties, the test speci-
+mens were produced with two outer wall lines resulting in the
+same perimeter width. An assumption is made on symmetric
+behavior in tension and compression for the quasi-static compres-
+sion of an octet lattice. Initial testing showed properties differing
+from the manufacturer datasheet and it was noted that the tensile
+results were affected by both the printer settings and the test envi-
+ronment – speciﬁcally the print direction and relative humidity
+(RH). An approximate range of material properties, which were
+subsequently evaluated in modeling, was determined by testing
+Onyx samples, each of the conditions measured using at least three
+samples, fabricated with the print direction either: (1) parallel to
+the test direction (‘‘aligned”), or (2) at +45/C176/-45/C176 (‘‘isotropic”). Sam-
+ples were also tested both at /C2455% RH and after drying (/C2422% RH),
+as moisture content is known to have a signiﬁcant effect on the
+properties of nylon [45,46]. The samples were tested to failure in
+tension using an Instron 5900R load frame with pneumatic grips
+and a clip-on strain gauge for strain measurement. These results
+indicate the approximate range of material properties (Table 1)
+that are relevant to the performance of the printed lattice
+structures.
+2.3. Experimental characterization of 3D printed lattices
+To evaluate the compressive energy absorption capabilities
+based on ASTM D7336, samples were placed between two ﬂat sur-
+face platens in an MTS Criterion model 45 load frame. The samples
+were oriented such that the direction of compression was parallel
+to the direction of increasing layer height on the original 3D print.
+At room temperature, the lattice samples were compressed under a
+constant displacement rate of 10 mm/min, until a maximum load
+of 19,000 lbf (84.5 kN) was reached. The load/displacement data
+were captured at a sampling frequency of 10 Hz. During the test-
+ing, the compressive response of the samples was monitored by
+a camera that captured the lattice deformation at 15 s intervals.
+The printed samples were inspected for defects and measured
+before being loaded onto the load frame. Each of the design varia-
+tions were individually tested once, and subsequently followed by
+ﬁnite element modeling analysis to conﬁrm the observed charac-
+teristics and trends.
+Fig. 1. Orientation and geometry of (a) single octet cell (isometric, front, and section-view), (b) isometric view of 3D printed baseline lattice, (c) cell graded, (d) half-cell
+graded, and (e) scaled height designs. (Fig. S1 contains additional images of the manufactured lattices.)
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+3
+--- PAGE 5 ---
+After the testing was completed, simpliﬁed nominal stress and
+strain curves on the lattice were made by dividing the recorded
+load by the initial outer dimensions of the top surface to ﬁnd the
+stress, and dividing the height change by the initial height to ﬁnd
+the strain. With the constant changing of load bearing surface area
+as the cell walls deform, this method of determining the stress val-
+ues was used to have a consistent basis to report the differences in
+lattice variations. To evaluate and compare the energy absorption
+capabilities of the structurally graded octet lattices, the behavior
+was quantiﬁed in a speciﬁc energy term. The energy absorbed,
+EA, is determined by integration of the load–displacement curve
+until the densiﬁcation point:
+EA ¼
+Z d
+0
+FðxÞdx ð1Þ
+where F is the compressive load, x is the displacement, and d is the
+total displacement at densiﬁcation. Since the outer volumes of the
+printed structures are equal but the mass differs, the energy absorp-
+tion capacity is normalized by dividing it by the sample mass to
+obtain speciﬁc energy absorption (SEA) in the units of Joules per
+unit mass given by the equation:
+SEA ¼
+R d
+0 FxðÞdx
+M ð2Þ
+where M is the total mass of the sample. A greater SEA value iden-
+tiﬁes designs which more effectively distribute mass for energy
+absorption.
+2.4. Finite element model establishment
+The ﬁnite element (FE) modeling was done in ANSYS AutoDyn
+solver to simulate the response of lattice structures subjected to
+compressive loading. The lattice structures were meshed with lin-
+ear tetrahedron elements, which are formulated using Nodal Base
+Strain (NBS). Based on preliminary mesh convergence analysis,
+each lattice structure was meshed with approximately 80,000 ele-
+ments. The material was modeled as elastic – perfectly plastic, as
+described by its elastic modulus and yield point. The compressive
+force was applied through a rigid plate from the top of the lattice
+structures to model the experimental platens, as shown in Fig. 2.
+The bottom part of the lattice structure was ﬁxed and a frictionless
+connection between the rigid ﬁxtures and the lattice was utilized.
+Also, a general frictionless self-contact was considered in the body
+itself to model the body self-contact and avoid the self-penetration
+of the body. To accelerate the simulation, the displacement rate of
+the rigid platen was set to 45 mm/s, which was much faster than
+the experimental conditions. The validity of this assumption was
+evaluated by ensuring that the kinetic energy of FE simulation
+result was always small (less than 5%) compared to the internal
+energy throughout the compression. As a result, the internal
+energy of the structure had the main role in deformation of the
+structure and the quasi-static assumption was valid for the
+analysis.
+3. Results & discussion
+3.1. Quasi-static compression of graded octet lattices
+Fig. 3 presents the quasi-static compression behavior of the
+baseline, cell graded, half-cell graded, and scaled height lattice
+structures. The staggered collapse of the standard octet lattice
+commenced from the bottom and progressed in a layer-by-layer
+manner towards the top, as shown in the top row of Fig. 3(a). Since
+the 3D printed octets are not perfectly homogeneous at the sub-
+unit-cell scale, the initial collapse is likely due to any non-
+uniformities in the printing process (e.g., curvature was observed
+at the bottom of some samples due to detachment from print
+bed during printing), causing failure to begin in the weaker region
+or due to non-uniform loading. The collapse started from the thin-
+nest thickness (i.e., weakest) layer located at the top of the graded
+unit cell lattice closest to the descending platen (Fig. 3(b)). As there
+is less material to support the load in the lesser-ﬁlled cells, the
+deformation occurs earlier than the subsequent cells with greater
+ﬁlled volumes where the increased plate thicknesses require a
+greater load to begin buckling. Through this method of grading,
+the onset location of compressive collapse can be controlled. As
+shown in Fig. 3(d) for the scaled height lattice, the initial deforma-
+tion occurs at the shortest scaled height layer (50% of original
+height), which has smaller interior angles. This indicates that less
+compressive load is required as the orientation of the load carrying
+Table 1
+Tensile properties of dogbone specimens in relation to relative humidity of sample.
+Elastic Modulus (GPa) Tensile Stress at Yield (MPa) Density (g/cm3)
+Manufacturer Datasheet
+Onyx 1.4 36 1.2
+Tough Nylon 0.94 31 1.1
+Elastic Modulus (GPa) Tensile Stress at Yield (MPa) Stress at Maximum Force (MPa)
+Current Study
+55% RH / Isotropic / Onyx 2.35 ± 0.14 36.3 ± 1.03 44.8 ± 0.96
+22% RH / Isotropic / Onyx 3.48 ± 0.05 36.9 ± 1.30 54.1 ± 1.66
+55% RH / Aligned / Onyx 3.68 ± 0.17 35.8 ± 0.92 49.5 ± 0.86
+22% RH / Aligned / Onyx 4.96 ± 0.36 34.9 ± 0.78 63.8 ± 1.17
+22% RH / Isotropic / Tough Nylon 1.65 ± 0.10 38.2 ± 1.45 61.1 ± 6.06
+Fig. 2. Compressive loading ﬁnite element model setup. Lattice is placed on top of a
+rigid ﬁxed platen with another rigid platen applying compressive displacement
+downwards.
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+4
+--- PAGE 6 ---
+inner plates has a smaller component along the vertical load. The
+ﬁnal layer to collapse is the taller height cell row, where the orien-
+tation of the plates is closer to the vertical compressive load.
+The quasi-static stress–strain curves of the baseline and struc-
+turally graded octet lattice samples are shown in Fig. 4(a). The
+three distinct stages of uniform lattice deformation can be
+observed in the baseline octet lattice. First, it undergoes elastic
+deformation until reaching an applied stress of /C248 MPa at /C2410%
+strain. At this point begins a plateau region which is observed until
+a strain of 60% where the stress rises again. This indicates that once
+a certain threshold for stress is met, 8 MPa in the case of the base-
+line octet, the deformation and collapse of a 3D printed Onyx layer
+initiates. The cellular collapse continues at approximately the same
+stress value since the three layers are printed with identical prop-
+erties and offer a similar resistance to compression. The stress
+value remains consistent until the ﬁnal layer fully collapses, and
+empty space is ﬁlled. Finally, densiﬁcation begins with interlayer
+self-contact of the lattice structure, visible in the stress–strain
+graph as a steep increase in stress associated with material
+compression.
+Fig. 3. Quasi-static compression behavior pictures at strain intervals for the (a) baseline, (b) cell graded, (c) half-cell graded, and (d) scaled height octet lattices.
+Fig. 4. Mechanical response of graded lattice structures under compression load (a) Experimental stress–strain curves of the baseline, cell graded, half-cell graded, and scaled
+height lattice structures. (b) Speciﬁc energy absorption behavior plotted against strain. (See Fig. S3 for the individual curves with overlayed photographs of the test samples.)
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+5
+--- PAGE 7 ---
+An increase in stress followed by a plateau occurs three times in
+each of the structurally graded designs indicating the staggered
+collapse of the individual cell layers. The presence of these plateau
+regions indicates that each layer fully collapses before the subse-
+quent, stronger layer begins crushing and deformation. In the
+half-cell graded design, a more continuous increase in stress is
+observed compared to the cell graded design as the intervals
+between grading is decreased. Up to 30% strain, the half-cell graded
+behavior is nearly identical to the cell graded design. The shared
+characteristic between these designs is that the upper halves of
+all layers (top, middle, and bottom) are equal in thickness. The
+half-cell graded structure results in more steps of smaller increase
+in load, followed by shorter plateaus. This is due to the fact that
+unlike the cell graded lattice, the failure in each row is not sym-
+metric (see the second column of pictures in Fig. 3). In the cell
+graded lattice, the top half and bottom half of the same row col-
+lapse simultaneously, and the load remains constant during a dis-
+placement equal to the full height of each row. However in the
+half-cell grade (Fig. 3(c)), the top half collapses before the bottom
+half. In this case, the load remains constant during a displacement
+equal to half of the row height and increases to a higher level
+before the collapse of the bottom half. A difference between the
+graded structures is observed at the 1.25 mm layer, where the
+stress required to progress the deformation increases. The overlap
+between the graded octet curves returns brieﬂy at 55% strain, the
+shared 1.5 mm layer compression, before diverging again due to
+the more signiﬁcant load required to compress the 1.75 mm layer
+in the half-cell graded design. The densiﬁcation stage occurs at a
+lower strain value for the half-cell graded lattice compared to the
+previous two designs due to the greater ﬁlled volume of the
+structure.
+Fig. 4(b) presents the comparison of speciﬁc energy plotted
+against strain of the baseline and structurally graded lattices.
+When examining the SEA values, only the plate thickness graded
+designs outperform the baseline lattice at higher strain values.
+Fig. 4(a) clearly demonstrates that when comparing the cell graded
+and half-cell graded cases, the area under the stress–strain curve
+for the half-cell graded is larger, but a difference in the mass of
+these two lattices cancels out this advantage and results in almost
+identical SEA performances (Fig. 4(b)). Before densiﬁcation stage of
+the cell graded design at 60% strain, the lattice absorbed 15.1 J/g,
+whereas at the baseline absorbed 13.8 J/g at the same point (9.4%
+increase). Similarly, the half-cell graded design absorbed 14.1 J/g
+by 57% strain, in comparison to the baseline at 13.1 J/g (7.6%
+increase). Overall, the increase in performance at higher strain val-
+ues can be attributed to the greater compressive stress required to
+collapse the thickest layer in the octet lattice. In the graded struc-
+tures, increasing the plate thickness of a layer is accompanied by
+an increase in mass, lowering the SEA efﬁciency until the higher
+density cells are utilized. This is indicated by the lesser SEA at
+lower strain values. An increase in the plate thickness increases
+the energy absorption as more material is directed to support the
+compressive load but is also associated with an increase in density
+for the calculation of speciﬁc energy absorption. Balancing the
+increase in mass from the addition of thicker plate cells with the
+lower energy absorption and stiffness of the thinner cells is the
+mechanism behind the graded design improvements to SEA. In
+the design utilizing the scaling the height of the octet, it did not
+result in a greater SEA value at all values of strain, implying that
+this type of change in plate orientation to the direction of compres-
+sive force demonstrates a negative effect on SEA.
+3.2. Compression of multi-material octet lattices
+As shown in Fig. 5(a) and (b) of the compressive trend timeline,
+both multi-material baseline octets have the Onyx layers collapse
+and fully densify before the nylon layer begins to substantially
+deform. Although these materials share a similar plastic matrix
+(i.e., Nylon), they have different compressive yield stress and strain
+where the Tough Nylon displays a greater strain hardening effect
+and resistance to deformation than the carbon-ﬁber-ﬁlled Onyx
+material. As this results in the less stiff layer collapsing sooner,
+the lattice collapse could be initiated at different layers.
+Fig. 5. Quasi-static compression behavior pictures at strain intervals for the (a) Top nylon, (b) Middle nylon, and (c) Middle nylon with cell grading octet lattices.
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+6
+--- PAGE 8 ---
+In addition, cell graded pattern lattice with the middle layer
+printed with tough Nylon was evaluated (Fig. 5(c)) and was found
+to provide the largest SEA of the evaluated grading designs with
+the differing stiffness concept. Fig. 5(c) displays the buckling and
+densiﬁcation layer order of the middle nylon with cell grading
+octet lattice. The layer-wise collapse progresses from the top Onyx
+layer to the middle nylon and ﬁnishes with the bottom Onyx layer
+in contrast to the results of the previous multi-material compres-
+sion behavior. The thinner 1.0 mm thickness nylon layer demon-
+strates complete collapse before the 1.5 mm wall thickness
+bottom layer of Onyx compresses. These results indicate that
+through the speciﬁc arrangement of unit cell layers of varying plate
+thicknesses and multi-material distribution, a greater degree of
+tunability in lattice compression and energy absorption behavior
+can be achieved. By incorporating both approaches into the lattice
+design, speciﬁc lattice conﬁgurations will display distinct mechan-
+ical behaviors which are not possible through each approach
+individually.
+The stress–strain results of this compression test are shown in
+Fig. 6(a). The stress–strain behaviors of the multi-material top
+and middle nylon octets resemble the baseline Onyx octet behavior
+with a slightly lower plateau stress. For the multi-material octet
+lattice printed with the cell graded design, three distinguishable
+plateau regions appear (at 3.5, 8, and 16 MPa) corresponding to
+the staggered collapse of the three cell layers.
+As presented in Fig. 6(b), the SEA values were calculated and
+plotted against strain to compare the performance of the multi-
+material and the multi-material with cell graded design to the
+baseline lattice. Since the same load goes through all three layers
+(the layers are in a series) the SEA for the lattice with the top nylon
+layer octet is similar to the one with the middle layer. The reorder-
+ing of layers causes negligible difference in the overall performance
+as the values of SEA were similar. The addition of Nylon layer
+resulted in a slightly lower performance. Even with the addition
+of a different material layer, the cell graded lattice remains better
+suited to absorb energy at high values of strain. This multi-
+material and structurally graded lattice design displayed higher
+SEA than the relative middle nylon baseline lattice by 14.1%
+(13.7 vs 12.0 J/g) at 60% strain, although in comparison to single
+material graded lattice it shows a 10.2% decrease in SEA. The
+results indicates that structural grading is more inﬂuential than
+material grading for this combination of structures and materials.
+Thickness grading of plate-based octet unit cells should be applied
+when targeting improvements to the SEA at higher strains, specif-
+ically greater than 55% in three layered lattices. As the thinner
+walled unit cell layer does not provide as much energy absorption
+compared to the baseline, the enhancements to SEA are only evi-
+dent once those cells collapse and the thicker cells begin to bear
+the compressive load. Also, to utilize the beneﬁcial aspects of
+multi-materials in lattice design, the difference in mechanical
+properties, mainly modulus and compressive yield stress, should
+be chosen to target buckling at a speciﬁc region or layer.
+4. Finite element analysis
+4.1. FE model formulation and validation
+A range of material property inputs (elastic modulus and yield
+point; Table 1) were evaluated as inputs to the FEA model and
+compared to experimental tests for the baseline octet structure
+for both Onyx and Nylon materials. An assumption is made in iso-
+tropic behavior of the material properties as the primary deforma-
+tion mechanism being observed is along the compressive direction.
+When considering the plateau stress and onset of densiﬁcation, the
+FE model simulations is well within the range of experimental data
+as shown in Fig. 7(a). Good agreement between experimental
+results and the FE model for an all-onyx lattice was observed with
+the elastic-perfectly plastic model and using elastic modulus of
+3680 MPa and yield strength of 49.5 MPa as inputs (Fig. 7(b)).
+The simulated absorbed energy before densiﬁcation (35 mm dis-
+placement) was calculated to be 1.8% of the experimental results
+(937 J compared to 954 J). These input properties for Onyx, which
+correspond to the tensile results obtained from an aligned print
+and conditioning at 55% RH, were used for subsequent modeling
+comparisons. Similarly, 940 MPa elastic modulus and 31 MPa yield
+strength were employed for Nylon giving good agreement with
+experimental data (Fig. 7(b)).
+A mesh element size dependency study was conducted using
+the established material properties, as shown in Fig. 7(c). In partic-
+ular, the maximum difference in the mesh element sizes for the
+average plateau load and energy absorbed by 15 mm displacement
+was calculated to be 8.7% and 12.8% difference, respectively. As a
+compromise with the computational time and number of mesh
+elements, the 3.0 mm mesh element size was selected for the
+remaining analysis.
+Panel (d) of Fig. 7 show the load–displacement curve compar-
+ison of the multi-material baseline octet lattices. The FE model suf-
+ﬁciently captures the plateau and densiﬁcation stages of lattice
+deformation. The percentage difference of the absorbed energy
+absorbed, and average plateau load are listed in Table 2. These val-
+ues are in a reasonable agreement and demonstrate that the com-
+Fig. 6. Multi-material lattice comparison. (a) Experimental stress–strain curves of the baseline, cell graded, half-cell graded, and scaled height lattice structures. (b) Speciﬁc
+energy absorption behavior plotted against strain. (See Fig. S4 for the individual curves with overlayed photographs of the test samples.)
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+7
+--- PAGE 9 ---
+pressive behavior trends can be studied via FE modeling. The
+observed difference in the elastic region such as in initial stiffness
+and plateau load could stem from the orthotropic nature of FDM
+3D printing and its effect on material properties. Properties of
+FDM 3D printed products are inﬂuenced by printing direction
+and the lattices may possess imperfect layer welding, whereas
+the FE model is free of voids and is deﬁned to be isotropic harden-
+ing and perfectly welded between individual layers. The initial
+compression behavior can be strongly inﬂuenced by this difference
+while the onset of compression is more strongly determined by the
+geometry (feature size and angles), hence the reasonable approxi-
+mation of plateau stress and energy absorbed.
+4.2. Analysis of unit cell and lattice in FE model
+A series of simulated FE model snapshots for the baseline and
+half-cell graded octet lattices are shown in Fig. 8. Color contours
+of the von Mises stress distributions depict each lattice up to a
+compression level equal to the experimental samples. Areas of high
+equivalent stress are represented by a red color overlay, and loca-
+tions of lower stress are shown in blue. At a 16% strain, the baseline
+octet lattice experiences high stress in all outer cells of every layer,
+in contrast to the half-cell graded lattice, which displays a gradual
+increase in the higher plate thickness cells as the thinner cells fully
+densify. According to the representation of stress distribution, the
+uniform baseline lattice transfers load across the entire structure,
+and cells are equally undergoing buckling and deformation. The
+interior cells layers encounter relatively lower stresses due to the
+applied bonded layer to ﬁxed support contact condition in both
+structures. In relation to the compression behavior pictures dis-
+played in Fig. 5, the compression behavior of the experimental
+graded lattices closely resembles the FE model (Fig. 8(b)) in the
+order of layer collapse at each strain interval. While the manufac-
+tured lattices showed individual cell layer collapse, the baseline
+octet FE model uniformly collapsed due to the perfectly isotropic
+material property conditions as well as the absence of any defects
+in the printed samples that could have prompted compression to
+initiate more easily in one layer.
+As observed in the experimental quasi-static compression tests,
+the plate thickness directly inﬂuences the relative density and stiff-
+Fig. 7. FE model comparison plot of (a) material properties, veriﬁcation using experimental results of (b) baseline pure Onyx and nylon octet lattices, comparison of (c) mesh
+element size, and (d) validation of FE model of multi-material top and middle nylon octet lattices.
+Table 2
+Comparison of absorbed energy and average plateau load between experimental and FE results.
+Energy Absorbed (J), to 35 mm displacement Average plateau load (kN)
+Experimental FE Model % Difference Experimental FE Model % Difference
+Onyx 937 954 1.8 29.3 27.8 5.3
+Nylon 736 848 13.2 22.7 25.2 10.4
+Top Nylon 890 930 4.3 27.5 27.1 1.5
+Middle Nylon 807 941 14.2 25.0 27.5 9.5
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+8
+--- PAGE 10 ---
+ness of the lattice structures, consequently affecting the SEA. The
+compressive behavior of individual unit cells is examined in the
+FE model, as shown by stress–strain and SEA curves in Fig. 9. Indi-
+vidual cells with uniform plate thicknesses ranging from 0.25 to
+2.0 mm are modeled. The stress–strain curves display that unit
+cells with higher plate thicknesses exhibit shorter plateau regions
+Fig. 8. FE model equivalent stress distribution of (a) baseline, and (b) half-cell graded octet lattices at 0, 16, 33, 50, and 66% strain.
+Fig. 9. Comparison of individual unit cells with different plate thicknesses under compression: (a) (Uniform) Stress-Strain; (b) (Uniform) SEA; (c) (Graded) Stress-Strain; (d)
+(Graded) SEA.
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+9
+--- PAGE 11 ---
+before densiﬁcation, as shown in Fig. 9(a). With an increase in plate
+thickness (i.e., increasing the ﬁlled material density of unit cells),
+the densiﬁcation stage occurs at a lower strain. In Fig. 9(b), it is
+observed from the SEA curves calculated for the same individual
+unit cells that increasing the plate thickness leads to a greater
+SEA at the equivalent strain percentage. However, as the densiﬁca-
+tion occurs earlier in the denser cells, increases to plate thickness
+do not relate to increases to the SEA. For example, the SEA before
+densiﬁcation (45% strain) for the 2.0 mm plate thickness unit cell
+is shown to be 14.4 J/g, whereas the SEA before densiﬁcation
+(65% strain) for the 1.0 mm unit cell is 17.2 J/g.
+The same analysis was conducted on the half-cell graded unit
+cells, as displayed in Fig. 9(c) and (d) in the stress–strain and SEA
+plots. In contrast to the baseline and uniform octet cell, the half-
+cell graded case with 1.0 and 1.25 mm plate thicknesses displays
+a larger stress beyond the 30% strain mark indicating the onset of
+compression in the bottom half-layer of the cell (1.25 mm plate
+thickness). This is visible in the SEA curve as due to the increased
+mass, the half-cell graded design is marginally outperformed by
+the similar uniform 1.0 mm plate thickness unit cell prior to 57%
+strain. At strains above 57%, the SEA of the half-cell graded designs
+surpasses the uniform plate thickness designs before densiﬁcation
+as also observed in the compression of the printed graded lattices.
+In general, altering the plate thickness for uniform and graded
+octet unit cell lattices provides a good approach to achieving tun-
+able energy absorption at different regions of strain.
+Variations to the geometric parameters l and a for the octet unit
+cell were also studied in the FE model (see Fig. 1). The length,
+width, and height are uniformly altered for the comparison curves
+shown in Fig. 10(a) and (b), and the plate inclination angle is mod-
+iﬁed through the scaling of the height as shown in Fig. 10(c) and
+(d). Regarding the l parameter, the stress–strain and SEA curves
+largely overlap as the adjustments to the overall size and weight
+corresponds to the changes in compressive stress and SEA. How-
+ever, when designing for a speciﬁc total lattice volume, a greater
+number of unit cells with smaller l parameter will ﬁt within the
+same lattice volume, which may result in superior buckling perfor-
+mance. Similar to the changes to plate thickness, more unit cells
+within the lattice leads to a larger relative density and higher
+SEA values at high strain periods.
+The plate inclination angle is the ﬁnal investigated parameter
+that affects the compressive performance. As shown in the
+stress–strain curves (Fig. 10(c)), an increasing amount of stress
+is required to deform unit cells with greater plate inclination
+angles. Analogous to the experimental quasi-static compression
+of the scaled height design, as the plate inclination angle
+increases, an increasing amount of material is oriented in the
+vertical compressive direction. The lattice can better resist the
+deformation, which delays the onset of collapse to higher stress
+but correspondingly increases the area under the stress–strain
+curve. This behavior was similarly observed in the experimental
+response of the scaled height design as the load of the required
+to compress the largest a layer was /C2425% greater than the base-
+line unit cell. In the SEA curves, the greater the a parameter for
+octet unit cells, the greater the SEA for all regions of strain.
+However, in the greater a values, as the 64.76/C176 inclination
+relates to the 50% increase in height, the limitations in overall
+lattice dimensions must be considered.
+Fig. 10. Comparison of individual unit cells with different lengths and inclination angles under compression: (a) (Length) Stress-Strain; (b) (Length) SEA; (c) (Inclination)
+Stress-Strain; (d) (Inclination) SEA.
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+10
+--- PAGE 12 ---
+5. Conclusion
+This study experimentally and numerically explored the com-
+pression behavior of octet unit cell lattices with either structural
+or material grading produced via 3D printing. Through the grading
+of plate thickness or unit cell height scaling, three different designs
+were printed using a carbon ﬁber reinforced nylon ﬁlament and
+compared to a baseline octet lattice. Grading the plate thickness,
+both layer by layer and in half-cell layer increments, resulted in
+increases in the energy absorption at 60% strain in comparison to
+the baseline lattice by 9.4% and 7.6%, respectively. Three designs
+of multi-material lattices were experimentally investigated, and
+the combination of ﬁlaments altered the initial deformation loca-
+tion and order of layer collapse. The different methods of grading
+have signiﬁcant potential in modifying the energy absorption capa-
+bilities of core structures. The trends observed in this study are
+expected to be independent of the materials used and a similar
+behavior is predicted for materials exhibiting ductile failure under
+quasi-static compression. The compressive energy absorption
+behavior is a result of the unit cell plate thickness modiﬁcations
+for the inﬂuence of structural grading, and the difference in mod-
+ulus and compressive yield stress of the materials for the multi-
+material grading.
+FE simulated compression of an octet lattice and the experi-
+mental data revealed good agreement (as low as 1.8% difference
+for energy absorption and average plateau load) between the
+results, indicating that the FE model can be employed to screen
+similar lattice core structures, including alternative grading and
+unit cell choices to evaluate trends, and select the best candidates
+for experimental study; however, it should not be considered a
+substitute for experimental study due in particular to larger dis-
+agreement in the elastic region. The regions of varying stresses
+as high as 50 MPa were observed in the FE model equivalent stress
+distribution. A parametric analysis was conducted on individual
+unit cells on the three geometric design parameters of the octet
+unit cell and demonstrated the sensitivity to each parameter. The
+results indicate that increasing the plate inclination angle is a
+viable approach to improving the energy absorption capabilities,
+and speciﬁc uniform and graded unit cell designs allow for
+improvements the SEA at different regions of strain.
+CRediT authorship contribution statement
+Ryan Nam: Formal analysis, Investigation, Writing – original
+draft, Visualization. Michael Jakubinek: Methodology, Investiga-
+tion, Writing – review & editing. Hamed Niknam: Methodology,
+Software. Meysam Rahmat: Methodology, Investigation, Writing
+– review & editing. Behnam Ashraﬁ: Writing – review & editing,
+Project administration. Hani E. Naguib: Writing – review & editing,
+Supervision.
+Data availability
+Data will be made available on request.
+Declaration of Competing Interest
+The authors declare that they have no known competing ﬁnan-
+cial interests or personal relationships that could have appeared
+to inﬂuence the work reported in this paper.
+Acknowledgments
+The authors thank Dmitrii Klishch (NRC) for technical support
+of the compression testing, and acknowledge ﬁnancial support
+from the Natural Sciences and Engineering Research Council
+(NSERC) and the National Research Council Canada (NRC).
+Appendix A. Supplementary material
+Supplementary data to this article can be found online at
+https://doi.org/10.1016/j.matdes.2023.111835.
+References
+[1] T.A. Schaedler, W.B. Carter, Architected cellular materials, Annu. Rev. Mater.
+Res. 46 (2016) 187–210.
+[2] A. Johnson, S. Kilchert, S. Fischer, N. Toso-Pentecôte, Design and performance
+of novel aircraft structures with folded composite cores, in: Structural Integrity
+and Durability of Advanced Composites, Woodhead Publishing, 2015, pp. 793–
+827.
+[3] B. Liu, Y. Sun, Modal response of carbon-ﬁber-reinforced Miura-ori core
+sandwich panels, Mech. Adv. Mater. Struct. 27 (5) (2020) 364–372.
+[4] Y. Wang, G. Zhang, H. Ren, G. Liu, Y. Xiong, Fabrication strategy for joints in 3D
+printed continuous ﬁber reinforced composite lattice structures, Compos.
+Commun. 30 (2022) 101080.
+[5] H.C. Cheng, F. Scarpa, T.H. Panzera, I. Farrow, H.X. Peng, Shear stiffness and
+energy absorption of auxetic open cell foams as sandwich cores, Phys. Status
+Solidi Basic Res. 256 (1) (2019) 1–9.
+[6] O. Flasar, V. Triska, M. Junas, Experimental study of impact properties of
+aluminium honeycomb sandwich structure, Matec Web. Conf. 133 (2017).
+[7] J. Pﬂug, I. Verpoest, Sandwich materials selection charts, J. Sandw. Struct.
+Mater. 8 (5) (2006) 407–421.
+[8] L. Wang, K. Saito, Y. Gotou, Y. Okabe, Design and fabrication of aluminum
+honeycomb structures based on origami technology, J. Sandw. Struct. Mater.
+21 (4) (2019) 1224–1242.
+[9] F. Mohammed, Experimental and Numerical Analysis of AA3003 Honeycomb
+Sandwich Panel with Different Conﬁgurations, Am. J. Sci. Ind. Res. 6 (2) (2015)
+25–32.
+[10] G.C. Yu, L.J. Feng, L.Z. Wu, Thermal and mechanical properties of a
+multifunctional composite square honeycomb sandwich structure, Mater.
+Des. 102 (2016) 238–246.
+[11] Z. Wang et al., An ultralight graphene honeycomb sandwich for stretchable
+light-emitting displays, Adv. Funct. Mater. 28 (19) (2018) 1–9.
+[12] J. Mueller, K. Shea, Stepwise graded struts for maximizing energy absorption in
+lattices, Extrem. Mech. Lett. 25 (2018) 7–15.
+[13] S. Shan et al., Multistable architected materials for trapping elastic strain
+energy, Adv. Mater. 27 (29) (2015) 4296–4301.
+[14] H. Yazdani Sarvestani, A.H. Akbarzadeh, H. Niknam, K. Hermenean, 3D printed
+architected polymeric sandwich panels: energy absorption and structural
+performance, Compos. Struct. 200 (2018) 886–909.
+[15] X. Chen et al., Light-weight shell-lattice metamaterials for mechanical shock
+absorption, Int. J. Mech. Sci. 169 (2020) 105288.
+[16] W. Bao, Q. Sui, F. Sun, H. Fan, Cutout effects of in-plane loaded lattice-core
+sandwich panels, Compos. Commun. 22 (2020) 100491.
+[17] L. Mizzi, A. Spaggiari, Lightweight mechanical metamaterials designed using
+hierarchical truss elements, Smart Mater. Struct. 29 (10) (2020).
+[18] C. Li, H.S. Shen, H. Wang, Z. Yu, Large amplitude vibration of sandwich plates
+with functionally graded auxetic 3D lattice core, Int. J. Mech. Sci. 174 (2020)
+105472.
+[19] Q. Wu et al., Mechanical properties and failure mechanisms of sandwich
+panels with ultra-lightweight three-dimensional hierarchical lattice cores, Int.
+J. Solids Struct. 132–133 (2018) 171–187.
+[20] D. Yavas, Q. Liu, Z. Zhang, D. Wu, Design and fabrication of architected multi-
+material lattices with tunable stiffness, strength, and energy absorption,
+Mater. Des. 217 (2022) 110613.
+[21] J. Yang et al., Compressive properties of bidirectionally graded lattice
+structures, Mater. Des. 218 (2022) 110683.
+[22] S.R.G. Bates, I.R. Farrow, R.S. Trask, Compressive behaviour of 3D printed
+thermoplastic polyurethane honeycombs with graded densities, Mater. Des.
+162 (2019) 130–142.
+[23] J. Brennan-Craddock, D. Brackett, R. Wildman, R. Hague, The design of impact
+absorbing structures for additive manufacture, J. Phys. Conf. Ser. 382 (1)
+(2012).
+[24] H.H. Tsang, S. Raza, Impact energy absorption of bio-inspired tubular sections
+with structural hierarchy, Compos. Struct. 195 (2018) 199–210.
+[25] H. Niknam, A.H. Akbarzadeh, Graded lattice structures: simultaneous
+enhancement in stiffness and energy absorption, Mater. Des. 196 (2020)
+109129.
+[26] S. Kumar, J. Ubaid, R. Abishera, A. Schiffer, V.S. Deshpande, Tunable energy
+absorption characteristics of architected honeycombs enabled via additive
+manufacturing, ACS Appl. Mater. Interfaces 11 (45) (2019) 42549–42560.
+[27] N.S. Ha, G. Lu, X. Xiang, Energy absorption of a bio-inspired honeycomb
+sandwich panel, J. Mater. Sci. 54 (8) (2019) 6286–6300.
+[28] R.M. Gorguluarslan, O.U. Gungor, S. Yıldız, E. Erem, Energy absorption behavior
+of stiffness optimized graded lattice structures fabricated by material
+extrusion, Meccanica 56 (11) (2021) 2825–2841.
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+11
+--- PAGE 13 ---
+[29] H.H. Huang, B.L. Wong, Y.C. Chou, Design and properties of 3D-printed chiral
+auxetic metamaterials by reconﬁgurable connections, Phys. Status Solidi Basic
+Res. 253 (8) (2016) 1557–1564.
+[30] A. Pydah, R.C. Batra, Crush dynamics and transient deformations of elastic-
+plastic Miura-ori core sandwich plates, Thin-Wall. Struct. 115 (2017) 311–322.
+[31] S. Wang, C. Deng, O. Ojo, B. Akinrinlola, J. Kozub, N. Wu, Design and modeling
+of a novel three dimensional auxetic reentrant honeycomb structure for
+energy absorption, Compos. Struct. 280 (2022) 114882.
+[32] S.M. Sajadi et al., Multiscale geometric design principles applied to 3D printed
+schwarzites, Adv. Mater. 30 (1) (2018) pp.
+[33] V.H. Carneiro, On the elastic properties of three-dimensional honeycomb
+lattices, Compos. Commun. 17 (2020) 14–17.
+[34] G. Ye, H. Bi, Z. Li, Y. Hu, Compression performances and failure modes of 3D
+printed pyramidal lattice truss composite structures, Compos. Commun. 24
+(2021) 100615.
+[35] Y. Han, D. Yang, C. Pan, Y. Zhou, Optimized design and additive manufacture of
+double-sided metal mirror with self-supporting lattice structure, SSRN
+Electron. J. 219 (2022) 110759.
+[36] M. Mohsenizadeh, F. Gasbarri, M. Munther, A. Beheshti, K. Davami, Additively-
+manufactured lightweight metamaterials for energy absorption, Mater. Des.
+139 (2018) 521–530.
+[37] A. Ingrole, A. Hao, R. Liang, Design and modeling of auxetic and hybrid
+honeycomb structures for in-plane property enhancement, Mater. Des. 117
+(2017) 72–83.
+[38] I. Maskery, N.T. Aboulkhair, A.O. Aremu, C.J. Tuck, I.A. Ashcroft, Compressive
+failure modes and energy absorption in additively manufactured double
+gyroid lattices, Addit. Manuf. 16 (2017) 24–29.
+[39] R.A.W. Mines, S. Tsopanos, Y. Shen, R. Hasan, S.T. McKown, Drop weight impact
+behaviour of sandwich panels with metallic micro lattice cores, Int. J. Impact
+Eng. 60 (2013) 120–132.
+[40] T. Tancogne-Dejean, M. Diamantopoulou, M.B. Gorji, C. Bonatti, D. Mohr, 3D
+plate-lattices: an emerging class of low-density metamaterial exhibiting
+optimal isotropic stiffness, Adv. Mater. 30 (45) (2018) 1–6.
+[41] J.B. Berger, H.N.G. Wadley, R.M. McMeeking, Mechanical metamaterials at the
+theoretical limit of isotropic elastic stiffness, Nature 543 (7646) (2017) 533–
+537.
+[42] H. Yazdani Sarvestani, A.H. Akbarzadeh, A. Mirbolghasemi, K. Hermenean, 3D
+printed meta-sandwich structures: failure mechanism, energy absorption and
+multi-hit capability, Mater. Des. 160 (2018) 179–193.
+[43] M. Raﬁee, R.D. Farahani, D. Therriault, Multi-material 3D and 4D printing: a
+survey, Adv. Sci. 7 (12) (2020) 1–26.
+[44] M.J. Mirzaali et al., Mechanics of bioinspired functionally graded soft-hard
+composites made by multi-material 3D printing, Compos. Struct. 237 (2020)
+111867.
+[45] A.D. Banjo, V. Agrawal, M.L. Auad, A.-D.-N. Celestine, Moisture-induced
+changes in the mechanical behavior of 3D printed polymers, Compos. Part C
+Open Access 7 (2022) 100243.
+[46] L. Fang, Y. Yan, O. Agarwal, S.H. Kang, S. Yao, J.E. Seppala, Effects of
+environmental temperature and humidity on the geometry and strength of
+polycarbonate specimens prepared by fused ﬁlament fabrication, Materials
+(Basel) 13 (19) (2020) 1–16.
+R. Nam, M. Jakubinek, H. Niknam et al. Materials & Design 228 (2023) 111835
+12

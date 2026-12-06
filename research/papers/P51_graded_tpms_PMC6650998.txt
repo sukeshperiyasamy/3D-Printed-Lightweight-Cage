@@ -1,0 +1,1333 @@
+Comparison of Mechanical Properties and Energy Absorption of Sheet-Based and Strut-Based Gyroid Cellular Structures with Graded Densities - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Materials (Basel)
+. 2019 Jul 7;12(13):2183. doi:
+10.3390/ma12132183
+Comparison of Mechanical Properties and Energy Absorption of Sheet-Based and Strut-Based Gyroid Cellular Structures with Graded Densities
+Dawei Li
+Dawei Li
+1
+College of Mechanical and Electrical Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing 210016, China
+Find articles by
+Dawei Li
+1
+,
+Wenhe Liao
+Wenhe Liao
+1
+College of Mechanical and Electrical Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing 210016, China
+Find articles by
+Wenhe Liao
+1
+,
+Ning Dai
+Ning Dai
+1
+College of Mechanical and Electrical Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing 210016, China
+Find articles by
+Ning Dai
+1,
+*
+,
+Yi Min Xie
+Yi Min Xie
+2
+Center for Innovative Structures and Materials, School of Engineering, RMIT University, GPO Box 2476, Melbourne, VIC 3001, Australia
+Find articles by
+Yi Min Xie
+2
+Author information
+Article notes
+Copyright and License information
+1
+College of Mechanical and Electrical Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing 210016, China
+2
+Center for Innovative Structures and Materials, School of Engineering, RMIT University, GPO Box 2476, Melbourne, VIC 3001, Australia
+*
+Correspondence:
+dai_ning@nuaa.edu.cn
+; Tel.: +86-025-8489-5881
+Received 2019 Jun 16; Accepted 2019 Jul 5; Collection date 2019 Jul.
+© 2019 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (
+http://creativecommons.org/licenses/by/4.0/
+).
+PMC Copyright notice
+PMCID: PMC6650998  PMID:
+31284646
+Abstract
+Bio-inspired functionally graded cellular materials (FGCM) have improved performance in energy absorption compared with a uniform cellular material (UCM). In this work, sheet-based and strut-based gyroid cellular structures with graded densities are designed and manufactured by stereo-lithography (SLA). For comparison, uniform structures are also designed and manufactured, and the graded structures are generated with different gradients. The mechanical behaviors of these structures under compressive loads are investigated. Furthermore, the anisotropy and effective elastic modulus of sheet-based and strut-based unit gyroid cellular structures are estimated by a numerical homogenization method. On the one hand, it is found from the numerical results that the sheet-based gyroid tends to be isotropic, and the elastic modulus of sheet-based gyroid is larger than the strut-based gyroid at the same volume fraction. On the other hand, the graded cellular structure has novel deformation and mechanical behavior. The uniform structure exhibits overall deformation and collapse behavior, whereas the graded cellular structure shows layer-by-layer deformation and collapse behavior. Furthermore, the uniform sheet-based gyroid is not only stiffer but also better in energy absorption capacity than the uniform strut-based gyroid structure. Moreover, the graded cellular structures have better energy absorption capacity than the uniform structures. These significant findings indicate that sheet-based gyroid cellular structure with graded densities have potential applications in various industrial applications, such as in crashworthiness.
+Keywords:
+gyroid-based cellular structure, functionally graded structures, mechanical properties, energy absorption
+1. Introduction
+Functionally graded cellular materials (FGCM) are widely found in nature, have a relatively low-density with high strength, excellent energy absorption, and thermal conductivity [
+1
+]. Traditionally, cellular materials are formed during bulk processing, such as foaming to obtain random foam materials or to establish lattice structures by processes such as adhesion, welding, and extrusion [
+2
+]. However, these methods are difficult to obtain a graded cellular material, while variable density graded cellular materials have been shown to have better mechanical properties and energy absorption capabilities [
+3
+]. Recently, additive manufacturing (AM) techniques have made it possible to manufacture complex graded materials and structures, which make them potentially useful in biomedical, aerospace, and automotive applications [
+4
+].
+Energy absorption performance of cellular materials fabricated by AM has become a hot research topic in recent years. Typically, additively manufactured honeycomb structures have been widely used in impact protection and energy absorption applications [
+5
+,
+6
+,
+7
+,
+8
+,
+9
+]. For instance, Correa et al. [
+5
+] studied the energy absorption capability of 3D printed negative stiffness honeycombs using selective laser sintering (SLS) technology with nylon material. According to the research results, the energy absorption capacity of the optimized negative stiffness honeycomb was comparable to that of the conventional honeycomb structure but has the advantages of being recyclable and reusable. In addition, Bates et al. [
+6
+] used a fused filament fabrication (FFF) 3D printing of two types of thermoplastic polyurethane (TPU) of hyper-elastic honeycomb structures with different relative densities. Then the in-plane energy absorption capacity of the structure was also studied. Besides, Habib et al. [
+7
+] studied the in-plane static compression fracture behavior and energy absorption capacity of 3D printed polymer honeycomb structures with different wall thicknesses. It was found that the experimental results obtained are consistent with the theoretical model for calculating the numerical solution and the wall thickness to length ratio, so the energy absorption of the honeycomb structures of different shapes is predictable. Since the 2D honeycomb structure exhibits strong anisotropy in three main directions, the orthotropic cellular material in three-dimensional space is more valuable. Instead, Mohsenizadeh et al. [
+8
+] studied the energy absorption properties of a large-scale octet-based cellular structure fabricated by photocuring under reciprocating loading and revealed that the structure could recover its original shape after compression to 70% strain, and the structure energy absorption efficiency is 11% higher than aluminum foam. Besides, Habib et al. [
+9
+] studied the energy absorption and deformation behavior of polymer lattice structures of six different unit cell topologies fabricated by Multi Jet Fusion (MJF) technology. It has been found that the lattice structure with bending-dominated deformation has lower stiffness and strength, but good energy absorption capacity. Stretch and buckling dominated structures are stronger and stiffer but have lower energy absorption properties. The discussion above is the energy absorption of uniform cellular materials.
+For functionally graded cellular structures (FGCS), they have novel deformation and mechanical behaviors. Moreover, the potential for improved energy absorption has also been shown in practical studies [
+10
+,
+11
+,
+12
+,
+13
+,
+14
+,
+15
+]. For example, Bates et al. [
+10
+] first studied the effect of different gradient gradings produced by TPU materials on the energy absorption of honeycomb structures. The results show that the energy absorption curves of these structures can be controlled by classifying the density of the structures. Furthermore, the effects of cyclic loading and impact loading on energy absorption of gradient grading honeycomb structures were studied [
+11
+]. The results show that the gradient grading structure has excellent impact protection ability under extreme environmental conditions. Besides, Maskery et al. [
+12
+,
+13
+] fabricated and performed compression experiments on a uniform and graded BCC (body-centered cubic) lattice structures using SLS nylon [
+12
+] and SLM (selective laser melting) Al-Si10-Mg materials [
+13
+], respectively. The results demonstrate that the energy absorption capacity of the graded cellular materials of the two process conditions were superior to that of the uniform cellular materials. Additionally, Choy et al. [
+14
+] also used the SLM process to fabricate the graded lattice structure of two topologies and perform compression test analysis. The results show that the energy absorption effect of the graded lattice structure was far better than the uniform structure. Similarly, Al-Saedi et al. [
+15
+] used SLM technology to fabricate the graded F2BCC lattice structure of Al-12Si material and carried out compression tests. The results also show that the total cumulative energy absorption per unit volume was higher in functionally graded lattice than in uniform lattice. Therefore, the above studies show that the graded structure has better energy absorption capacity than the uniform structure.
+To date, the above FGCS design has been basically assembled using truss-based cells. These pillar-based geometries have lower manufacturability [
+16
+]. Moreover, these lattice structures are prone to stress concentration during loading, resulting in structural failure [
+17
+,
+18
+,
+19
+]. However, lattice materials based on triply periodic minimal surfaces (TPMS) have received extensive attention in recent years. Not only does it have a smooth surface, it is not prone to stress concentration, and the function-driven variable-density cellular material is easily controlled to generate [
+20
+]. Li et al. [
+21
+] proposed the design method of variable-density gyroid cellular structure earlier and effectively used to optimize the stiffness of the object. Maskery et al. [
+22
+] evaluated the energy absorption capacity of a uniform sheet-based gyroid based on different scales of Al-Si10-Mg materials made by SLM technology. Abueidda et al. [
+23
+] performed experimental analysis on mechanical properties and energy absorbing capabilities using different sheet-based TPMS with uniform structures printed on SLS nylon. Similarly, Zhang et al. [
+24
+] performed manufacturing and compression analysis of a 316L stainless steel sheet-based TPMS lattice structure based on SLM. The above results show that the uniform sheet-based TPMS lattice structure has better energy absorption capacity. Recently, Yang et al. [
+25
+] used the SLM process to fabricate a graded strut-based gyroid structure and perform compression analysis. The results show that the graded gyroid structure has better energy absorption capacity in the horizontal compression direction than uniform gyroid structure.
+In this work, strut-based and sheet-based gyroid cellular structures with uniform and graded densities are designed and fabricated by stereo-lithography (SLA) technique. The density of the uniform gyroid structure is set as 0.3, and the densities of graded gyroid structure are linear changing and set as 0.2 to 0.4 and 0.1 to 0.5, respectively, then the average density also is 0.3. Finally, each object is subjected to a compression test, and its deformation, mechanical behavior, and energy absorption capacity are analyzed. Besides, the numerical homogenization method is used to evaluate the anisotropy properties of the two types of gyroid-based cellular structures.
+2. Materials and Methods
+2.1. The Gibson-Ashby Model of Cellular Structures
+Gibson and Ashby et al. [
+26
+] systematically demonstrate the relationship between the mechanical properties of the cellular structure and the relative density, such as Young’s modulus, plateau stress, and densification strain (in
+Figure 1
+). These relationships are known as the Gibson-Ashby model:
+E
+L
+E
+S
+=
+C
+1
+(
+ρ
+L
+ρ
+S
+)
+n
+(1)
+σ
+L
+σ
+S
+=
+C
+2
+(
+ρ
+L
+ρ
+S
+)
+m
+(2)
+ε
+D
+=
+1
+−
+α
+(
+ρ
+L
+ρ
+S
+)
+(3)
+where
+E
+L
+,
+ρ
+L
+, and
+σ
+L
+are the elastic modulus, density, and yield strength of cellular structures, respectively;
+E
+S
+,
+ρ
+S
+, and
+σ
+S
+are the elastic modulus, density, and yield strength of base solid material, respectively.
+ε
+D
+is the value of onset densification strain of the cellular structure where the densification region starts. Moreover,
+ε
+D
+is considered to be the practical limit for energy absorption applications using cellular structures. After this strain limit, the cellular structure will continue to absorb energy, but at the expense of transferring stress throughout the cellular structure. This can result in damage to the objects or injury to the human body. Moreover, the constant parameters
+C
+1
+,
+C
+2
+,
+n
+,
+m
+, and
+α
+are calculated by fitting the result of the compression test. In this work, numerical integration is used to determine the energy absorption capacity of the cellular structure, giving the area under the compressive stress-strain curves [
+27
+]. Then, the energy absorption per unit volume
+W
+v
+is expressed as:
+W
+v
+=
+∫
+0
+ε
+σ
+(
+ε
+)
+d
+ε
+(4)
+Figure 1.
+Open in a new tab
+Characteristic compressive stress-strain curve of a cellular structure.
+2.2. Design of Gyroid-Based Cellular Structures
+The gyroid surface is one of the most common types of triply periodic minimal surfaces, which was discovered in the 1970s by NASA (National Aeronautics and Space Administration) scientist Alan Schoen and designed for lightweight high-strength new materials [
+28
+]. Besides, the gyroid structure has been found to be steadily present in nature, such as the microstructure of butterfly wings [
+29
+] (as shown in
+Figure 2
+a). Moreover, the gyroid cellular structure has three advantages: (1) The structure is connectable and can easy exclude powder or liquid resin when manufactured by AM. (2) Its spiral structure has a self-supporting capability during the manufacturing process by AM. (3) Its structure has a high specific strength at low density [
+30
+]. Furthermore, the gyroid structure has a wider connection area than other typical TPMS structures (such as Schwarz Diamond and Primitive structures), which is advantageous for generating graded cellular materials.
+Figure 2.
+Open in a new tab
+(
+a
+) Gyroid structure derived from bionic butterfly wings; gyroid surface (
+b
+) close to be strut-based gyroid structure (
+c
+) and double gyroid surface (
+d
+) close to be sheet-based gyroid structure (
+e
+); (
+f
+) is the relationship between relative density and parameter
+t
+of the two types gyroid cellular structures.
+The TPMS equation describes a three-dimensional (3D) surface. To satisfy AM, we close the boundary to form a void-solid cellular material. Particularly, the equivalent parameter
+t
+is introduced into the original minimal surface equation, so that it can obtain gyroid cellular structures of different densities. In this work, we designed two types of gyroid cellular structures, which close the space based on the gyroid surface and the double gyroid surface. The triply periodic level surface functions of the two types of surfaces are:
+F
+G
+(
+x
+,
+y
+,
+z
+)
+=
+sin
+(
+2
+π
+x
+L
+)
+×
+cos
+(
+2
+π
+y
+L
+)
+=
+sin
+(
+2
+π
+y
+L
+)
+×
+cos
+(
+2
+π
+z
+L
+)
+=
+sin
+(
+2
+π
+z
+L
+)
+×
+cos
+(
+2
+π
+x
+L
+)
+−
+t
+(5)
+F
+D
+G
+(
+x
+,
+y
+,
+z
+)
+=
+[
+sin
+(
+2
+π
+x
+L
+)
+×
+cos
+(
+2
+π
+y
+L
+)
+=
+sin
+(
+2
+π
+y
+L
+)
+×
+cos
+(
+2
+π
+z
+L
+)
+=
+sin
+(
+2
+π
+z
+L
+)
+×
+cos
+(
+2
+π
+x
+L
+)
+]
+2
+−
+t
+2
+(6)
+where Equation (5) is the gyroid surface (
+Figure 2
+b) and Equation (6) is the double gyroid surface (
+Figure 2
+d), and
+L
+is the cubic unit cell edge length, and the level parameter
+t
+is a variable and determines the volume fractions pertaining to the regions separated by the surface. As shown in
+Figure 2
+c, the cellular structure obtained based on the gyroid surface is called as a strut-based gyroid cellular structure. Moreover, as shown in
+Figure 2
+e, the cellular structure obtained based on the double gyroid surface is called a sheet-based gyroid cellular structure. In this work, by sampling the volume fraction of the cellular structure under different level parameters
+t
+, and then fitting the relationship between the parameter
+t
+and the relative density
+ρ
+* of the gyroid cellular structure, the equations are as follows:
+ρ
+Struct
+−
+G
+∗
+(
+t
+)
+=
+0.333
+×
+t
++
+0.501
+−
+1.5
+<
+t
+<
+1.5
+(7)
+ρ
+Sheet
+−
+G
+∗
+(
+t
+)
+=
+0.675
+×
+t
++
+0.012
+0.018
+<
+t
+<
+1.5
+(8)
+It can be seen from the results that the relative density
+ρ
+* is linear with the level parameter
+t
+(as shown in
+Figure 2
+f). Therefore, it allows precise control of the volume fraction of the graded gyroid cellular structures. Also, it is easy to obtain uniform and gradient-changing gyroid structures.
+In this work, six sets of models are designed for strut-based and sheet-based gyroid cellular structure for experimental analysis. The design area is a cubic area of 36 × 36 × 36 mm, and the size of the cellular unit is set as 6 × 6 × 6 mm. Their average volume fraction is 0.3, with the uniform structure with a volume fraction of 0.3, the gyroid cellular structure that linearly changes the density from 0.2 to 0.4, called gradient-1, and the gyroid cellular structure that linearly changes the density from 0.1 to 0.5, called gradient-2. As shown in
+Figure 3
+, the cellular structures with smooth and continuously varying densities can be obtained, and the corresponding nomenclature of these cellular structures can be found in the figure.
+Figure 3.
+Open in a new tab
+3D models of the (
+a
+) and (
+b
+) are the uniform gyroid-based cellular structures; (
+c
+) and (
+d
+) are the graded gyroid-based cellular structure structures with gradient-1 and (
+e
+) and (
+f
+) with gradient-2.
+2.3. Manufacturing the Cellular Specimens
+In this work, the designed uniform and graded gyroid-based cellular specimens are fabricated through SLA technology using a Form 2 (Formlabs Inc., Somerville, MA, USA) desktop 3D printer. SLA 3D printing technology can obtain a smooth cellular structure, which can avoid the impact of mechanical properties evaluation due to defects. First, the designed cellular specimens were imported into the Formlabs pre-processing software. Then, all models were printed in the same direction as the compression experiment and were fabricated using the same layer thickness and exposure time. This ensures consistency in the rest of the experiment. Additionally, each type of object was fabricated for three for repeated experimental analysis. Also, the manufactured samples are presented in
+Figure 4
+.
+Figure 4.
+Open in a new tab
+The fabricated gyroid uniform and graded cellular structures with different design parameters.
+2.4. Numerical Homogenization
+In many applications, the anisotropy of structure is considered to be harmful, especially when the anisotropic cellular structures are used as structural components or energy absorption materials. Theoretically, the anisotropic structure is the worst in its weakest direction due to the uncertain load, and the anisotropic structure is prone to buckling failure. Therefore, this study will analyze the anisotropy of the two types of gyroid structures and investigate whether they affect energy absorption.
+In this work, a simple and straightforward numerical homogenization method [
+31
+,
+32
+] is used to calculate the effective stiffness matrix and anisotropy analysis of strut-based and sheet-based gyroid cellular structures with different densities. Moreover, it can be used to verify the relative accuracy of compression experiments. For a given unit cellular structure, noting its homogenized elasticity tensor as
+C
+i
+j
+k
+l
+H
+, and according to Hooke’s law,
+σ
+i
+j
+=
+C
+i
+j
+k
+l
+H
+ε
+k
+l
+, where
+σ
+i
+j
+and
+ε
+k
+l
+are the effective stress and strain tensor, respectively. In the numerical implementation [
+33
+], in each step, one strain component is set to one, and the remaining five are zero, e.g., Equation (9).
+Input
+:
+{
+ε
+11
+ε
+22
+ε
+33
+ε
+23
+ε
+31
+ε
+12
+}
+=
+{
+1
+0
+0
+0
+0
+0
+}
+Output
+:
+{
+σ
+11
+σ
+22
+σ
+33
+σ
+23
+σ
+31
+σ
+12
+}
+=
+{
+C
+11
+C
+21
+C
+31
+C
+41
+C
+51
+C
+61
+}
+(9)
+During this process, the unit strain is expressed as the specified displacement on the boundary. Therefore, the corresponding stress can be calculated by the reaction forces in the FEA. Then, the stiffness matrix of the gyroid-based cellular structure is calculated by six FEA. Besides, the computation process is realized by the Python language with ABAQUS. According to the calculation results, the gyroid structure belongs to the cubic symmetric system. Therefore, in the stiffness matrix:
+C
+11
+=
+C
+22
+=
+C
+33
+,
+C
+12
+=
+C
+13
+=
+C
+23
+,
+C
+44
+=
+C
+55
+=
+C
+66
+and other constants are zero. Then, the expression form of the stiffness matrix is:
+C
+G
+H
+=
+[
+C
+11
+C
+12
+C
+12
+0
+0
+0
+C
+12
+C
+11
+C
+12
+0
+0
+0
+C
+12
+C
+12
+C
+11
+0
+0
+0
+0
+0
+0
+C
+44
+0
+0
+0
+0
+0
+0
+C
+44
+0
+0
+0
+0
+0
+0
+C
+44
+]
+(10)
+According to Equation (10), the (axial) Young’s moduli
+E
+H
+, (axial) Poisson’s ratio
+υ
+H
+, and (axial) shear modulus
+G
+H
+can be calculated using tensor components. Moreover, we can use Zener [
+34
+] ration
+A
+H
+to measure the isotropy of cellular material, and if the value is close to 1, it means the cellular structure is isotropic.
+E
+H
+=
+(
+(
+C
+11
+)
+2
++
+C
+12
+C
+11
+−
+2
+(
+C
+12
+)
+2
+)
+/
+(
+C
+11
++
+C
+12
+)
+υ
+H
+=
+C
+12
+/
+(
+C
+11
++
+C
+12
+)
+G
+H
+=
+C
+44
+A
+H
+=
+2
+C
+44
+/
+(
+C
+11
+−
+C
+12
+)
+(11)
+Therefore, the above numerical analysis method was used for the anisotropic analysis of the gyroid structures in
+Section 3.1
+.
+2.5. Mechanical Testing
+Mechanical compression tests were performed to extract the mechanical behaviors of designed specimens. All samples were subjected to compression analysis using a TestResources 313 universal tester (USA) at room temperature with a 10 kN load cell with the crosshead loading rate to 10 mm/min, following the ASTM D695-15 standard [
+35
+]. Besides, the specimens were treated with UV curing at the same time to ensure that the model is fully cured. For uniform gyroid cellular structures, select the manufacturing direction for compression experiments. For the graded gyroid cellular structures, the gradient direction was selected for compression experiments, and the region with a small density was used as the top, and the dense one was used as the bottom. Moreover, the video compression method was used to record the compression deformation process. Additionally, to characterize the properties of the base material, three types of tensile standard specimens have dimensions as described in the standard test method for tensile properties of plastics (ASTM D638-14). Then, the tested base material elastic modulus is
+E
+S
+= 850.1 ± 15.2 MPa, yield stress
+σ
+S
+= 132.5 ± 12.8 MPa Poisson’s ratio is 0.33.
+3. Results and Discussion
+3.1. Formatting of Mathematical Components
+As shown in
+Figure 5
+, the anisotropy of density varies with the strut-based gyroid cellular structures and the sheet-based gyroid cellular structures. To visually express the anisotropy of the two cellular structures, Young’s modulus surface is used to plot the elastic modulus in any direction of the 3D space, and the calculation is programmed in MATLAB. Therefore, the strong and weak directions can be clearly demonstrated. The elastic anisotropy of the cellular structure is highly dependent on the spatial arrangement of the unit materials. Although the gyroid cellular structure is not easy to see symmetry in geometry, it can be seen from the analysis of the anisotropic that it belongs to the form of the cubic crystal system. Moreover, it can be seen from the results that the sheet-based gyroid cellular structure is similar to isotropic at both low-density and high-density, while the strut-based gyroid structure has obvious anisotropy. Additionally, the sheet-based gyroid structure has a higher Young’s modulus than the strut-based gyroid structure at the same density. In theory, anisotropic structures are not conducive to energy absorption. For example, in an automobile under uncertain load conditions, the energy absorption in the weak direction of the structure will be weak. Moreover, the mechanical behaviors and energy absorption capacity of the two types of gyroid-based cellular structures will be compared in the following sections.
+Figure 5.
+Open in a new tab
+Anisotropy of strut-based gyroid (
+a
+) and sheet-based gyroid (
+b
+). (If
+A
+H
+is close to unity, the structure could be treated as isotropic).
+3.2. Deformation of Uniform Gyroid-Based Cellular Structure
+Figure 6
+shows the compression deformation stages of Strut-Gyroid-U and Sheet-Gyroid-U at several levels of overall strain: 0%, 15%, 30%, 45%, and 60% from the video frames. The deformation process of the two types of uniform gyroid structures are similar, and almost every layer of the cellular structure is simultaneously compressed and deformed throughout the process before being densified. Besides, the stress-strain curves for the entire deformation process are shown in
+Figure 7
+a,b, and they will be discussed in the following sections along with the deformation behavior of the graded gyroid structure. The Young’s modulus of the cellular structure can be obtained from the linear elastic behavior of the stress-strain curve in the low strain region. In addition, plateau stress, densification strain, and energy absorption per volume of the cellular structures also can be obtained according to the curve. The determined values of the parameters above are recorded in
+Table 1
+.
+Figure 6.
+Open in a new tab
+Deformation stages of Strut-Gyroid-U (
+a
+) and Sheet-Gyroid-U; (
+b
+) cellular structures in the presence of 0%, 15%, 30%, 45%, and 60% compression strain from the video capture.
+Figure 7.
+Open in a new tab
+Compressive stress-strain curves of strut-based (
+a
+,
+c
+) and sheet-based (
+b
+,
+d
+) gyroid with different gradient.
+Table 1.
+Mechanical properties and energy absorption of uniform and graded gyroid-based cellular structures under compressive testing.
+Properties
+Strut-
+Gyroid-U
+Sheet-
+Gyroid-U
+Strut-
+Gyroid-G1
+Sheet-
+Gyroid-G1
+Strut-
+Gyroid-G2
+Sheet-
+Gyroid-G2
+E
+H
+(MPa)
+40.56
+63.67
+—
+—
+—
+—
+E
+L
+(MPa)
+39.21 ± 0.23
+62.51 ± 0.44
+28.25 ± 0.31
+36.67 ± 0.18
+23.96 ± 0.16
+32.21 ± 0.31
+E
+* (10
+−3
+)
+46.12 ± 0.02
+73.54 ± 0.02
+33.23 ± 0.05
+43.14 ± 0.03
+28.18 ± 0.01
+37.89 ± 0.03
+σ
+L
+(MPa)
+2.92 ± 0.08
+3.89 ± 0.12
+1.98 ± 0.04
+2.46 ± 0.16
+0.69 ± 0.02
+0.87 ± 0.05
+σ
+* (10
+−3
+)
+22.12 ± 0.02
+29.46 ± 0.11
+15.00 ± 0.12
+18.63 ± 0.09
+5.23 ± 0.10
+6.59 ± 0.06
+ε
+D
+(%)
+62.3 ± 0.12
+66.4 ± 0.01
+68.5 ± 0.06
+69.8 ± 0.13
+70.1 ± 0.02
+72.2 ± 0.03
+W
+v
+(KJ/m
+3
+)
+1734 ± 4
+2276 ± 2
+2116 ± 6
+2623 ± 1
+2341 ± 5
+2781 ± 4
+Open in a new tab
+For the uniform structure, it can be seen from the results that the sheet-based gyroid cellular structure has a higher modulus and plastic collapse strength than the strut-based gyroid cellular structure, which is consistent with the results of numerical homogenization calculation. Moreover, the modulus and plastic collapse strength of sheet-based gyroid is around 59.4% and 33.21% larger than strut-based gyroid, respectively. Furthermore, based on the experimental results, we can also estimate the coefficients
+C
+1
+,
+C
+2,
+and
+α
+of the Gibson-Ashby model, where
+n
+= 2 and
+m
+= 3/2 are assumed here. The estimation results are recorded in
+Table 2
+. For the Strut-Gyroid-U and Sheet-Gyroid-U cellular types, the determined value of
+C
+1
+is in the range of 0.1 to 4.0 previously given by Gibson and Ashby [
+27
+]. However, the determined values of parameters
+C
+2
+and
+α
+are lower than the ranges given by Gibson and Ashby from 0.25 to 0.35 and 1.4 to 2.0. This means that the plateau strength is lower than the predictable strength of the Gibson-Ashby model. Moreover, the densification strain observed here is higher than might be predicted. It is predicted that the coefficients of the Gibson-Ashby model should be calculated using cellular structures of different densities, but this is beyond the scope of this paper.
+Table 2.
+Gibson-Ashby coefficients for uniform gyroid-based cellular structures.
+Coefficients
+C
+1
+C
+2
+α
+Strut-Gyroid-U
+0.512
+0.135
+1.257
+Sheet-Gyroid-U
+0.817
+0.179
+1.120
+Open in a new tab
+3.3. Deformation of Graded Gyroid-Based Cellular Structures
+Compared with a uniform structure, the graded structures exhibit novel deformation behaviors.
+Figure 8
+and
+Figure 9
+show the compression deformation process of strut-based and sheet-based gyroid cellular structures under different gradients. These samples were collapsed from the initial low-density area and continuously changed layer by layer. Moreover, each layer collapses with a linear stress rise and a platform, which is a characteristic of ideal cellular solids. The above variations are also easily seen in the stress-strain curve of
+Figure 7
+. These graded models have six layers from low-density to high-density, numbered 1 to 6. The collapse behaviors of the first four layers of the Strut-Gyroid-G1 and Strut-Gyroid-G2 structures are well recognized from the video frames and stress-strain curves. However, the Sheet-Gyroid-G1 and Sheet-Gyroid-G2 structures are difficult to recognize the collapse behaviors. From a geometric point of view, it is because strut-based gyroid belongs to the cellular type of the rod-like structure, and it is prone to crush form when compressed. The sheet-based gyroid is a cellular structure formed by a more continuous surface in 3D space, so it appears to be more gradual when compressed. Moreover, it can be seen from the stress-strain diagram (in
+Figure 7
+) that the deformation behavior of the sheet-based gyroid structure is relatively smooth, while the strut-based gyroid structure has obvious collapse behavior. From the perspective of cellular anisotropy analysis, we have learned in
+Section 3.1
+that strut-based gyroid tends to anisotropy, while sheet-based gyroid tends to be isotropic, which also can explain the stress-strain curve in
+Figure 7
+. Moreover, Young’s modulus and plastic plateau strength of gradient-1 and gradient-2 cellular structures, the sheet-based gyroid are all larger than the strut-based gyroid structures, respectively. Moreover, all the values are recorded in
+Table 1
+.
+Figure 8.
+Open in a new tab
+Deformation stages of layer-by-layer collapses of Strut-Gyroid-G1 (
+a
+) and Sheet-Gyroid-G1 (
+b
+) cellular structures from the video frames.
+Figure 9.
+Open in a new tab
+Deformation stages of layer-by-layer collapses of Strut-Gyroid-G2 (
+a
+) and Sheet-Gyroid-G2 (
+b
+) cellular structures from the video frames.
+3.4. Energy Absorption Capability of the Cellular Structures
+The energy absorption capacity of the cellular structure provides an effective guide for the application of impact energy absorption [
+3
+]. The cumulative energy absorption value per unit volume
+W
+v
+of the cellular structure is obtained by Equation (4), that is, the integral value of the stress in the strain range is the energy absorption per unit volume when it reaches the corresponding strain value. Moreover,
+Figure 10
+shows the relationship between strain and energy absorption value per unit volume. The total energy absorption values of the respective samples when in the densified state are recorded in
+Table 1
+.
+Figure 10.
+Open in a new tab
+Energy absorption per unit volume for strut-based (
+a
+) and sheet-based (
+b
+) gyroid uniform and graded cellular structures.
+The curves of Strut-Gyroid-U and Sheet-Gyroid-U from
+Figure 10
+a,b have longer approximate linear regions due to the uniform cellular structure with a flat plastic strain region (about 5% to 65%). However, after the start of densification, the curves begin to deviate from their approximate linear behavior and become rapidly rising. Moreover, it can be found here that the energy absorption curve of Sheet-Gyroid-U is higher than that of Strut-Gyroid-U because the sheet-based gyroid structure of the same density has higher modulus and tends to be isotropic. From the numerical statistics of
+Table 1
+, It can be found that the densified cumulative absorbed energy of Sheet-Gyroid-U is 31.2% higher than Strut-Gyroid-U. Furthermore, the low strain region of the graded structures (Strut-Gyroid-G1, Strut-Gyroid-G2, Sheet-Gyroid-G1, and Sheet-Gyroid-G2) has significantly less energy per unit volume than the uniform structures (Strut-Gyroid-U, Sheet-Gyroid-U). However, after the weaker layers are continuously collapsed, the absorbed energy increases rapidly. For strut-based gyroid structures, the energy absorbed by Strut-Gyroid-G1 and Strut-Gyroid-G2 began to exceed Strut-Gyroid-U accordingly at approximately 60.5% and 65.4% strain, respectively. For the sheet-based gyroid, the energy absorbed by Sheet-Gyroid-G1 and Sheet-Gyroid-G2 began to exceed the Sheet-Gyroid-U accordingly at approximately 51.4% and 67.2% strain, respectively. Furthermore, the results in
+Table 1
+shows that the densification strain of the graded structure is higher than the densification strain of the uniform structure, and the gradient-2 is higher than the densification strain of the gradient-1. It shows that the graded structure not only has higher energy absorption capacity but also provides large strain protection before densification. Moreover, Sheet-Gyroid-G2 has the highest energy absorption in all samples, which is 1.6 times the lowest energy absorption of Strut-Gyroid-U.
+On the other hand, in
+Figure 11
+is demonstrated the relationship between
+W
+v
+and
+σ
+L
+, and they are normalized by the modulus of the base material,
+E
+S
+. This expression is useful in allowing a designer to select a cellular structure that minimizes the stress while the required energy is absorbed [
+27
+]. We divide the curve in
+Figure 11
+into three regions, I, II, and III. First, the region I corresponds to the elastic deformation region of the uniform structure and the collapse deformation region of the low-density region of the graded structure. In this area, they all absorb less total energy. Second, in region II, the uniform structure starts to be plastically deformed, so that the absorbed energy sharply increases, and the stress increases less. However, the graded structure absorbs energy at a lower rate in this region. Third, the uniform structure enters the densified state in the III region, and a significant turning point and a subsequent rapid increase in the stress appear in the curves. In contrast, the strut-based and sheet-based gyroid structures with gradient-2 do not show a significant turning point, but gradually enters the densification state, and the rate of energy absorption generally remains unchanged. For the gradient-1 structures, there is a slight turning point, but the Strut-Gyroid-G1 is relatively more obvious than the Sheet-Gyroid-G1. Furthermore, according to the features described above, the sheet-based gyroid structure has a more gradual energy absorption process than the strut-based gyroid structure, and there is no point of sharp turning.
+Figure 11.
+Open in a new tab
+Normalized energy absorption of strut-based and sheet-based gyroid uniform and graded cellular structures.
+4. Conclusions
+In this work, we studied the structural mechanical behavior and energy absorption capacity of the uniform and graded structure of strut-based and sheet-based gyroid in TPMS. First, the two types of gyroid structures were designed to be uniform structures and graded structures with different density intervals. Second, these samples were manufactured by SLA technology. Then, standard pressure test experiments were performed on these samples, and their stress-strain curves and values were obtained. Finally, according to the recorded experimental results, their deformation modes and energy absorption capacity were calculated. The main conclusions are as follows:
+(1)
+Anisotropic analysis of strut-based gyroid cellular structure and sheet-based gyroid cellular structure was performed by numerical homogenization method. It is found that the sheet-based gyroid cellular structure tends to be isotropic over the entire density interval and theoretically more suited for energy absorption. In addition, the strut-based gyroid structure exhibits anisotropy, and its Young’s modulus is also smaller than the sheet-based gyroid structure at the same density.
+(2)
+It is found from the video recorded in the experiment that the uniform structure exhibits a global collapse deformation mode during the compression process, and the graded structure exhibits a layer-by-layer collapse deformation mode from a low-density. Besides, the modulus and yield strength of the two structures are calculated according to the values of the linear elastic phase. It can be seen from the results that the modulus and the yield strength of the sheet-based gyroid structure are higher than the corresponding strut-based gyroid structure.
+(3)
+The energy absorption per unit volume of each sample was calculated separately based on the data recorded in the experiment. It can be seen from the results that the energy absorption capacity of the graded structure is better than that of the uniform structure, and the graded structure exhibits a smoother energy absorption process until the fully dense strain. However, the uniform structure will suddenly increase sharply when it is fully dense. Additionally, the sheet-based gyroid structure has better energy absorption than the strut-based gyroid structure. Besides, the gradient levels also have an effect on energy absorption and deformation. From the results of this work, it is known that cellular structures with large gradient exhibit better energy absorption capacity than those with a small gradient.
+The findings in this work indicate that different types and gradients of gyroid cellular structure can achieve different deformation behaviors and mechanical responses under compression testing. Among them, the sheet-based gyroid gradient structure is optimal in mechanical response, which can attract the application of impact-resistant vehicle or implant design. In future work, we will further study the deformation behavior and energy absorption of more gradient parameters for sheet-based graded gyroid cellular structures and try to predict their energy absorption capacity.
+Author Contributions
+D.L. and W.L. conceived and designed the experiments; D.L. and N.D. performed the experiments; D.L. and Y.M.X. analyzed the data; D.L. wrote the paper, Y.M.X. reviewed the paper.
+Funding
+This research was funded by the funding of National Key Laboratory of Science and Technology on Helicopter Transmission (Nanjing University of Aeronautics and Astronautics) (Grant No. HTL-A-19G012).
+Conflicts of Interest
+The authors declare no conflict of interest.
+References
+1.
+Schaedler T.A., Carter W.B. Architected cellular materials. Ann. Rev. Mater. Res. 2016;46:187–210. doi: 10.1146/annurev-matsci-070115-031624.
+[
+DOI
+] [
+Google Scholar
+]
+2.
+Bitzer T.N.  Honeycomb Technology: Materials, Design, Manufacturing, Applications and Testing. Springer Science Business Media; New York, NY, USA: 1997.
+[
+Google Scholar
+]
+3.
+Xu F., Zhang X., Zhang H. A review on functionally graded structures and materials for energy absorption. Eng. Struct. 2018;171:309–325. doi: 10.1016/j.engstruct.2018.05.094.
+[
+DOI
+] [
+Google Scholar
+]
+4.
+Feng J., Fu J., Lin Z., Shang C., Li B. A review of the design methods of complex topology structures for 3D printing. Vis. Comput. Ind. Biomed. Art. 2018;1:5. doi: 10.1186/s42492-018-0004-3.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Correa D.M., Klatt T., Cortes S., Haberman M., Kovar D., Seepersad C. Negative stiffness honeycombs for recoverable shock isolation. Rapid Prototyp. J. 2015;21:193–200. doi: 10.1108/RPJ-12-2014-0182.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Bates S.R., Farrow I.R., Trask R.S. 3D printed polyurethane honeycombs for repeated tailored energy absorption. Mater. Des. 2016;112:172–183. doi: 10.1016/j.matdes.2016.08.062.
+[
+DOI
+] [
+Google Scholar
+]
+7.
+Habib F.N., Iovenitti P., Masood S.H., Nikzad M. In-plane energy absorption evaluation of 3D printed polymeric honeycombs. Virtual Phys. Prototyp. 2017;12:117–131. doi: 10.1080/17452759.2017.1291354.
+[
+DOI
+] [
+Google Scholar
+]
+8.
+Mohsenizadeh M., Gasbarri F., Munther M., Beheshti A., Davami K. Additively-manufactured lightweight Metamaterials for energy absorption. Mater. Des. 2018;139:521–530. doi: 10.1016/j.matdes.2017.11.037.
+[
+DOI
+] [
+Google Scholar
+]
+9.
+Habib F.N., Iovenitti P., Masood S.H., Nikzad M. Fabrication of polymeric lattice structures for optimum energy absorption using Multi Jet Fusion technology. Mater. Des. 2018;155:86–98. doi: 10.1016/j.matdes.2018.05.059.
+[
+DOI
+] [
+Google Scholar
+]
+10.
+Bates S.R., Farrow I.R., Trask R.S. 3D printed elastic honeycombs with graded density for tailorable energy absorption. Active and Passive Smart Structures and Integrated Systems 2016; Proceedings of the 2016 International Society for Optics and Photonics; San Diego, CA, USA. 28 August–1 September 2016.
+[
+Google Scholar
+]
+11.
+Bates S.R., Farrow I.R., Trask R.S. Compressive behavior of 3D printed thermoplastic polyurethane honeycombs with graded densities. Mater. Des. 2019;162:130–142. doi: 10.1016/j.matdes.2018.11.019.
+[
+DOI
+] [
+Google Scholar
+]
+12.
+Maskery I., Hussey A., Panesar A., Aremu A., Tuck C., Ashcroft I., Hague R. An investigation into reinforced and functionally graded lattice structures. J. Cell. Plast. 2017;53:151–165. doi: 10.1177/0021955X16639035.
+[
+DOI
+] [
+Google Scholar
+]
+13.
+Maskery I., Aboulkhair N.T., Aremu A.O., Tuck C.J., Ashcroft I.A., Wildman R.D., Hague R.J. A mechanical property evaluation of graded density Al-Si10-Mg lattice structures manufactured by selective laser melting. Mater. Sci. Eng. A Struct. Mater. Prop. Microstruct. Process. 2016;670:264–274. doi: 10.1016/j.msea.2016.06.013.
+[
+DOI
+] [
+Google Scholar
+]
+14.
+Choy S.Y., Sun C.N., Leong K.F., Wei J. Compressive properties of functionally graded lattice structures manufactured by selective laser melting. Mater. Des. 2017;131:112–120. doi: 10.1016/j.matdes.2017.06.006.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Al-Saedi D.S., Masood S.H., Faizan-Ur-Rab M., Alomarah A., Ponnusamy P. Mechanical properties and energy absorption capability of functionally graded F2BCC lattice fabricated by SLM. Mater. Des. 2018;144:32–44. doi: 10.1016/j.matdes.2018.01.059.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Mazur M., Leary M., Sun S., Vcelka M., Shidid D., Brandt M. Deformation and failure behavior of Ti-6Al-4V lattice structures manufactured by selective laser melting (SLM) Int. J. Adv. Manuf. Technol. 2016;84:1391–1411.
+[
+Google Scholar
+]
+17.
+Smith M., Guan Z., Cantwell W.J. Finite element modelling of the compressive response of lattice structures manufactured using the selective laser melting technique. Int. J. Mech. Sci. 2013;67:28–41. doi: 10.1016/j.ijmecsci.2012.12.004.
+[
+DOI
+] [
+Google Scholar
+]
+18.
+Zhao M., Liu F., Fu G., Zhang D., Zhang T., Zhou H. Improved Mechanical Properties and Energy Absorption of BCC Lattice Structures with Triply Periodic Minimal Surfaces Fabricated by SLM. Materials. 2018;11:2411.  doi: 10.3390/ma11122411.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Liu F., Zhang D., Zhang P., Zhao M., Jafar S. Mechanical properties of optimized diamond lattice structure for bone scaffolds fabricated via selective laser melting. Materials. 2018;11:374.  doi: 10.3390/ma11030374.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Li D., Dai N., Jiang X., Chen X. Interior structural optimization based on the density-variable shape modeling of 3D printed objects. Int. J. Adv. Manuf. Technol. 2016;83:1627–1635. doi: 10.1007/s00170-015-7704-z.
+[
+DOI
+] [
+Google Scholar
+]
+21.
+Li D., Liao W., Dai N., Dong G., Tang Y., Xie Y.M. Optimal design and modeling of gyroid-based functionally graded cellular structures for additive manufacturing. Comput.-Aided Des. 2018;104:87–99. doi: 10.1016/j.cad.2018.06.003.
+[
+DOI
+] [
+Google Scholar
+]
+22.
+Maskery I., Aboulkhair N.T., Aremu A.O., Tuck C.J., Ashcroft I.A. Compressive failure modes and energy absorption in additively manufactured double gyroid lattices. Addit. Manuf. 2017;16:24–29. doi: 10.1016/j.addma.2017.04.003.
+[
+DOI
+] [
+Google Scholar
+]
+23.
+Abueidda D.W., Elhebeary M., Shiang C.S.A., Pang S., Al-Rub R.K.A., Jasiuk I.M. Mechanical properties of 3D printed polymeric Gyroid cellular structures, Experimental and finite element study. Mater. Des. 2019;165:107597. doi: 10.1016/j.matdes.2019.107597.
+[
+DOI
+] [
+Google Scholar
+]
+24.
+Zhang L., Feih S., Daynes S., Chang S., Wang M.Y., Wei J., Lu W.F. Energy absorption characteristics of metallic triply periodic minimal surface sheet structures under compressive loading. Addit. Manuf. 2018;23:505–515. doi: 10.1016/j.addma.2018.08.007.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Yang L., Mertens R., Ferrucci M., Yan C., Shi Y., Yang S. Continuous graded Gyroid cellular structures fabricated by selective laser melting, Design, manufacturing and mechanical properties. Mater. Des. 2019;162:394–404. doi: 10.1016/j.matdes.2018.12.007.
+[
+DOI
+] [
+Google Scholar
+]
+26.
+Ashby M.F., Medalist R.M. The mechanical properties of cellular solids. Metall. Trans. A. 1983;14:1755–1769. doi: 10.1007/BF02645546.
+[
+DOI
+] [
+Google Scholar
+]
+27.
+Ashby M.F., Evans T., Fleck N.A., Hutchinson J.W., Wadley H.N.G., Gibson L.J.  Metal Foams, A Design Guide. Elsevier, Butterworth Heinemann; Stoneham, MA, USA: 2000.
+[
+Google Scholar
+]
+28.
+Schoen A.H.  Infinite Periodic Minimal Surfaces without Self-Intersections. National Aeronautics and Space Administration (NASA) Tech; Washington, DC, USA: 1970.
+[
+Google Scholar
+]
+29.
+Michielsen K., Stavenga D.G. Gyroid cuticular structures in butterfly wing scales: Biological photonic crystals. J. R. Soc. Interface. 2007;5:85–94. doi: 10.1098/rsif.2007.1065.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Qin Z., Jung G.S., Kang M.J., Buehler M.J. The mechanics and design of a lightweight three-dimensional graphene assembly. Sci. Adv. 2017;3:e1601536. doi: 10.1126/sciadv.1601536.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+31.
+Steven G.P. Homogenization of multicomponent composite orthotropic materials using FEA. Commun. Numer. Methods Eng. 1997;13:517–531. doi: 10.1002/(SICI)1099-0887(199707)13:7<517::AID-CNM74>3.0.CO;2-L.
+[
+DOI
+] [
+Google Scholar
+]
+32.
+Tan P., Tong L., Steven G.P. Behavior of 3D orthogonal woven CFRP composites. Part II. FEA and analytical modeling approaches. Compos. Part A Appl. Sci. Manuf. 2000;31:273–281. doi: 10.1016/S1359-835X(99)00071-8.
+[
+DOI
+] [
+Google Scholar
+]
+33.
+Xu S., Shen J., Zhou S., Huang X., Xie Y.M. Design of lattice structures with controlled anisotropy. Mater. Des. 2016;93:443–447. doi: 10.1016/j.matdes.2016.01.007.
+[
+DOI
+] [
+Google Scholar
+]
+34.
+Zener C.M., Siegel S. Elasticity and Anelasticity of Metals. J. Phys. Chem. 1949;53:1468. doi: 10.1021/j150474a017.
+[
+DOI
+] [
+Google Scholar
+]
+35.
+ASTM D695-15  . Standard Test Method for Compressive Properties of Rigid Plastics. ASTM International; West Conshohocken, PA, USA: 2015.
+[
+Google Scholar
+]
+ACTIONS
+View on publisher site
+PDF (9.9 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

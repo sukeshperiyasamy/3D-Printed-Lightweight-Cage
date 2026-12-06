@@ -1,0 +1,1037 @@
+Energy absorption and rebound behavior of 3D-printed TPU lattice structures | Scientific Reports
+Skip to main content
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+and JavaScript.
+Advertisement
+View all journals
+Saved research
+Search
+Log in
+Content
+Explore content
+About
+the journal
+Publish
+with us
+Sign up for alerts
+RSS feed
+nature
+scientific reports
+articles
+article
+Energy absorption and rebound behavior of 3D-printed TPU lattice structures
+Download PDF
+Download PDF
+Article
+Open access
+Published:
+16 March 2026
+Energy absorption and rebound behavior of 3D-printed TPU lattice structures
+Yin Wu
+ORCID:
+orcid.org/0000-0003-3211-2886
+1
+,
+Lvmanlin Wang
+ORCID:
+orcid.org/0009-0008-5523-9824
+1
+,
+Zijian Yi
+ORCID:
+orcid.org/0009-0006-3629-425X
+1
+,
+Qin Su
+ORCID:
+orcid.org/0009-0003-5683-9761
+1
+,
+Yutao Qin
+ORCID:
+orcid.org/0009-0009-5019-1355
+1
+&
+…
+Bin Cui
+ORCID:
+orcid.org/0000-0001-6398-6055
+2
+Show authors
+Scientific Reports
+volume
+16
+,  Article number:
+9072
+(
+2026
+)
+Cite this article
+Save article
+View saved research
+6270
+Accesses
+12
+Citations
+1
+Altmetric
+Metrics
+details
+Abstract
+Unmanned aerial vehicles (UAVs) often encounter complex ground conditions during takeoff and landing, especially on unpaved surfaces such as snow, sand, grass, and slopes, as well as under extreme conditions like strong winds and dense fog. In these scenarios, the landing gear may experience significant impact loads and vibrations. If the structure fails to absorb energy effectively and rebound promptly, it may compromise airframe stability, onboard system reliability, and operational safety. To optimize the energy absorption–rebound performance of UAV landing gear, this study employed thermoplastic polyurethane (TPU 98 A) to design five homogeneous and gradient lattice structures with varying cell parameters, fabricated via fused deposition modeling (FDM). Quasi-static compression tests were conducted to investigate load–displacement behavior, energy absorption, and rebound performance. A multidimensional evaluation system was established based on total energy absorption (EA), specific energy absorption (SEA), hysteresis loop area (HLA), energy recovery ratio (ERR), residual displacement ratio (RDR), and stiffness degradation ratio (SDR), enabling an integrated assessment of energy absorption and rebound. Results demonstrate that TPU lattice structures achieve high energy absorption while maintaining excellent rebound performance and structural stability.
+Similar content being viewed by others
+An innovative reconfigurable shield-to-leg mechanism for UAVs in built cultural heritage inspection
+Article
+Open access
+03 October 2026
+A geometry-process-property framework for FDM-fabricated TPU energy-absorbing metamaterials
+Article
+Open access
+09 July 2026
+Design, analysis and experiment of a novel repeatable buffer landing mechanism
+Article
+Open access
+09 August 2025
+Explore related subjects
+Discover the latest articles and news in related subjects.
+Energy science and technology
+Engineering
+Additive Manufacturing of Cellular Lattice Structures
+Introduction
+Polymeric porous materials have attracted considerable attention for vibration-damping and energy-absorption applications in aerospace, transportation, and precision engineering due to their high specific strength, tunable design flexibility, and favorable damping behavior
+1
+,
+2
+,
+3
+,
+4
+,
+5
+,
+6
+. Among these materials, thermoplastic polyurethane (TPU) combines elasticity and toughness, exhibiting remarkable energy-dissipation capability. Compared with conventional metallic honeycomb structures, 3D-printed TPU lattices and honeycombs are lighter, geometrically customizable, and particularly suited for unmanned aerial-vehicle (UAV) vibration-isolation components
+7
+,
+8
+,
+9
+,
+10
+,
+11
+.
+Recent advances in lattice design has focused on optimizing mechanical anisotropy and hierarchical control. With the development of additive manufacturing, researchers have designed polymeric and composite lattices with controllable anisotropy, gradient distribution, and hierarchical geometry
+12
+,
+13
+,
+14
+,
+15
+. Gharehbaghi et al.
+16
+proposed a new hyperbolic-beam-based hexagonal lattice model and validated its mechanical behavior through analytical, numerical, and experimental methods, confirming its suitability for porous materials. Subsequent studies by Gharehbaghi and collaborators
+17
+,
+18
+,
+19
+investigated continuous glass-fiber-reinforced PLA honeycombs and lozenge-grid architectures under various loading directions, revealing enhanced stiffness-to-weight ratios and directional energy absorption. Avarzamani et al.
+19
+further demonstrated that functionally graded, fiber-reinforced sinusoidal lattices exhibit superior orientation-dependent energy absorption. Collectively, these studies emphasize that combining fiber reinforcement with graded topology substantially improves crashworthiness and mechanical efficiency.
+Similarly, Sadeghzade et al.
+20
+examined 3D-printed octagonal bipyramid gradient lattices and found that material choice and cell gradation critically affect energy-absorption efficiency. Ghorbani et al.
+21
+designed a bio-inspired glass-fiber-reinforced cellular structure, employing particle-swarm optimization to enhance stiffness and impact resistance. Gharehbaghi and Farrokhabadi
+22
+optimized a cruciform composite lattice through local-degradation modeling combined with an innovative print-path strategy, achieving high energy-absorption efficiency and excellent crash tolerance. Collectively, these studies confirm that hybrid designs integrating geometric grading, reinforcement, and tailored deformation mechanisms outperform homogeneous lattices.
+At the macroscopic scale, hierarchical organization can markedly improve structural behavior, enabling performance customization for lightweight designs
+23
+,
+24
+,
+25
+,
+26
+,
+27
+,
+28
+,
+29
+. Functionally graded and hierarchical cellular architectures offer reduced density while improving stiffness, strength, and impact resistance
+30
+,
+31
+,
+32
+,
+33
+,
+34
+. Bates et al.
+8
+fabricated superelastic TPU honeycombs with graded densities via fused-filament fabrication (FFF), achieving stable cyclic compression. Beloshenko et al.
+9
+and Yang et al.
+10
+further confirmed that optimized cell topology enhances stiffness, ductility, and rebound efficiency in flexible TPU lattices. Recent reviews
+35
+,
+36
+,
+37
+,
+38
+,
+39
+,
+40
+,
+41
+,
+42
+also indicate that gradient or hierarchical honeycombs enable synergistic energy absorption and recovery, highlighting their potential in adaptive damping systems.
+Compared with metallic and fiber-reinforced lattice benchmarks
+13
+,
+37
+, the proposed TPU structures offer lower density, ease of fabrication, and superior elastic recoverability, offering distinct advantages for UAV support applications. While previous single-gradient or homogeneous topologies enhanced energy absorption only along specific orientations
+8
+,
+37
+, the present dual-gradient design achieves balanced stiffness retention and rebound efficiency through interlayer reinforcement. This combination of material flexibility and geometric gradation provides a lightweight and manufacturable solution for UAV support structures requiring effective vibration attenuation
+8
+,
+9
+.
+In summary, TPU-based lattice structures have emerged as promising candidates for high-performance vibration-isolation and energy-absorbing applications due to their outstanding designability and manufacturability. In this study, five novel lattice configurations were fabricated, emphasizing simplicity and stability, and incorporating a bottom-beam element to improve global stiffness. To satisfy the integrated demands of light weight, vibration damping, and structural support for UAV landing systems, hybrid gradient and symmetric-gradient arrangements with inter-layer reinforcement are proposed. These designs enable simultaneous enhancement of energy-absorption efficiency and rebound stability. Subsequent quasi-static compression experiments systematically evaluate their mechanical responses and integrated energy-absorption–rebound synergy performance.
+Test specimen Preparation and static compression testing
+Figure
+1
+shows the workflow for TPU fabrication and performance testing. It can be divided into three steps: test specimen manufacturing, experimentation, and comprehensive performance evaluation. Fig.
+2
+shows 3D models of the five lattice structure and their application scenarios.
+Fig. 1
+Full size image
+TPU material structure fabrication and performance testing.
+Fig. 2
+Full size image
+3D models of the five lattice structures and their application in UAV landing gear: (
+a
+)-(
+e
+) Lattice structures, (
+f
+) unit cell geometry, (
+g
+) unmanned aerial vehicle.
+Step 1 involves designing five lattice test specimens with varying unit cell parameters using 98 A-TPU filament and an FDM 3D printer. Step 2 shows the compression testing according to GB/T 1041–2008 standard (Plastics-determination of compressive properties). Step 3 establishes a multidimensional performance evaluation framework and an integrated energy absorption-rebound assessment method. The test specimens’ energy absorption and rebound characteristics were evaluated to optimize the structural design.
+Model structure design
+To meet the demand for lightweight buffering structures for UAVs under landing impact and in-flight vibration environments, TPU lattice structures are used as vibration-damping and energy-absorbing components for the UAV landing gear, Their topological parameters and deformation mechanisms were systematically analyzed. Figure
+2
+(g) shows the application scenario, where the yellow-highlighted region represents the 3D-printed landing gear structure. The five lattice topology designs proposed in this work were installed at this location.
+The three-dimensional models of the five lattice structures comprise arrays of regular hexagonal cells with varying unit cell parameters in Fig.
+2
+. The top surface is the upper face, with the cells connected to the first layer. The subsequent layers are arranged sequentially along the negative Z-axis. Figure
+2
+(c) shows a graded lattice structure. Figure
+2
+(d) shows a gradient structure symmetric along the central axis. The models in Fig.
+2
+(a)-(e) are labeled as 1# to 5#, respectively. All models adhere to exact dimensions with a length (L) of 38 mm, a width (W) of 30 mm, and a height (H) of 34 mm. The red hexagons indicate unit cell structures, and red lines represent horizontal beam structures. Models 1# to 4# include horizontal beams between layers. Figure
+2
+f illustrates the unit cell configuration, indicating the wall thickness (t), side length (l), width (w), and hexagonal interior angle (θ) (Table
+1
+).
+Table 1 The unit cell parameters for models 1# to 5#.
+Full size table
+The side lengths of the regular hexagonal unit cells for the homogeneous structures 1#, 2#, and 5# are 4.02 mm, 2.885 mm, and 4.02 mm, respectively. In the gradient structure 3#, the side lengths of the hexagonal unit cells in each layer are 4.04 mm, 3.465 mm, 2.885 mm, 2.310 mm, and 1.730 mm, arranged in a descending order. For the centrally symmetric gradient structure 4#, the side lengths of the regular hexagonal unit cells are 1.125 mm, 1.545 mm, 1.875 mm, 1.545 mm, and 1.125 mm, exhibiting symmetry about the central axis.
+Test specimen preparation
+TPU 98 A was procured from Ruiben Information Technology Co., Ltd., Guangdong, China. The specimens were fabricated using a fused deposition modeling (FDM) printer (CoLiDo D315 Plus, Print-Rite, Guangdong, China). The FDM3D printing parameters are listed in Table
+2
+.
+Table 2 The FDM 3D printing parameters.
+Full size table
+Key printing settings include nozzle temperature of 220 ℃, nozzle diameter of 0.4 mm, Perimeter speed of 80 mm/s, Infill speed of 40 mm/s, Travel speed of 120 mm/s, layer height of 0.2 mm, linear infill pattern, and the Top or Bottom layers of 3. Figure
+3
+shows FDM 3d printing of the five TPU test specimens.
+Fig. 3
+Full size image
+The five TPU test specimens (
+a
+) to (
+e
+) show fabricated test specimens 1# to 5#, respectively.
+The masses of specimens 1# to 5# were 12.75 g, 16.67 g, 14.62 g, 15.79 g, and 10.12 g, respectively.
+Quasi-static compression test
+Quasi-static compression tests were conducted following the GB/T 1041–2008 standard (plastics-determination of compressive properties). The experiments were performed using a universal testing machine (AUTOGRAPH AG-X, Shimadzu, Japan) at a room temperature of 25 °C. A three-cycle test was conducted at a constant loading speed of 5 mm/min within a displacement range of 0 to 20 mm. Figure
+4
+presents the morphological evolution of specimens 1# to 5# at displacements of 0 mm, 5 mm, 10 mm, 15 mm, and 20 mm, respectively. The deformation process includes the elastic region, the plateau (stress) region, and the densification stage. Figure
+5
+presents post-unloading morphology of five TPU specimens after the first cycle.
+Fig. 4
+Full size image
+Quasi-static compression of TPU specimens at displacements (0 and 20 mm): (
+a
+)-(
+e
+) specimens 1# to 5#.
+Fig. 5
+Full size image
+Post-unloading morphology of specimens 1# to 5# after the first cycle: (
+a
+) to (
+e
+) are specimens 1# to 5#, respectively.
+Numerical simulation method for quasi-static experimental compression
+To investigate the deformation mechanisms of the five TPU lattice structures during quasi-static compression, numerical simulations were performed using finite element simulation (ANSYS) to the first compression cycle. The materials parameters were derived from 98 A TPU tensile data provided by Supplier Network
+43
+, with an equivalent Young’s modulus of approximately 200 MPa. The Poisson’s ratio was set to 0.46 according to the experimental data from BASF Polyurethanes GmbH
+44
+, and the density was set to 1.20 g/cm³. The lattice models were discretized using SOLID187 tetrahedral elements, with an overall mesh size of 0.8 mm. The bottom surface of each model was fully constrained, while a 20 mm displacement was applied to the upper platen to reproduce the experimental loading conditions. Figure
+6
+presents the numerical simulation results of specimens 1# to 5# at a compression displacement of 20 mm. Figure
+6
+(a)-(c) shows the Morphology and load–displacement comparison between experiments and simulations for TPU specimens 1# to 5#, respectively.
+Fig. 6
+Full size image
+The simulated and experimental deformation morphologies of specimens 1# –5# at a compression displacement of 20 mm:(
+a
+)-(
+e
+) specimens 1#  -5#.
+The finite element simulations effectively captured the dominant deformation modes of the five TPU lattice structures during compression. For specimen 1#, the simulation showed layer-by-layer buckling from top to bottom, accompanied by noticeable bending and local folding of the cell walls, consistent with the hierarchical compression characteristics of its uniform cell size. Specimen 2#, with a denser cell configuration, exhibited early global densification and pronounced vertical shear buckling in the simulation, indicating the formation of a large compressed zone at the initial stage of loading. The gradient lattice of specimen 3# showed progressive collapse from large cells to small cells, with the simulated collapse sequence closely following the structural gradient, demonstrating the influence of topological grading on the compression path. Specimen 4#, featuring a symmetric gradient, displayed symmetric folding and densification around the middle region, reflecting the concentrated deformation induced by its symmetric cell distribution. Previous studies have shown that lattice topology and gradient symmetry critically affect collapse propagation paths under compression
+45
+, consistent with the distinct collapse behaviors observed in specimens 3# and 4#.The structure of specimen 5#, which lacks transverse beams, exhibited diagonal shear collapse in the simulation, with an irregular global failure direction, indicating that the absence of reinforcing beams significantly reduced structural stability.
+Overall, the simulations reveal the key deformation mechanisms during the first compression stage, including buckling initiation, folding propagation paths, and overall collapse modes, all of which agree closely with the experimental observations.
+Testing evaluation method
+Conventional evaluations of lattice structures mainly rely on single performance metrics, such as specific energy absorption (SEA) or energy recovery ratio (ERR) to characterize deformation efficiency or resilience. However, these isolated indicators fail to capture the interdependent behavior among energy dissipation, elastic recovery, and structural degradation under cyclic compression. To address this limitation, the present study proposes a multidimensional evaluation system integrating six normalized indicators: EA, SEA, HLA, ERR, RDR, and SDR. This approach provides a comprehensive assessment of both energy absorption capacity and rebound sustainability. By visualizing the overall performance of different lattices using radar charts and quantifying their cyclic mechanical stability, this data-driven method overcomes the reductionist limitation of single-metric evaluations and provides a systematic tool for the selection and optimization of TPU lattices for UAV vibration-damping applications.
+Energy absorption performance evaluation
+Energy absorption performance was evaluated using the EA, SEA, and HLA. EA represents the total energy absorbed by the structure during the loading process, indicating its impact resistance, and is calculated as:
+$$\:\text{EA}\text{=}{\int\:}_{\text{0}}^{{\text{s}}_{\text{max}}}\text{F}\text{(}\text{s}\text{)}\text{d}\text{s}$$
+(1)
+where
+EA
+is the total absorbed energy,
+s
+is the displacement, and
+F
+is the applied load.
+SEA
+is used to calculate the energy absorbed per unit mass of each test specimen. This can be expressed as follows:
+$$\:SEA=\frac{EA}{m}=\frac{{\int\:}_{0}^{s}Fds}{m}$$
+(2)
+where
+SEA
+is the specific energy absorbed by the structure, and
+m
+is the mass of the TPU specimen.
+HLA
+quantifies the energy dissipated during the loading-unloading cycles, demonstrating the structure’s cushioning and damping capability. This can be expressed by the following relationship:
+$$\:{\text{A}}_{\text{h}\text{ysteresis}}\text{=}\oint\:\text{F}{\approx}\sum\:_{\text{i}\text{=1}}^{\text{n}\text{-1}}\frac{\text{(}{\text{F}}_{\text{i}}\text{+}{\text{F}}_{\text{i}\text{+1}}\text{)}}{\text{2}} \cdot \text{(}{\text{s}}_{\text{i}\text{+1}}\text{-}{\text{s}}_{\text{i}}\text{)}$$
+(3)
+where
+\(\:{\text{A}}_{\text{hysteresis}}\)
+is the area enclosed by the hysteresis loop and
+F
+i
+,
+s
+i
+is the load and displacement at the
+i
+th
+data point. The absolute value of the loop is calculated in a clockwise direction.
+Rebound performance evaluation
+Rebound performance was assessed using ERR, RDR, and SDR. The ERR measures the ratio of unloading to loading energy given by the following expression:
+$$\:\text{ERR}\text{=}\frac{{\text{E}}_{\text{r}}}{\text{EA}} \times {100\%}$$
+(4)
+where
+ERR
+is the energy recovery ratio, and
+E
+r
+is the energy released during unloading.
+RDR
+quantifies the extent of permanent deformation after unloading, which can be expressed as follows:
+$$\:\text{RDR}\text{=}\frac{{\text{h}}_{\text{r}}}{{\text{h}}_{\text{0}}} \times {100\%}$$
+(5)
+where
+RDR
+is the residual displacement ratio,
+h
+r
+is the residual height after unloading, and
+h
+0
+is the initial height of the specimen.
+SDR
+quantifies a decrease in structural stiffness over cyclic loading, which is expressed as follows:
+$$\:\left\{\begin{array}{c}{\text{K}}_{\text{i}}{=}\frac{{\text{F}}_{\text{max,i}}\text{-}{\text{F}}_{\text{min,i}}}{{\text{x}}_{\text{max,i}}\text{-}{\text{x}}_{\text{min,i}}}\times {100}{\%}\\\:\text{S}\text{D}\text{R}{=}\frac{{\text{K}}_{\text{3}}}{{\text{K}}_{\text{1}}}\times {100}{\%}\end{array}\right.$$
+(6)
+where
+\(\:{\text{K}}_{\text{i}}\)
+is the secant stiffness in the
+i
+th
+cycle.
+F
+max
+,
+i
+and
+F
+min
+,
+i
+are the peak and minimum loads, respectively.
+x
+max
+,
+i
+and
+x
+min
+,
+i
+are corresponding displacements to peak and minimum loads, respectively. SDR is the stiffness retention from the first to the third cycle.
+Comprehensive evaluation of energy absorption–rebound synergy
+For positive indicators (
+EA
+,
+SEA
+,
+HLA
+,
+ERR
+,
+and SDR
+), normalization was performed using the following formula:
+$$\:{\text{X}}^{{\prime\:}}\text{=}\frac{\text{X-}{\text{X}}_{\text{min}}}{{\text{X}}_{\text{max}}\text{-}{\text{X}}_{\text{min}}}$$
+(7)
+where
+\(\:\text{X}\)
+is the original metric value,
+\(\:{\text{X}}^{{\prime\:}}\)
+is the normalized dimensionless value (ranging from 0 to 1),
+\(\:{\text{X}}_{\text{min}}\)
+is the minimum value of the metric before normalization,
+\(\:\:\text{a}\text{n}\text{d}\:{\text{X}}_{\text{max}}\)
+is the maximum value of the metric before normalization.
+For negative indicators (
+RDR
+), normalization was performed using the following formula:
+$$\:{\text{X}}^{{\prime\:}}\text{=1-}\frac{\text{X}\text{-}{\text{X}}_{\text{min}}}{{\text{X}}_{\text{max}}\text{-}{\text{X}}_{\text{min}}}$$
+(8)
+After normalization, the area of the hexagonal radar chart was calculated.
+$$\:\left\{\begin{array}{c}\text{A}\text{=}\frac{\text{1}}{\text{2}}\left|\sum\:_{\text{i=1}}^{\text{n}}\text{(}{\text{x}}_{\text{i}}{\text{y}}_{\text{i}}\text{-}{\text{x}}_{\text{i+1}}{\text{y}}_{\text{i}}\text{)}\right|\\\:{\text{x}}_{\text{i}}\text{=}{\text{r}}_{\text{i}}\text{c}\text{o}\text{s}{\theta}_{\text{i}}\\\:{\text{y}}_{\text{i}}\text{=}{\text{r}}_{\text{i}}\text{s}\text{i}\text{n}{\theta}_{\text{i}}\end{array}\right.$$
+(9)
+where
+A
+is the area of the radar chart polygon,
+n
+is the number of performance dimensions (taken as 6),
+r
+i
+is the normalized value of the
+i
+th
+indicator.
+x
+i
+and
+y
+i
+are the 2D coordinates of each performance point.
+\(\:{\:{\uptheta\:}}_{\text{i}}\)
+is the angular position of each indicator on the radar plot. The area is computed using the vector cross product between adjacent points.
+Results and analysis
+Experimental results and analysis
+Figure
+7
+shows the load-displacement curves for compression loading, unloading, and hysteresis loops of specimens 1# to 5# across three cyclic tests. These curves reveal the energy absorption, rebound performance, and stiffness degradation characteristics of the TPU lattice structures. In the plots, the color coding is as follows: black for specimen 1#, red for 2#, blue for 3#, green for 4#, and purple for 5#.
+Fig. 7
+Full size image
+Load–displacement curves of specimens 1# to 5# under three quasi-static compression cycles: (
+a
+) first loading, (
+b
+) second loading, (
+c
+) third loading, (
+d
+) first unloading, (
+e
+) second unloading, (
+f
+) third unloading, (
+g
+) first hysteresis loop, (
+h
+) second loop, (
+i
+) third loop.
+Figure
+7
+(a)-(c) shows the loading responses. In Fig.
+7
+(a), specimens 2# and 4# exhibit higher load responses and compressive strength, while 5# shows the lowest load-bearing capacity and stiffness. In Fig.
+7
+(b) and 7(c), the 2# curve steeply rises in the first 5 mm of displacement, indicating early load-bearing. Figures
+7
+(d) - 7(f) are the unloading paths. Specimens 2# and 3# show rebound curves closely following their loading paths, indicating strong elastic recovery and high energy return efficiency. In contrast, 5# shows a significant offset between loading and unloading, indicating high residual deformation and poor rebound dominated by plastic dissipation. Figures
+7
+(g) to 7(i) illustrate the evolution of hysteresis loop areas across three cycles. 2# and 4# consistently larger loop areas indicating sustained energy dissipation, while 5# shows the smallest and decreasing hysteresis area, suggesting a diminishing damping capacity.
+Single-index results and analysis
+(1) Single-Index Results.
+Table
+3
+lists the evaluated performance metrics (EA, SEA, HLA, ERR, RDR, and SDR) for specimens 1# to 5# across three consecutive compression cycles.
+Table 3 Single-indicator results.
+Full size table
+In terms of energy absorption performance, specimen 1# showed EA = 3142.801 × 10⁻³ J, SEA = 246.494 × 10⁻³ J/g, HLA = 2445.521 × 10⁻³ J during cycle 1; EA = 1611.929 × 10⁻³ J, SEA = 126.426 × 10⁻³ J/g, HLA = 948.985 × 10⁻³ J during cycle 2; and EA = 1454.382 × 10⁻³ J, SEA = 114.069 × 10⁻³ J/g, HLA = 819.913 × 10⁻³ J during cycle 3. In terms of resilience performance, the ERR are 24.347%, 43.832%, and 46.482%; the RDR are 26.460%, 30.031%, and 31.726%. After three cycles, the SDR is 111.254%.
+(2) Results and Analysis.
+Figure
+8
+compares the energy absorption and rebound performance across the three cycles.
+Fig. 8
+Full size image
+Comparative bar charts of performance metrics across three cycles: (
+a
+) EA, (
+b
+) SEA, (
+c
+) HLA, (
+d
+) ERR, (
+e
+) RDR, and (
+f
+) SDR.
+In Fig.
+8
+(a), specimen 2# exhibits the highest total energy absorption (EA) in all cycles, with 3979.978 × 10⁻³ J in cycle 3, significantly outperforming the other cycles. This superior performance is attributed to its dense pore structure and short cell walls, which enable early and extensive buckling (Fig.
+4
+). Specimen 4# ranks second, while 5# performs worst (1124.577 × 10⁻³ J) due to disordered collapse and fewer deforming units.
+Figure
+8
+(b) shows that specimen 3# achieves the maximum SEA in cycle 3, reaching 264.621 × 10⁻³ J/g. This occurs due to its gradient pore architecture, which facilitates layer-by-layer progressive collapse. Although 2# and 4# exhibit high EA, their heavier mass decreases SEA. Despite being the lightest, 5# also exhibits the lowest SEA, indicating that low weight alone is not responsible for high energy efficiency.These results demonstrate that the relationship among pore size, mass density, and SEA is inherently nonlinear. This is because variations in geometric scale and topology modify collapse modes, plateau stress evolution, and densification behavior, rather than producing a proportional density-SEA scaling
+46
+.
+In Fig.
+8
+(c), the HLA is greatest for 2# and 4# in cycle 1 (4820.564 × 10⁻³ J and 4948.120 × 10⁻³ J, respectively), showing broad plastic buckling zones and strong energy dissipation. 3# exhibits stable energy absorption, while 5# reveals the lowest energy value (635.323 × 10⁻³ J), showing insufficient deformation of the pore walls.
+Figure
+8
+(d) shows that during cycle 3, specimens 3# and 2# demonstrate the highest ERR, at 51.438% and 54.251%, respectively. Specimen 3# undergoes collaborative deformation of struts and cell walls. Despite plastic buckling dominance, 2# demonstrates improved elastic recovery after densification. Figure
+5
+(a) shows that 1# has the lowest ERR (46.482%), indicating poor elastic recovery and extensive local collapse.
+As shown in Fig.
+8
+(e), specimen 3# exhibits the lowest RDR in cycle 3, at less than 13%, indicating excellent reversibility due to its gradient structure and beam reinforcement. Specimen 2# follows closely behind 3# with 13.218%. Specimen 5# shows the highest RDR (24.664%), consistent with severe irreversible crushing and poor recovery, as shown in Fig.
+5
+.
+In Fig.
+8
+(f), specimen 3# achieves the most promising stiffness degradation ratio (SDR) of 97.408%, indicating strong stiffness retention and mechanical stability over three loading cycles. This behavior is consistent with the deformation mechanisms reported in
+47
+, where polymer lattice structures exhibiting stable cyclic responses were shown to undergo gradual elastic–plastic transitions while preserving load-transfer pathways, thereby effectively delaying stiffness degradation. The gradient cell topology of specimen 3# promotes sequential participation of cells with different stiffness levels, leading to a more homogeneous deformation distribution and sustained macroscopic stiffness during repeated compression.In contrast, specimens 1#, 2#, and 4# exhibit SDRs exceeding 100% (e.g., specimen 4# reaches 114.037%), which does not reflect enhanced rebound performance but instead occurs due to the geometric locking caused by permanent deformation. This apparent stiffness increase leads to structural densification rather than genuine elastic recovery. From Figs.
+8
+(d) and 8(e), it can be observed that although specimen 4# shows a high SDR, its energy recovery ratio (ERR) of 49.173% and residual displacement ratio (RDR) of 16.757% are both lower than those of specimen 3#, confirming its lower rebound efficiency. Similarly, specimens 1# and 2# exhibit elevated SDRs but suffer from lower ERRs and higher RDRs, further supporting the conclusion that a higher SDR does not necessarily indicate better rebound performance; instead, it may result from irreversible structural collapse. Specimen 5# shows the lowest SDR (43.165%), indicating rapid stiffness degradation. Coupled with the highest RDR (24.661%) and a low ERR (47.598%), this indicates the weakest recovery capability, accompanied by fatigue and plastic damage under cyclic loading.
+Comprehensive index results analysis
+Figure
+9
+shows the performance of samples 1# to 5# across three loading cycles using six indicators: EA, SEA, HLA, ERR, RDR, and SDR. All indicators were normalized using Eqs. (
+7
+) and (
+8
+), which revealed the advantages and degradation trends of samples 1# to 5# during the cyclic process.
+Fig. 9
+Full size image
+Comprehensive performance evaluation model: (a) first cycle, (b) second cycle, and (c) third cycle.
+In Fig.
+9
+, the radar profiles of specimens 2# and 3# are the largest and most complete, indicating that they maintained a high level of comprehensive performance across all three cycles. Among them, specimen 2# shows nearly overlapping SDR values in the first and third cycles that almost overlap, demonstrating the best performance stability.
+Specimen 4# exhibits a clear attenuation trend. Although its radar profile in the first cycle remains close to those of specimens 2# and 3#, it gradually contracts in subsequent cycles, indicating a progressive decline in comprehensive performance as the number of cycles increases.
+Specimens 1# and 5# display markedly contracted radar charts, reflecting overall weaker performance. In particular, specimen 5# has the lowest SDR value, with its radar profile nearly touching the center. This behavior indicates a lack of effective beam support, resulting in insufficient overall stiffness.
+Overall, the radar profiles for Cycle 1 are generally larger than those for Cycles 2 and Cycle 3, indicating that all samples exhibit better comprehensive performance during the initial cycle, followed by gradual performance degradation in subsequent cycles.
+Table 4 The radar chart area was calculated using Eq. (2.9) as a composite evaluation metric for energy absorption and rebound performance.
+Full size table
+The results in Table
+4
+show that specimens 2# and 3# have the largest radar-chart enclosed areas with only minor differences across the three cycles, indicating the highest and most stable overall performance. In particular, specimens 2# and 3# maintain radar-chart enclosed areas close to their peak values throughout all cycles, indicating a strong resistance to performance degradation under cyclic loading. This observation demonstrates that the six evaluated metrics EA, SEA, HLA, ERR, RDR, and SDR, for specimens 2# and 3# do not exhibit significant deterioration during repeated compression, suggesting good durability and resistance to mechanical fatigue
+48
+.
+By contrast, the area of spe’ci’men 4# gradually decreases with each cycle number, reflecting a marked decline in its comprehensive performance.
+Specimen 1# and 5# maintain areas close to zero, consistent with their radar charts that nearly converge at the origin, indicating that their overall performance remains consistentlylow over time.
+Overall, this study confirms that mechanical performance varies significantly with changes in topological configuration.
+Conclusions
+Five TPU specimens (1# to 5#) were fabricated with varying cell structural parameters using the FDM. Their energy absorption and resilience properties were evaluated through quasi-static compression tests. The main conclusions are summarized as follows:
+(1)
+In terms of energy absorption performance, the specimen 2# with homogeneous small-pores demonstrated the highest energy absorption (EA), reaching 3979.978 J in cycle 3. This occurs due to its dense pore distribution and short cell walls, facilitating the formation of extensive plastic buckling zones during compression and efficient energy dissipation. The specimen 3# gradient specimen exhibited the best performance in SEA, achieving 264.621 J/g in cycle 3, effectively balancing structural lightweighting with high energy dissipation capacity. In terms of rebound performance, the specimen3# outperformed the others with an ERR of 49.416% and the lowest RDR of 11.847% in cycle 3, indicating excellent elastic recovery and reversible deformation characteristics.
+(2)
+In terms of comprehensive energy absorption and rebound performance, specimen 3# demonstrated the best overall performance. It outperformed other structures in SEA, ERR, and RDR, achieving a SEA of 264.621 J/g, an ERR of 51.44%, and an RDR of only 12.16% in cycle 3. It also exhibited robust stiffness retention, with an SDR of 97.41%. The radar chart showed a comprehensive performance area of 2.0350, comparable to that of specimen 2# (2.2715). However, specimen 3# demonstrated stable performance, indicating better synergy between energy absorption and rebound under repeated cyclical loading. The comprehensive evaluation proposed in this study overcomes the limitations of single-indicator assessments and provides a novel quantitative tool for the systematic design of dual-optimized structures that consider both energy absorption and rebound. These findings support the long-life structural design of UAVs operating in extreme service environments and have significant engineering value for enhancing the safety and stability of their vibration mitigation systems.
+In summary, lattice geometry plays a critical role in influencing energy absorption and rebound performance. Smaller cell apertures and denser arrangements promote effective energy dissipation and dispersion during compression. Gradient and centrally symmetric structures promote hierarchical stress transfer, thereby enhancing energy absorption and controllability of deformation. Additionally, the incorporation of beam structures as interlayer supports significantly improves compressive stability and rebound capability by effectively transmitting elastic strain during unloading, which aids in pore recovery and stiffness retention. In contrast, structures without beams (e.g., specimen 5#) are prone to irregular collapse and plastic deformation, rendering them unsuitable for applications that require energy absorption and rebound under high-frequency loading conditions.
+Data availability
+The datasets generated and/or analysed during the current study are not publicly available due to the fact that the data are all obtained from the experiments mentioned in this paper but are available from the corresponding author on reasonable request.
+References
+Gibson LJ. Cellular solids.
+MRS Bulletin
+.
+28,
+270–274 (2003).
+Rahman, O. et al. Density-graded cellular solids: Mechanics, fabrication, and applications.
+Adv. Eng. Mater.
+24
+, 2100646 (2022).
+Xu ZD, Chen ZH, Huang XH, Zhou CY, Hu ZW, Yang QH, et al. Recent advances in multi-dimensional vibration mitigation materials and devices.
+Frontiers in Materials.
+6,
+1–18 (2019).
+Wang Y, Cai X, Zang C, Wang Q, Tang X. Vibration impact and reduction measures of high-speed trains meeting on precision instruments in adjacent buildings.
+Journal of Central South University.
+30,
+3097–3112 (2023).
+Zhang Y, Mu H, Gao H, Chen H, Wu W, Han Y, et al. Preparation of modified polyvinyl formal vibration-damping material and its application.
+Journal of Food Biochemistry.
+45,
+e13647 (2021).
+Gupta KK, Mukhopadhyay T, Dey S. Probing molecular-level energy absorption mechanisms of graphene/Al composite laminates under ballistic impact.
+Applied Surface Science.
+629,
+156502 (2023).
+Shen F, Yuan S, Guo Y, Zhao B, Bai J, Qwamizadeh M, et al. Energy absorption of thermoplastic polyurethane lattice structures via 3D printing: modeling and prediction.
+International Journal of Applied Mechanics.
+9,
+1750067 (2017).
+Bates, S. R. G., Farrow, I. R. & Trask, R. S. Compressive behaviour of 3D printed thermoplastic polyurethane honeycombs with graded densities.
+Mater. Design
+.
+162
+, 130–142 (2019).
+Article
+CAS
+Google Scholar
+Beloshenko, V. et al. Mechanical properties of flexible TPU-based 3D printed lattice structures: Role of lattice cut direction and architecture.
+Polymers
+13
+, 2986 (2021).
+Article
+CAS
+PubMed
+PubMed Central
+Google Scholar
+Yang, X. et al. Design and mechanical characterization of TPU micro-lattice for energy absorption and rebound applications.
+J. Appl. Polym. Sci.
+139
+, e52485 (2022).
+Google Scholar
+Anamika IA, Uddin KZ, Pagliocca N, Singh N, Rahman O, Youssef G, et al. Out-of-plane energy absorption of density-graded TPU honeycombs.
+Composites Part C: Open Access.
+8,
+100284 (2022).
+Qi C, Jiang F, Yang S. Advanced honeycomb designs for improving mechanical properties: a review.
+Composites Part B: Engineering.
+227,
+109393 (2021).
+Fan H, Luo Y, Yang F, Li W. Approaching perfect energy absorption through structural hierarchy.
+International Journal of Engineering Science.
+130,
+12–32 (2018).
+Ajdari A, Jahromi BH, Papadopoulos J, Nayeb-Hashemi H, Vaziri A. Hierarchical honeycombs with tailorable properties.
+International Journal of Solids and Structures.
+49,
+1413–1421 (2012).
+Singh N, Pagliocca N, Uddin KZ, Rahman O, Youssef G. Energy-absorbing structures enabled by additive manufacturing.
+Composites Part B: Engineering.
+278,
+110997 (2024).
+Gharehbaghi, H. & Farrokhabadi, A. Analytical, experimental, and numerical evaluation of mechanical properties of a new unit cell with hyperbolic shear deformable beam theory.
+Mech. Adv. Mater. Struct.
+31
+, 6419–6433 (2024).
+Article
+Google Scholar
+Gharehbaghi, H., Jamshidi, M. & Almomani, A. Experimental and numerical investigation of energy absorption in honeycomb structures based on lozenge grid unit cells under various loading angles.
+Compos. Part. C: Open. Access.
+15
+, 100546 (2024).
+CAS
+Google Scholar
+Gharehbaghi, H., Shojaei, A., Sadeghzadeh, M. & Farrokhabadi, A. Residual stiffness and strength analysis of fatigue behavior in a 3D-printed honeycomb structure of continuous glass fiber-reinforced PLA composite.
+Compos. Part. C: Open. Access.
+16
+, 100552 (2025).
+CAS
+Google Scholar
+Avarzamani, M. et al. Energy absorption response of functionally graded 3D printed continuous fiber reinforced composite cellular structures: Experimental and numerical approaches.
+Mech. Adv. Mater. Struct.
+32
+, 538–554 (2025).
+Article
+CAS
+Google Scholar
+Sadeghzade, M., Gharehbaghi, H., Toozandehjani, H. & Farrokhabadi, A. Experimental study of energy absorption capability in the lattice structures based on the octagonal bipyramid unit cell.
+J. Brazilian Soc. Mech. Sci. Eng.
+45
+, 460 (2023).
+Article
+Google Scholar
+Ghorbani, F. et al. Investigation of energy absorption performances of a 3D printed fiber-reinforced bio-inspired cellular structure under in-plane compression loading.
+Mech. Adv. Mater. Struct.
+31
+, 5234–5252 (2024).
+Article
+CAS
+Google Scholar
+Gharehbaghi, H. & Farrokhabadi, A. Parametric study of the energy absorption capacity of 3D-printed continuous glass fiber reinforced polymer cruciform honeycomb structure.
+Mech. Adv. Compos. Struct.
+49
+, 393–405 (2023).
+Google Scholar
+Taylor CM, Smith CW, Miller W, Evans KE. Effects of hierarchy on elastic properties of honeycombs.
+International Journal of Solids and Structures.
+48,
+1330–1339 (2011).
+Fang J, Sun G, Qiu N, Pang T, Li S, Li Q. Hierarchical honeycombs under out-of-plane crushing.
+International Journal of Solids and Structures.
+135,
+1–13 (2018).
+Zhang D, Fei Q, Jiang D, Li Y. Crushing of fractal-like honeycombs.
+Composite Structures.
+192,
+289–299 (2018).
+Tao Y, Li W, Wei K, et al. Mechanical properties of square hierarchical honeycombs.
+Composites Part B: Engineering.
+176,
+107219 (2019).
+Zhang W, Yin S, Yu TX, Xu J. Crushing resistance of pomelo peel-inspired hierarchical honeycombs.
+International Journal of Impact Engineering.
+125,
+163–172 (2019).
+Yun Z, Zhao W, Chen L, et al. Hierarchical honeycomb sandwich structures.
+International Journal of Impact Engineering.
+201,
+105289 (2025).
+Zhang X, Liu N, An C, Wu H, Li N, Hao K. Bio-inspired hierarchical honeycombs.
+Defence Technology.
+22,
+99–111 (2023).
+Sun G, Huo X, Wang H, Hazell PJ, Li Q. Structural parameters of honeycomb-core sandwich panels.
+Composites Part B: Engineering.
+216,
+108881 (2021).
+Mousanezhad, D. et al. Impact resistance and energy absorption of regular and functionally graded hexagonal honeycombs with cell wall material strain hardening.
+Int. J. Mech. Sci.
+89
+, 413–422 (2014).
+Article
+Google Scholar
+Qi D, Lu Q, He C, et al. Impact energy absorption of graded chiral honeycombs.
+Extreme Mechanics Letters.
+32,
+100568 (2019).
+Article
+Google Scholar
+Wu X, Su Y, Shi J. Graded auxetic metamaterials under impact.
+Composite Structures.
+247,
+112451(2020).
+Article
+Google Scholar
+Zhou X, Ouyang H, Zhang Y, et al. Enhancing energy absorption of CF/TPU composites.
+Polymers.
+17,
+1880 (2025).
+Article
+CAS
+PubMed
+PubMed Central
+Google Scholar
+Dara, A., Mertens, A. J., Balamurali, G. & Bahubalendruni, M. V. A. Quasi-static and dynamic response of open lattice structures for enhanced plateau stresses.
+International Journal of Applied Mechanics.
+15,
+2350038 (2023).
+Hussainpour E, Goudarzi AM, et al. Auxetic thin-walled tubes with varying porosity.
+Journal of Materials Research and Technology.
+39,
+400–417 (2025).
+Article
+Google Scholar
+Andrew JJ, Ubaid J, Hafeez F, et al. Impact performance of additively manufactured honeycombs.
+International Journal of Impact Engineering.
+134,
+103360 (2019).
+Article
+Google Scholar
+Geng F, Zhao Y, Chen D, et al. Graded honeycomb-filled crash box.
+Engineering Computations.
+41,
+2572–2593 (2024).
+Article
+Google Scholar
+Li J, Li T, Zhong W, et al. Cubic spherical hollow cellular materials.
+International Journal of Applied Mechanics.
+16,
+2450062 (2024).
+Article
+ADS
+Google Scholar
+Fuentes del Toro S, Crespo-Sanchez J, et al. TPU auxetic structures.
+Polymer Testing.
+143,
+108669 (2025).
+Google Scholar
+Song K, Li D, Zhang C, et al. Bio-inspired honeycomb metastructures.
+Composite Structures.
+304,
+116452 (2023).
+Article
+Google Scholar
+Yin H, Meng F, Zhu L, Wen G. Hybrid hierarchical cellular structures.
+Composite Structures.
+303,
+116335 (2023).
+Article
+Google Scholar
+Supplier Network.
+TPU High Hardness wear-resistant Material Elastollan S 98 A
+(Supplier Network Webpage, 2025).
+BASF Polyurethanes GmbH.
+Elastollan 12 98 A U Properties. Technical Datasheet
+(2025).
+Gharehbaghi, S. & Farrokhabadi, A. Numerical and experimental investigations of novel nature inspired open lattice cellular structures for enhanced stiffness and specific energy absorption.
+Mech. Adv. Mater. Struct.
+30
+, 1–16 (2023).
+Google Scholar
+Calpana, R., Ashok, D., Prasanna, A., Kasireddy, S. R. & Bahubalendruni, M. V. A. Experimental characterization and numerical investigation on different conformal lattice structures for specific energy absorption under quasi-static and dynamic loading.
+Int. J. Protective Struct.
+16
+(4), 1–20 (2025).
+Google Scholar
+Ashok, D. et al. Experimental and numerical investigation on 2.5-dimensional nature-inspired infill structures under out-plane quasi-static loading. In
+Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering. Ahead of Print
+(2023).
+Dara, A., Mertens, A. J., Balamurali, G. & Raju Bahubalendruni, M. V. A. Quasi-static and dynamic response of open lattice structures for enhanced plateau stresses: Simulation and experiment validation.
+Mater. Today Commun.
+44
+, 111953 (2025).
+Article
+CAS
+Google Scholar
+Download references
+Funding
+The work was supported by the Yunnan Fundamental Research Projects (Grant No. 202301AT070398) and the NSFC Project (Grant No. 62461160259).
+Author information
+Authors and Affiliations
+Faculty of Civil Aviation and Aeronautics, Kunming University of Science and Technology, Kunming, 650500, China
+Yin Wu, Lvmanlin Wang, Zijian Yi, Qin Su & Yutao Qin
+Collaborative Innovation Center of High-End Manufacturing Equipment, Xi’an Jiaotong University, Xi’an, 710049, China
+Bin Cui
+Authors
+Yin Wu
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Lvmanlin Wang
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Zijian Yi
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Qin Su
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Yutao Qin
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Bin Cui
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Contributions
+Yin Wu (First Author& Corresponding Author): Conceptualization, Formal analysis, Funding acquisition, Investigation, Project administration, Resources, Supervision, Writing- original draft, Writing- review& editing.Lvmanlin Wang: Methodology, Data curation, Writing- original draft, Writing- review& editing.Zijian Yi: Conceptualization, Investigation, Software.Qin Su: Methodology, Resources.Yutao Qin: Conceptualization, Formal analysis, Supervision.Bin Cui (Corresponding Author): Conceptualization, Formal analysis, Funding acquisition, Writing- review& editing.Bin Cui (Corresponding Author): Conceptualization, Formal analysis, Funding acquisition, Writing- review& editing.
+Corresponding authors
+Correspondence to
+Yin Wu
+or
+Bin Cui
+.
+Ethics declarations
+Competing interests
+The authors declare no competing interests.
+Additional information
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Rights and permissions
+Open Access
+This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit
+http://creativecommons.org/licenses/by-nc-nd/4.0/
+.
+Reprints and permissions
+About this article
+Cite this article
+Wu, Y., Wang, L., Yi, Z.
+et al.
+Energy absorption and rebound behavior of 3D-printed TPU lattice structures.
+Sci Rep
+16
+, 9072 (2026). https://doi.org/10.1038/s41598-026-36271-1
+Download citation
+Received
+:
+10 October 2025
+Accepted
+:
+12 January 2026
+Published
+:
+16 March 2026
+Version of record
+:
+16 March 2026
+DOI
+:
+https://doi.org/10.1038/s41598-026-36271-1
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable link
+Sorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+Provided by the Springer Nature SharedIt content-sharing initiative
+Keywords
+Thermoplastic polyurethane (TPU)
+Quasi-static compression
+Energy absorption
+Vibration damping
+Download PDF
+Advertisement
+Explore content
+Research articles
+News & Comment
+Collections
+Subjects
+Follow us on Facebook
+Follow us on X
+Sign up for alerts
+RSS feed
+About the journal
+About Scientific Reports
+Contact
+Editors
+Journal policies
+Guide to referees
+Calls for Papers
+Editor's Choice
+Journal highlights
+Open Access Fees and Funding
+Publish with us
+For authors
+Language editing services
+Open access funding
+Submit manuscript
+Search
+Search articles by subject, keyword or author
+Show results from
+All journals
+This journal
+Search
+Advanced search
+Quick links
+Explore articles by subject
+Find a job
+Guide to authors
+Editorial policies
+Scientific Reports
+(
+Sci Rep
+)
+ISSN
+2045-2322
+(online)
+nature.com footer links
+About Nature Portfolio
+About us
+Press releases
+Press office
+Contact us
+Discover content
+Journals A-Z
+Articles by subject
+protocols.io
+Nature Index
+Publishing policies
+Nature portfolio policies
+Open access
+Author & Researcher services
+Reprints & permissions
+Research data
+Language editing
+Scientific editing
+Nature Masterclasses
+Research Solutions
+Libraries & institutions
+Librarian service & tools
+Librarian portal
+Open research
+Recommend to library
+Advertising & partnerships
+Advertising
+Partnerships & Services
+Media kits
+Branded
+content
+Professional development
+Nature Awards
+Nature Careers
+Nature
+Conferences
+Regional websites
+Nature Africa
+Nature China
+Nature India
+Nature Japan
+Nature Middle East
+Privacy
+Policy
+Use
+of cookies
+Your privacy choices/Manage cookies
+Legal
+notice
+Accessibility
+statement
+Terms & Conditions
+Your US state privacy rights
+© 2026 Springer Nature Limited
+Close
+Sign up for the
+Nature Briefing
+newsletter — what matters in science, free to your inbox daily.
+Email address
+Sign up
+I agree my information will be processed in accordance with the
+Nature
+and Springer Nature Limited
+Privacy Policy
+.
+Close
+Get the most important science stories of the day, free in your inbox.
+Sign up for Nature Briefing

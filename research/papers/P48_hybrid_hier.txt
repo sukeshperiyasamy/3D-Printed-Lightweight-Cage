@@ -1,0 +1,443 @@
+--- PAGE 1 ---
+Materials Research
+Express
+             
+PAPER
+Dynamic energy absorption characteristics of additively-manufactured
+shape-recovering lattice structures
+To cite this article: Keivan Davami et al 2019 Mater. Res. Express 6 045302
+ 
+View the article online for updates and enhancements.
+This content was downloaded from IP address 165.101.246.250 on 06/12/2026 at 15:28
+--- PAGE 2 ---
+Mater. Res. Express 6 (2019) 045302 https://doi.org/10.1088/2053-1591/aaf78c
+PAPER
+Dynamic energy absorption characteristics of additively-
+manufactured shape-recovering lattice structures
+Keivan Davami1 , Mehrdad Mohsenizadeh1,5, Michael Munther1,5, Tyler Palma1,5, Ali Beheshti2 and
+Kasra Momeni3,4
+1 Department of Mechanical Engineering, Lamar University, Beaumont, Texas, United States of America
+2 Department of Mechanical Engineering, George Mason University, Fairfax, VA, United States of America
+3 Department of Mechanical Engineering, Louisiana Tech University, Ruston, LA, United States of America
+4 Institute for Micromanufacturing, Louisiana Tech University, Ruston, LA, United States of America
+5 These authors contributed equally.
+E-mail: kdavami@lamar.edu
+Keywords: cellular materials, additive manufacturing, impact, energy absorption
+Supplementary material for this article is available online
+Abstract
+With the advent of additive manufacturing, fabrication of complex structures with high efﬁciency for
+energy absorption and blast and impact mitigation has entered a new era. In this research the role of
+the architecture and material properties on the static and dynamic energy absorption properties of
+additively-manufactured complex cellular structures out of two different materials were studied under
+puncture and crush tests. A ﬁnite element simulation of the unit cell was also conducted to study the
+effect of loading rate on the ﬁnal response of the material where the results showed good agreement
+with the experimental observations. It is shown that the studied additively manufactured structures
+were able to recover their shape signiﬁcantly after a major deformation due to the impact. These
+results show the potential of additive manufacturing as a versatile tool for creating structures with
+complex geometries for energy absorption.
+1. Introduction
+Novel energy absorbing materials cut across a large number of industries and applications such as defense,
+sporting, personal protective equipment, packaging and auto and aerospace industries, giving them a highly vital
+role in our daily life. An ideal energy absorbing material requires to be highly energy absorptive, however, it also
+needs to be stiff enough to be able to bear the collision. Nevertheless, the stiffness and energy absorption
+capabilities usually are not present in one material [1–4]. This trade-off between high structural stiffness and
+damping, in fact, leads to a critical selection decision for engineers.
+While a wide range of designs have been introduced for materials with high energy absorption efﬁciency
+[5–10], the limitations of the traditional manufacturing processes such as various casting methods, sheet metal
+working, and forging place an obstacle to their exploitation for the fabrication of those designs. Problems with
+the fabrication of structures with low-aspect ratios (i.e. structurers with small cross-sections and large heights
+such as thin walls), high tendency for defects (such as misruns, cold shuts, and shrinkage cavities in casting),as
+well as residual stresses in the ﬁnished products are just a few drawbacks that are associated with the use of
+traditional fabrication processes. These shortcomings need to be addressed before these methods can be applied
+for fabricating complex structures with high stiffness and damping capabilities such as cellular structures
+[11–18].
+The advent of additive manufacturing (AM) processes spurred a revolution in the fabrication of energy
+absorbing materials as well as light-yet-strong structures [19–29]. This technique surmounts some of the
+difﬁculties associated with traditional manufacturing processes and signiﬁcantly reduces the waste of the raw
+materials [30]. The current generation of AM systems typically uses a limited range of materials which tends to
+RECEIVED
+21 October 2018
+REVISED
+4 December 2018
+ACCEPTED FOR PUBLICATION
+10 December 2018
+PUBLISHED
+4 January 2019
+© 2019 IOP Publishing Ltd
+--- PAGE 3 ---
+restrict the functions of the printed structures, however, 3D printing can be coupled with post processing
+techniques such as electroless deposition [31–33] as well as electroplating [34–36] to expand the range of the
+materials. In these cases, the 3D printed structure acts as a scaffold for the ﬁnal structure and can be removed or
+even stay for the ﬁnal application. Despite the challenges ahead, a great progress has been made in the application
+of AM techniques in the ﬁeld of energy absorbing materials and, in particular, cellular structures.
+Cellular materials are known for their potential in dynamic energy absorption [37–45]. Metamaterials, a
+sub-class of cellular materials, with a periodic three-dimensional architecture, carefully engineered structure,
+and mechanical properties primarily dependent on their architecture rather than their constituent material, are
+in fact the most recent development in the ongoing quest for novel materials. They have shown their potential
+for blast protection [46, 47] and impact energy absorption applications [48], while maintaining a relatively high
+stiffness and low density [49–51]. Additively-manufactured metamaterials with complex structures and micro
+scale components might revolutionize the conventional energy absorbing materials, not only due to their large
+densiﬁcation strains and high strength to weight ratio, but also due to their shape recovery capabilities. This
+fascinating characteristic enables them to withstand several sequential impacts [52] and to provide protection
+without failing completely in contrast to their commonly used foams [42, 53–56] or ductile metal counterparts
+which go through an irreversible plastic deformation to absorb energy [57–61].
+For a better prediction of the dynamic compressive responses of the cellular metamaterials, it is essential to
+probe the effects of major parameters that contribute to their energy absorption capability, such as strain rate,
+inertia effects, and material properties [37, 62–64]. In this research lattice structures with various relative
+densities were 3D printed and subjected to quasi-static at different strain rates as well as low-velocity dynamic
+loads, i.e. puncture and crush tests, at two different impact velocities to explore their impact response. Results
+show the relatively high speciﬁc energy absorption (energy absorbed per unit mass of crushed material) as well as
+shape recoverability of these structures that could be implemented in situations where the mitigation of multiple
+impacts is needed. The outcome of this research paves the way for implementing additively manufactured
+shape-recovering metamaterials for mitigating impact and also enhancing the understanding of the cellular
+material behavior under dynamic loads.
+2. Experimental procedure
+2.1. Material description
+Various AM techniques have been reported previously for the fabrication of metamaterial structures [50]. In this
+work, the stretch-dominated structures with an octet-truss unit cell were designed in SolidWorks and 3D
+printed in an inverted stereolithography system (Form 2 Desktop SLA 3D Printer, Formlabs Inc., USA). Since
+the unit cell of the structure satisﬁes Maxwell’s criterion for static determinacy, a periodic structure made of this
+unit cell is also stretching dominated. Each octet-truss unit cell was composed of connected rods with solid
+circular cross sections with a diameter of 500 μm. The overall dimensions of the structures were
+40×40×40 mm, with eight—5mm×5mm×5 mm unit cells repeated along each edge, creating a cube.
+The macrolattice structures were fabricated by polymerizing two different types of UV-curable liquid
+photopolymers via a 405 nm wavelength UV laser, layer by layer. These two resins, commercially named Tough
+and Gray, have mechanical properties similar to ABS and PMMA, respectively. For more details on the
+fabrication method, the reader is referred to our recent report [50].
+2.2. Compression tests
+An Instron 5969 dual column universal testing machine was used for the uniaxial strain rate-controlled
+compression tests with different strain rates ranging from 0.01 to 10 min−1 (compression speeds of 0.4 to
+40 mm min−1) and up to 70% strain according to ASTM D695.
+2.3. Low-velocity drop-weight impact tests
+The impact tests were conducted on the distal face of the specimens using a low-energy drop-weight impact
+tester (Instron CEAST 9350 Drop Tower Impact System) capable of delivering 0.59 to 757 J energy (ﬁgure 1(a)).
+The impact forces were acquired by a 4.5 kN piezoelectric force sensor and transferred to a 4 MHz high speed
+data acquisition system (DAS64K) to record the impact force histories. The motion of the crosshead was
+controlled by a motorized positioning system equipped with a weighing system to measure the total weight of the
+falling mass and tup insert. The incident velocity of the tup insert (striker) at the impacted face was precisely
+tracked by two optical detectors (photoelectric cells). Hydraulic shock absorbers were used to decelerate the
+striker and attenuate the noise and vibrations generated by the impact. Due to their small dimensions, specimens
+were mounted on a custom-built wooden platform and securely clamped to an adjustable height stand to
+2
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 4 ---
+impede any further resistance caused by their lateral movements after the impacts, and to enhance the precision
+of the output data (ﬁgure 1(b)).
+Puncture and crush tests were carried out on the specimens to measure their resistance against dynamic
+loads using an instrumented tup insert equipped with interchangeable hemispherical steel head. Due to
+viscoelastic nature of the polymers, the puncture tests were performed according to ASTM D5628 test
+conditions (or equivalently D3763) using a 12.7 diameter tup and constant-mass technique. The crush tests were
+conducted using a 38.1 mm diameter tup according to ASTM D5628. The mass and velocity used in all the crush
+tests were selected to be 4.3 kg and 1.4 m s−1, respectively, however, the puncture tests were performed at two
+different velocities, 1.0 and 1.4 m s−1. To prevent damage to the 12.7 mm tup insert, a 19 mm diameter hole was
+drilled through the platform to allow for safe passage of the tup through the specimens and platform. The energy
+absorbed by the specimens can be calculated using the following dynamics equations:
+vt v gt Ft m dt 1i t 0ò=+-() () ()
+tvtgt Ft m dt dt2 2ii tt2 00òòdd=+ + - ⎜⎟ ⎛ ⎝ ⎞ ⎠() () ()
+Et mv vt mg t2 3i 22 d= - +() [ ()] () ()
+Here, vt()is the velocity of the dropped mass m as a function of time (t) with vi denoting the velocity at the
+beginning of the impact; g represents the gravity acceleration; td ()is the displacement and id is the initial
+displacement of the mass; F t()symbolizes the measured impact force and E t()denotes the absorbed energy.
+3. Results and discussion
+3.1. Material properties
+The unit cell of the macrolattice structures and a representative of the 3D printed Tough specimen are illustrated
+in ﬁgures 2(a) and (b). To make comparisons with currently used lightweight materials such as foams and
+polymers, the relative densities of the fabricated specimens were calculated. This relative density is deﬁned as the
+density ratio of the lattice structure to constituent polymer material. The densities of the constituent polymer for
+Tough and Gray polymer resins were calculated to be 1475 and 1092 kg m−3, respectively.
+Figure 1. (a) A Schematic of the low-energy Instron CEAST 9350 Drop Tower Impact System, and (b) experimental setup of the
+testing machine.
+3
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 5 ---
+The lattice densities of various fabricated specimens of both Grey and Tough resins ranged from 66 to
+192 kg m−3—values comparable to the aforementioned foams and ﬂexible polymers, which have densities in the
+range of 20 to 120 kg m−3 [65]. Accordingly, the relative densities of the fabricated cellular structures were found
+to be in the range of 0.06 to 0.13.
+While the properties of the resins are provided by the manufacturer, a standard uniaxial-tensile test
+according to ASTM D638 was conducted on two dog bone specimens at a low rate of 5 mm min−1 to obtain the
+Young’s modulus, ultimate strength, and necking strain. Figure 2(c) shows the results of the tensile tests for the
+two resins where it is clear that the Gray specimen (EG =1.88 GPa), is almost four times stiffer than the Tough
+resin (ET =0.5 GPa). These values are comparable with those reported by the manufacturer. It is noted in the
+graph that despite the higher stiffness of the Gray resin, it is very brittle and does not allow plastic deformation:
+after yielding at around 38 MPa and 2.4% strain, it quickly reaches a maximum ultimate strength of ∼40 MPa at
+3.3% strain and suddenly fractures at 4% strain with no signiﬁcant stress drop observed. The Tough resin
+specimen yields at a much lower stress of 12 MPa and 1.2% strain but does not fracture until 17% strain
+(17.1 MPa fracture strength) making it approximately three folds tougher than the Gray resin. The Tough resin
+shows a smooth slope rather than a sudden failure which corresponds to a gradual strain-hardening behavior
+and a moderate plastic deformation before reaching fracture. Generally, the higher toughness of the Tough resin
+makes it more promising for applications that require energy absorption, recoverability and deformation.
+3.2. Quasi-static testing
+Figure 3 shows the compressive stress-strain curves for the Gray as well as the Tough 8×8×8 specimens
+under various strain rates. As can be seen, the strain rate is a crucial factor that signiﬁcantly affects the stress-
+strain responses. For both samples, the loading rate-dependent Young’s modulus, yield strength and in general
+higher stresses at higher velocities can be attributed to the strain-dependent (viscoelastic) material behavior of
+the constituent polymer material. For the Gray sample (ﬁgure 4(a)) and for the strain rates of 4 and
+40 mm min−1 the nominal stress-strain curves under compression tests fall sharply after an initial peak.
+Localized sudden buckling of the members can be the main reason for the sharp drop in the stiffness. In
+addition, signiﬁcant local stress rises especially close to connecting nodes with a high stress concentration, due to
+a higher strain rate, might result in the complete failure of the nodes (showing more brittle behavior) and a
+sudden drop in the global stiffness. This can also cause multiple drops in the stress-strain curve through the
+loading process as seen in ﬁgure 4(a). As noted by Calladine and English, the structures that their load-deﬂection
+curves drop sharply after an initial ‘peak’ are much more ‘velocity sensitive’ as compared to the structures with
+‘ﬂat-topped’ load-deﬂection curves [63]. Tough sample shows a moderate drop at 40 mm min−1 strain rate and
+Figure 2. (a) A schematic of the octet-truss unit cell with rods with solid circular cross sections with a diameter of 500 μm, (b) a
+representative of the fabricated 8×8×8 (indicating 8 unit cells along each direction) Tough specimen with overall dimensions of
+40×40×40 mm, (c) tensile stress-strain response of the 3D printed dog bone specimens for Gray and Tough resins. The inset
+shows the dimensions of the dog bone tensile test sample.
+4
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 6 ---
+a fairly low drop at 4 mm min−1 with a more ﬂat deﬂection curve. The drop in the stiffness here also can be
+attributed to the buckling of the members, however, in more uniform and global fashion as observed during the
+loading (see also [50]). Moreover, fewer occurrence of local node failures are expected as evidenced by sample
+inspection after the test. It is also hypothesized that the inertia effect also contributes slightly to the different
+observed behaviors at different loading rates for both materials. According to Calladine and English, the inertia
+effects can change the collapse mode, and becomes more crucial in dynamic loadings for the structures that show
+softening as a result of buckling of the members with a sudden drop in their stress-strain graphs after an initial
+peak similar to what is seen here [62, 63].
+3.3. Puncture testing
+The results of the puncture tests for the two specimens at two different velocities, 1 and 1.4 m s−1 are
+demonstrated in ﬁgure 4. Under a puncture velocity of 1 m s−1, the Tough specimen (ﬁgure 4(a)) was able to
+withstand up to ∼320 N of force and absorb 6 J of energy. The Gray specimens showed a signiﬁcantly lower
+resistance to the impact event and failed quickly at a force of ∼55 N and absorbed a signiﬁcantly smaller amount
+of energy of ∼1 J before failure. Since both structures have the identical geometry, the diverse behaviors are
+attributed to the differences in their constitutive materials. Comparing the toughness of the Tough and the gray
+samples under static loading (ﬁgure 2) one can expect these behaviors. Tough sample can undergo much larger
+deformation as compared to Gray sample while keeping its integrity, resulting in more energy adsorption. In the
+Tough sample with a higher ductility of the constituent material, initially, the cells become deformed and due to
+the densiﬁcation, the impact force increases with time up to a peak value at ∼320 N, then drops suddenly to
+∼290 N due to the failure of the top layers. Subsequently, a slightly more densiﬁcation, causes a small increase in
+Figure 3. Compressive stress-strain curves of varying strain rates under the compression speeds of 0.4, 4, and 40 mm min−1 for
+different (a) Gray 8×8×8 specimens and (b) Tough 8×8×8 specimens with overall dimensions of 40×40×40 mm.
+5
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 7 ---
+the value of the force but quickly after that, in the last stage, the impact force decreases gradually since the
+remaining of the cells are able to stop the puncture after a displacement of 16.1 mm into the sample. In contrast,
+the less ductile Gray resin shows a completely different behavior. Initially, with the densiﬁcation of the cells, the
+force increases rapidly. However, when the top ﬁrst layer (or few layers) of the cells fail, the force suddenly drops,
+and a new densiﬁcation process happens, and the force again increases. This trend repeats until the remaining
+cells are not able to withstand the force and the structure fails and the puncture goes through.
+While the constituent material toughness plays the dominant role in the material behavior under dynamic
+loads, it is worth mentioning that the higher energy absorption could to a lesser extent also be attributed to a
+Figure 4. Impact force histories of the puncture tests: (a) 1.0 m s−1 (b) 1.4 m s−1 on Gray and Tough specimens. (c) Gray (left) and
+Tough (right) specimens after the puncture test under a velocity of 1 m s−1.
+6
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 8 ---
+higher constituent material density and its effect on dynamic deformation. Transient ﬁnite element-based
+computations performed by Pal et al highlighted the effect of constitutive (bulk) material density in dynamic
+events [64] where it was found that cellular structures constructed of materials of higher density exhibited
+increased micro-inertial resistance to deformation which led to strength enhancement. Here, an identical
+phenomenon was observed, where the higher density tough lattice ( 1.3tough grayr r =/ ) was able to withstand a
+signiﬁcantly greater load.
+In the case of the dynamic puncture tests at higher velocities of 1.4 m s−1 (ﬁgure 4(b)), the same trend is
+observed, however, the peak impact force for both of the structures is higher, i.e. 360 N versus ∼320 N for the
+Tough structure and 160 N versus ∼55 N for the Gray structure. The Tough lattice again exhibited greater
+impact resistance and energy absorbance (∼360 N and 6.2 J, respectively) when compared to its Gray
+counterpart (∼160 N and 5.6 J). At the higher impact velocity, the material seems to show more resistance to the
+impact event, indicating the sensitivity to the striker velocity, as was predicted by Calladine and English [63].
+Figure 4(c) compares the structures after the puncture tests. Note that while the opening made in the Gray
+mesh can still be observed, the deformed region in the Tough specimen has recovered. It should be also noted
+that the hole in the Gray specimen decreased in diameter from the time of the initial test to the time this photo
+was taken.
+3.4. Crush testing
+Figure 5(a) depicts the results of the crush impact tests under a mass of 4.3 kg and a velocity of 1.4 m s−1. While
+both of the lattice structures displayed almost similar behavior, the Tough specimen showed a signiﬁcantly
+higher resistance to the impact event with a displacement of 17.2 mm in comparison to the 15.0 mm of
+displacement for the Gray resin. It should also be noticed that the Tough resin recovered its shape signiﬁcantly
+after the deformation (supplementary videos 1 and 2 is available online at stacks.iop.org/MRX/6/045302/
+mmedia), while the Gray resin absorbed a large portion of impact energy through a permanent plastic
+deformation and fracture (ﬁgure 5(b)) which again conﬁrms the superiority of the tough resin over the Gray
+resin in impact performance. The peak energy (cumulative energy at the peak load) for the Tough lattice was
+Figure 5. (a) Impact force histories of the crush test for the Gray and Tough specimens, (b) deformation of the Gray structure after the
+crush test as well as a schematic of the deformed structure. Signiﬁcant recoverability of the Tough specimen was observed (not shown
+here).
+7
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 9 ---
+recorded at 4.5 J, almost two times more than what was obtained for the Gray specimen. However, the total
+absorbed energy for the Gray specimen was slightly higher than that of the Tough specimen, 6.7 J compared to
+6.2 J, respectively. Again, the higher peak force exhibit by the Tough structure is due to increased microinertial
+resistance, or greater resistance to the applied dynamic load, while the slightly higher total energy absorption
+exhibited by the Gray lattice could be due to increased permanent deformation. Also, since the indenter
+punched a hole in the Gray sample in contrast to the Tough sample, lateral friction between the indenter and the
+Gray specimen was increased and this can be one of the reasons that more energy was dissipated in the case of the
+Gray material compared to the Tough material.
+3.5. Finite element simulation
+To further study the effect of loading rate on the ﬁnal response of the material we also developed the ﬁnite
+element model of the unit cell shown in ﬁgure 6(a). The model was developed in COMSOL Multiphysics®,
+where we used tetrahedral mesh elements to discretize the model. A minimum mesh size of four elements were
+used for meshing the half-links while ﬁner mesh was used at the joints. The time-dependent Multifrontal
+Massively Parallel Sparse Direct Solver (MUMPS) was utilized and large deformation formulation of the
+elasticity equations were solved. Two different cases were considered: (i) quasi-static loading neglecting the
+inertial terms, i.e. u 0r =̈ where u is the displacement; and (ii) dynamic loading taking into account the inertial
+forces. A viscoelastic Kelvin-Voigt model material was considered with a Young’s modulus of 1.88 GPa, a
+Poisson’s ratio of 0.25, a 40 ms relaxation time, and density of 1092 kg m−3 corresponding to the material
+properties of Gray sample. Periodic boundary conditions were considered for the circumferential half-link
+elements in the x and y directions. The bottom surface was ﬁxed, and the top surface was allowed to move in the
+z-direction while the nodes have zero displacement in the x- and y-directions. The displacement boundary
+condition in the z-direction was set to follow a 4-th degree polynomial, equation (4). This coefﬁcients of this
+polynomial are determined to satisfy the following conditions: (i) u(0)=0; (ii) u (Ts )=uf; uT 2s ()/ =0; and
+uT 2s̈()/ =Fmax/ρ.Fmax is the maximum force per unit area during the impact test that is calculated based on
+experimentally measured F-t curves. Ts denotes the total impact time. Same loading is utilized for both
+stationary and dynamic loadings.
+ut Ft FT t T u T FT t F T 23 1 22484s s f s s smax 2 max 2 4 max max 2 rr r r=- -+- + ⎛ ⎝⎜ ⎞ ⎠⎟ ⎛ ⎝⎜ ⎞ ⎠⎟() · ()
+In equation (4), r is the density, and uf represents the ﬁnal displacement of the top surface. Here, we considered
+u 1.2 mmf = that results in a 13% strain, F 250 N m ,max 2= - and T 50 ms.s = For the quasi-static case study,
+the term associated to the inertial (dynamic) loads has been neglected in the simulations of quasi-static loading.
+During the quasi-static loading, displacement uf is applied in multiple stages to avoid multiple stages to avoid
+numerical instabilities. To ensure accuracy and correctness of the results, mesh-dependence studies were
+performed, which indicated that the results were independent of the mesh size as long as we consider a minimum
+of four elements per thickness of half-links in the modeled unit cell.
+The calculated von Mises stresses for the static and dynamic loading cases are shown in ﬁgures 6(b) and (c),
+respectively. As expected, the results indicate higher stresses for the sample under dynamic loading. The elastic
+energy stored in the material for the case under dynamic loading conditions is 6.1 kJ kg−1 that is 63% higher
+than the energy stored in the same material under quasi-static loading, i.e. 3.74 kJ kg−1. These results agree well
+with the experimental ﬁndings. The maximum stress occurs at the joints and at the center of the surrounding
+elements, which is also in agreement with our experimental results, i.e. in both crush test and puncture test, the
+Figure 6. (a) The unit cell of the octet-truss lattices; (b) von Mises stress under static loading; and (c) von Mises stress under dynamic
+loading.
+8
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 10 ---
+structures break mostly at these two locations (ﬁgure 7). The inner octahedral links are slightly deformed while
+the surrounding links show a 1st-order buckling mode.
+4. Conclusion
+With numerous potential applications across a broad range of industries, it is critical to explore novel energy
+absorbing materials. Capitalizing on the advancements in additive manufacturing technology allows for greater
+depth of research into complex cellular structures. Complex cellular lattice structures were designed and then
+manufactured via SLA printing technology, and their dynamic energy absorption properties characterized
+through impact testing. The Tough polymer structure showed signiﬁcantly higher crushing impact event
+resistance as compared to the Gray polymer structure, with an observed peak energy absorption of 4.5 J when
+crushed and had full shape recovery following this test. In puncture testing, the Tough structure was able to
+absorb 6.2 J of energy, while still having recovery of shape. These tests conﬁrm the capability of these complex
+lattice geometries to not only endure sequential impacts without complete failure, but also to absorb energy on a
+scale comparable to conventional energy absorbing materials. Additively manufactured lattice structures
+present potential solutions to the problem of impact absorbing materials which are not only capable of high
+energy absorption but are also stiff and more importantly are able to withstand repeated events. This research
+allows for further investigations of these structures to be designed more effectively to absorb greater multiple
+impacts.
+Acknowledgments
+The authors gratefully acknowledge Dr Xuejun Fan of Lamar University, for the use of compression tester, as
+well as Instron—speciﬁcally Daniel Philley and Stephanie Williams—for assistance in setup and testing. The
+SEM pictures were taken using a Phenom Tabletop SEM from Nanoscience Instruments Inc and the help of
+Nicholas Rider of Nanoscience Instruments Inc is highly appreciated. This work was partially supported by an
+OUR award from the Ofﬁce of Undergraduate Research At Lamar University. Dr. K. Momeni would like to
+Figure 7. Optical microscope images of (a) the punctured metamaterial back side, and (b) the crushed metamaterial front side. (c) An
+SEM image of completely failed beams as a result of loading close to a node. The maximum stress occurs at the joints and at the center
+of the surrounding elements, thus the rods fail at these two locations. In (c) it can be seen that the 3D printed polymer is not a fully
+homogeneous material and after printing, there are inclusions that are not completely bonded with the rest of the structure.
+9
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 11 ---
+acknowledge the funding from Louisiana EPSCoR-OIA-1541079 (NSF(2018)-CIMMSeed-18 and NSF(2018)-
+CIMMSeed-19), LEQSF(2015-18)-LaSPACE, and LONI supercomputing resources.
+ORCID iDs
+Keivan Davami https://orcid.org/0000-0003-2123-8192
+References
+[1] Maiti S, Gibson L and Ashby M 1984 Deformation and energy absorption diagrams for cellular solids Acta Metall. 32 1963–75
+[2] Ostos J B et al 2012 Deformation stabilization of lattice structures via foam addition Acta Mater. 60 6476–85
+[3] Evans A G, Hutchinson J and Ashby M 1998 Multifunctionality of cellular metal systems Prog. Mater. Sci. 43 171–221
+[4] Evans A G, Hutchinson J W and Ashby M F 1998 Cellular metals Current Opinion in Solid State and Materials Science 3 288–303
+[5] Bertoldi K et al 2008 Mechanics of deformation-triggered pattern transformations and superelastic behavior in periodic elastomeric
+structures J. Mech. Phys. Solids 56 2642–68
+[6] Frenzel T et al 2016 Tailored buckling microlattices as reusable light‐weight shock absorbers Adv. Mater. 28 5865–70
+[7] Krödel S et al 2017 Stress relaxation in polymeric microlattice materials Mater. Des. 130 433–41
+[8] Wu L et al 2017 Multi‐stable mechanical structural materials Adv. Eng. Mater. 20 1700599
+[9] Lee J H, Singer J P and Thomas E L 2012 Micro‐/nanostructured mechanical metamaterials Adv. Mater. 24 4782–810
+[10] Shan S et al 2015 Multistable architected materials for trapping elastic strain energy Adv. Mater. 27 4296–301
+[11] Wadley H N, Fleck N A and Evans A G 2003 Fabrication and structural performance of periodic cellular metal sandwich structures
+Compos. Sci. Technol. 63 2331–43
+[12] Wadley H N 2006 Multifunctional periodic cellular metals Philosophical Transactions of the Royal Society of London A: Mathematical,
+Physical and Engineering Sciences 364 31–68
+[13] Snelling D A Jr 2015 A Process for Manufacturing Metal-Ceramic Cellular Materials with Designed Mesostructure (Blackburg, VA:
+Virginia Tech.)
+[14] Mori L et al 2007 Deformation and fracture modes of sandwich structures subjected to underwater impulsive loads Journal of Mechanics
+of Materials and Structures 2 1981–2006
+[15] Queheillalt D T, Murty Y and Wadley H N 2008 Mechanical properties of an extruded pyramidal lattice truss sandwich structure Scr.
+Mater. 58 76–9
+[16] Moongkhamklang P and Wadley H N 2010 Titanium alloy lattice structures with millimeter scale cell sizes Advanced Engineering
+Materials 12 1111–6
+[17] Groover M P 2007 Fundamentals of Modern Manufacturing: Materials Processes, and Systems (Hoboken, NJ: Wiley)
+[18] Kalpakjian S 1984 Manufacturing Processes for Engineering Materials (India: Pearson Education)
+[19] Vaezi M, Seitz H and Yang S 2013 A review on 3D micro-additive manufacturing technologies The International Journal of Advanced
+Manufacturing Technology 67 1721–54
+[20] Brennan-Craddock J et al 2012 The design of impact absorbing structures for additive manufacture J. Phys.: Conf. Ser. 382 012042
+[21] Bikas H, Stavropoulos P and Chryssolouris G 2016 Additive manufacturing methods and modelling approaches: a critical review The
+International Journal of Advanced Manufacturing Technology 83 389–405
+[22] Maskery I et al 2017 Compressive failure modes and energy absorption in additively manufactured double gyroid lattices Additive
+Manufacturing 16 24–9
+[23] Tsouknidas A et al 2016 Impact absorption capacity of 3D-printed components fabricated by fused deposition modelling Mater. Des.
+102 41–4
+[24] Tancogne-Dejean T, Spierings A B and Mohr D 2016 Additively-manufactured metallic micro-lattice materials for high speciﬁc energy
+absorption under static and dynamic loading Acta Mater. 116 14–28
+[25] Ozdemir Z et al 2016 Energy absorption in lattice structures in dynamics: experiments Int. J. Impact Eng. 89 49–61
+[26] Li S et al 2016 Functionally graded Ti‐6Al‐4V meshes with high strength and energy absorption Advanced Engineering Materials 18 34–8
+[27] Meza L R, Das S and Greer J R 2014 Strong, lightweight, and recoverable three-dimensional ceramic nanolattices Science 345 1322–6
+[28] Bhushan B and Caspers M 2017 An overview of additive manufacturing (3D printing) for microfabrication Microsyst. Technol. 23
+1117–24
+[29] Rashed M et al 2016 Metallic microlattice materials: a current state of the art on manufacturing, mechanical properties and applications
+Mater. Des. 95 518–33
+[30] Guo N and Leu M C 2013 Additive manufacturing: technology, applications and research needs Frontiers of Mechanical Engineering 8
+215–43
+[31] Mallory G O and Hajdu J B 1990 Electroless Plating: Fundamentals and Applications (Norwich, NY: William Andrew)
+[32] Bernasconi R et al 2017 Electroless metallization of stereolithographic photocurable resins for 3D printing of functional microdevices
+J. Electrochem. Soc. 164 B3059–66
+[33] Jones C G et al 2017 Electroless deposition of palladium on macroscopic 3D-printed polymers with dense microlattice architectures for
+development of multifunctional composite materials J. Electrochem. Soc. 164 D867–74
+[34] Zhu C et al 2017 3D printed functional nanomaterials for electrochemical energy storage Nano Today 15 107–20
+[35] Kollender J P et al 2015 Highly customisable scanning droplet cell microscopes using 3D-printing J. Electroanal. Chem. 740 53–60
+[36] D’Auria M et al 2015 3D printed metal-pipe rectangular waveguides IEEE Transactions on Components, Packaging and Manufacturing
+Technology 5 1339–49
+[37] Gibson L J and Ashby M F 1999 Cellular Solids: Structure and Properties (Cambridge, UK: Cambridge university press)
+[38] Dharmasena K et al 2010 Dynamic compression of metallic sandwich structures during planar impulsive loading in water European
+Journal of Mechanics-A/Solids 29 56–67
+[39] Fleck N and Deshpande V 2004 The resistance of clamped sandwich beams to shock loading Journal of Applied Mechanics 71 386–401
+[40] Deshpande V, Ashby M and Fleck N 2001 Foam topology: bending versus stretching dominated architectures Acta Mater. 49 1035–40
+[41] Smith M et al 2011 The quasi-static and blast response of steel lattice structures Journal of Sandwich Structures & Materials 13 479–501
+10
+Mater. Res. Express 6 (2019) 045302 K Davami et al
+--- PAGE 12 ---
+[42] Radford D et al 2006 The response of clamped sandwich plates with metallic foam cores to simulated blast loading Int. J. Solids Struct. 43
+2243–59
+[43] McShane G et al 2006 The response of clamped sandwich plates with lattice cores subjected to shock loading European Journal of
+Mechanics-A/Solids 25 215–29
+[44] Karagiozova D and Alves M 2017 On the dynamic compression of cellular materials with local structural softening Int. J. Impact Eng.
+108 153–70
+[45] Mieszala M et al 2017 Micromechanics of amorphous metal/polymer hybrid structures with 3D cellular architectures: size effects,
+buckling behavior, and energy absorption capability Small 13 1602514
+[46] Maskery I et al 2017 An investigation into reinforced and functionally graded lattice structures Journal of Cellular Plastics 53 151–65
+[47] Smith M, Cantwell W J and Guan Z 2017 Impact and blast response of lattice materials Dynamics of Lattice Materials 2 155–78
+[48] Mousanezhad D et al 2014 Impact resistance and energy absorption of regular and functionally graded hexagonal honeycombs with cell
+wall material strain hardening Int. J. Mech. Sci. 89 413–22
+[49] Zheng X et al 2014 Ultralight, ultrastiff mechanical metamaterials Science 344 1373–7
+[50] Mohsenizadeh M et al 2017 Additively-manufactured lightweight Metamaterials for energy absorption Mater. Des. 139 521–30
+[51] McKown S et al 2008 The quasi-static and blast loading response of lattice structures Int. J. Impact Eng. 35 795–810
+[52] Bates S R, Farrow I R and Trask R S 2016 3D printed polyurethane honeycombs for repeated tailored energy absorption Mater. Des. 112
+172–83
+[53] Matheson K E et al 2017 A multiscale comparison of stochastic open-cell aluminum foam produced via conventional and additive-
+manufacturing routes Materials Science and Engineering: A 707 181–92
+[54] Lopatnikov S L et al 2003 Dynamics of metal foam deformation during Taylor cylinder–Hopkinson bar impact experiment Compos.
+Struct. 61 61–71
+[55] Hazizan M A and Cantwell W 2002 The low velocity impact response of foam-based sandwich structures Composites Part B: Engineering
+33 193–204
+[56] Zhang J et al 1998 Constitutive modeling of polymeric foam material subjected to dynamic crash loading Int. J. Impact Eng. 21 369–86
+[57] Johnson W 1978 Metallic energy dissipating systems Appl. Mech. Rev. 31 277–88
+[58] Snelling D et al 2015 Lightweight metal cellular structures fabricated via 3D printing of sand cast molds Advanced Engineering Materials
+17 923–32
+[59] Bührig-Polaczek A et al 2016 Biomimetic cellular metals—using hierarchical structuring for energy absorption Bioinsp. Biomim. 11
+045002
+[60] Hou W et al 2010 Ballistic impact experiments of metallic sandwich panels with aluminium foam core Int. J. Impact Eng. 37 1045–55
+[61] Pinnoji P K et al 2010 Impact dynamics of metal foam shells for motorcycle helmets: experiments & numerical modeling Int. J. Impact
+Eng. 37 274–84
+[62] Harris J, Winter R and McShane G 2017 Impact response of additively manufactured metallic hybrid lattice materials Int. J. Impact Eng.
+104 177–91
+[63] Calladine C and English R 1984 Strain-rate and inertia effects in the collapse of two types of energy-absorbing structure Int. J. Mech. Sci.
+26 689–701
+[64] Pal S, Maiti S and Subhash G 2010 Effect of microscopic deformation mechanisms on the dynamic response of soft cellular materials
+Mech. Mater. 42 118–33
+[65] Schaedler T A et al 2014 Designing metallic microlattices for energy absorber applications Advanced Engineering Materials 16 276–83
+11
+Mater. Res. Express 6 (2019) 045302 K Davami et al

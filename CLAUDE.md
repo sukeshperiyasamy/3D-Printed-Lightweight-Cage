@@ -47,3 +47,10 @@ C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/run_task5_manufactur
 C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/task6_egg_drop_campaign.py
 C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/task7_rank_candidates.py
 ```
+
+## Phase 3 Additions (Research DB, Validation & AEGIS Pipeline)
+- `research/` - Prior-art matrix (`9` entries), `50`-paper literature corpus (`44` full texts in `research/papers/`), `references.bib`, benchmark tables, and `research/SIMULATION_VALIDATION_PLAN.md`
+- `scripts/validate_published_benchmarks.py` -> `simulations/validation/published_benchmark_validation.json` & `outputs/plots/published_benchmark_validation.png`
+- `scripts/run_aegis_architecture_and_process_study.py` -> evaluates `CTRL-OCTET-UNIF` control, 8 architectures (`hollow_strut`, `geodesic`, `hybrid_truss_shell`, etc.), and `AEGIS` across `PA12_MJF`, `PA12_SLS`, `PLA_PLUS`, `PETG`, `CF_PA`, `TPU_95A` (`optimization/aegis_study_summary.json`)
+- `docs/AEGIS_RESEARCH_AND_DESIGN_REPORT.md` - Complete Phase 3 synthesis & engineering trade-off report
+- `tests/test_aegis_architectures.py` - CAD + Beam FEA + Prototype 2 + deliverable regression checks

@@ -1,0 +1,1448 @@
+The Energy Absorption Behavior of 3D-Printed Polymeric Octet-Truss Lattice Structures of Varying Strut Length and Radius - PMC
+Skip to main content
+An official website of the United States government
+Here's how you know
+Here's how you know
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search
+Log in
+Dashboard
+Publications
+Account settings
+Log out
+Search…
+Search NCBI
+Primary site navigation
+Search
+Logged in as:
+Dashboard
+Publications
+Account settings
+Log in
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Polymers (Basel)
+. 2023 Jan 31;15(3):713. doi:
+10.3390/polym15030713
+Search in PMC
+Search in PubMed
+View in NLM Catalog
+Add to search
+The Energy Absorption Behavior of 3D-Printed Polymeric Octet-Truss Lattice Structures of Varying Strut Length and Radius
+Matthew Bolan
+Matthew Bolan
+1
+School of Engineering, College of Engineering and Physical Sciences, University of Guelph, Guelph, ON N1G 2W1, Canada
+Formal analysis, Investigation, Data curation, Writing – original draft
+Find articles by
+Matthew Bolan
+1
+,
+Mackenzie Dean
+Mackenzie Dean
+1
+School of Engineering, College of Engineering and Physical Sciences, University of Guelph, Guelph, ON N1G 2W1, Canada
+Formal analysis, Investigation, Data curation
+Find articles by
+Mackenzie Dean
+1
+,
+Alexander Bardelcik
+Alexander Bardelcik
+1
+School of Engineering, College of Engineering and Physical Sciences, University of Guelph, Guelph, ON N1G 2W1, Canada
+Conceptualization, Methodology, Formal analysis, Resources, Writing – review & editing, Visualization, Supervision, Project administration, Funding acquisition
+Find articles by
+Alexander Bardelcik
+1,
+*
+Editors:
+Wenzheng Wu
+1
+,
+Guiwei Li
+1
+Author information
+Article notes
+Copyright and License information
+1
+School of Engineering, College of Engineering and Physical Sciences, University of Guelph, Guelph, ON N1G 2W1, Canada
+*
+Correspondence:
+abardelc@uoguelph.ca
+; Tel.: +1-519-824-4120
+Roles
+Matthew Bolan
+:
+Formal analysis, Investigation, Data curation, Writing – original draft
+Mackenzie Dean
+:
+Formal analysis, Investigation, Data curation
+Alexander Bardelcik
+:
+Conceptualization, Methodology, Formal analysis, Resources, Writing – review & editing, Visualization, Supervision, Project administration, Funding acquisition
+Wenzheng Wu
+:
+Academic Editor
+Guiwei Li
+:
+Academic Editor
+Received 2023 Jan 3; Revised 2023 Jan 26; Accepted 2023 Jan 28; Collection date 2023 Feb.
+© 2023 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (
+https://creativecommons.org/licenses/by/4.0/
+).
+PMC Copyright notice
+PMCID: PMC9921750  PMID:
+36772014
+Abstract
+We investigate the compressive energy absorption performance of polymeric octet-truss lattice structures that are 3D printed using high-resolution stereolithography. These structures are potential candidates for personal protective equipment, structural, and automotive applications. Two polymeric resins (high-strength/low-ductility and moderate-strength/high-ductility) were used in this work, and a comprehensive uniaxial tensile characterization was conducted to establish an optimal UV curing time. The external octet-truss structure geometry (3″ × 3″ × 3″) was maintained, and four different lattice cell densities (strut length, L) and three different strut radii (R) were printed, UV cured, and compression tested. The compressive stress–strain and energy absorption (EA) behavior were quantified, and the EA at 0.5 strain for the least dense and smallest R structure was 0.02 MJ/m
+3
+, while the highest density structure with the largest R was 1.80 MJ/m
+3
+for Resin 2. The structural failure modes varied drastically based on resin type, and it was shown that EA and deformation behavior were related to L, R, and the structures’ relative density (
+ρ
+¯
+). For the ductile resin, an empirical model was developed to predict the EA vs. compressive strain curves based on L and R. This model can be used to design an octet-truss lattice structure based on the EA requirements of an application.
+Keywords:
+additive manufacturing, stereolithography (SLA) 3D printing, octet-truss unit cell, energy absorption, failure modes, empirical model
+1. Introduction
+In contrast with conventional foam/honeycomb cellular metamaterials, energy absorbing lattice structures present a compelling alternative in applications demanding low weight and relatively high stiffness [
+1
+,
+2
+,
+3
+,
+4
+]. The applications of such materials vary greatly, from packaging, structural, automotive (panels, energy absorbers, armor), acoustic, and personal protective equipment (PPE) such as sporting helmets [
+3
+,
+4
+,
+5
+,
+6
+,
+7
+,
+8
+], but not medical PPE such as face masks/shields [
+9
+]. Another important application of 3D-printed cellular structures includes tissue engineering scaffolds within the medical field [
+10
+,
+11
+,
+12
+].
+With the widespread implementation of additive manufacturing (AM) technologies, the production of components with complex and optimized geometries is easily attainable. Due to complex internal lattice geometry, subtractive manufacturing is not viable; therefore, the production of lattice structures using AM methods is preferred. For metallic lattice structures, sacrificial polymeric lattice structures can be 3D printed and used to create a traditional mold to be used in a sand casting [
+13
+]. Selective laser melting (SLM) is another metallic AM technique that has seen wide application and attracted research attention within the field of lattice structure manufacture [
+14
+,
+15
+,
+16
+]. Metallic lattice structures offer high energy absorption (EA) capacities, but at the cost of high manufacturing complexity, cost, and increased mass, which reduces their specific energy absorption (SEA) performance. As a result, 3D-printed polymeric lattice structures are receiving increased attention for applications where a high ratio of EA to relative density is desired, and this is especially pertinent in PPE applications where high performance and custom fit equipment is sought [
+17
+]. Polymeric lattice structures are produced using a variety of AM technologies, with fused deposition modeling (FDM) [
+18
+,
+19
+] and stereolithography (SLA) [
+20
+] being the most common. FDM 3D printing is particularly attractive for hobbyist applications, such as sporting equipment and art projects, due to its ease of use, low cost of both equipment and filament, and reasonable resolution [
+21
+,
+22
+]. Due to higher resolution, excellent surface finish quality, isotropic mechanical properties, greater material variety and faster print times, SLA 3D printing is generally preferred, and will be the focus of the current work [
+3
+,
+23
+,
+24
+].
+In this work, we focus on repeated-unit cell lattice structures, which have energy absorption applications in PPE, automotive crashworthiness, and packaging. These structures are alternatives to existing cellular materials, which include aluminum honeycombs/foams [
+20
+,
+25
+,
+26
+] and conventional expanded polystyrene foams [
+26
+,
+27
+,
+28
+,
+29
+,
+30
+]. Unlike the stochastic unit cell structure of cellular materials, the regularity of the lattice unit cell allows one to control the overall structure performance and tune/optimize the lattice geometry to create a functionally graded material for individual design applications [
+8
+,
+14
+,
+17
+,
+23
+,
+26
+]. Several different unit cell geometries exist and have been examined in the literature [
+8
+,
+18
+,
+31
+,
+32
+]. This work focuses on the octet-truss unit cell, which is configured in a face-centered cubic (FCC) arrangement [
+33
+]. The strength and stiffness of the octet-truss are stretch-dominant and compare favorably to the corresponding properties of metallic foams, due to the high strength-to-weight ratio, relative ease of manufacture, and potential for multi-functional applications [
+34
+]. Numerically, Mueller et al. [
+32
+] have shown that octet-truss lattice structures exhibit low variation in stress–strain response with respect to loading orientation and possess a relatively constant stress response over large strains, which is ideal for EA applications. Tancogne-Dejean et al. [
+35
+] developed advanced finite element (FE) simulations of stainless-steel octet-truss structures and showed that a unit cell configuration with a relative density of 0.3 (and higher) resulted in a constant (plateaued) compressive stress–strain response, which is a stable and consistent energy absorption profile. They also showed that octet-truss structures with relative densities less than 0.3 resulted in oscillating compressive stress–strain behavior, due to first buckling of the slender struts and followed by a “twist-mode” at the strut nodes for progressive layers of unit cells. Mohsenizadeh et al. [
+20
+] examined two different SLA 3D-printed octet-truss lattice structure geometries, whereby the strut diameter was constant, but the strut length was varied to produce structures with relative densities of 0.06 and 0.12. Two different materials (high-strength brittle and low-strength ductile) were also used, and it was shown that the compressive strength and EA increased for the higher relative density and higher strength materials. Micro-cracks resulting from the 3D printing process may have reduced their overall performance. Ling et al. [
+28
+] conducted a similar study to [
+20
+], but focused on an octet-truss unit cell geometry with a constant strut length, but varied the strut diameter to achieve relative densities of 0.13, 0.26, and 0.41. With respect to the effects of material and relative density on strength and EA, the findings were similar to those in [
+20
+]. Additionally, the transition from oscillating to plateaued compressive stress–strain behavior was shown to occur at a similar relative density (0.3) to that shown in [
+35
+]. Bardelcik et al. [
+36
+] conducted an extensive numerical FE study on the effect that base material properties (due to wash treatment) have on the compressive strength and EA of an octet-truss lattice structure with a relative density of 0.14. They were able to show that tuning the polymeric material properties (post printing) affected the compressive EA profile, leading to a potential to optimize octet-truss performance.
+In this work, we utilize high-resolution SLA 3D printing to manufacture several octet-truss lattice structures, for which we vary the unit cell geometry (strut diameter and strut length). Two different polymeric resins were used to print the lattice structures, one that possesses high strength and low ductility, and a second which has moderate strength and high ductility. The printed structures were then compression tested to evaluate the effect of unit cell geometry and base material on the compressive EA performance. We also developed a design tool with which a regression analysis was conducted using the experimental results (ductile resin) to develop an empirical model that can predict EA as a function of octet-truss strut length and radii.
+2. Materials and Methods
+2.1. 3D Printing Parameters
+A Phrozen Sonic Mighty 4K SLA 3D printer (Phrozen, Hsinchu City, Taiwan) was used to produce all the specimens in this work. The octet-truss lattice structures consisted of open-faced unit cells ranging in quantity from 27 to 216 (more details in
+Section 2.4
+). We also 3D printed uniaxial dogbone specimens for this work. It was found that rotating the dogbone specimen and lattice structure 30° with respect to the print bed resulted in an exceptionally smooth and defect-free surface finish (
+Figure 1
+a). In both cases, minimally invasive supports were used during printing and then cut away prior to testing. All the samples were drawn in SolidWorks (Version 2021, Dassault Systemes, Vélizy-Villacoublay, France) and exported as STL files to Chitubox, the Phrozen slicing software (Version 1.9.1, Phrozen, Hsinchu, Taiwan). A layer height of 50 µm was consistently used, and the printer xy resolution was 52 μm. The exposure time for each layer was 3 s.
+Figure 1.
+Open in a new tab
+(
+a
+) A schematic of the dogbone and lattice structure print orientation. (
+b
+) An image of the high-resolution SLA 3D print quality (Resin 2).
+Following printing, the samples were washed in an ethanol () bath and then cured under UV lighting. Both post-treatments were performed using the Elegoo Mercury Plus (Elegoo, Shenzhen, China). The effect of wash and curing time was evaluated on the dogbone specimens. It was found that wash time had no significant effect on either of the two resins used in this work; therefore, a 5 min wash was used for all of the specimens. The effect of curing time was evaluated on the dogbone specimens for both resins at 0, 5, 15, and 30 min, for which the tensile stress–strain results will be presented in
+Section 3.1
+. The results of this study confirmed that a 30 min cure time was optimal for both resins; therefore, all of the 3D-printed lattice structures were washed for 5 min and cured for 30 min prior to testing. All specimens were stored in a dark space to prevent additional curing from ambient light.
+2.2. Resin Properties
+Two different acrylate resins (manufactured by Phrozen, Hsinchu City, Taiwan) were used in this work, the Aqua Blue (referred to as Resin 1) and the Nylon-Green Tough (Resin 2). Resin 1 is a standard hobbyist resin with a relatively high tensile strength and moderate/low total elongation. The composition of Resin 1 consists of urethane acrylated oligomers (65%), acryloyl morpholine (15%), ethoxylated trimethylolpropane tracrylate (15%), diphenyl (2,4,5-trimethylbenzoyl)-phosphine oxide (3%), silica (2%), a photo initiator, and pigment. Resin 2 is classified as an engineering resin with moderate strength, high ductility and consists of a less descript combination of acrylated monomers (0–50%), acrylate-oligomers (10–50%), a photo initiator, and pigment.
+2.3. Uniaxial Tensile Testing Method
+To establish the effective of curing time on the materials, tensile tests were performed on the 3D-printed dogbone specimens. The thickness and length of the gauge section was intended to replicate the diameter of the struts in the octet-truss lattices. The dogbone specimens (ASTM D638 Type IV) have a gauge length of 25 mm and a thickness of 2 mm. They were tested in a tensile frame using a clip-on extensometer with a maximum strain measurement up to ~0.50 strain (12.5 mm elongation). It will be shown that Resin 2 exhibited an elongation significantly beyond the range of the extensometer; therefore, we also present elongation data for this material using crosshead displacement as well. The nominal strain rate for all the tests was 0.003 s
+−1
+. Each cure condition had four repeat tensile tests conducted. The repeatability of the tests was excellent, as shown in
+Figure 2
+(least repeatable case shown) and a single average stress–strain curve was determined via interpolation, as shown by the black curve.
+Figure 2.
+Open in a new tab
+The stress–strain curves for the calculated average (black curve) and individual repeat tests (dashed green curves) for Resin 2 with a 30 min cure time.
+2.4. Octet-Truss Geometry and Design
+The octet-truss unit cell consists of an octahedral structure centered in an array of tetrahedral structures positioned along each face of the octet (
+Figure 3
+a). The unit cell configuration is that of a face-centered cubic (FCC) arrangement, with the apex of each tetrahedral structure acting as a corner and the vertices of the octet acting as the faces. Stacked in a periodic arrangement, the octet-truss cells form a lattice structure. The size of the cells can be varied along with the exterior dimensions of the lattice to create a variety of unit cell densities (
+Figure 3
+b).
+Figure 3.
+Open in a new tab
+(
+a
+) Octet-truss unit cell showing the three different strut radii; (
+b
+) octet-truss lattices in all four cell sizes with a 1.0 mm strut radius.
+For the purposes of this study, the strut length (L) of a given unit cell size is defined as the center-to-center length between the apex of a tetrahedron and any one of the nearest vertices of the octet as shown by the strut length (L) of 13.5 mm in
+Figure 3
+a. The strut radius (R) is simply the radius of each strut as shown in
+Figure 3
+a and varies from 0.5, 1.0 and 1.5 mm. The exterior dimensions of the cubic lattice structures were consistent throughout the study with a nominal edge dimension of 76.2 mm (3.00 in), as shown in
+Figure 3
+b. We chose to consider a range of repeated unit cell densities to fit the constant exterior structure dimension and
+Figure 3
+b shows the structures denoted as 3 × 3 × 3, 4 × 4 × 4, 5 × 5 × 5, and 6 × 6 × 6. The 3 × 3 × 3 and 6 × 6 × 6 lattices were produced with three strut radii (R = 0.5, 1.0, 1.5 mm), whereas the 4 × 4 × 4 and 5 × 5 × 5 lattices were produced with the 1.0 mm strut radius as presented in
+Table 1
+. Therefore, eight different variants of the lattice structures were printed for each of the two resins. The theoretical relative density (
+ρ
+¯
+t
+) for each unit cell variation was calculated based on the first-order approximation described in [
+34
+]. The average (based on repeat specimens) measured relative density (
+ρ
+¯
+m
+) was calculated by weighing the printed structures and measuring the overall cubic dimensions, as presented in
+Table 1
+along with
+ρ
+¯
+t
+. The published density of Resin 1 and Resin 2 are 1.12 and 1.08
+g
+/
+cm
+3
+, respectively.
+Table 1.
+Summary of the lattice structure geometry and relative density.
+Lattice Structure Density
+Strut Length, L [mm]
+Strut Radius, R [mm]
+Number of Specimens, Resin 1, Resin 2
+Theoretical Relative Density,
+ρ
+¯
+t
+Resin 1 (Blue), Avg. Meas. Rel. Density,
+ρ
+¯
+m
+Resin 2 (Green), Avg. Meas. Rel. Density,
+ρ
+¯
+m
+3 × 3 × 3
+18.0
+0.5
+3, 2
+0.02
+0.03
+0.03
+18.0
+1.0
+2, 2
+0.08
+0.10
+0.11
+18.0
+1.5
+1, 2
+0.19
+0.19
+0.20
+4 × 4 × 4
+13.5
+1.0
+3, 2
+0.15
+0.16
+0.17
+5 × 5 × 5
+10.8
+1.0
+3, 2
+0.23
+0.22
+0.23
+6 × 6 × 6
+9.0
+0.5
+1, 2
+0.08
+0.09
+0.11
+9.0
+1.0
+2, 1
+0.33
+0.29
+0.31
+9.0
+1.5
+2, 2
+0.74
+0.54
+0.55
+Open in a new tab
+2.5. Octet-Truss Compression Testing Methods
+Quasi-static compression tests were performed on the lattice structures using a compression frame. Samples were compressed between two plates at a crosshead velocity of 0.762 mm/s, or a nominal strain rate of 0.01 s
+−1
+. The samples were compressed until the loading rate increased significantly at the onset of densification.
+The crosshead extension and compressive load data were converted into engineering (or nominal) stress–strain. The number of repeat tests conducted for each condition and resin are shown in
+Table 1
+. As will be discussed in
+Section 3.2
+, the high-strength and low-ductility Resin 1 specimens resulted in a less repeatable compression response (resulting in more repeat tests), while the ductile Resin 2 lattice structures exhibited a repeatable response, as shown by the individual test results (dashed curves) in
+Figure 4
+. To determine the average response from the population of repeat tests, an interpolation script was used to regularize the strain increment for each repeat test and simply calculate the average stress–strain curve as shown by the bold curve in
+Figure 4
+. From this point forward, only the average curves will be presented and used in the analysis.
+Figure 4.
+Open in a new tab
+Stress–strain curves for all the individual (dashed) 3 × 3 × 3 R0.5 lattice tests. The bold curve represents the average response (
+a
+) Resin 1, three samples. (
+b
+) Resin 2, two samples.
+Utilizing the average nominal compressive stress–strain curves, we determine the total EA by computing the integral of the nominal compressive stress–strain curve,
+W
+=
+∫
+0
+ε
+d
+σ
+d
+ε
+(1)
+where W is the total energy absorbed,
+σ
+is the average nominal stress,
+ε
+is the average nominal compressive strain, and
+ε
+d
+is the nominal compressive strain at which densification of the lattice structure occurs. Densification was taken at the point when the first derivative of stress with respect to strain exceeded the highest such value in the plateau region, and when the second derivative is positive. Furthermore, a qualitative condition was added: the region in which densification can be identified only encompasses the region following the stress peak generated by the collapse of the final lattice row. Mathematically, this can be expressed as:
+ε
+d
+=
+ε
+when
+{
+d
+σ
+d
+ε
+>
+d
+σ
+d
+ε
+p
+l
+d
+2
+σ
+d
+ε
+2
+>
+0
+,
+0.2
+<
+ε
+p
+l
+<
+0.5
+,
+ε
+f
+p
+<
+ε
+(2)
+where
+ε
+p
+l
+is the compressive strain in the plateau region and
+ε
+f
+p
+is the compressive strain at the final peak, representing the peak stress of the final lattice row. Contrary to some existing densification criteria, the plateau region was considered to be from 0.2 to 0.5 strain, rather than 0.4 [
+14
+,
+37
+].
+3. Results
+3.1. Uniaxial Tensile Test Results
+The average tensile engineering stress–strain curves for both resins are shown in
+Figure 5
+. Please note that the Resin 2 specimens did not fail at the maximum strain range of the extensometer (~0.5), as shown in
+Figure 5
+a. Therefore, the tests were continued beyond this strain level and ultimately to failure, as shown in
+Figure 5
+b, where the strain was determined using the crosshead displacement, rather than the extensometer displacement. We recognize that the strains shown in
+Figure 5
+b are slightly exaggerated due to the compliance of the tensile frame and deformation outside the specimen gauge length section, but the relatively low strength and small cross-sectional area of the dogbone specimens justifies the presentation of this data.
+Figure 5.
+Open in a new tab
+(
+a
+) The effect of UV cure time on the average stress–strain response for Resin 1 (R1) and Resin (R2). The R2 curves terminate at the maximum range of the clip-on extensometer. (
+b
+) The average stress–strain response of R2, where the crosshead displacement was used to determine failure strain.
+Considering Resin 1, the uncured material behavior strain hardens continuously beyond a yield strength of ~12 MPa, with a final peak stress of 21 MPa at a total elongation of 0.21. Upon UV curing, significant strengthening was observed with the material exhibiting the expected initial peak stress just after the yield point, followed by a reduction in strength and early fracture. The average initial peak stress/total elongation for the 5, 15, and 30 min cure times were 33/0.06, 41/0.07, and 46 MPa/0.09 strain, respectively. The 30 min cure represented a 124% increase in strength, with a 57% decrease in total elongation. Since the 30 min cure specimen exhibited the highest strength and lowest reduction in ductility (compared to 5 and 15 min), we chose to apply this cure condition to the octet-truss lattice structure for Resin 1.
+The uncured and cured Resin 2 material behavior resulted in an initial peak stress that occurred just after yielding, followed by a reduction in strength which eventually increased to a higher final peak stress at the point of total elongation as shown in
+Figure 5
+a,b. The average initial/final peak stress of the no cure, 5, 15, and 30 min cure time was 9/15, 16/19, 20/21, and 23/25 MPa, respectively. The total elongation strain at failure was 2.21 for the uncured condition, which decreased to ~1.90 strain for the three different cure times, representing a small 16% reduction. Considering the 67% increase in final peak stress (compared to no cure) and the slight reduction in total elongation, the 30 min cure condition was applied to the octet-truss lattice structure for Resin 2.
+3.2. Octet-Truss Compression Test Results
+3.2.1. Compressive Stress–Strain
+The average compression stress–strain curves for all lattices and both resins are shown in
+Figure 6
+. The onset of densification is determined using the Equation (2) criteria and shown by the circular data points.
+Figure 6.
+Open in a new tab
+The average compression stress–strain curves for all the lattice samples: (
+a
+) The results for Resin 1; (
+b
+) the results for Resin 2; (
+c
+) a comparison of the Resin 1 and 2 results for the 6 × 6 × 6 lattice structures. The circular data point indicates the onset of densification.
+The Resin 1 results exhibit a strong peak stress in the range of 0.04–0.07 strain for all the lattice structures tested (
+Figure 6
+a,c), followed by a sharp reduction in stress. This behavior is due to the initial elastic loading of the entire structure, which is followed by the sudden failure of the low ductility struts. Beyond the peak stress, further compression results in an oscillating stress behavior which can be seen for the individual test in
+Figure 4
+a. The oscillations (stress rise and drop) occur as successive layers of the unit cells fail for this 3 × 3 × 3 R0.5 case, which represents the lowest relative density. The jagged stress response of the repeat tests shown in
+Figure 4
+a are a result of individual strut failures. For higher unit cell densities, initial failure was sporadic and at times occurred through multiple layers, as shown in
+Figure 7
+, just after peak stress. This behavior resulted in an unrepeatable stress–strain response between repeat tests, making the compressive properties of these lattice structures undesirable, especially for structures with higher relative densities. There is a clear strengthening in stress–strain response for increased strut radius (R) with respect to a constant unit-cell density as shown for the 3 × 3 × 3 (
+Figure 6
+a) and 6 × 6 × 6 (
+Figure 6
+c) lattice structures. The strengthening effect of increased unit-cell density, or decreased strut length (L) for a given strut radius is evident for the R1.0 structures shown in
+Figure 6
+a.
+Figure 7.
+Open in a new tab
+Compression test images for the 4 × 4 × 4 R1.0 lattice structures.
+With respect to the effect of L and R, the Resin 2 compressive stress–strain behavior is aligned with that of Resin 1, but with some notable differences. The two major differences are that (1) none of the Resin 2 structures exhibited strut failure, and (2) a reduced initial peak stress was observed for the Resin 2 structures. The peak stress is relatively low (compared to Resin 1) and signifies the elastic response of the overall lattice structure (see
+Figure 7
+, 0.08 strain) just prior to individual layers of unit cell collapse. It should be noted that we observed the same twist mode of unit-cell collapse for structures with relative densities less than ~0.3, and a stable mode of collapse for lattice structures with higher relative densities as discussed in [
+35
+]. This results in a repeatable and oscillating stress response for the twist-mode collapse (see
+Figure 4
+b) which occurs layer-by-layer and a smooth (or plateaued) stress response for the stable deformation as shown for the 6 × 6 × 6 R1.5 and R1.0 structures in
+Figure 6
+c. Similar strengthening trends with respect to increases in unit-cell density (reduced L) and strut radius were observed. It must also be noted that due to the absence of strut failure, the Resin 2 structures recovered a percentage of their original height (not quantified) after being loaded beyond the point of densification, as discussed in [
+20
+]. This contrasts with the Resin 1 structures, which fail catastrophically during deformation and did not recover at all. This result is important for the potential applications of these structures in PPE designs. If the energy absorbing application considers a single impact, the Resin 1 structures may be appropriate.
+3.2.2. Compressive Energy Absorption
+The average EA curves for all the lattice structures are shown in
+Figure 8
+. The data presented in this figure are normalized by the specimen volume (resulting in energy density), and the curves terminate at the onset of densification, as shown by the data points in
+Figure 6
+. All the curves monotonically increase, but the initial rate of the Resin 1 curves is steep due to the higher peak stress, which is less evident for the Resin 2 curves. As expected, the level of EA is greater for lattice structures with a stronger stress–strain response and the same trends with respect to increased strut radius (R) and reduced strut length (L) resulted in greater EA for a given strain level. When comparing the EA for the 6 × 6 × 6 structures (
+Figure 8
+c), the Resin 1 curves show more EA and a greater strain at which densification occurs. A major contribution to the increased EA levels in Resin 1 is the initial rate of EA, which is a result of the high initial peak stress of the material.
+Figure 8.
+Open in a new tab
+The average compression EA curves for all the lattice samples: (
+a
+) the results for Resin 1; (
+b
+) the results for Resin 2; (
+c
+) a comparison of the Resin 1 and 2 results for the 6 × 6 × 6 lattice structures. All curves terminate at the point of densification.
+4. Discussion
+4.1. Uniaxial Tensile Material Properties
+The uniaxial stress–strain curves for the two resins are shown in
+Figure 5
+, and a summary of the effect that curing time has on the initial peak stress, total elongation and toughness is shown in
+Figure 9
+. The initial peak stress of Resin 1 is approximately double that of Resin 2 for all curing times. This is an excellent result if we consider this peak stress being synonymous with the yielding point of these polymers. For applications where the expected load is below the point of yielding, then Resin 1 is the superior choice. This is clearly shown in the compression test results of the Resin 1 lattice structures in
+Figure 6
+a, where the initial peak stress just prior to failure of the structure struts is high and aligns with the data in
+Figure 9
+a. There appears to be an opportunity to further strengthen Resin 1 (increasing trendline projection) with additional curing beyond the 30 min examined in this work, whereas the Resin 2 initial peak stress appears to be nearing a saturation point beyond the 30 min mark.
+Figure 9.
+Open in a new tab
+The effect of curing time on the uniaxial tensile performance of Resin 1 (R1) and Resin 2 (R2): (
+a
+) average initial peak stress and total elongation strain; (
+b
+) average toughness, computed from the tensile stress–strain curves. Regression analysis was used to fit polynomial trendlines to the data.
+Although the initial peak stress is high for Resin 1, the tensile test total elongation strain is very low when compared to Resin 2. As a result, the limited ductility of the Resin 1 tensile specimens resulted in a low EA potential, which is quantified as the toughness (or area under stress–strain curve) in
+Figure 9
+b. As the initial peak stress of this material increased, the total elongation strain decreased, resulting in toughness value of ~3 MJ/m
+3
+, for all the curing times. In stark contrast to this result, the Resin 2 total elongation strain was nearly unchanged for the cured specimen tests, therefore, combined with the increased initial peak stress (and high final peak stress) for higher curing times, the toughness of the Resin 2 material increases for greater curing times as shown in
+Figure 9
+b. The average toughness for a 30 min cure is 39 MJ/m
+3
+, and the trendline fit to the data suggests that the toughness can be further enhanced with longer curing.
+4.2. Octet-Truss Compression Tests
+4.2.1. Deformation Modes and Energy Absorption
+Figure 10
+shows the deformation modes for all the Resin 2 lattice structures tested in this work. Based on the description of unit cell deformation (or collapse) modes in [
+35
+], a pure twist-mode collapse was observed for the three structures with the lowest measured relative density (
+ρ
+¯
+m
+) (0.03, 0.11, 0.11), where an entire layer of unit cells collapsed, compressed fully, and then engaged the next layer of unit cells. This resulted in the oscillating stress–strain behavior shown in
+Figure 4
+b and
+Figure 6
+b for these low
+ρ
+¯
+m
+structures. The twist mode of collapse is a result of the slender struts buckling and forming a hinge at their center, as shown in
+Figure 10
+. The two lattice structures with the highest relative density (0.31 and 0.55) collapsed in a stable deformation mode, where the width of the structures expanded laterally during deformation. This stable deformation mode was due to the higher strut radius-to-length ratio, which created hinge points at the two strut nodes (rather than at the center), resulting in a smooth stress–strain response, as shown in
+Figure 6
+c. The remainder of the lattice structures (
+ρ
+¯
+m
+= 0.17, 0.20, 0.23) exhibited characteristics of a combined twist and stable collapse mode. Again, these results are in agreement with the predicted octet-truss lattice structure behavior presented in [
+35
+], where the transition between twist and stable collapse deformation was found to occur at a relative density of ~0.3.
+Figure 10.
+Open in a new tab
+The failure modes observed for the Resin 1 and 2 octet-truss structures.
+Due to the catastrophic failure behavior of the Resin 1 lattice structures (see
+Figure 7
+and
+Figure 10
+), it was difficult to observe the same deformation modes as described for Resin 2. The twist collapse mode was only observed for the lowest
+ρ
+¯
+m
+structure (3 × 3 × 3 R0.5), which exhibited only a slight twist, prior to brittle fracture of the struts due to the low material ductility. As discussed previously, the large stress oscillations were a result of individual layers of unit cells failing, where the smaller oscillations (or jagged line profile) were attributed to individual strut failures as shown in
+Figure 4
+a. The remainder of the Resin 1 structures displayed very sporadic failure modes during compression. The lower
+ρ
+¯
+m
+structures typically exhibited a combined failure mode that included initial failure through multiple unit cell layers and a progressive unit cell layer failure mode, as shown for
+ρ
+¯
+m
+= 0.16 and 0.22 in
+Figure 10
+. The higher-relative-density 6 × 6 × 6 R1.5 (
+ρ
+¯
+m
+= 0.54) structure behaved more sporadically, and resulted in the ejection of entire sections of the octet truss due to a lack of containment during compression.
+Figure 6
+c shows the stress–strain curve for the 6x6x6 R1.5 structure, and it is expected that the stress beyond the peak stress would have been greater if containment of the structure had occurred.
+In
+Figure 11
+a, the effect of L and R on the total EA of the structures tested in this work is quantified. The trends clearly show that the total EA increases with shorter strut lengths, or increased unit cell density. This trend can be observed for each strut radius value, but the relative difference in EA increases with increasing strut radius. For example, in Resin 2, the total EA increase (L = 18 to 9 mm) for R0.5 is 0.02 to 0.29 MJ/m
+3
+(+1132%), while the R1.5 total EA increases from 0.69 to 1.86 MJ/m
+3
+(+170%). A similar trend exists for the total EA of Resin 1, but the sporadic fracture behavior and the assessment of total EA leads to less confidence in the results. Nonetheless,
+Figure 11
+a reveals that the total EA trends with respect to R and L are somewhat similar for both resin materials, even though they represent very different material properties and deformation modes during compression. This can again be attributed to Resin 1 having higher strength and low ductility, which results in elastic high peak stress and stress oscillations, as the struts catastrophically fail during deformation. Resin 2, on the other hand is a moderate-strength material, but due to its exceptional ductility, which prevents strut failure, the struts continuously absorb energy, whether they exhibit the twist or stable collapse deformation mode.
+Figure 11.
+Open in a new tab
+(
+a
+) The effect or strut length (L) and radius (R) on the average total EA. Dashed lines represent a linear regression fit to the data. (
+b
+) The average EA with respect to the measured relative density (
+ρ
+¯
+m
+). Regression analysis was used to fit polynomial trendlines to the data.
+The data presented in
+Figure 8
+and
+Figure 11
+a can also be related to
+ρ
+¯
+m
+, as shown in
+Figure 11
+b. Regression analysis revealed that a polynomial function fit the data very well, as indicated by the R-squared (goodness of fit) values shown in the figure. The EA at a compression strain of 0.3 is plotted for both resins, and shows the expected increase in EA with respect to
+ρ
+¯
+m
+. The Resin 1 and Resin 2 data are somewhat identical for
+ρ
+¯
+m
+< 0.3, while for the structures with higher
+ρ
+¯
+m
+, the EA of Resin 1 is greater due to the higher initial peak stress (
+Figure 6
+c) of the Resin 1 structures, which results in a higher initial EA response, as shown in
+Figure 8
+c. The total EA (data from
+Figure 11
+a) results show an excellent fit with respect to
+ρ
+¯
+m
+for Resin 2. The Resin 1 total EA is greater than that of Resin 2 for higher
+ρ
+¯
+m
+, which is again attributed to the initial peak stress behavior of Resin 1 and the higher densification strain for the Resin 1 structures due to the catastrophic failure and ejection of pieces of the structure. The Resin 1 total EA for
+ρ
+¯
+m
+= 0.09 (6 × 6 × 6 R0.5) is an outlier resulting from a higher-than-expected densification point due to the failure mode of the brittle struts. The EA results presented in
+Figure 11
+a,b indicate that the effect of R and L on EA can be related to the structures’
+ρ
+¯
+m
+, which can be calculated using R and L.
+4.2.2. Stress–Strain and Energy Absorption Comparison to EPS Foams
+Expanded polystyrene (EPS) foams are commonly used energy absorbing materials in PPE applications. Ling et al. [
+27
+] conducted compression tests on a variety of EPS foams that varied in density from 43 to 120 kg/m
+3
+. The compressive stress–strain behavior of these foams is compared to the Resin 2 octet-truss structures in
+Figure 12
+a. The EPS foams do not exhibit an initial peak stress and have a relatively consistent and increasing plateau region up to the point of densification. Depending on the unit cell density and strut radius, very similar stress–strain behavior can be achieved by the octet-truss structures examined in this work. For example, the EPS 43 response (although slightly higher) is like that of a 3 × 3 × 3 R1.0 (
+ρ
+¯
+m
+=
+0.10
+) and 6 × 6 × 6 R0.5 (
+ρ
+¯
+m
+=
+0.09
+) structure. These two octet-truss structures are geometrically very different (see
+Figure 10
+), which allows one to select and implement an octet-truss configuration based on geometric design constraints. It should also be noted that the higher-relative-density unit cell structures (6 × 6 × 6 and 5 × 5 × 5) exhibit fewer stress oscillations, replicating the EPS behavior more closely.
+Figure 12.
+Open in a new tab
+A comparison of the (
+a
+) stress–strain and (
+b
+) EA characteristics between Resin 2 octet-trusses and EPS foams. The legend is common to both graphs. The EPS foam values were digitized and computed from [
+27
+].
+The average EA curves for the compression stress–strain tests examined in
+Figure 12
+a are shown in
+Figure 12
+b. Due to the similarity in stress–strain behavior, the octet-truss EA response is like that of the EPS foams. The initial peak stress of the octet-truss structures results in a somewhat higher initial rate of EA, which then behaves like EPS during steady-state deformation. This is illustrated by the EPS 80 and 5 × 5 × 5 R1.0 curves, where the initial peak stress is considerably higher for the octet-truss up to ~0.10 strain, but then almost identical for the remainder of the test. This initial peak stress results in an offset in EA at ~0.10 strain, which is then maintained as shown by the two curves in
+Figure 12
+b, which appear to be offset by a constant value up until the end of the test.
+It has been shown that the stress–strain and EA behavior of the Resin 2 octet-truss structures can sufficiently match that of EPS foams. Although this is a good result, the mass of the structures must also be considered for PPE applications. The specific energy absorption (SEA) is calculated by dividing EA by the structure mass and it has been shown the EPS foams have a higher SEA than 3D-printed octet-truss structures due to their low density [
+28
+]. This observation was also made for the octet-truss structures examined in the current work. Considering this factor, octet-truss structures are applicable to higher weight PPE and other energy absorption applications, such as in packaging, structural and automotive applications. One of the main advantages of 3D-printed octet-truss structures is the ability to combine different unit cell densities and strut radii within a single 3D-printed structure, which are referred to as functionally graded lattice structures [
+14
+]. This allows one to locally tune the EA behavior of a larger structure based on design constraints and optimize the overall mass of the final product. Another opportunity for improved SEA is the potential to 3D print octet-truss structures with hollow struts [
+38
+]. Hollow struts (vs. solid) were shown to reduce the EA, but increase the SEA as a result of lightweighting. The best potential method of improving SEA is via resin development and post-printing treatments (e.g., washing [
+36
+] and curing) to increase the strength of these materials without sacrificing ductility. Additionally, the octet-truss structures (Resin 2 only) presented in the current work are able to recover their original geometry (see [
+20
+], as well), since no strut failure/fracture was observed. This property is advantageous over EPS, which is not able to recover its shape after deformation, resulting in a single-impact use/functionality.
+4.3. Empirical Energy Absorption Model
+The Resin 2 EA curves (
+Figure 8
+and
+Figure 12
+) are important design datasets when considering these structures for functional engineering applications. As a result, we utilized the experimental data generated in this work to develop a mathematical model to predict the EA vs. compressive strain curves for any strut radius (R) and strut length (L).
+Using non-linear regression analysis, a polynomial three-dimensional surface function (Equation (3)) was fit to the experimental average EA [MJ/m
+3
+] data, where the independent variables were R and L. The regression analysis was conducted at compressive strain increments of 0.05, up to 0.40 strain, resulting in eight separate fits, for which the polynomial constants (
+β
+1
+−
+6
+) in Equation (3) were unique at each strain increment. We elected to use the experimental data up to 0.40 compressive strain due to the early densification of the 6 × 6 × 6 R1.5 structure, as shown in
+Figure 6
+c. The resultant surface plot fits of Equation (3) are shown in
+Figure 13
+a for 0.10 compressive strain increments.
+Figure 13.
+Open in a new tab
+(
+a
+) A plot of Equation (3) for various compressive strain increments. The circular data points represent the experimental data. The predicted and measured energy absorption curves for (
+b
+) 3 × 3 × 3, L = 18.0; (
+c
+) 6 × 6 × 6, L = 9.0; and (
+d
+) R = 1.0, various L (unit cell density). The circular data points in (
+b
+–
+d
+) are predicted, and the continuous curves are the measured data.
+Each of the Equation (3) constants (
+β
+1
+−
+6
+) was then plotted with respect to compressive strain (0.05 to 0.40 at 0.05 increments), and a non-linear regression analysis was conducted to fit each constant with respect to compressive strain, using a polynomial function, as presented in
+Table 2
+for
+β
+1
+−
+6
+(
+ε
+)
+. Some of the constants required a 6th-order polynomial fit (
+β
+1
+(
+ε
+)
+and
+β
+3
+(
+ε
+)
+), while others were fit with a simple 1st-order linear function. The R
+2
+values were excellent for all the fits as shown in
+Table 2
+. The compressive strain (
+ε
+) can now be incorporated into Equation (3) as a third independent variable, resulting in the final form of the EA model, Equation (4).
+Table 2.
+The polynomial constants used in Equation (4).
+ε
+0
+ε
+1
+ε
+2
+ε
+3
+ε
+4
+ε
+5
+ε
+6
+R-Squared Value
+β
+1
+(
+ε
+)
+−412.5
+18,739.2
+327,039.6
+2,569,483.8
+−10,103,339.0
+19,292,288.6
+−14,228,271.0
+0.99
+β
+2
+(
+ε
+)
+−38.4
+1121.7
+−
+−
+−
+−
+−
+0.99
+β
+3
+(
+ε
+)
+73.5
+−3274.8
+55,856.4
+−430,961.3
+1,664,155.3
+−3,124,910.8
+2,269,996.2
+1
+β
+4
+(
+ε
+)
+44. 7
+−1760.4
+40,872.2
+−209,484.0
+489,014.6
+−414,169.6
+−
+1
+β
+5
+(
+ε
+)
+4.7
+−150.8
+−178.3
+−
+−
+−
+−
+1
+β
+6
+(
+ε
+)
+0.3
+−8.3
+−4.1
+557.7
+−2409.5
+2970.7
+−
+0.98
+Open in a new tab
+Equation (4) can now be used to predict the EA vs. compressive strain curves for any strut radius (R) and length (L) as shown in
+Figure 13
+b–d. The 3 × 3 × 3 (L = 18) and 6 × 6 × 6 (L = 9) experimental data were accurately predicted, as shown in
+Figure 13
+b,c. For the R = 1.0 results (
+Figure 13
+d), the predicted experimental results were good, with a slight underprediction of the 3 × 3 × 3 results and a minor overprediction of the 5 × 5 × 5 and 6 × 6 × 6 results. The reduced predictability of the model in the R = 1.0 case is partially due to the relatively low EA for structures with this particular strut radius, as indicated by the low maximum value of the EA axis shown in this graph. Also plotted in
+Figure 13
+b,c are predicted EA curves for higher R values. For the 6 × 6 × 6 structure, where the theoretical relative density (
+ρ
+¯
+t
+) becomes 1.0 for a strut radius of 1.74 mm, there is minimal potential to increase the EA capacity of this high-density octet-truss configuration. Due to the long strut length of the 3 × 3 × 3 structure, the radius can be increased significantly and the predicted EA curve for R = 2.25 suggests that a ~300% (at 0.40 strain) increase is possible and further increases may be viable since
+ρ
+¯
+t
+= 0.42 for this case. The potential increase in EA of the R = 1.0 (
+Figure 13
+d) is likely minimal, as the predicted EA of the 9 × 9 × 9 (L = 6.0,
+ρ
+¯
+t
+= 0.74) case is only ~30% greater, with a relative theoretical density approaching 1.0. The authors recognize that the model was developed based on a strut radius and length of 0.5 ≤ R ≤ 1.5 and 9 ≤ L ≤ 18; therefore, predicting the EA outside of these boundary conditions has not been validated at this time and requires further research.
+f
+(
+R
+,
+L
+)
+=
+β
+1
++
+β
+2
+R
++
+β
+3
+L
++
+β
+4
+R
+2
++
+β
+5
+R
+L
++
+β
+6
+L
+2
+(3)
+f
+(
+R
+,
+L
+,
+ε
+)
+=
+β
+1
+(
+ε
+)
++
+β
+2
+(
+ε
+)
+R
++
+β
+3
+(
+ε
+)
+L
++
+β
+4
+(
+ε
+)
+R
+2
++
+β
+5
+(
+ε
+)
+R
+L
++
+β
+6
+(
+ε
+)
+L
+2
+(4)
+5. Conclusions
+The effects of 3D-printed octet-truss geometry (strut radius and length) and resin material properties were investigated in this work. Based on a comprehensive assessment of the compressive stress–strain, energy absorption and deformation behavior of the lattice structures tested in this work, the following conclusions can be made:
+High-resolution SLA 3D printing was used to produce specimens with high geometric accuracy and no visible defects. This insured that the tensile/compression test results were not influenced by print defects.
+Two different acrylate resin blends were used to print and test uniaxial tensile specimens. After a 30 min UV cure, Resin 1 exhibited a peak strength increase to 46 MPa (+124% compared to uncured) and a decreased total elongation strain to 0.09 (−57% compared to uncured). The post-cure peak strength of Resin 2 increased to 23 MPa (+67%), and the total elongation strain decreased slightly to 1.86 (−16%). There is the potential for further increases in strength with additional curing.
+Compression tests for the Resin 1 octet-truss structures exhibited a strong initial peak stress (maximum of 8.3 MPa for 6 × 6 × 6 R1.5) that was followed by a sudden strength reduction because of the catastrophic strut failure of the low-ductility material. Only the structure with the lowest relative density (
+ρ
+¯
+) failed layer-by-layer, while the other structures failed through multiple layers, resulting in sporadic stress–strain behavior. There is a clear increase in the compressive stress–strain behavior with decreasing strut length L and increasing strut radius R, which is also captured by an increase in
+ρ
+¯
+.
+Similar increases (due to increased
+ρ
+¯
+) in compressive stress–strain behavior were shown for the Resin 2 structures, but the exceptional ductility of this resin resulted in no strut failure, and the severe initial peak stress (shown for Resin 1) was not observed, while a maximum initial stress of 3.3 MPa still resulted for the 6 × 6 × 6 R1.5 structure. The deformation mode transitioned from a twist mode (oscillating stress response), for structures with a low
+ρ
+¯
+, to a stable collapse mode (plateaued stress response), at the highest values of
+ρ
+¯
+.
+For both resins, the increase in EA was clearly related to reduced L and increased R. It was also shown that, despite the large difference in strength and ductility between the two resins, the total EA was similar with respect to L and R for both resins. For Resin 2, the EA at 0.5 compressive strain for the highest L and smallest R structure (3 × 3 × 3 R0.5) was 0.02 MJ/m
+3
+, while the structure with the highest L and smallest R (6 × 6 × 6 R1.5) was 1.86 MJ/m
+3
+. This difference was similar for the Resin 1 structure. When plotted against relative density, the EA data for both resins fit a polynomial trend very well, which is related to R and L.
+The Resin 2 EA versus compressive strain experimental data was used to develop an empirical model that can be used to predict the EA versus compressive strain curves for any R and L, within the bounds of the data that was used to develop the model. This can be used as a design tool for predicting octet-truss EA properties.
+Abbreviations
+Abbreviation
+Meaning
+AM
+Additive manufacturing
+EA
+Energy absorption
+FCC
+Face-centered cubic
+FDM
+Fused deposition modeling
+FE
+Finite element
+PPE
+Personal protective equipment
+SEA
+Specific energy absorption
+SLA
+Stereolithography
+SLM
+Selective laser melting
+UV
+Ultraviolet
+Open in a new tab
+Author Contributions
+Conceptualization, A.B.; methodology, A.B.; formal analysis, M.B., M.D. and A.B.; investigation, M.B. and M.D.; resources, A.B.; data curation, M.B. and M.D.; writing—original draft preparation, M.B.; writing—review and editing, A.B.; visualization, A.B.; supervision, A.B.; project administration, A.B.; funding acquisition, A.B. All authors have read and agreed to the published version of the manuscript.
+Institutional Review Board Statement
+Not applicable.
+Informed Consent Statement
+Not applicable.
+Data Availability Statement
+The data presented in this study are available on request from the corresponding author.
+Conflicts of Interest
+The authors declare no conflict of interest.
+Funding Statement
+This research was funded by the Natural Sciences and Engineering Research Council of Canada (NSERC).
+Footnotes
+Disclaimer/Publisher’s Note:
+The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+References
+1.
+Bitzer T.  Honeycomb Technology: Materials, Design, Manufacturing, Applications and Testing. 1st ed. Chapman and Hall; Glasgow, UK: 1997.
+[
+Google Scholar
+]
+2.
+Evans A.G., Hutchinson J.W., Ashby M.F. Multifunctionality of cellular metal systems. Prog. Mater. Sci. 1998;43:171–221. doi: 10.1016/S0079-6425(98)00004-8.
+[
+DOI
+] [
+Google Scholar
+]
+3.
+Ngo T.D., Kashani A., Imbalazano G., Nguyen K.T.Q., Hui D. Additive manufacturing (3D printing): A review of materials, methods, applications and challenges. Compos. B Eng. 2018;143:172–196. doi: 10.1016/j.compositesb.2018.02.012.
+[
+DOI
+] [
+Google Scholar
+]
+4.
+Yu X., Zhou J., Liang H., Jiang Z., Wu L. Mechanical metamaterials associated with stiffness, rigidity and compressibility: A brief review. Prog. Mater. Sci. 2018;94:114–173. doi: 10.1016/j.pmatsci.2017.12.003.
+[
+DOI
+] [
+Google Scholar
+]
+5.
+Chiras S., Mumm D., Evans A., Wicks N., Hutchinson J.W., Dharmasena K., Wadley H.N.G., Fitcher S. The structural performance of near-optimized truss core panels. Int. J. Solids Struct. 2002;39:4093–4115. doi: 10.1016/S0020-7683(02)00241-X.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Rossiter J.D., Johnson A.A., Bingham G.A. Assessing the Design and Compressive Performance of Material Extruded Lattice Structures. 3D Print. Addit. Manuf. 2020;7:19–27. doi: 10.1089/3dp.2019.0030.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+7.
+Ibrahim Y., Li Z., Davies C.M., Maharaj C., Dear J.P., Hooper P.A. Acoustic resonance testing of additive manufactured lattice structures. Addit. Manuf. 2018;24:566–576. doi: 10.1016/j.addma.2018.10.034.
+[
+DOI
+] [
+Google Scholar
+]
+8.
+Park K., Min K., Roh Y. Design Optimization of Lattice Structures under Compression: Study of Unit Cell Types and Cell Arrangements. Materials. 2022;15:97.  doi: 10.3390/ma15010097.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Kantaros A., Laskaris N., Piromalis D., Ganetsos T. Manufacturing Zero-Waste COVID-19 Personal Protection Equipment: A Case Study of Utilizing 3D Printing While Employing Waste Material Recycling. Circ. Econ. Sustain. 2021;1:851–869. doi: 10.1007/s43615-021-00047-8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Kantaros A., Chatzidai N., Karalekas D. 3D printing-assisted design of scaffold structures. Int. J. Adv. Manuf. Technol. 2016;82:559–571. doi: 10.1007/s00170-015-7386-6.
+[
+DOI
+] [
+Google Scholar
+]
+11.
+Eshraghi S., Das S. Mechanical and microstructural properties of polycaprolactone scaffolds with one-dimensional, two-dimensional, and three-dimensional orthogonally oriented porous architectures produced by selective laser sintering. Acta Biomater. 2010;6:2467–2476. doi: 10.1016/j.actbio.2010.02.002.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+Kantaros A., Piromalis D. Fabricating Lattice Structures via 3D Printing: The Case of Porous Bio-Engineered Scaffolds. Appl. Mech. 2021;2:289–302. doi: 10.3390/applmech2020018.
+[
+DOI
+] [
+Google Scholar
+]
+13.
+Snelling D., Li Q., Meisel N., Williams C.B., Batra R.C., Druschitz A.P. Lightweight Metal Cellular Structures Fabricated via 3D Printing of Sand Cast Molds. Adv. Eng. Mater. 2015;17:923–932. doi: 10.1002/adem.201400524.
+[
+DOI
+] [
+Google Scholar
+]
+14.
+Al-Saedi D.S.J., Masood S.H., Faizan-Ur-Rab M., Alomarah A., Ponnusamy P. Mechanical properties and energy absorption capability of functionally graded F2BCC lattice fabricated by SLM. Mater. Des. 2018;144:32–44. doi: 10.1016/j.matdes.2018.01.059.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Santorinaios M., Brooks W., Sutcliffe C.J., Mines R.A.W. Crush behaviour of open cellular lattice structures manufactured using selective laser melting, WIT Trans. Built Environ. 2006;85:481–490. doi: 10.2495/HPSM06047.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Gümrük R., Mines R.A.W. Compressive behaviour of stainless steel micro-lattice structures. Int. J. Mech. Sci. 2013;68:125–139. doi: 10.1016/j.ijmecsci.2013.01.006.
+[
+DOI
+] [
+Google Scholar
+]
+17.
+Brennan-Craddock J., Brackett D., Wildman R., Hague R. The design of impact absorbing structures for additive manufacture. J. Phys. Conf. Ser. 2012;382:012042. doi: 10.1088/1742-6596/382/1/012042.
+[
+DOI
+] [
+Google Scholar
+]
+18.
+Silva R.G., Torres M.J., Vinuela J.Z., Zamora A.G. Manufacturing and Characterization of 3D Miniature Polymer Lattice Structures Using Fused Filament Fabrication. Polymers. 2021;13:635.  doi: 10.3390/polym13040635.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Silva R.G., Estay C.S., Pavez G.M., Vinuela J.Z., Torres M.J. Influence of Geometric and Manufacturing Parameters on the Compressive Behavior of 3D Printed Polymer Lattice Structures. Materials. 2021;14:1462.  doi: 10.3390/ma14061462.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Mohsenizadeh M., Gasbarri F., Munther M., Beheshti A., Davami K. Additively-manufactured lightweight metamaterials for energy absorption, Mater. Des. 2018;139:521–530. doi: 10.1016/j.matdes.2017.11.037.
+[
+DOI
+] [
+Google Scholar
+]
+21.
+Muflikhun M.A., Sentanu D.A. Characteristics of carabiner remodeling using 3D printing with graded filler and different orientation methods. Eng. Fail. Anal. 2021;130:105795. doi: 10.1016/j.engfailanal.2021.105795.
+[
+DOI
+] [
+Google Scholar
+]
+22.
+Alfarisi N.A., Santos G.N.C., Norcahyo R., Sentanuhady J., Azizah N., Muflikhun M.A. Model optimization and performance evaluation of hand cranked music box base structure manufactured via 3D printing. Heliyon. 2021;7:e08432. doi: 10.1016/j.heliyon.2021.e08432.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+23.
+Shin C.S., Chang Y.C. Fabrication and Compressive Behavior of a Micro-Lattice Composite by High Resolution DLP Stereolithography. Polymers. 2021;13:785.  doi: 10.3390/polym13050785.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+Validating Isotropy in SLA 3D Printing.  [(accessed on 30 November 2022)].  Available online:
+https://formlabs.com/blog/isotropy-in-SLA-3D-printing/
+25.
+Caserta G.D., Iannucci L., Galvanetto U. Shock absorption performance of a motorbike helmet with honeycomb reinforced liner. Compos. Struct. 2011;93:2748–2759. doi: 10.1016/j.compstruct.2011.05.029.
+[
+DOI
+] [
+Google Scholar
+]
+26.
+Schaedler T.A., Ro C.J., Sorensen A.E., Eckel Z., Yang S.S., Carter W.B., Jacobsen A.J. Designing Metallic Microlattices for Energy Absorber Applications. Adv. Eng. Mater. 2014;16:276–283. doi: 10.1002/adem.201300206.
+[
+DOI
+] [
+Google Scholar
+]
+27.
+Ling C., Ivens J., Cardiff P., Gilchrist M.D. Deformation response of EPS foam under combined compression-shear loading. Part I: Experimental design and quasi-static tests. Int. J. Mech. Sci. 2018;144:480–489. doi: 10.1016/j.ijmecsci.2018.06.014.
+[
+DOI
+] [
+Google Scholar
+]
+28.
+Ling C., Cernicchi A., Gilchrist M.D., Cardiff P. Mechanical behaviour of additively-manufactured polymeric octet-truss lattice structures under quasi-static and dynamic compressive loading. Mater. Des. 2019;162:106–118. doi: 10.1016/j.matdes.2018.11.035.
+[
+DOI
+] [
+Google Scholar
+]
+29.
+Di Landro L., Sala G., Olivieri D. Deformation mechanisms and energy absorption of polystyrene foams for protective helmets. Polym. Test. 2002;21:217–228. doi: 10.1016/S0142-9418(01)00073-3.
+[
+DOI
+] [
+Google Scholar
+]
+30.
+Rueda M.A.F., Cui L., Gilchrist M.D. Optimisation of energy absorbing liner for equestrian helmets. Part I: Layered foam liner. Mater. Des. 2009;30:3405–3413. doi: 10.1016/j.matdes.2009.03.037.
+[
+DOI
+] [
+Google Scholar
+]
+31.
+Wang S., Wang J., Xu Y., Zhang W., Zhu J. Compressive behavior and energy absorption of polymeric lattice structures made by additive manufacturing. Front. Mech. Eng. 2020;15:319–327. doi: 10.1007/s11465-019-0549-7.
+[
+DOI
+] [
+Google Scholar
+]
+32.
+Mueller J., Matlock K.H., Shea K., Daraio C. Energy Absorption Properties of Periodic and Stochastic 3D Lattice Materials. Adv. Theory Simul. 2019;2:1900081. doi: 10.1002/adts.201900081.
+[
+DOI
+] [
+Google Scholar
+]
+33.
+Fuller R.B. Octet Truss. 2,986,241,1961. U.S. Patent. 1956 February 7;
+34.
+Deshpande V.S., Fleck N.A., Ashby M.F. Effective properties of the octet-truss lattice material. J. Mech. Phys. Solids. 2000;49:1747–1769. doi: 10.1016/S0022-5096(01)00010-2.
+[
+DOI
+] [
+Google Scholar
+]
+35.
+Tancogne-Dejean T., Spierings A.B., Mohr D. Additively-manufactured metallic micro-lattice materials for high specific energy absorption under static and dynamic loading. Acta Mater. 2016;116:14–28. doi: 10.1016/j.actamat.2016.05.054.
+[
+DOI
+] [
+Google Scholar
+]
+36.
+Bardelcik A., Yang S., Alderson F., Gadsden A. The effect of wash treatment on the mechanical properties and energy absorption potential of a 3D printed polymethyl methacrylate (PMMA) Mater. Today Commun. 2021;26:101728. doi: 10.1016/j.mtcomm.2020.101728.
+[
+DOI
+] [
+Google Scholar
+]
+37.
+Mechanical Testing of Metals-Ductility Testing-Compression Test for Porous and Cellular Materials. Volume 2011. British Standards Institution; London, UK: 2011.  [(accessed on 30 November 2022)].  Available online:
+https://www.iso.org/standard/53669.html
+.
+[
+Google Scholar
+]
+38.
+Bolan M., Bardelcik A. Specific Energy Absorption of 3D Printed Octet-Truss Lattice Structures with Hollow Struts; Proceedings of the Materials Science and Technology Conference; Pittsburgh, PA, USA. 9–12 October 2022.
+[
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+The data presented in this study are available on request from the corresponding author.
+Articles from Polymers are provided here courtesy of
+Multidisciplinary Digital Publishing Institute  (MDPI)
+ACTIONS
+View on publisher site
+PDF (7.6 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Follow NCBI
+NCBI on X (formerly known as Twitter)
+NCBI on Facebook
+NCBI on LinkedIn
+NCBI on GitHub
+NCBI RSS feed
+Connect with NLM
+NLM on X (formerly known as Twitter)
+NLM on Facebook
+NLM on YouTube
+National Library of Medicine
+8600 Rockville Pike
+Bethesda, MD 20894
+Web Policies
+FOIA
+HHS Vulnerability Disclosure
+Help
+Accessibility
+Careers
+NLM
+NIH
+HHS
+USA.gov
+Back to Top

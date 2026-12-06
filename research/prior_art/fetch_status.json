@@ -1,0 +1,21 @@
+{
+  "PA-01_MOAMMM_3druck": {
+    "url": "https://3druck.com/en/press-releases-2/crashing-instead-of-hiding-easter-egg-rescue-at-cirp-gmbh-54107490/",
+    "status": 200,
+    "chars": 12098
+  },
+  "PA-02_MakerGear_PastFoundation": {
+    "url": "https://www.pastfoundation.org/post/the-classic-eggdrop-experiment-with-an-applied-stem-twist",
+    "status": 200,
+    "chars": 6010
+  },
+  "PA-03_McMaster_DomesDay": {
+    "url": "https://shauryabhushan.me/experience/domesday",
+    "error": "HTTPSConnectionPool(host='shauryabhushan.me', port=443): Max retries exceeded with url: /experience/domesday (Caused by NameResolutionError(\"HTTPSConnection(host='shauryabhushan.me', port=443): Failed to resolve 'shauryabhushan.me' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  "PA-04_CADimensions_Thundercone": {
+    "url": "https://resources.cadimensions.com/cadimensions-resources/the-cadimensions-egg-drop-challenge",
+    "status": 200,
+    "chars": 8562
+  }
+}

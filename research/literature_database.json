@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "P01",
+    "bib_key": "Deshpande2001_P01",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Effective properties of the octet-truss lattice material",
+    "authors": [
+      "V.S. Deshpande",
+      "Norman Andrew Fleck",
+      "Michael Farries Ashby"
+    ],
+    "year": 2001,
+    "journal": "Journal of the Mechanics and Physics of Solids",
+    "volume": "49",
+    "issue": "8",
+    "pages": "1747-1769",
+    "doi": "10.1016/s0022-5096(01)00010-2",
+    "cited_by": 1942,
+    "access_status": "METADATA_ABSTRACT_ONLY",
+    "local_full_text_file": null,
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P02",
+    "bib_key": "Cipriani2021_P02",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Structure\u2013Processing\u2013Property Relationships of 3D Printed Porous Polymeric Materials",
+    "authors": [
+      "Ciera E. Cipriani",
+      "Taekwang Ha",
+      "Oliver B. Martinez Defill\u00f3",
+      "Manoj Myneni",
+      "Yifei Wang",
+      "Chandler C. Benjamin"
+    ],
+    "year": 2021,
+    "journal": "ACS Materials Au",
+    "volume": "1",
+    "issue": "1",
+    "pages": "69-80",
+    "doi": "10.1021/acsmaterialsau.1c00017",
+    "cited_by": 47,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P02_ACS_Materials_Au_Porous_Egg.txt",
+    "key_material_process_lines": [
+      "L116: [p] Alternatively, the Ogden material model expresses the strain energy density in terms of a linear combination of principal stretches. 48 Here, the strain energy density and nominal stress for a material under uniaxial tension are",
+      "L120: [p] where \u03bc i and \u03b1 i are material constants describing shear behavior for the i th term of the strain energy density and the nominal stress. The material constants which were determined for eqs 1 through 4 are listed in Table S5 .",
+      "L127: [caption] (A) Illustration of the egg container composed of an ABS shell and egg wrapped in lattice prepared by 3DP. (B) Photograph of the egg drop challenge. (C) Photographs of samples after the egg drop experiment: (i) the egg wrapped with 3D printed porous material and (ii) the egg wrapped with pure resin.",
+      "L128: [p] (A) Illustration of the egg container composed of an ABS shell and egg wrapped in lattice prepared by 3DP. (B) Photograph of the egg drop challenge. (C) Photographs of samples after the egg drop experiment: (i) the egg wrapped with 3D printed porous material and (ii) the egg wrapped with pure resin."
+    ],
+    "key_geometry_test_lines": [
+      "L100: [caption] (A) Digital images of cylinders of varying porosity levels compressed by a 2 kg weight. (B) Representative experimental stress\u2013strain curves resulting from tensile tests of materials with varying vol % porosity. (C) Experimental tensile modulus of samples with increasing porosity. Error bars indicate standard deviation ( n = 5).",
+      "L101: [p] (A) Digital images of cylinders of varying porosity levels compressed by a 2 kg weight. (B) Representative experimental stress\u2013strain curves resulting from tensile tests of materials with varying vol % porosity. (C) Experimental tensile modulus of samples with increasing porosity. Error bars indicate standard deviation ( n = 5)."
+    ],
+    "key_performance_lines": [
+      "L100: [caption] (A) Digital images of cylinders of varying porosity levels compressed by a 2 kg weight. (B) Representative experimental stress\u2013strain curves resulting from tensile tests of materials with varying vol % porosity. (C) Experimental tensile modulus of samples with increasing porosity. Error bars indicate standard deviation ( n = 5).",
+      "L101: [p] (A) Digital images of cylinders of varying porosity levels compressed by a 2 kg weight. (B) Representative experimental stress\u2013strain curves resulting from tensile tests of materials with varying vol % porosity. (C) Experimental tensile modulus of samples with increasing porosity. Error bars indicate standard deviation ( n = 5).",
+      "L114: [p] where c 1 is the shear modulus and \u03bb 1 is the principal stretch in all directions based on the isotropy assumption. Accordingly, the nominal stress, \u03c3 1 , of the Neo-Hookean model is expressed by"
+    ]
+  },
+  {
+    "id": "P03",
+    "bib_key": "Bedoya2025_P03",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Cellular Structures Analysis Under Compression Test",
+    "authors": [
+      "Maria C. Bedoya",
+      "Jos\u00e9 William Restrepo",
+      "L.V. Wilches Pe\u00f1a",
+      "Johnnatan Rodr\u00edguez"
+    ],
+    "year": 2025,
+    "journal": "Polymers",
+    "volume": "17",
+    "issue": "11",
+    "pages": "1476",
+    "doi": "10.3390/polym17111476",
+    "cited_by": 7,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P03_MDPI_Polymers_2025_1476.txt",
+    "key_material_process_lines": [
+      "L270: ]. The material used was a polylactic acid (PLA) filament, brand 4DLab (Dosquebradas, Colombia) [",
+      "L427: of 94.33%, indicating a good fit between the model and the experimental data. The Pareto chart identified cell size as the most influential factor. This was followed by the second order term for cell size, strut diameter, the interaction between diameter and cell size, and layer thickness. Regression coefficients supported these findings, as shown in",
+      "L433: -value exceeded 0.05. It also confirmed the lack of significance for the interactions between diameter and layer thickness and between cell size and layer thickness, both with",
+      "L442: of 99.05%, suggesting a better fit than that observed for the diamond configuration. The Pareto chart highlighted cell size as the dominant factor, followed by strut/wall thickness, the second order term for cell size, and layer thickness. The"
+    ],
+    "key_geometry_test_lines": [
+      "L427: of 94.33%, indicating a good fit between the model and the experimental data. The Pareto chart identified cell size as the most influential factor. This was followed by the second order term for cell size, strut diameter, the interaction between diameter and cell size, and layer thickness. Regression coefficients supported these findings, as shown in",
+      "L433: -value exceeded 0.05. It also confirmed the lack of significance for the interactions between diameter and layer thickness and between cell size and layer thickness, both with",
+      "L442: of 99.05%, suggesting a better fit than that observed for the diamond configuration. The Pareto chart highlighted cell size as the dominant factor, followed by strut/wall thickness, the second order term for cell size, and layer thickness. The",
+      "L456: of 98.99%, placing its accuracy between that of the diamond and gyroid models. Similarly, the Pareto chart identified cell size as the most influential factor, followed by strut diameter, the second-order term for cell size, and layer thickness. These results were consistent with both the regression coefficients and the"
+    ],
+    "key_performance_lines": [
+      "L855: Sharma D., Hiremath S.S. Experimental and FEM study on the in-plane and out-plane loaded reversible dual-material bio-inspired lattice structures with improved energy absorption performance. Compos. Struct. 2023;303:116353. doi: 10.1016/j.compstruct.2022.116353.",
+      "L862: Khiavi S.G., Sadeghi B.M., Divandari M. Effect of topology on strength and energy absorption of PA12 non-auxetic strut-based lattice structures. J. Mater. Res. Technol. 2022;21:1595\u20131613. doi: 10.1016/j.jmrt.2022.09.116.",
+      "L944: Choudhry N.K., Panda B., Kumar S. In-plane energy absorption characteristics of a modified re-entrant auxetic structure fabricated via 3D printing. Compos. Part B Eng. 2022;228:109437. doi: 10.1016/j.compositesb.2021.109437."
+    ]
+  },
+  {
+    "id": "P04",
+    "bib_key": "Huang2026_P04",
+    "category": "TPMS Sheet vs Strut Lattices",
+    "title": "Energy Absorption Mechanisms in Minimal Surface Versus Truss-like Lattice Structures: Experimental and Numerical Insights",
+    "authors": [
+      "Zhou Huang",
+      "Y D Liu",
+      "Junwei Liu",
+      "Dong Mu"
+    ],
+    "year": 2026,
+    "journal": "Materials",
+    "volume": "19",
+    "issue": "9",
+    "pages": "1823",
+    "doi": "10.3390/ma19091823",
+    "cited_by": 3,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P04_MDPI_Materials_2026_1823.txt",
+    "key_material_process_lines": [
+      "L35: [p] Bending-dominated type: The rods are primarily subjected to bending deformation. According to Ashby\u2019s formula, the equivalent Young\u2019s modulus ( E * ) and relative density ( \u03c1 ) satisfy a power-law relationship, i.e., E * \u221d \u03c1 n ( n \u2248 1.5\u22122.0).",
+      "L309: [article-title] Compressive mechanical properties and energy absorption characteristics of SLM fabricated Ti6Al4V triply periodic minimal surface cellular structures",
+      "L312: [article-title] Towards an Ideal Energy Absorber: Relating Failure Mechanisms and Energy Absorption Metrics in Additively Manufactured AlSi10Mg Cellular Structures under Quasistatic Compression",
+      "L377: [table-wrap] materials-19-01823-t001_Table 1 Table 1 Parameters of additive manufacturing. Material Grade Physical Property Particle Size Form Mobility Apparent Density stainless steel 316L 15\u201353 \u03bcm sphere 40 s 3.9 g/cm 3"
+    ],
+    "key_geometry_test_lines": [
+      "L32: [title] 2. Comparison of Truss-Type and Minimal Surface Unit Cell Configurations",
+      "L35: [p] Bending-dominated type: The rods are primarily subjected to bending deformation. According to Ashby\u2019s formula, the equivalent Young\u2019s modulus ( E * ) and relative density ( \u03c1 ) satisfy a power-law relationship, i.e., E * \u221d \u03c1 n ( n \u2248 1.5\u22122.0).",
+      "L47: [p] In the formula, S is the total number of rods in the unit cell, and n is the number of nodes. If M < 0, the structure is bending-dominated; if M = 0, it is tension-dominated.",
+      "L88: [title] 3.1. Specimen"
+    ],
+    "key_performance_lines": [
+      "L35: [p] Bending-dominated type: The rods are primarily subjected to bending deformation. According to Ashby\u2019s formula, the equivalent Young\u2019s modulus ( E * ) and relative density ( \u03c1 ) satisfy a power-law relationship, i.e., E * \u221d \u03c1 n ( n \u2248 1.5\u22122.0).",
+      "L100: [title] 3.4. Comparison of Energy Absorption Performance",
+      "L107: [p] The energy absorption capacity is calculated as (9) E A = \u222b 0 \u03b5 d \u03c3 \u03b5 d \u03b5 , where \u03c3 ( \u03b5 ) is the compressive stress. Based on this, the specific energy absorption is calculated as (10) S E A = E A m where EA is the structural energy absorption capacity, and m is the weight of the experimental specimen.",
+      "L122: [caption] Comparison of energy absorption performance of 6 different types of cells.",
+      "L123: [p] Comparison of energy absorption performance of 6 different types of cells."
+    ]
+  },
+  {
+    "id": "P05",
+    "bib_key": "Decker2024_P05",
+    "category": "Functionally Graded Metamaterials",
+    "title": "Optimizing the Thickness of Functionally Graded Lattice Structures for High-Performance Energy Absorption: A Case Study Based on a Bicycle Helmet",
+    "authors": [
+      "Thierry Decker",
+      "Slawomir  Anil Kedziora"
+    ],
+    "year": 2024,
+    "journal": "Applied Sciences",
+    "volume": "14",
+    "issue": "7",
+    "pages": "2788",
+    "doi": "10.3390/app14072788",
+    "cited_by": 35,
+    "access_status": "METADATA_ABSTRACT_ONLY",
+    "local_full_text_file": null,
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P06",
+    "bib_key": "Beloshenko2021_P06",
+    "category": "TPU Impact Cushioning & Cyclic Recovery",
+    "title": "Mechanical Properties of Flexible TPU-Based 3D Printed Lattice Structures: Role of Lattice Cut Direction and Architecture",
+    "authors": [
+      "Victor A. Beloshenko",
+      "Yan Beygelzimer",
+      "\u0412. \u0412. \u0427\u0438\u0448\u043a\u043e",
+      "\u0411\u043e\u0433\u0434\u0430\u043d \u0421\u0430\u0432\u0447\u0435\u043d\u043a\u043e",
+      "Nadiya Sova",
+      "D. G. Verbylo"
+    ],
+    "year": 2021,
+    "journal": "Polymers",
+    "volume": "13",
+    "issue": "17",
+    "pages": "2986",
+    "doi": "10.3390/polym13172986",
+    "cited_by": 84,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P06_MDPI_Polymers_2021_TPU_Lattice.txt",
+    "key_material_process_lines": [
+      "L1: Mechanical Properties of Flexible TPU-Based 3D Printed Lattice Structures: Role of Lattice Cut Direction and Architecture - PMC",
+      "L54: Mechanical Properties of Flexible TPU-Based 3D Printed Lattice Structures: Role of Lattice Cut Direction and Architecture",
+      "L163: lattice material, flexible TPU, 3D printing, internal architecture, mechanical properties",
+      "L192: The mechanical behavior of lattice materials, their crash resistance, and energy absorption capacity are important issues in additive manufacturing of regular cell structures. Rigid thermoplastic polymers such as ABS or PLA are mainly used to fabricate lattice polymer materials with different architectures by 3D printing ["
+    ],
+    "key_geometry_test_lines": [
+      "L249: Models for the creation of honeycomb and gyroid architecture were created by using a program generated infill Simplify3d and Ultimaker Cura. The honeycomb structure was interpenetrating open hexagonal cells with sizes of 3 and 6 mm and a wall thickness of 0.36 mm. The corresponding gyroid structure was described by the formula:",
+      "L914: P\u0142atek P., Rajkowski K., Cieplak K., Sarzy\u0144ski M., Ma\u0142achowski J., Wo\u017aniak R., Janiszewski J. Deformation process of 3D printed structures made from flexible material with different values of relative density. Polymers. 2020;12:2120. doi: 10.3390/polym12092120."
+    ],
+    "key_performance_lines": [
+      "L192: The mechanical behavior of lattice materials, their crash resistance, and energy absorption capacity are important issues in additive manufacturing of regular cell structures. Rigid thermoplastic polymers such as ABS or PLA are mainly used to fabricate lattice polymer materials with different architectures by 3D printing [",
+      "L226: ] also stated the importance and need for further research to understand the difference in elasticity and energy absorption capacity between the axial printing and transverse directions to determine whether or not 3D printing orientation has an effect on the mechanical properties of TPU-based lattice structures.",
+      "L616: associated with the glass transition temperatures of the soft TPU segments was observed at the temperatures around \u221222 \u00b0C. At the same time, the storage modulus and the loss modulus are higher in the case of lattice TPU with honeycomb architecture in the same lattice cut direction.",
+      "L767: The energy absorption capacity of a lattice structures depends on its architecture and lattice cut direction. The energy absorption performance (by 42%) is significantly higher for lattice TPU with honeycomb architecture, regardless of the lattice cut direction.",
+      "L768: Flexible TPU-based 3d printed lattice materials have broad prospects for use in many areas of everyday life, including in medicine, furniture, automotive, civil engineering, etc. Their undoubted advantage is lightness, high mechanical, energy absorption and elastic recovery properties. The results from this study provide experimental data for analyzing and optimizing products made of 3D printed flexible TPU."
+    ]
+  },
+  {
+    "id": "P07",
+    "bib_key": "Yu2025_P07",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Current research status on advanced lattice structures for impact and energy absorption applications: A systematic review",
+    "authors": [
+      "Zhao Qin Yu",
+      "Roman Savinov",
+      "Max Matura",
+      "Peize Zhang",
+      "Jing Shi"
+    ],
+    "year": 2025,
+    "journal": "Thin-Walled Structures",
+    "volume": "215",
+    "issue": null,
+    "pages": "113490-113490",
+    "doi": "10.1016/j.tws.2025.113490",
+    "cited_by": 81,
+    "access_status": "METADATA_ABSTRACT_ONLY",
+    "local_full_text_file": null,
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P08",
+    "bib_key": "Cronau2025_P08",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Energy absorption of 3D printed stochastic lattice structures under impact loading \u2013 design parameters, manufacturing, and testing",
+    "authors": [
+      "Julius Cronau",
+      "F. Engstler"
+    ],
+    "year": 2025,
+    "journal": "Progress in Additive Manufacturing",
+    "volume": "10",
+    "issue": "5",
+    "pages": "3145-3156",
+    "doi": "10.1007/s40964-025-01094-5",
+    "cited_by": 29,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P08_PAM_2025_Stochastic_Impact.txt",
+    "key_material_process_lines": [
+      "L123: ]. Maskery et al. showed that functionally graded shell-based lattice structures influence the elastic modulus significantly, while using material data of Selective Laser Sintered (SLS) Polyamid12 for his simulations [",
+      "L175: . In addition, the effect of the grading of the structures on the energy absorption capability was to be investigated. Therefore, two graded specimens were designed, one with graded diameter from 0.8 mm to 1.2 mm and one with graded bases points for the Voronoi algorithm. Despite the local differences in relative density, the overall relative density of the specimen is 20%. The graded specimen is also shown in Fig.",
+      "L185: shows a sample of a graded structure to determine the maximum possible relative density with a diameter of 0.8 mm. The maximum relative density was therefore set at 25%.",
+      "L189: The parameter set PA2200 Balance was used with a layer height of 120 \u00b5m. The build chamber temperature was set at 172 \u00b0C and the removal chamber temperature at 130 \u00b0C. A blend of 50% used and 59% virgin PA12 powder was used to fabricate all specimen. All specimens were conditioned for at least one weak in standard climate (22 \u00b0C and 50% RH)."
+    ],
+    "key_geometry_test_lines": [
+      "L170: The specimen was designed using the software Rhino 8 with the plugin Grasshopper (Robert McNeel & Associates Inc). The random distribution tool which uses a random insertion algorithm was used to generate the base points for the Voronoi algorithm. The size of the samples was set at 30 \u00d7 30 \u00d7 30mm",
+      "L175: . In addition, the effect of the grading of the structures on the energy absorption capability was to be investigated. Therefore, two graded specimens were designed, one with graded diameter from 0.8 mm to 1.2 mm and one with graded bases points for the Voronoi algorithm. Despite the local differences in relative density, the overall relative density of the specimen is 20%. The graded specimen is also shown in Fig.",
+      "L185: shows a sample of a graded structure to determine the maximum possible relative density with a diameter of 0.8 mm. The maximum relative density was therefore set at 25%.",
+      "L189: The parameter set PA2200 Balance was used with a layer height of 120 \u00b5m. The build chamber temperature was set at 172 \u00b0C and the removal chamber temperature at 130 \u00b0C. A blend of 50% used and 59% virgin PA12 powder was used to fabricate all specimen. All specimens were conditioned for at least one weak in standard climate (22 \u00b0C and 50% RH)."
+    ],
+    "key_performance_lines": [
+      "L1: Energy absorption of 3D printed stochastic lattice structures under impact loading \u2013 design parameters, manufacturing, and testing | Progress in Additive Manufacturing | Springer Nature Link",
+      "L15: Energy absorption of 3D printed stochastic lattice structures under impact loading \u2013 design parameters, manufacturing, and testing",
+      "L32: Energy absorption of 3D printed stochastic lattice structures under impact loading \u2013 design parameters, manufacturing, and testing",
+      "L123: ]. Maskery et al. showed that functionally graded shell-based lattice structures influence the elastic modulus significantly, while using material data of Selective Laser Sintered (SLS) Polyamid12 for his simulations [",
+      "L125: ]. Mueller et. al. did a computational study of periodic and stochastic lattice structures, using material data of Al-6101 T6, showing low peak stresses and high energy absorption capabilities of the stochastic lattice structures["
+    ]
+  },
+  {
+    "id": "P09",
+    "bib_key": "Wan2025_P09",
+    "category": "TPMS Sheet vs Strut Lattices",
+    "title": "Energy dissipation of 3D-printed TPMS lattices under cyclic loading",
+    "authors": [
+      "Yuheng Wan",
+      "Na Qiu",
+      "Mingwei Xiao",
+      "Yanan Xu",
+      "Jianguang Fang"
+    ],
+    "year": 2025,
+    "journal": "International Journal of Mechanical Sciences",
+    "volume": "294",
+    "issue": null,
+    "pages": "110245-110245",
+    "doi": "10.1016/j.ijmecsci.2025.110245",
+    "cited_by": 93,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P09_IJMS_TPMS_Cyclic.txt",
+    "key_material_process_lines": [
+      "L149: structure [37]. The concept of relative density is introduced to visually",
+      "L163: (a). A relative density of 30 % was designed for the G, D, and I-WP",
+      "L183: 2.2.1. Material and FDM procedure",
+      "L188: actual fabricated relative densities were 22.85 %, 33.02 %, and 41.21 %. The G, D, and I-WP lattices were designed with a relative density of 30 %, and the actual"
+    ],
+    "key_geometry_test_lines": [
+      "L2: Energy dissipation of 3D-printed TPMS lattices under cyclic loading",
+      "L86: 0.4. Novak et al. [28] investigated the high strain rate mechanical",
+      "L90: I-WP structures exhibited the highest strain rate hardening factors of >5.",
+      "L149: structure [37]. The concept of relative density is introduced to visually"
+    ],
+    "key_performance_lines": [
+      "L61: and excellent energy absorption efficiency [18\u201321]. Among them, TPMS",
+      "L63: distribution and excellent energy absorption [22\u201324]. Wan et al. [25]",
+      "L82: the best energy absorption performance. Ma et al. [27] investigated the",
+      "L242: analysis of the energy absorption and deformation mechanisms [49]. To",
+      "L281: found to be the leading causes of hysteresis [44]. For this reason, the"
+    ]
+  },
+  {
+    "id": "P10",
+    "bib_key": "Wu2026_P10",
+    "category": "TPU Impact Cushioning & Cyclic Recovery",
+    "title": "Energy absorption and rebound behavior of 3D-printed TPU lattice structures",
+    "authors": [
+      "Yin Wu",
+      "lindong wang",
+      "Zijian Yi",
+      "Qin Su",
+      "Yutao Qin",
+      "Cui Bin"
+    ],
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "pages": "9072",
+    "doi": "10.1038/s41598-026-36271-1",
+    "cited_by": 12,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P10_SciRep_2026_TPU_Rebound.txt",
+    "key_material_process_lines": [
+      "L1: Energy absorption and rebound behavior of 3D-printed TPU lattice structures | Scientific Reports",
+      "L24: Energy absorption and rebound behavior of 3D-printed TPU lattice structures",
+      "L31: Energy absorption and rebound behavior of 3D-printed TPU lattice structures",
+      "L115: . Among these materials, thermoplastic polyurethane (TPU) combines elasticity and toughness, exhibiting remarkable energy-dissipation capability. Compared with conventional metallic honeycomb structures, 3D-printed TPU lattices and honeycombs are lighter, geometrically customizable, and particularly suited for unmanned aerial-vehicle (UAV) vibration-isolation components"
+    ],
+    "key_geometry_test_lines": [
+      "L246: (a)-(e) are labeled as 1# to 5#, respectively. All models adhere to exact dimensions with a length (L) of 38 mm, a width (W) of 30 mm, and a height (H) of 34 mm. The red hexagons indicate unit cell structures, and red lines represent horizontal beam structures. Models 1# to 4# include horizontal beams between layers. Figure",
+      "L251: Table 1 The unit cell parameters for models 1# to 5#.",
+      "L272: Quasi-static compression tests were conducted following the GB/T 1041\u20132008 standard (plastics-determination of compressive properties). The experiments were performed using a universal testing machine (AUTOGRAPH AG-X, Shimadzu, Japan) at a room temperature of 25 \u00b0C. A three-cycle test was conducted at a constant loading speed of 5 mm/min within a displacement range of 0 to 20 mm. Figure",
+      "L310: , consistent with the distinct collapse behaviors observed in specimens 3# and 4#.The structure of specimen 5#, which lacks transverse beams, exhibited diagonal shear collapse in the simulation, with an irregular global failure direction, indicating that the absence of reinforcing beams significantly reduced structural stability."
+    ],
+    "key_performance_lines": [
+      "L1: Energy absorption and rebound behavior of 3D-printed TPU lattice structures | Scientific Reports",
+      "L24: Energy absorption and rebound behavior of 3D-printed TPU lattice structures",
+      "L31: Energy absorption and rebound behavior of 3D-printed TPU lattice structures",
+      "L294: , with an equivalent Young\u2019s modulus of approximately 200 MPa. The Poisson\u2019s ratio was set to 0.46 according to the experimental data from BASF Polyurethanes GmbH",
+      "L327: $$\\:SEA=\\frac{EA}{m}=\\frac{{\\int\\:}_{0}^{s}Fds}{m}$$"
+    ]
+  },
+  {
+    "id": "P11",
+    "bib_key": "Blake2024_P11",
+    "category": "Auxetic Negative-Poisson Metamaterials",
+    "title": "3D-auxetic elastomeric cellular structures for impact protection",
+    "authors": [
+      "Peter Blake",
+      "Omar El Hawary",
+      "Konstantinos Myronidis",
+      "Fulvio Pinto",
+      "Chanel Fallon"
+    ],
+    "year": 2024,
+    "journal": "International Journal of Protective Structures",
+    "volume": "16",
+    "issue": "4",
+    "pages": "878-901",
+    "doi": "10.1177/20414196241284296",
+    "cited_by": 18,
+    "access_status": "METADATA_ABSTRACT_ONLY",
+    "local_full_text_file": null,
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P12",
+    "bib_key": "Jhou2021_P12",
+    "category": "TPU Impact Cushioning & Cyclic Recovery",
+    "title": "The Dynamic Impact Response of 3D-Printed Polymeric Sandwich Structures with Lattice Cores: Numerical and Experimental Investigation",
+    "authors": [
+      "Shu-Yu Jhou",
+      "Ching\u2010Chi Hsu",
+      "Jui-Chia Yeh"
+    ],
+    "year": 2021,
+    "journal": "Polymers",
+    "volume": "13",
+    "issue": "22",
+    "pages": "4032",
+    "doi": "10.3390/polym13224032",
+    "cited_by": 33,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P12_PMC8622326_Sandwich_Impact.txt",
+    "key_material_process_lines": [
+      "L139: ], while maintaining relatively high stiffness and low density. Moreover, there is a growing interest in 3D printed polymeric cellular material that attempts to improve shoe designs and performance characteristics, such as cushioning, in the footwear industry [",
+      "L238: ], was applied for the skins and lattice core. The uniaxial compression test was conducted to define the material behavior of TPU 95A [",
+      "L242: . To further explore the effect of apparent material stiffness on energy absorption capability, Young\u2019s modulus of the sandwich structure was adjusted at 18, 54, 72, and 144 MPa.",
+      "L304: ) The TPU 95A specimens of sandwich structures with six types of lattice core fabricated by ("
+    ],
+    "key_geometry_test_lines": [
+      "L164: ] performed an experimental and computational investigation of lattice structure with a variety of unit cell designs under quasi-static compression loading. In their computational simulation, the LS-DYNA implicit solver, ABAQUS, and ABAQUS explicit package were, respectively, used to predict the compressive behavior or stress-strain curves. Bai L. et al. (2020) [",
+      "L182: b,c show the image of six lattice cores developed using the software ANSYS DesignModeler 19.2 (ANSYS, Inc., Canonsburg, PA, USA) in this study for investigating the differences in their dynamic impact response. The porosity is also a key feature to describe the characterization of the lattice core [",
+      "L230: ]. A 3D FE model consists of an upper skin, lower skin, lattice core, and impactor (",
+      "L234: b was used for this analysis. The dimension of the upper and lower skins was 60 \u00d7 60 \u00d7 1.2 mm, and the specification of the impactor was based on the SATRA STM479 dynamic shock absorption test machine developed to conduct the SATRA TM142 test method. The design of the lattice structure described in"
+    ],
+    "key_performance_lines": [
+      "L154: Most experimental and numerical studies had investigated the mechanical behavior and energy absorption capability of the 3D printed polymeric lattice structure under quasi-static compression or dynamic compression. Habib et al. (2018) [",
+      "L242: . To further explore the effect of apparent material stiffness on energy absorption capability, Young\u2019s modulus of the sandwich structure was adjusted at 18, 54, 72, and 144 MPa.",
+      "L353: , the results show that for both BCC and ECC unit cells, the maximum deformation of the sandwich structure with lattice core decreased by increasing its Young\u2019s modulus, and strut diameters of 3.2, 2.8, and 2.4 mm experienced the same trend. However, different trends were observed in the g-max score of BCC and ECC unit cells (",
+      "L464: Zhu F., Lu G., Ruan D., Wang Z. Plastic Deformation, Failure and Energy Absorption of Sandwich Structures with Metallic Cellular Cores. Int. J. Prot. Struct. 2010;1:507\u2013541. doi: 10.1260/2041-4196.1.4.507.",
+      "L471: Habib F.N., Iovenitti P., Masood S.H., Nikzad M. Fabrication of polymeric lattice structures for optimum energy absorption using Multi Jet Fusion technology. Mater. Des. 2018;155:86\u201398. doi: 10.1016/j.matdes.2018.05.059."
+    ]
+  },
+  {
+    "id": "P13",
+    "bib_key": "Khatri2024_P13",
+    "category": "TPU Impact Cushioning & Cyclic Recovery",
+    "title": "Energy Absorption of 3D Printed ABS and TPU Multimaterial Honeycomb Structures",
+    "authors": [
+      "Nava Raj Khatri",
+      "Paul Egan"
+    ],
+    "year": 2024,
+    "journal": "3D Printing and Additive Manufacturing",
+    "volume": "11",
+    "issue": "2",
+    "pages": "840-850",
+    "doi": "10.1089/3dp.2022.0196",
+    "cited_by": 43,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P13_PMC11057531_ABS_TPU_Honeycomb.txt",
+    "key_material_process_lines": [
+      "L1: Energy Absorption of 3D Printed ABS and TPU Multimaterial Honeycomb Structures - PMC",
+      "L54: Energy Absorption of 3D Printed ABS and TPU Multimaterial Honeycomb Structures",
+      "L77: 3D Printed ABS/TPU honeycomb structures.",
+      "L107: FDM is advantageous for its low cost and ease of use compared with other multimaterial printing technologies. Common 3D printing materials for FDM include acrylonitrile butadiene styrene (ABS) for its high stiffness and thermoplastic polyurethane (TPU) for its hyperelasticity."
+    ],
+    "key_geometry_test_lines": [
+      "L161: The energy absorption behavior of 3D-printed honeycombs is dictated by their material, cell size, structure size, and wall thickness.",
+      "L206: For both structures, the wall thickness t was specified as 0.4 mm. A patterning of three-unit cells in each lateral direction for square honeycombs with a unit cell length L",
+      "L303: The mechanical response of samples was studied using the uniaxial compression test with a constant velocity of 100 mm/min, which is at the strain rate of 0.13 s",
+      "L574: When resizing lattices by altering the number of unit cells, it is expected that the boundary conditions may play a role such that the energy absorption per volume differs slightly for larger systems of honeycombs with many more unit cells than the economical 3\u20134 unit cell systems studied here. Increasing the number of unit cells tends to result in convergent property values at larger numbers of unit cells."
+    ],
+    "key_performance_lines": [
+      "L1: Energy Absorption of 3D Printed ABS and TPU Multimaterial Honeycomb Structures - PMC",
+      "L54: Energy Absorption of 3D Printed ABS and TPU Multimaterial Honeycomb Structures",
+      "L161: The energy absorption behavior of 3D-printed honeycombs is dictated by their material, cell size, structure size, and wall thickness.",
+      "L309: with the compression test stopping at 9.6 mm displacement, which is 80% of the original height. An Instron 5966 Universal testing machine (Instron Engineering Corporation, USA) with a load cell of 10 kN was used to conduct the testing. The data for displacement versus the load curve were extracted and analyzed for energy absorption using custom MATLAB code.",
+      "L355: is the applied load. Energy absorption was calculated for honeycomb lattices where displacement was fixed at 9.6 mm for a strain of 0.8 for all samples tested. All data were reported as the mean of three samples tested with error bars representative of the standard deviation. A pairwise"
+    ]
+  },
+  {
+    "id": "P14",
+    "bib_key": "Chen2024_P14",
+    "category": "Eggshell Impact & Fracture Mechanics",
+    "title": "Dynamic fracture of hen\u2019s eggshell under impact loading: A combined experimental, theoretical and numerical study",
+    "authors": [
+      "Cong Chen",
+      "Xianheng Wang",
+      "Yan Liu",
+      "Yiran Li",
+      "Kaitao Tang",
+      "Xinming Qiu"
+    ],
+    "year": 2024,
+    "journal": "Thin-Walled Structures",
+    "volume": "203",
+    "issue": null,
+    "pages": "112192-112192",
+    "doi": "10.1016/j.tws.2024.112192",
+    "cited_by": 4,
+    "access_status": "METADATA_ABSTRACT_ONLY",
+    "local_full_text_file": null,
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P15",
+    "bib_key": "Trnka2016_P15",
+    "category": "Eggshell Impact & Fracture Mechanics",
+    "title": "A new approach to analyze the dynamic strength of eggs",
+    "authors": [
+      "Jan Trnka",
+      "\u0160\u00e1rka Nedomov\u00e1",
+      "Vojt\u011bch Kumb\u00e1r",
+      "Michal \u0160ustr",
+      "J. Buchar"
+    ],
+    "year": 2016,
+    "journal": "Journal of Biological Physics",
+    "volume": "42",
+    "issue": "4",
+    "pages": "525-537",
+    "doi": "10.1007/s10867-016-9420-9",
+    "cited_by": 10,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P15_PMC5059593_Egg_Dynamic_Strength.txt",
+    "key_material_process_lines": [
+      "L178: ]. This procedure enables studying of the influence of loading rate over a relatively narrow range of this quantity. The highest rate of the egg compression is mostly limited to about 5 mm/s. In order to achieve considerably higher values of loading rates, a new technique of eggshell strength evaluation under impact loading was developed [",
+      "L261: The eggs were compressed between the two plates using testing device TIRATEST 27025 (TIRA Maschinenbau GmbH, Germany). The tested eggs were placed on the fixed plate and loaded at the compression rates 0.0167, 0.167, 0.334, 1.67, and 5 mm/s until the egg ruptured. Two mutually perpendicular compression axes (",
+      "L515: in mm/s. The maximum value of compression velocity was 5 mm/s."
+    ],
+    "key_geometry_test_lines": [
+      "L464: . A 30-mm-long beech striker (6 mm in diameter) is used to apply the dynamic loading at different striker speeds for duration of about 40 \u03bcs. The striker velocity",
+      "L466: was increased up to about 72 m/s. Examples of incident stress pulses are shown in Fig.",
+      "L520: Higher velocities of the eggshell compression have been obtained using the HSPB technique. The velocity of the striker was increased up to the eggshell break. It has been found that the eggshell damage occurs at a striker bar velocity higher than 70 m/s. The typical form of this eggshell damage is shown in Fig.",
+      "L527: direction; striker bar velocity was 72 m/s)"
+    ],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P16",
+    "bib_key": "Bolan2023_P16",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "The Energy Absorption Behavior of 3D-Printed Polymeric Octet-Truss Lattice Structures of Varying Strut Length and Radius",
+    "authors": [
+      "Matthew Bolan",
+      "Mackenzie Dean",
+      "Alexander Bardelcik"
+    ],
+    "year": 2023,
+    "journal": "Polymers",
+    "volume": "15",
+    "issue": "3",
+    "pages": "713",
+    "doi": "10.3390/polym15030713",
+    "cited_by": 49,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P16_MDPI_Polymers_2023_Octet_EA.txt",
+    "key_material_process_lines": [
+      "L124: , while the highest density structure with the largest R was 1.80 MJ/m",
+      "L126: for Resin 2. The structural failure modes varied drastically based on resin type, and it was shown that EA and deformation behavior were related to L, R, and the structures\u2019 relative density (",
+      "L131: additive manufacturing, stereolithography (SLA) 3D printing, octet-truss unit cell, energy absorption, failure modes, empirical model",
+      "L178: ] being the most common. FDM 3D printing is particularly attractive for hobbyist applications, such as sporting equipment and art projects, due to its ease of use, low cost of both equipment and filament, and reasonable resolution ["
+    ],
+    "key_geometry_test_lines": [
+      "L126: for Resin 2. The structural failure modes varied drastically based on resin type, and it was shown that EA and deformation behavior were related to L, R, and the structures\u2019 relative density (",
+      "L131: additive manufacturing, stereolithography (SLA) 3D printing, octet-truss unit cell, energy absorption, failure modes, empirical model",
+      "L237: ], but focused on an octet-truss unit cell geometry with a constant strut length, but varied the strut diameter to achieve relative densities of 0.13, 0.26, and 0.41. With respect to the effects of material and relative density on strength and EA, the findings were similar to those in [",
+      "L239: ]. Additionally, the transition from oscillating to plateaued compressive stress\u2013strain behavior was shown to occur at a similar relative density (0.3) to that shown in ["
+    ],
+    "key_performance_lines": [
+      "L1: The Energy Absorption Behavior of 3D-Printed Polymeric Octet-Truss Lattice Structures of Varying Strut Length and Radius - PMC",
+      "L54: The Energy Absorption Behavior of 3D-Printed Polymeric Octet-Truss Lattice Structures of Varying Strut Length and Radius",
+      "L124: , while the highest density structure with the largest R was 1.80 MJ/m",
+      "L131: additive manufacturing, stereolithography (SLA) 3D printing, octet-truss unit cell, energy absorption, failure modes, empirical model",
+      "L476: is the compressive strain at the final peak, representing the peak stress of the final lattice row. Contrary to some existing densification criteria, the plateau region was considered to be from 0.2 to 0.5 strain, rather than 0.4 ["
+    ]
+  },
+  {
+    "id": "P18",
+    "bib_key": "Zhang2021_P18",
+    "category": "Functionally Graded Metamaterials",
+    "title": "Mechanical design and energy absorption performances of rational gradient lattice metamaterials",
+    "authors": [
+      "Peng Zhang",
+      "Dexing Qi",
+      "Rui Xue",
+      "Kai Liu",
+      "Wenwang Wu",
+      "Ying Li"
+    ],
+    "year": 2021,
+    "journal": "Composite Structures",
+    "volume": "277",
+    "issue": null,
+    "pages": "114606-114606",
+    "doi": "10.1016/j.compstruct.2021.114606",
+    "cited_by": 131,
+    "access_status": "METADATA_ABSTRACT_ONLY",
+    "local_full_text_file": null,
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P19",
+    "bib_key": "Shahmorad2026_P19",
+    "category": "Auxetic Negative-Poisson Metamaterials",
+    "title": "Design, simulation, and 3D-printing of new auxetic metamaterials considering sensitivity analysis under impact loadings",
+    "authors": [
+      "Amir Shahmorad",
+      "Ramin Hashemi",
+      "Majid Rajabi"
+    ],
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "pages": "6644-6644",
+    "doi": "10.1038/s41598-026-36003-5",
+    "cited_by": 8,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P19_SciRep_2026_Auxetic_Impact.txt",
+    "key_material_process_lines": [
+      "L28: [p] Mangli et al. 7 investigated gradually stiff structures exhibiting a negative Poisson\u2019s ratio (NPR), designed via topology optimization and fabricated by additive manufacturing. Kin et al. 8 developed unit cells with NPR ranging from \u2212 0.3 to \u22120.6, validated experimentally. Hamzei et al. 9 studied octagonal 2D auxetic metamaterials under compression, fabricated additively, and calculated Poisson\u2019s ratios.",
+      "L54: [p] PLA polymer was selected as the material for fabricating the metamaterial specimens. According to previous studies, the density and Poisson\u2019s ratio of PLA were considered to be 1240 kg/m\u00b3 and 0.36, respectively 26 .",
+      "L58: [p] The test specimens were fabricated using FDM with 100% infill, a layer height of 0.2 mm, and a nozzle temperature of 180 \u00b0C. Figure 1 shows the 3D printed specimens before compression testing.",
+      "L106: [table-wrap] Table 2 3D printing Parameters 26 , 27 . Material Nozzle diameter [mm] Layer height [mm] Infill [%] Nozzle Temp [\u00b0C] Retraction Print Speed [mm/s] PLA 0.2 0.2 100 180 1.2 20"
+    ],
+    "key_geometry_test_lines": [
+      "L71: [p] The wall thicknesses and unit cell dimensions were determined based on previously reported geometries in the literature and practical manufacturing constraints 28 \u2013 30 . Previously designed unit cells (honeycomb, tetrachiral, and cubic) were used as the foundation for developing the new structures.",
+      "L126: [caption] The 3D printed specimen before experimental testing.",
+      "L127: [p] The 3D printed specimen before experimental testing.",
+      "L131: [p] The selection of the drop heights was based on the results of a previous quasi-static compression study 27 . In that study, the absorbed energy (E) of each specimen was determined experimentally. Using the energy equivalence based on Eq. 1 :"
+    ],
+    "key_performance_lines": [
+      "L16: [p] Keywords: Metamaterials, Auxetic structure, Design, Energy absorption, Impact, 3D-printing",
+      "L136: [p] The standard employed for impact and energy absorption testing of polymers was ASTM D5420 32 . The acceleration measurements were obtained using a calibrated commercial accelerometer. Sensor calibration was performed according to the manufacturer\u2019s specifications prior to testing. Moreover, the accelerometer has a stated accuracy of \u00b1 2%, which defines the uncertainty range of the reported acceleration values.",
+      "L273: [p] PLA, a semi-crystalline, amorphous polymer, exhibits viscoelastic behavior, making its mechanical response rate-dependent. At higher strain rates, limited molecular rearrangement increases stiffness and resistance to deformation 39 . For the standard rate of 1.3 mm/min, Young\u2019s modulus was 3089 MPa, and the yield stress was 67.53 MPa, comparable with values reported in previous studies 27 , 40 .",
+      "L384: [p] These analyses demonstrate that the design of internal lattice patterns plays a critical role in improving the energy absorption performance and displacement control of 3D-printed specimens. Moreover, employing hybrid architectures, such as HTC, can enhance the mechanical and dynamic complexity of printed structures.",
+      "L390: [p] As observed in Fig. 12 (a), the TC structure undergoes a bending-dominated deformation, where the flexural response of the horizontal members induces rotational motion at the connecting nodes. This bending-dominated mechanism promotes a more gradual energy absorption process by distributing deformation over multiple members, thereby reducing localized stress concentrations during impact."
+    ]
+  },
+  {
+    "id": "P20",
+    "bib_key": "Unknown2025_P20",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Multi\u2010Physical Lattice Metamaterials Enabled by Additive Manufacturing: Design Principles, Interaction Mechanisms, and Multifunctional Applications",
+    "authors": [],
+    "year": 2025,
+    "journal": "Advanced Science",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1002/advs.202405835",
+    "cited_by": 0,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P20_hollow_strut_PMC11848643.txt",
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P21",
+    "bib_key": "Unknown0000_P21",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Biomimetic Lattice Structures Design and Manufacturing for High Stress, Deformation, and Energy Absorption Performance",
+    "authors": [],
+    "year": null,
+    "journal": "Biomimetics",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.3390/biomimetics10070458",
+    "cited_by": 0,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P21_hollow_strut_PMC12292321.txt",
+    "key_material_process_lines": [
+      "L136: [article-title] Numerical Modeling of the Compressive Behavior of 316L Body-Centered Cubic Lattice Structures",
+      "L321: [article-title] Analysis of Compression and Energy Absorption Behaviour of SLM Printed AlSi10Mg Triply Periodic Minimal Surface Lattice Structures",
+      "L472: [article-title] Shear Deformation Behavior of Additively Manufactured 316L Stainless Steel Lattice Structures",
+      "L691: [td] Layer-by-layer deposition of material to build 3D structures. Includes techniques such as SLM, EBM, FDM, and SLA [ 46 ]."
+    ],
+    "key_geometry_test_lines": [
+      "L664: [caption] Main defects in lattice structures manufactured additively using LPBF: ( a ) Porosity due to incomplete powder fusion. ( b ) Surface protrusions and nodal distortion. ( c ) X-ray-reconstructed lattice cell showing several surface defects, and more a irregular shape for horizontal struts than vertical (build direction)-oriented struts (Adapted from Echeta et al. [ 79 ]).",
+      "L665: [p] Main defects in lattice structures manufactured additively using LPBF: ( a ) Porosity due to incomplete powder fusion. ( b ) Surface protrusions and nodal distortion. ( c ) X-ray-reconstructed lattice cell showing several surface defects, and more a irregular shape for horizontal struts than vertical (build direction)-oriented struts (Adapted from Echeta et al. [ 79 ]).",
+      "L704: [td] Difficult pore control (size, distribution, heterogeneity), limited architectural control (vs. 3D printing), viscosity hindering bubble rise/creating defects, and potential casting defects (porosity)."
+    ],
+    "key_performance_lines": [
+      "L270: [article-title] A Gradient Disordered Cellular Porous Ti-6Al-4V Alloy Fabricated by Powder Bed Fusion with High Energy Absorption and Low Anisotropy",
+      "L321: [article-title] Analysis of Compression and Energy Absorption Behaviour of SLM Printed AlSi10Mg Triply Periodic Minimal Surface Lattice Structures",
+      "L403: [article-title] Enhanced Energy Absorption of Additive-Manufactured Ti-6Al-4V Parts via Hybrid Lattice Structures",
+      "L460: [article-title] An Experimental and Numerical Investigation on the Performance of Novel Hybrid Bio-Inspired 3D Printed Lattice Structures for Stiffness and Energy Absorption Applications"
+    ]
+  },
+  {
+    "id": "P22",
+    "bib_key": "Unknown2024_P22",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Nature\u2019s Load-Bearing Design Principles and Their Application in Engineering: A Review",
+    "authors": [],
+    "year": 2024,
+    "journal": "Biomimetics",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.3390/biomimetics9090545",
+    "cited_by": 0,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P22_hollow_strut_PMC11430629.txt",
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": [
+      "L90: [p] Bio-inspired sandwich panels are increasingly adopted in aerospace and transportation, where maintaining strength and impact resistance while minimizing weight is critical. These structures are employed in aircraft fuselages, automotive crash absorbers, and protective armor, benefiting from efficient load distribution and energy absorption [ 224 , 225 ]."
+    ]
+  },
+  {
+    "id": "P23",
+    "bib_key": "Unknown2025_P23",
+    "category": "Hollow-Strut & High-I Lattices",
+    "title": "Quasi-static and dynamic compression behavior of stacked pyramidal lattice structures with I-beam struts",
+    "authors": [],
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1038/s41598-024-84507-9",
+    "cited_by": 0,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P23_hollow_strut_PMC11754475.txt",
+    "key_material_process_lines": [
+      "L208: [td] Yield strength, compression ( \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\sigma }_{yc}$$\\end{document} )",
+      "L244: [title] Mechanical behavior of 3D printed Plasgray\u2122 resin",
+      "L425: [article-title] 3D plate-lattices: An emerging class of low-density metamaterial exhibiting optimal isotropic stiffness",
+      "L446: [article-title] Delamination testing of AlSi10Mg sandwich structures with pyramidal lattice truss core made by laser powder bed fusion"
+    ],
+    "key_geometry_test_lines": [
+      "L68: [caption] Design of stacked pyramidal lattice (SPL) structures: ( a ) strut cross-sectional details, ( b ) front perspective of an inverted SPL unit cell, ( c ) isometric view of the inverted stacked pyramidal lattice structure, ( d ) single stacked SPL unit cells with varying stacking sequence, and ( e ) 3D printed SPLs.",
+      "L69: [p] Design of stacked pyramidal lattice (SPL) structures: ( a ) strut cross-sectional details, ( b ) front perspective of an inverted SPL unit cell, ( c ) isometric view of the inverted stacked pyramidal lattice structure, ( d ) single stacked SPL unit cells with varying stacking sequence, and ( e ) 3D printed SPLs."
+    ],
+    "key_performance_lines": [
+      "L28: [kwd-group] Keywords Additive manufacturing 3D printing Low-velocity impact Energy absorption Architected materials",
+      "L312: [p] Here, the performance parameters i.e., elastic modulus ( E ), collapse strength ( \u03c3 ) and energy absorption capacity ( W ) of the SPLs are normalized by those of their constituent materials, respectively. The subscript \u201cc\u201d is used for the property of the parent material under compression, as evaluated from the stress vs. strain curves shown in Fig. 3 a.",
+      "L337: [p] Although the FE models slightly underestimated the measurements in Fig. 10 b, they successfully captured the trends in energy absorption. The discrepancies between the experimental measurements and FE predictions were within 2\u201310% for elastic modulus, 1\u20138% for collapse stress, and 10\u201318% for energy absorption capacity.",
+      "L449: [article-title] Compression and energy absorption performances of 3D printed polylactic acid lattice core sandwich structures"
+    ]
+  },
+  {
+    "id": "P24",
+    "bib_key": "Unknown2020_P24",
+    "category": "Hollow-Strut & High-I Lattices",
+    "title": "Effect of Internal Microstructure Distribution on Quasi-Static Compression Behavior and Energy Absorption of Hollow Truss Structures",
+    "authors": [],
+    "year": 2020,
+    "journal": "Materials",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.3390/ma13225094",
+    "cited_by": 0,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P24_hollow_strut_PMC7696222.txt",
+    "key_material_process_lines": [
+      "L83: [p] Here \u03c1 0 is the density of the matrix Ti-6Al-4V material (4.35 g/cm 3 ).",
+      "L86: [table-wrap] Table 2 The process parameters used for manufacturing hollow truss structures. Process Parameters Values Laser power (W) 190 Scanning speed ( mm / s ) 900 Hatch spacing (\u03bcm) 100 Layer thickness (\u03bcm) 30 Volumetric energy density ( J \u00b7 mm \u2212 3 ) 70",
+      "L101: [td] Volumetric energy density ( J \u00b7 mm \u2212 3 )",
+      "L105: [table-wrap] Table 3 Measured parameters of the printed specimens. Specimen V o l u m e ( m m 3 ) Mass ( g ) Density \u03c1 ( g / c m 3 ) Relative Density \u03c1 \u00af ( % ) HT 15.12 \u00d7 15.07 \u00d7 15.08 4.03 \u00b1 0.16 1.19 \u00b1 0.04 28.26 \u00b1 0.66 HTSJ 15.10 \u00d7 15.18 \u00d7 15.06 4.85 \u00b1 0.23 1.43 \u00b1 0.07 34.07 \u00b1 0.81 HTSW 15.19 \u00d7 15.15 \u00d7 15.07 5.31 \u00b1 0.31 1.57 \u00b1 0.03 37.16 \u00b1 0.78"
+    ],
+    "key_geometry_test_lines": [
+      "L36: [table-wrap] Table 1 Details of design parameters of the specimens. Specimen D ( m m ) d 1 ( m m ) d 2 ( m m ) H 1 ( m m ) L 1 ( mm ) HT 2.4 1.6 - - - HTSJ 2.4 1.6 0.8 2.5 2.5 HTSW 2.4 1.6 0.8 2.5 2.5 Note: structural parameters (D, d 1 , d 2 , H 1 , L 1 ) were marked in Figure 1 a,c,e.",
+      "L105: [table-wrap] Table 3 Measured parameters of the printed specimens. Specimen V o l u m e ( m m 3 ) Mass ( g ) Density \u03c1 ( g / c m 3 ) Relative Density \u03c1 \u00af ( % ) HT 15.12 \u00d7 15.07 \u00d7 15.08 4.03 \u00b1 0.16 1.19 \u00b1 0.04 28.26 \u00b1 0.66 HTSJ 15.10 \u00d7 15.18 \u00d7 15.06 4.85 \u00b1 0.23 1.43 \u00b1 0.07 34.07 \u00b1 0.81 HTSW 15.19 \u00d7 15.15 \u00d7 15.07 5.31 \u00b1 0.31 1.57 \u00b1 0.03 37.16 \u00b1 0.78",
+      "L119: [{http://www.w3.org/1998/Math/MathML}math] Relative Density \u03c1 \u00af",
+      "L347: [caption] Stress distribution and sectional view ABCD at the strain of 3%: ( a , b ) the cell of specimen HT, ( c , d ) the cell of specimen HTSJ, and ( e , f ) the cell of specimen HTSW."
+    ],
+    "key_performance_lines": [
+      "L363: [title] 4.3. Effect of Internal Microstructures on Energy Absorption",
+      "L364: [p] The effect of internal microstructures on the energy absorption of a hollow truss structure is investigated in this section. It is expected that a more ideal energy-absorbing structure will be obtained through the internal design of hollow truss structures. Here, the energy absorption is determined as [ 23 ]:",
+      "L371: [p] where W v and W m are the energy absorption capacity (energy absorption per unit volume) and specific energy absorption (energy absorption per unit mass), respectively. \u03b5 is the specified strain and \u03c3 is the compressive stress. Besides, energy absorption efficiency is also investigated to evaluate the energy absorption behavior which can be expressed as [ 30 ]:"
+    ]
+  },
+  {
+    "id": "P25",
+    "bib_key": "Wu2023_P25",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Additively manufactured materials and structures: A state-of-the-art review on their mechanical characteristics and energy absorption",
+    "authors": [
+      "Yaozhong Wu",
+      "Jianguang Fang",
+      "Chi Wu",
+      "Cunyi Li",
+      "Guangyong Sun",
+      "Qing Li"
+    ],
+    "year": 2023,
+    "journal": "International Journal of Mechanical Sciences",
+    "volume": "246",
+    "issue": null,
+    "pages": "108102-108102",
+    "doi": "10.1016/j.ijmecsci.2023.108102",
+    "cited_by": 485,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P25_hollow_strut.txt",
+    "key_material_process_lines": [
+      "L73: 2.2 Fused deposition modeling (FDM) ......................................................................... 12",
+      "L75: 2.3.1 Stereolithography (SLA) .................................................................................. 14",
+      "L331: produce various 3D parts. For example, maraging steel [28, 51], 316L stainless steel [52-56],",
+      "L332: aluminum alloy (AlSi10Mg) [57-59], thermoplastic polymer [60-62], and biocompatible"
+    ],
+    "key_geometry_test_lines": [
+      "L350: high cost, and high porosity [72]. The surface quality and overall integrity of the printed parts",
+      "L520: porosity, distortion, and microstructural heterogeneity [108]. It is well known that the AM",
+      "L608: lattices with a unit cell size of 2, 1.5, and 1.379 mm, one shear band was observed on the BCCz",
+      "L609: lattice with a unit cell size of 2.5 mm, and a deformation localization at the center of the lattice"
+    ],
+    "key_performance_lines": [
+      "L37: mechanical and energy absorption characteristics. Additive manufacturing (AM) or 3D printing",
+      "L68: mechanical characteristics and energy absorption ..................................................................... 1",
+      "L101: energy absorption ................................................................................................................. 90",
+      "L269: Energy absorption under large deformation is one of the most important mechanical 125",
+      "L657: Young\u2019s modulus and specific energy absorption by 70% and 50%, respectively. Tancogne-"
+    ]
+  },
+  {
+    "id": "P26",
+    "bib_key": "Ge2024_P26",
+    "category": "Hollow-Strut & High-I Lattices",
+    "title": "Effect of Geometrical Parameters on the Mechanical Performance of Bamboo-Inspired Gradient Hollow-Strut Octet Lattice Structure Fabricated by Additive Manufacturing",
+    "authors": [
+      "Junxian Ge",
+      "Yu Qiu Song",
+      "Zhenyu Chen",
+      "Yuhao Zhuo",
+      "Tongzheng Wei",
+      "Chen Ge",
+      "Yuang Cheng",
+      "Ming Liu"
+    ],
+    "year": 2024,
+    "journal": "Micromachines",
+    "volume": "15",
+    "issue": "5",
+    "pages": "583",
+    "doi": "10.3390/mi15050583",
+    "cited_by": 16,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P26_hollow_strut_PMC11122779.txt",
+    "key_material_process_lines": [
+      "L212: ]. Moreover, the hollow-strut lattice structure design had little influence on its shear deformation behaviors. Noronha et al. studied the hollow-strut FCC lattice structure with a relative density of about 8\u201316%, and it exhibited yield strength and elastic modulus at the upper empirical limits of its solid-strut counterparts [",
+      "L253: , while the respective relative density was all set as 20%. This was determined by considering the lightweight design principles, the LPBF processability as well as the sample size requirements for experimental evaluations.",
+      "L376: 3.1. AlSi10Mg Sample Microstructure and Tensile Properties",
+      "L382: b, differing the microstructures of LPBFed AlSi10Mg samples from their conventional casting counterparts (typically with long eutectic Si needles) ["
+    ],
+    "key_geometry_test_lines": [
+      "L212: ]. Moreover, the hollow-strut lattice structure design had little influence on its shear deformation behaviors. Noronha et al. studied the hollow-strut FCC lattice structure with a relative density of about 8\u201316%, and it exhibited yield strength and elastic modulus at the upper empirical limits of its solid-strut counterparts [",
+      "L251: ). The gradient hollow-strut octet unit cells (named TAN and TTN) were obtained by subtracting the uniform cross-section of the solid-strut octet unit cells (named OCTET) from their TAN and TTN equivalents. It is worth noting the designed unit cell size was kept constant at 8 \u00d7 8 \u00d7 8 mm",
+      "L253: , while the respective relative density was all set as 20%. This was determined by considering the lightweight design principles, the LPBF processability as well as the sample size requirements for experimental evaluations.",
+      "L474: a,b confirmed the low porosity level (typically below 0.5%) of the solid material of the strut structure. Moreover, the node area showed good formability, while the gradient size change of the hollow struts was also captured, confirming the high manufacturing fidelity of the LPBF process ("
+    ],
+    "key_performance_lines": [
+      "L210: ]. For example, Zhao et al. developed a hollow prismatic strut for the BCC lattice structure, which achieved significantly enhanced elastic modulus (~598\u20131460% improvement) and changed its deformation modes from bending-dominated to stretching-dominated by tailoring the inner hollow parameters [",
+      "L212: ]. Moreover, the hollow-strut lattice structure design had little influence on its shear deformation behaviors. Noronha et al. studied the hollow-strut FCC lattice structure with a relative density of about 8\u201316%, and it exhibited yield strength and elastic modulus at the upper empirical limits of its solid-strut counterparts [",
+      "L421: . Herein, it is worth noting that the yield strength is chosen as the stress at a compression strain of 0.2%, while the energy absorption (",
+      "L455: values. Nevertheless, we can easily find that the TTN-2 and TAN-2 structures showed the highest yield strength, Young\u2019s modulus and energy absorption among all the studied unit cells.",
+      "L772: Sahariah B.J., Namdeo A., Khanikar P. Composite-inspired multilattice metamaterial structure: An auxetic lattice design with improved strength and energy absorption. Mater. Today Commun. 2022;30:103159. doi: 10.1016/j.mtcomm.2022.103159."
+    ]
+  },
+  {
+    "id": "P27",
+    "bib_key": "Zhakeyev2017_P27",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Additive Manufacturing: Unlocking the Evolution of Energy Materials",
+    "authors": [
+      "Adilet Zhakeyev",
+      "Panfeng Wang",
+      "Li Zhang",
+      "Wenmiao Shu",
+      "Huizhi Wang",
+      "Jin Xuan"
+    ],
+    "year": 2017,
+    "journal": "Advanced Science",
+    "volume": "4",
+    "issue": "10",
+    "pages": "1700187-1700187",
+    "doi": "10.1002/advs.201700187",
+    "cited_by": 316,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P27_hollow_strut_PMC5644240.txt",
+    "key_material_process_lines": [
+      "L157: ), such as fused deposition modeling (FDM), direct ink writing (DIW), selective laser sintering (SLS), stereolithography (SLA), powder bed inkjet 3D printing (inkjet 3D), laminated object manufacturing (LOM)",
+      "L196: In this method, deposition of materials is achieved through a nozzle with an inner diameter of 50 \u00b5m, which is controlled by a XYZ stage with an accuracy of 100 nm (Figure",
+      "L198: g). Based on SLA, two\u2010photon polymerization (2PP) is a relatively new AM process that is capable of micro and nanofabrication.",
+      "L204: 2PP involves a photochemical process induced by a femtosecond laser that is tightly focused into the volume of a photosensitive resin (similar to those used in SLA) by a high\u2010numerical\u2010aperture\u2010objective, it differs from SLA by the photoinitiators being able to absorb two photons simultaneously."
+    ],
+    "key_geometry_test_lines": [
+      "L1182: f, possessing high surface to volume ratio and pre\u2010designed porosity. The inks were prepared by adding 92.31 g of Al",
+      "L1517: e), composed of 65 wt% ZSM\u20105 zeolite and 35 wt% of binary binder (50 wt% bentonite and 50 wt% ludox), with fiber thickness of 400 \u00b5m and porosity of 68% for separation of CO"
+    ],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P28",
+    "bib_key": "Zhang2022_P28",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Enhancing specific energy absorption of additively manufactured titanium lattice structures through simultaneous manipulation of architecture and constituent material",
+    "authors": [
+      "Jingqi Zhang",
+      "Yingang Liu",
+      "Behzad Bahrami Babamiri",
+      "Ying Zhou",
+      "Matthew Simon Dargusch",
+      "Kavan Hazeli",
+      "Mingxing Zhang"
+    ],
+    "year": 2022,
+    "journal": "Additive manufacturing",
+    "volume": "55",
+    "issue": null,
+    "pages": "102887-102887",
+    "doi": "10.1016/j.addma.2022.102887",
+    "cited_by": 87,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P28_hollow_strut.txt",
+    "key_material_process_lines": [
+      "L91: monotonically as the relative density decreases [12-14]. The trade-off between mechanical",
+      "L215: structure (i.e., the relative density) is kept fixed as 27%. The values of parameters in Eqs. (2)",
+      "L217: the design relative density of all lattice structures constant as 27% and the AM machine\u2019s",
+      "L232: and a higher density of ZrO 2, MgO nanoparticles were finally selected as the trace additive,"
+    ],
+    "key_geometry_test_lines": [
+      "L91: monotonically as the relative density decreases [12-14]. The trade-off between mechanical",
+      "L183: where a refers to the dimension of unit cell. The sheet-based gyroid TPMS (Fig. 2a) are",
+      "L184: defined as the zero-isosurface of \u03a6, (i.e., \u03a6(x,y,z) = 0), while the gyroid unit cell ( Fig. 2b) is",
+      "L211: and each unit cell has a dimension of 4 mm \u00d7 4 mm \u00d7 4 mm. The total volume of each lattice"
+    ],
+    "key_performance_lines": [
+      "L63: introduced, the SEA of the uniform gyroid lattice structure is enhanced by approximately 63%",
+      "L90: n depends on the architecture) [1,2]. Similarly, the energy absorption of lattice structure drops",
+      "L137: CP\u2212Ti and Ti\u22126Al\u22124V less attractive for energy absorption applications.",
+      "L175: stress\u2013strain curves are used to determine the SEA of lattice structures in Section 4.3. Finally,",
+      "L411: and high strength of I2O-2-MgO lattice structure indicates an exceptional energy absorption"
+    ]
+  },
+  {
+    "id": "P29",
+    "bib_key": "Brojan2014_P29",
+    "category": "Geodesic / Spherical Shell Buckling",
+    "title": "Wrinkling crystallography on spherical surfaces",
+    "authors": [
+      "Miha Brojan",
+      "Denis Terwagne",
+      "Romain Lagrange",
+      "Pedro M. Reis"
+    ],
+    "year": 2014,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "112",
+    "issue": "1",
+    "pages": "14-19",
+    "doi": "10.1073/pnas.1411559112",
+    "cited_by": 68,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P29_geodesic_dome_PMC4291636.txt",
+    "key_material_process_lines": [],
+    "key_geometry_test_lines": [],
+    "key_performance_lines": []
+  },
+  {
+    "id": "P30",
+    "bib_key": "Sun2026_P30",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Advances in Forming Processes of Carbon Fiber-Reinforced Thermoplastic Composites: From Material Challenges to Interface Engineering",
+    "authors": [
+      "Liran Sun",
+      "Shuo Wu",
+      "Donglong Chu",
+      "Tianshu Wang",
+      "Wei Shen",
+      "Zongan Li",
+      "Y B Fu",
+      "Wenbo Li"
+    ],
+    "year": 2026,
+    "journal": "Materials",
+    "volume": "19",
+    "issue": "14",
+    "pages": "2988",
+    "doi": "10.3390/ma19142988",
+    "cited_by": 2,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P30_geodesic_dome_PMC13412981.txt",
+    "key_material_process_lines": [
+      "L516: ] explored a hybrid metal\u2013composite laminate strategy for CF/PA6-7003 aluminum structures and showed that an Al-CF-Al configuration reduced springback to 0.37 mm, which was much lower than that of pure metal (2.63 mm) and CF-Al-CF configurations (0.79 mm). Although this study provides directions for process optimization, the material model is oversimplified.",
+      "L897: ). Experiments showed that, under optimized conditions (260 \u00b0C, 100 mm/min, 0.5 mm layer height), the four-needle configuration achieved an impregnation degree of up to 91.2%, significantly higher than that of conventional needle-free nozzles.",
+      "L910: ] synchronized an ultrasonic vibration system with the nozzle, directly applying ultrasonic energy to the molten PA6 matrix to enhance interfacial bonding. Compared with conventional FDM, ultrasonic treatment significantly improved fiber wetting and interlayer adhesion: at 50 kHz, porosity decreased from 4.52% to 1.33%, peel force increased from 12.72 N to 25.52 N, and ILSS rose from 26.13 MPa to 62.30 MPa (",
+      "L914: ] further enhanced the interface through ultrasonic pretreatment of carbon fibers before printing. Immersing fibers in a PLA solution under ultrasonic cavitation and micro-jet effects produced surface micro-etching, increasing roughness and mechanical interlocking. At an ultrasonic amplitude of 40 \u03bcm, tensile and flexural strengths increased by 34% and 29%, respectively, while the flexural modulus improved by 65% ("
+    ],
+    "key_geometry_test_lines": [
+      "L733: ] developed a thermoplastic winding process that combines in situ impregnation with infrared consolidation. By introducing a rotatable consolidation shaft and progressive winding angle control, stable fiber placement was achieved in the end-turning region at a constant linear speed of approximately 470 mm/min, as shown in",
+      "L897: ). Experiments showed that, under optimized conditions (260 \u00b0C, 100 mm/min, 0.5 mm layer height), the four-needle configuration achieved an impregnation degree of up to 91.2%, significantly higher than that of conventional needle-free nozzles.",
+      "L910: ] synchronized an ultrasonic vibration system with the nozzle, directly applying ultrasonic energy to the molten PA6 matrix to enhance interfacial bonding. Compared with conventional FDM, ultrasonic treatment significantly improved fiber wetting and interlayer adhesion: at 50 kHz, porosity decreased from 4.52% to 1.33%, peel force increased from 12.72 N to 25.52 N, and ILSS rose from 26.13 MPa to 62.30 MPa (",
+      "L927: ) porosity and ILSS for 3D printing samples ["
+    ],
+    "key_performance_lines": [
+      "L912: ). Correspondingly, tensile strength, flexural strength, flexural modulus, and notched impact strength increased by 54.57%, 28.63%, 41.32%, and 22.54%, respectively. Qiao et al. [",
+      "L914: ] further enhanced the interface through ultrasonic pretreatment of carbon fibers before printing. Immersing fibers in a PLA solution under ultrasonic cavitation and micro-jet effects produced surface micro-etching, increasing roughness and mechanical interlocking. At an ultrasonic amplitude of 40 \u03bcm, tensile and flexural strengths increased by 34% and 29%, respectively, while the flexural modulus improved by 65% (",
+      "L946: ] investigated the influence of continuous carbon fiber orientation and infill density on the bending recovery behavior of PLA-based shape memory composites. Vertical placement yielded the highest recovery ratio reached 92.97%, while horizontal placement produced the best fixation ratio reached 91.78%; an infill density of 40% provided the optimal fixation performance.",
+      "L1092: ] developed PEI and PEI-PEEK blended thermoplastic sizing agents, achieving a synergistic regulation of fiber surface energy and morphology. Specifically, the PEI-PEEK sizing increased the surface free energy of carbon fibers from 5.67 mJ/m",
+      "L2606: Wang Q., Wang P., Qian X., Zhang Y., Yang W. Effect of water-soluble thermoplastic polyimide sizing agent on the interfacial properties of domestically produced high-strength and high-modulus carbon fiber composites. J. Mater. Eng. 2023;51:174\u2013182. (In Chinese)"
+    ]
+  },
+  {
+    "id": "P32",
+    "bib_key": "Mantovani2022_P32",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Effective Mechanical Properties of AlSi7Mg Additively Manufactured Cubic Lattice Structures",
+    "authors": [
+      "Sara Mantovani",
+      "Mauro Giacalone",
+      "Andrea Merulla",
+      "Elena Bassoli",
+      "Silvio Defanti"
+    ],
+    "year": 2022,
+    "journal": "3D Printing and Additive Manufacturing",
+    "volume": "9",
+    "issue": "4",
+    "pages": "326-336",
+    "doi": "10.1089/3dp.2021.0176",
+    "cited_by": 33,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P32_bccz_truss_PMC9831555.txt",
+    "key_material_process_lines": [
+      "L1: Effective Mechanical Properties of AlSi7Mg Additively Manufactured Cubic Lattice Structures - PMC",
+      "L32: Effective Mechanical Properties of AlSi7Mg Additively Manufactured Cubic Lattice Structures",
+      "L149: proved that parts made of AlSi10Mg alloy with a maximum overhang length of 6 mm, in combination with low curvature, can be produced with good quality, despite the downskin angle being lower than the COA.",
+      "L155: discussed the manufacturability of thin walls in AlSi10Mg alloy by PBF-LB/M extensively. They found that, with optimized parameters, walls as thin as 0.2 mm can be accurately produced in the XY plane."
+    ],
+    "key_geometry_test_lines": [
+      "L224: : the lowest achievable relative density was 20% for a 3-mm cell size. Horizontal beams were characterized by dross and cracks, whereas inclined and vertical beams were produced accurately. The latter finding points out the importance of defects in determining the mechanical behavior of lattice structures produced by PBF-LB/M, which is consistent for instance with the results by Yan",
+      "L382: In this study, the nominal relative density was computed using commercial CAD software at 22 nominal values of",
+      "L695: The BCCxyz unit cell is 3 mm in size, with increasing nominal diameter of the beam (from 0.5 to 0.7 mm) for increasing relative density. The specimens are cubes containing 16-U cells per side, named as in",
+      "L723: , acquired using a scanning electron microscope (Quanta-200; FEI, The Netherlands) to observe a 3.2 specimen from the side. The build direction Z is vertical in the image."
+    ],
+    "key_performance_lines": [
+      "L214: investigate the energy absorption of BCC and BCCz lattices. The two lattices are proposed in uniform density or in a graded density distribution. Results show that BCCz lattice absorbs roughly twice the energy absorbed by the BCC lattice, up to a deformation of 70%.",
+      "L305: compare the mechanical properties of cubic lattice cells manufactured by SLM in TI6Al4V and AlSi12Mg. FCCz structures show the highest specific elastic modulus. Conversely, the BCC structures show the lowest modulus, because of their under-stiff behavior (",
+      "L924: \u25cb Volumetric Energy Absorption up to a strain of 50% (",
+      "L963: are the Young Modulus, yield strength, and Poisson's ratio of the reference AlSi7Mg alloy, which were assumed as 70 GPa, 130 MPa, and 0.33, respectively."
+    ]
+  },
+  {
+    "id": "P33",
+    "bib_key": "Yang2025_P33",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Additive Manufacturing and Influencing Factors of Lattice Structures: A Review",
+    "authors": [
+      "Jinlin Yang",
+      "Hui Liu",
+      "Gaoshen Cai",
+      "Haozhe Jin"
+    ],
+    "year": 2025,
+    "journal": "Materials",
+    "volume": "18",
+    "issue": "7",
+    "pages": "1397",
+    "doi": "10.3390/ma18071397",
+    "cited_by": 64,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P33_bccz_truss_PMC11989511.txt",
+    "key_material_process_lines": [
+      "L403: ]. In this method, the particle size in the range of 10\u2013150 \u03bcm is preferred. The ideal laser energy density is determined by the melting point of the binder or powder, which can be set by adjusting the laser power and scanning speed [",
+      "L425: ] verified that SLM can fabricate a series of well-controlled porous Ti6Al4V structures with uniform and graded porosity, and pointed out that SLM as a manufacturing method for dental implants is very promising and more cost-effective than the currently available methods. Jabarzadeh et al. [",
+      "L429: ] prepared a variety of lattice structures with SLM using Ti-6Al-4V and Inconel 625 as materials, and evaluated their bending properties.",
+      "L514: ] studied the effects of layer thickness and raster angle on the mechanical properties of 3d printed PEEK. The results showed that the raster angle and layer thickness have a significant effect on the tensile, compressive and three-point bending properties of the material."
+    ],
+    "key_geometry_test_lines": [
+      "L425: ] verified that SLM can fabricate a series of well-controlled porous Ti6Al4V structures with uniform and graded porosity, and pointed out that SLM as a manufacturing method for dental implants is very promising and more cost-effective than the currently available methods. Jabarzadeh et al. [",
+      "L521: ] fabricated the Ti6Al4V lattice structure by SLM to study the influence of laser power and scanning speed. The effects of these two parameters on the size and internal porosity of the strut were studied by scanning electron microscopy (SEM) and optical microscopy (OM). The results are shown in",
+      "L545: ] studied the lattice structure of the AlSi10Mg powder material fabricated by SLM, and the production of laser strategies and parameters recommended by suppliers would lead to defects. They changed the default bending scanning strategy of AlSi10Mg powder material to the contour strategy. The results showed that the contour strategy reduces the porosity of the part and improves the accuracy.",
+      "L593: ] prepared the lattice structure of Ti-24Nb-4Zr-8Sn and observed the mixed microstructure of the \u03b1 + \u03b2 phase. After heat treatment, only \u03b2 phase existed in the specimen tissue, the compressive strength increased and Young\u2019s modulus decreased. The effect of heat treatment on reducing the internal residual stress of production parts and the structure of customized production parts was verified."
+    ],
+    "key_performance_lines": [
+      "L593: ] prepared the lattice structure of Ti-24Nb-4Zr-8Sn and observed the mixed microstructure of the \u03b1 + \u03b2 phase. After heat treatment, only \u03b2 phase existed in the specimen tissue, the compressive strength increased and Young\u2019s modulus decreased. The effect of heat treatment on reducing the internal residual stress of production parts and the structure of customized production parts was verified.",
+      "L681: a. Quasi-static compression experiments were carried out to compare the performance; the results show that the energy absorption of the gradient structure is 114% higher than that of the uniform structure, at 1371 \u00b1 9 kJ/m",
+      "L800: Izard A., Alfonso R., McKnigh G., Valdevit L. Optimal design of a cellular material encompassing negative stiffness elements for unique combinations of stiffness and elastic hysteresis. Mater. Des. 2017;135:37\u201350.",
+      "L1012: Kumar A., Verma S., Jeng J.Y. Supportless Lattice Structures for Energy Absorption Fabricated by Fused Deposition Modeling. 3D Print. Addit. Manuf. 2020;7:85\u201396. doi: 10.1089/3dp.2019.0089.",
+      "L1118: Al-Saedi D.S.J., Masood S.H., Faizan-Ur-Rab M., Alomarah A., Ponnusamy P. Mechanical properties and energy absorption capability of functionally graded F2BCC lattice fabricated by SLM. Mater. Des. 2018;144:32\u201344."
+    ]
+  },
+  {
+    "id": "P34",
+    "bib_key": "Syrlybayev2023_P34",
+    "category": "Hierarchical & Hybrid Truss-Shell Architectures",
+    "title": "Experimental investigation of mechanical properties and energy absorption capabilities of hybrid lattice structures manufactured using fused filament fabrication",
+    "authors": [
+      "Daniyar Syrlybayev",
+      "Asma Perveen",
+      "Didier Talamona"
+    ],
+    "year": 2023,
+    "journal": "The International Journal of Advanced Manufacturing Technology",
+    "volume": "125",
+    "issue": "5-6",
+    "pages": "2833-2850",
+    "doi": "10.1007/s00170-023-10922-3",
+    "cited_by": 52,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P34_bccz_truss.txt",
+    "key_material_process_lines": [
+      "L263: 1 summarizes the designations and corresponding strut diameter and relative density of each lattice.",
+      "L287: Ultimaker S3 dual nozzle 3D printer was used for the fabrication. Lattices were produced from",
+      "L288: 2.85 mm Tough PLA plastic filament by its extrusion through the heated nozzle and deposition",
+      "L295: Table 2 Manufacturing Parameters used in FFF"
+    ],
+    "key_geometry_test_lines": [
+      "L38: yield stress of 1.2, 2.22, and 3.54 MPa when strut diameter is 1.5, 1.75, and 2 mm respectively,",
+      "L40: efficient in absorbing the energy of the deformation. When strut diameter is 1.5 mm, PO lattice",
+      "L114: to control the porosity, it is possible to achieve weight reductions of the structure of up to 90-95%",
+      "L190: structures exhibit the average mechanical properties of their parent unit cell topologies [35-37]."
+    ],
+    "key_performance_lines": [
+      "L170: elastic modulus. This increases energy absorption [24].",
+      "L432: 3.2. Energy Absorption Characteristics",
+      "L434: curve as shown in Figure 3 and Eq. 3. The resulting energy absorption versus strain plot is shown",
+      "L435: in Figure 5. The energy absorption value increases with the increase of the strain. This follows",
+      "L438: The maximum energy absorption \u03c8(\u03f5d) at densification strain \u03f5d is shown in Figure 6a. As it can"
+    ]
+  },
+  {
+    "id": "P35",
+    "bib_key": "Eren2024_P35",
+    "category": "Auxetic Negative-Poisson Metamaterials",
+    "title": "Comparison of in-plane compression of additively manufactured Ti6Al4V 2D auxetic structures: Lattice design, manufacturing speed, and failure mode",
+    "authors": [
+      "Zana Eren",
+      "Ozkan Gokcekaya",
+      "Demet Balkan",
+      "Takayoshi Nakano",
+      "Zahit Mecito\u011flu"
+    ],
+    "year": 2024,
+    "journal": "Materials & Design",
+    "volume": "241",
+    "issue": null,
+    "pages": "112885-112885",
+    "doi": "10.1016/j.matdes.2024.112885",
+    "cited_by": 40,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P35_bccz_truss.txt",
+    "key_material_process_lines": [
+      "L49: structures. 2D auxetic lattice structures exhibiting negative Poisson\u2019s",
+      "L120: auxeticity and stiffness manufactured using PLA and FFF 3D printing",
+      "L378: Young\u2019s modulus of 110 GPa, a density of 4430 kg/mm3, and a Pois-",
+      "L430: Scan speed type Built angle (\u25e6) U (kV) I (mA) v (mm/s) Line offset (mm) Thickness (mm) E (J/mm3) Focus offset (mA)"
+    ],
+    "key_geometry_test_lines": [
+      "L30: by 47.5 % and 6.44 %, respectively. Scan speed variations affected SEA and porosity values differently for each",
+      "L259: mm was selected. Fig. 3-a shows the unit cell parameters of Lx, Ly, r of",
+      "L346: rate of 5 mm/min. The lattice structure was placed between two platens",
+      "L417: exhibited similar porosity (Ave: 0.07 %) independently from the change"
+    ],
+    "key_performance_lines": [
+      "L26: among 2D lattice structures in the literature. TLR design enhanced energy absorption by overcoming failures",
+      "L30: by 47.5 % and 6.44 %, respectively. Scan speed variations affected SEA and porosity values differently for each",
+      "L123: et al. [41] presented the theoretical relation between elasticity modulus",
+      "L129: energy absorption of auxetic structures such as those containing 2D",
+      "L378: Young\u2019s modulus of 110 GPa, a density of 4430 kg/mm3, and a Pois-"
+    ]
+  },
+  {
+    "id": "P36",
+    "bib_key": "Yaln2025_P36",
+    "category": "PA12 SLS / MJF Polymer & AM Processes",
+    "title": "The Role of Cross-Sectional Design and Orientation in Governing Energy Absorption of Additively Manufactured Polyamide 12 (PA12) Octet Lattices",
+    "authors": [
+      "Muhammet Muaz Yal\u00e7\u0131n",
+      "Sedat \u0130ri\u00e7",
+      "Derya \u0130ri\u00e7",
+      "Mostafa S. A. ElSayed"
+    ],
+    "year": 2025,
+    "journal": "Polymers",
+    "volume": "17",
+    "issue": "21",
+    "pages": "2817",
+    "doi": "10.3390/polym17212817",
+    "cited_by": 4,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P36_pa12_sls_mjf_PMC12608171.txt",
+    "key_material_process_lines": [
+      "L1: The Role of Cross-Sectional Design and Orientation in Governing Energy Absorption of Additively Manufactured Polyamide 12 (PA12) Octet Lattices - PMC",
+      "L32: The Role of Cross-Sectional Design and Orientation in Governing Energy Absorption of Additively Manufactured Polyamide 12 (PA12) Octet Lattices",
+      "L99: multi jet fusion, lattice, PA12, cross-section effect, crashworthiness, strut orientation",
+      "L136: ]. Research indicates that such modifications can yield increases in energy absorption capacity by up to 110%, highlighting the impact of controlled accumulation of structural density on performance ["
+    ],
+    "key_geometry_test_lines": [
+      "L297: Each specimen consisted of 3 \u00d7 3 \u00d7 1 octet unit cells (10 mm per side), resulting in an overall sample size of 30 \u00d7 30 \u00d7 10 mm",
+      "L304: ], resulting in nearly identical masses (minor deviations only). Three samples were printed for each different cross-sectioned lattice structures. The octet lattices with circular cross-section had a strut diameter of 0.87 mm [",
+      "L321: Quasi-static compression tests were performed using an MTS universal testing machine (MTS, Istanbul, T\u00fcrkiye) equipped with a 25 kN-load cell, which provided sufficient accuracy and resolution for the measured force range. The tests were conducted under displacement-controlled loading, with the crosshead velocity set to 0.01 mm/s, corresponding to an average engineering strain rate of 0.001 s",
+      "L323: based on the initial specimen height (10 mm). The experimental configuration and measurement protocol followed the same procedure as described in our earlier work ["
+    ],
+    "key_performance_lines": [
+      "L1: The Role of Cross-Sectional Design and Orientation in Governing Energy Absorption of Additively Manufactured Polyamide 12 (PA12) Octet Lattices - PMC",
+      "L32: The Role of Cross-Sectional Design and Orientation in Governing Energy Absorption of Additively Manufactured Polyamide 12 (PA12) Octet Lattices",
+      "L136: ]. Research indicates that such modifications can yield increases in energy absorption capacity by up to 110%, highlighting the impact of controlled accumulation of structural density on performance [",
+      "L553: Hence, the rotated configuration (major axis aligned with the loading direction) theoretically supports up to four times higher Euler buckling load, consistent with the experimentally observed 15\u201320% increase in plateau stress and specific energy absorption (SEA).",
+      "L776: Previous research on PA12-based lattice structures provides valuable context for interpreting the SEA values obtained in this study. Khiavi and Sadeghi ["
+    ]
+  },
+  {
+    "id": "P37",
+    "bib_key": "Schneider2023_P37",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Comparative performance evaluation of microarchitected lattices processed via SLS, MJ, and DLP 3D printing methods: Experimental investigation and modelling",
+    "authors": [
+      "Johannes Schneider",
+      "Shanmugam Kumar"
+    ],
+    "year": 2023,
+    "journal": "Journal of Materials Research and Technology",
+    "volume": "26",
+    "issue": null,
+    "pages": "7182-7198",
+    "doi": "10.1016/j.jmrt.2023.09.061",
+    "cited_by": 62,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P37_pa12_sls_mjf.txt",
+    "key_material_process_lines": [
+      "L29: PlasGray\u2122 (photo-resin based plastic), PA12 (Nylon) and VeroWhite (photo-resin based",
+      "L34: tices compete with the Gyroid lattices. For Gyroid lattices made of PA12 with a relative",
+      "L35: density of 0.23, an energy absorption ef\ufb01ciency of 68% was observed. Design maps are",
+      "L39: Drucker-Prager, and concrete damage plasticity material models for PlasGray, PA12, and"
+    ],
+    "key_geometry_test_lines": [
+      "L62: achieved [1e4]. They are optimised at the unit cell (represen-",
+      "L204: Fig. 1 e Different 3D printed lattice structures of size 20 \u00a3 20 \u00a3 20 mm3 using PlasGray\u2122 with increasing relative density",
+      "L305: low relative density lattices and is up to 6 /C2 6 /C2 6 for high",
+      "L306: relative density lattices (Fig. 1). This results in a unit cell size,"
+    ],
+    "key_performance_lines": [
+      "L35: density of 0.23, an energy absorption ef\ufb01ciency of 68% was observed. Design maps are",
+      "L147: resistance and energy absorption up to 250% compared to",
+      "L433: ported elsewhere [43]. The energy absorption ef\ufb01ciency is",
+      "L482: modulus of the bulk material was determined as 1061 MPa,",
+      "L575: and linear elastic behaviour with Young's modulus of 1.5 GPa"
+    ]
+  },
+  {
+    "id": "P38",
+    "bib_key": "Kohutiar2025_P38",
+    "category": "PA12 SLS / MJF Polymer & AM Processes",
+    "title": "Comprehensive Review: Technological Approaches, Properties, and Applications of Pure and Reinforced Polyamide 6 (PA6) and Polyamide 12 (PA12) Composite Materials",
+    "authors": [
+      "Marcel Kohutiar",
+      "Lucia Kako\u0161ov\u00e1",
+      "Michal Krba\u0165a",
+      "R\u00f3bert Jan\u00edk",
+      "Jozef Jaroslav Fekia\u010d",
+      "Alena Breznick\u00e1",
+      "Maro\u0161 Eckert",
+      "Pavol Miku\u0161"
+    ],
+    "year": 2025,
+    "journal": "Polymers",
+    "volume": "17",
+    "issue": "4",
+    "pages": "442",
+    "doi": "10.3390/polym17040442",
+    "cited_by": 133,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P38_pa12_sls_mjf_PMC11859968.txt",
+    "key_material_process_lines": [
+      "L1: Comprehensive Review: Technological Approaches, Properties, and Applications of Pure and Reinforced Polyamide 6 (PA6) and Polyamide 12 (PA12) Composite Materials - PMC",
+      "L32: Comprehensive Review: Technological Approaches, Properties, and Applications of Pure and Reinforced Polyamide 6 (PA6) and Polyamide 12 (PA12) Composite Materials",
+      "L132: PA6, PA12, mechanical properties, material properties, structure",
+      "L143: Polyamides, particularly PA6 and PA12, are among the key materials utilized in additive manufacturing ["
+    ],
+    "key_geometry_test_lines": [
+      "L149: ]. Conversely, PA12 excels in thermal stability, low porosity, and manufacturing flexibility, enabling its extensive use in aerospace and biomedical fields [",
+      "L185: ]. PA12, on the other hand, is ideal for applications requiring high precision and low porosity, such as medical devices or aerospace components [",
+      "L269: Dynamic loading and fatigue are critical factors affecting the lifespan of PA6 composites in applications where components are subjected to cyclic. Research indicates that reinforcement significantly reduces susceptibility to fatigue failure. For instance, glass beads in PA6 enhance fatigue resistance by evenly distributing stress within the matrix [",
+      "L608: One of the critical issues with PA6/CF composites is porosity, which can reach up to 12% in 3D-printed materials. This porosity reduces mechanical properties, such as tensile and flexural strength, by up to 30%. However, techniques like compression molding (CM) can lower the pore content to 6% and significantly improve mechanical parameters\u2014transverse tensile strength increases by 78%, and flexural strength by 93% ["
+    ],
+    "key_performance_lines": [
+      "L497: ). This method ensures uniform fiber distribution within the matrix, achieving high interfacial adhesion between the fibers and the polymer. It has been found that adding carbon fibers to PA6 increases the elastic modulus and tensile strength, while reducing elongation at break, indicating an increase in material stiffness [",
+      "L597: PA6CF composites combine the excellent properties of the PA6 matrix and carbon fibers, ensuring high durability. The thermal stability of the composites is enhanced due to the fibers, which degrade at elevated temperatures. Mechanical properties, such as tensile strength and elastic modulus, are improved, although higher stiffness results in reduced elongation at break.",
+      "L1020: ]. These experiments have shown that the addition of carbon fibers to PA12 brings significant improvements in mechanical properties, such as tensile strength, modulus of elasticity, and creep resistance, while maintaining the necessary flexibility and moldability for additive manufacturing [",
+      "L1207: Polyamide 6 (PA6) and polyamide 12 (PA12) possess distinct properties that make them suitable for specific applications. PA12 excels in low moisture absorption, chemical resistance, and dimensional stability, whereas PA6 offers higher tensile strength and elastic modulus, making it essential for mechanically demanding applications.",
+      "L1213: Higher modulus of elasticity: Increasing the modulus of elasticity above 2.5 GPa (PA6) and 3.0 GPa (PA12) will ensure their suitability for applications requiring high stiffness, such as in engineering and robotics."
+    ]
+  },
+  {
+    "id": "P39",
+    "bib_key": "Lee2022_P39",
+    "category": "PA12 SLS / MJF Polymer & AM Processes",
+    "title": "Experimental Characterisation and Finite Element Modelling of Polyamide-12 Fabricated via Multi Jet Fusion",
+    "authors": [
+      "Kok Peng Marcian Lee",
+      "Mladenko Kajtaz"
+    ],
+    "year": 2022,
+    "journal": "Polymers",
+    "volume": "14",
+    "issue": "23",
+    "pages": "5258",
+    "doi": "10.3390/polym14235258",
+    "cited_by": 20,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P39_pa12_sls_mjf_PMC9738344.txt",
+    "key_material_process_lines": [
+      "L96: Although it is a relatively new AM approach, several studies have been undertaken to investigate the properties and applications of MJF-fabricated PA12 parts [",
+      "L125: ] developed a numerical model describing the ductile behaviour of selectively sintered PA12, while [",
+      "L127: ] fitted experimental data to the Chaboche model with the Gurson\u2013Tvergaard\u2013Needleman damage model to describe the tensile behaviour of the same material. However, the literature on finite element modelling of MJF-fabricated PA12 is lacking. Based on tensile stress\u2013strain data, MJF-fabricated PA12 had been modelled in the commercial finite element analysis (FEA) package\u2014Abaqus [",
+      "L133: PA12 powder (commercial name: HP 3D High Reusability PA12) was provided by HP. It is reported to have the following properties: particle size of 60 \u03bcm, melting point of 187 \u00b0C, and print density of 1.01 g/cm"
+    ],
+    "key_geometry_test_lines": [
+      "L142: ) were evaluated at a cross-head speed of 5 mm/min at ambient temperature.",
+      "L153: ) were evaluated at a cross-head speed of 1.3 mm/min at ambient temperature.",
+      "L158: 2.3. Test Specimen Preparation",
+      "L519: Jia L.-J., Kuwamura H. Prediction of Cyclic Behaviors of Mild Steel at Large Plastic Strain Using Coupon Test Results. Eng. Struct. 2014;10:04013056. doi: 10.1061/(ASCE)ST.1943-541X.0000848."
+    ],
+    "key_performance_lines": [
+      "L112: ]. However, the authors observed that flexural strength and flexural modulus had both varied by up to 30% depending on the print orientation. Elongation at break had also varied by up to 40%, with horizontally built specimens recording the lowest values. In a separate study, no significant anisotropy was also found when comparing horizontally and vertically built specimens [",
+      "L116: ], these authors had reported a 20% higher elongation at break for horizontal specimens when compared to vertical ones. In a third study, it was reported that vertically built specimens had displayed slightly higher tensile strength and tensile modulus, but lower elongation at break, when compared to horizontally built specimens [",
+      "L137: Mechanical property testing was conducted with an Instron Universal Test Instrument, Model 5900R, with 30 kN load cell. Uni-axial tensile testing was performed using Type-I dumbbell-shaped test bars in accordance with ASTM D638-97. The Instron model XL (long travel) extensometer with a gauge length of 50 mm was used for strain measurement. The Young\u2019s modulus (",
+      "L148: for modulus measurement in accordance with ASTM D695-15. The compressive modulus (",
+      "L370: To validate the material model, a simulation of a three-point bending test was performed and compared against experimental data. We observe that the simulations are in good agreement with the experimental results. Although the FEA approach underestimated flexural modulus by 14%, predicted flexural strength only differed by 5% ("
+    ]
+  },
+  {
+    "id": "P40",
+    "bib_key": "PerezBarcenilla2023_P40",
+    "category": "PA12 SLS / MJF Polymer & AM Processes",
+    "title": "Applicability of a Material Constitutive Model Based on a Transversely Isotropic Behaviour for the Prediction of the Mechanical Performance of Multi Jet Fusion Printed Polyamide 12 Parts",
+    "authors": [
+      "Sergio Perez-Barcenilla",
+      "Xabier Cearsolo",
+      "Amaia Aramburu",
+      "Ruben Castano-Alvarez",
+      "Juan R. Castillo",
+      "Jorge Gayoso"
+    ],
+    "year": 2023,
+    "journal": "Polymers",
+    "volume": "16",
+    "issue": "1",
+    "pages": "56",
+    "doi": "10.3390/polym16010056",
+    "cited_by": 10,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P40_pa12_sls_mjf_PMC10780423.txt",
+    "key_material_process_lines": [
+      "L149: ], MJF, introduced in 2014 [",
+      "L153: ]. Moreover, according to HP Inc., MJF can achieve production speeds up to 10 times faster than other additive processes, such as Fused Deposition Modeling (FDM) or SLS [",
+      "L157: schematically illustrates the various phases of the MJF printing process. In this process, printing begins with the deposition of a thin layer (80 \u00b5m) of powder within the build chamber (",
+      "L189: ]. Typically, the powder used in MJF printing processes consists of approximately 20% virgin powder and 80% recycled powder."
+    ],
+    "key_geometry_test_lines": [
+      "L1126: After completing the initial test, the samples underwent a second test up until failure, at a strain rate of 5 mm/min, yielding stress-strain curves. Stress values were determined using the area of the initial cross-section of the sample, while strain was calculated based on the displacement of the grips of the testing machine, using an initial grip distance value,",
+      "L1522: * samples tested at 5 mm/min.",
+      "L1678: With regard to the mechanical tests on the printed handles, the curves illustrating the time-dependent evolution of the load to be applied by the testing device to generate the defined displacement profile (maximum vertical displacement of 50 mm, at a strain rate of 5 mm/min) of each test specimen (1-H, 2-H and 5-H), are shown in",
+      "L1683: Load-time curves from mechanical tests on printed handles (strain rate = 5 mm/min)."
+    ],
+    "key_performance_lines": [
+      "L262: ] assessed the impact of ageing on the tensile mechanical properties of MJF-printed PA12 parts. Test results after one day of storage indicated that the X-axis had the highest values for both tensile strength and elongation at break, while the tensile modulus values were similar across the three different build orientations that were analysed.",
+      "L1085: ] were performed to determine the tensile elastic parameters that will characterise the behaviour of the MJF-printed PA12 within the linear elastic range, assuming a transversely isotropic behaviour. Those parameters included the elastic modulus on the plane of isotropy (",
+      "L1130: Shear tests, as specified in ASTM D5379/D5379M, were performed to determine the shear elastic parameters that will characterise the behaviour of the MJF-printed PA12 within the linear elastic range, assuming a transversely isotropic behaviour. Those parameters included the shear modulus on the plane of isotropy (",
+      "L1354: The results of this study with regard to the tensile mechanical properties of MJF-printed PA12 revealed lower values for both the tensile strength and the elastic modulus, as well as elongation at break when compared to the data supplied by HP Inc. [",
+      "L1633: The shear properties of the MJF-printed PA12 showed a noticeable reduction in anisotropy when compared to the tensile properties. Almost identical shear modulus values were observed on both the plane of isotropy (YX and XY orientations) and the vertical planes (ZY and ZX orientations). Slightly higher shear strength values (6.7% increase) were also recorded on the vertical planes."
+    ]
+  },
+  {
+    "id": "P43",
+    "bib_key": "Dwyer2023_P43",
+    "category": "TPU Impact Cushioning & Cyclic Recovery",
+    "title": "Impact Performance of 3D Printed Spatially Varying Elastomeric Lattices",
+    "authors": [
+      "Charles M. Dwyer",
+      "Jose Gonzalo Carrillo",
+      "Jos\u00e9 \u00c1ngel Pe\u00f1a",
+      "Carolyn Carradero Santiago",
+      "Eric W. MacDonald",
+      "Jerry Rhinehart",
+      "Reed M. Williams",
+      "Mark Burhop"
+    ],
+    "year": 2023,
+    "journal": "Polymers",
+    "volume": "15",
+    "issue": "5",
+    "pages": "1178",
+    "doi": "10.3390/polym15051178",
+    "cited_by": 29,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P43_tpu_impact_PMC10007455.txt",
+    "key_material_process_lines": [
+      "L394: ]. Kelvin cell lattices are dependent on certain scaling relationships to determine their properties. As relative density increases, the stiffness and strength of a Kelvin cell lattice do not increase as rapidly as that of an Octet-truss structure (scaling constants of 1.60 and 1.63 to 1.77 and 1.88, respectively) [",
+      "L485: 2.3. Thermoplastic Material Extrusion of Ultimaker\u2122 TPU",
+      "L486: Lattices made from Ultimaker\u2122 TPU (thermoplastic polyurethane) filament were printed at Siemens in Princeton, New Jersey on an Ultimaker\u2122 3 Extended (UM3x) material extrusion printer (Utrecht, Netherlands), the printer properties and operation parameters of which are as in",
+      "L488: . A 0.4 mm (Type AA) nozzle was used. Prints required between six and eight hours at 100% infill density for struts and beams. The UM3x is a Bowden-tube-type printer, so printing soft filaments poses some challenges; however, with some tuning of print speed, no retraction, bridging and coasting settings on, and reducing the fan speed, good results were possible."
+    ],
+    "key_geometry_test_lines": [
+      "L394: ]. Kelvin cell lattices are dependent on certain scaling relationships to determine their properties. As relative density increases, the stiffness and strength of a Kelvin cell lattice do not increase as rapidly as that of an Octet-truss structure (scaling constants of 1.60 and 1.63 to 1.77 and 1.88, respectively) [",
+      "L532: ). The testing consisted of impacting the samples at different heights using a 4.8 kg impactor mass as shown in",
+      "L606: shows the full representation of the mesh considered for the non-graded geometry, which includes a bottom plate, the lattice itself, and an impactor. The bottom plate was fully restricted, and the impactor moved only in the y-direction; both were modeled as rigid bodies with structural steel material properties (E = 210 GPa, \u03c1 = 7850 kg/m",
+      "L614: ]. A mass point was added to the impactor to match the 4.66 kg of the actual impactor, and standard earth gravity was considered. Initial velocity of 1.1 m/s was assigned to the impactor, which was assumed as the impact velocity from a 50 mm drop height."
+    ],
+    "key_performance_lines": [
+      "L187: The complex geometric configurations enabled by additive manufacturing include both regular periodic lattices and irregular stochastic foams. By controlling the distribution of mass throughout a 3D volume, the mechanical properties can be tailored. This includes changes to a customized and intentional anisotropic modulus and strength as well as to energy absorption [",
+      "L633: c,d also show that the maximum impact force was reached between 5\u201313 ms, a shorter-range time than the observed on the SIL30 (15\u201324 ms). The response of this stiffer material suggests that although the material can be subjected to higher impact forces, the energy absorption performance is limited under low-energy impact events.",
+      "L665: Absorbed energy at the densification point of impact force for the SIL30 and ULTI materials based on the vertically-graded and non-graded configurations, normalized by mass (bars). Elastic Young\u2019s Modulus is shown by the dashed circles and dashed axis on the right side to compare material stiffness as well.",
+      "L668: ] on the energy absorption and low velocity behavior of thermoplastic polyurethane foams with densities of 220 kg/m",
+      "L808: Habib F.N., Iovenitti P., Masood S.H., Nikzad M. Fabrication of Polymeric Lattice Structures for Optimum Energy Absorption Using Multi Jet Fusion Technology. Mater. Des. 2018;155:86\u201398. doi: 10.1016/j.matdes.2018.05.059."
+    ]
+  },
+  {
+    "id": "P44",
+    "bib_key": "Nashar2021_P44",
+    "category": "Hierarchical & Hybrid Truss-Shell Architectures",
+    "title": "Design of Hierarchical Architected Lattices for Enhanced Energy Absorption",
+    "authors": [
+      "Mohamad Al Nashar",
+      "Alok Sutradhar"
+    ],
+    "year": 2021,
+    "journal": "Materials",
+    "volume": "14",
+    "issue": "18",
+    "pages": "5384",
+    "doi": "10.3390/ma14185384",
+    "cited_by": 41,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P44_tpu_impact_PMC8470769.txt",
+    "key_material_process_lines": [
+      "L98: ]. Additive manufacturing has opened up new possibilities for designing new lattice architecture. Additively manufactured lattices have demonstrated high energy absorption performance that scales exponentially with the relative density in the order of 2.5\u20133 [",
+      "L182: TPU 85A, E = 12 MPa [",
+      "L184: ], density 1.12 g/cc",
+      "L206: A material characterization study was carried out on a NinjaFlex thermoplastic polyurethane (TPU) 85A filament (NinjaTek, D = 2.85 mm) by conducting a tensile test of a dog bone specimen. The specimen is loaded in tension until failure."
+    ],
+    "key_geometry_test_lines": [
+      "L98: ]. Additive manufacturing has opened up new possibilities for designing new lattice architecture. Additively manufactured lattices have demonstrated high energy absorption performance that scales exponentially with the relative density in the order of 2.5\u20133 [",
+      "L206: A material characterization study was carried out on a NinjaFlex thermoplastic polyurethane (TPU) 85A filament (NinjaTek, D = 2.85 mm) by conducting a tensile test of a dog bone specimen. The specimen is loaded in tension until failure.",
+      "L232: and the energy absorbed during the low strain rate (20 mm/s) compression as:",
+      "L291: 3.2. Effect of Unit Cell Geometry on Energy Absorption"
+    ],
+    "key_performance_lines": [
+      "L98: ]. Additive manufacturing has opened up new possibilities for designing new lattice architecture. Additively manufactured lattices have demonstrated high energy absorption performance that scales exponentially with the relative density in the order of 2.5\u20133 [",
+      "L127: ] demonstrated a reduction in von Mises stress and an increase in energy absorption for the second order hierarchical 2D tubular structure when compared to the first order tabular model. Additionally, it has been shown that 2D hierarchical honeycombs can provide twice the energy absorption when compared to regular 2D honeycomb structures [",
+      "L217: Thus, if the stresses in the lattice are under 3 MPa and nonlinearity exists, one can relate that to geometric nonlinearity effects (buckling, large displacements) and boundary condition nonlinearity effects (contact). The experimental Young\u2019s modulus was found to be 15 MPa, which is close to the manufacturer\u2019s specification of 12 MPa [",
+      "L221: 3.1. Effect of Hierarchical Order on Energy Absorption",
+      "L258: summarizes the energy absorption of each lattice at the 35 N load mark using Equation (2)."
+    ]
+  },
+  {
+    "id": "P45",
+    "bib_key": "Ma2023_P45",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Compression and energy absorption properties of the truss-like lightweight materials based on symmetric groups",
+    "authors": [
+      "Zhenhao Ma",
+      "Wensuo Ma",
+      "Zhenyu Ma",
+      "Zhaohua Huang",
+      "Liguang Yang",
+      "Yonghao Xu"
+    ],
+    "year": 2023,
+    "journal": "Materials Research Express",
+    "volume": "10",
+    "issue": "1",
+    "pages": "016504-016504",
+    "doi": "10.1088/2053-1591/acaef2",
+    "cited_by": 7,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P45_hybrid_hier.txt",
+    "key_material_process_lines": [
+      "L235: the strut was set as 45\u00b0, then the relative density of the hexagonal prism TLM\u2019s meso-structure could be obtained",
+      "L390: and all the FEA models were given the input material properties based on Liu\u2019s study [17]: the density of the",
+      "L391: matrix material was 2.67 g cm\u22123; the elastic modulus was 60 GPa; the Poisson\u2019s ratio was 0.3; the yield strength",
+      "L459: the relative density of the structures, and r was the density of the A1Si10Mg alloy."
+    ],
+    "key_geometry_test_lines": [
+      "L235: the strut was set as 45\u00b0, then the relative density of the hexagonal prism TLM\u2019s meso-structure could be obtained",
+      "L444: these errors may be caused by the following: (1) with the increase of the strut diameter, the deformation caused",
+      "L459: the relative density of the structures, and r was the density of the A1Si10Mg alloy.",
+      "L770: According to equation (17), the relationships between the compression property and relative density of each"
+    ],
+    "key_performance_lines": [
+      "L41: superior energy absorption property [1, 2]. Among these essential performance, compression and energy",
+      "L52: with different types of RVUs exhibited different compressive behavior and energy absorption capacity [16\u201319].",
+      "L240: 3. Compression and energy absorption properties analysis of TLM",
+      "L391: matrix material was 2.67 g cm\u22123; the elastic modulus was 60 GPa; the Poisson\u2019s ratio was 0.3; the yield strength",
+      "L393: and the tangent modulus of the material was set to 0, which meant the matrix material was ideal elastic-plastic"
+    ]
+  },
+  {
+    "id": "P46",
+    "bib_key": "Loyola2026_P46",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Topology-Driven Compression and Energy Absorption of PLA-Lattice-Reinforced Mortar",
+    "authors": [
+      "Miguel Loyola",
+      "C\u00e9sar Garrido",
+      "Marian Valenzuela",
+      "V\u00edctor Tuninetti",
+      "Rodrigo Valle"
+    ],
+    "year": 2026,
+    "journal": "Materials",
+    "volume": "19",
+    "issue": "18",
+    "pages": "3932",
+    "doi": "10.3390/ma19183932",
+    "cited_by": 0,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P46_hybrid_hier_PMC13608665.txt",
+    "key_material_process_lines": [
+      "L1040: The overall mechanical response differed considerably among the five architectures studied. Young\u2019s modulus increased from 45.17 MPa for the auxetic structure (",
+      "L1048: ), while the apparent yield stress ranged from 1.06 MPa to 1.65 MPa. Despite these differences in stiffness and strength, all standalone structures exhibited relatively limited post-yield deformation and low energy absorption density. In particular, the auxetic (",
+      "L1308: auxetic configuration exhibited the highest mean energy absorption density (0.225 \u00b1 0.018 MJ/m",
+      "L1514: Zhang Y., Li N. Data-driven design for additive manufacturing of energy absorption lattice structures with variable density. Mater. Des. 2025;259:114761. doi: 10.1016/j.matdes.2025.114761."
+    ],
+    "key_geometry_test_lines": [
+      "L347: 56 mm) of all cellular reinforcements were kept constant to ensure an identical contact area within the mortar specimens. Likewise, the dimensions of the unit cell, the strut thickness, the number of cells, and the casting material remained unchanged throughout the experimental program. Therefore, the angle of the struts (",
+      "L1430: He S., Chen Y., Liang M., Yang E.H., Schlangen E. Distribution of porosity surrounding a microfiber in cement paste. Cem. Concr. Compos. 2023;142:105188. doi: 10.1016/j.cemconcomp.2023.105188."
+    ],
+    "key_performance_lines": [
+      "L940: ; numerically, 1 MPa is equivalent to 1 MJ/m",
+      "L966: is obtained in J/g. Each test configuration was evaluated using three independent specimens, and the reported mechanical properties correspond to mean values with their respective standard deviations. In total, 33 compression tests were conducted, comprising five standalone cellular configurations, five mortar\u2013cellular composite configurations, and one unreinforced mortar control.",
+      "L1040: The overall mechanical response differed considerably among the five architectures studied. Young\u2019s modulus increased from 45.17 MPa for the auxetic structure (",
+      "L1048: ), while the apparent yield stress ranged from 1.06 MPa to 1.65 MPa. Despite these differences in stiffness and strength, all standalone structures exhibited relatively limited post-yield deformation and low energy absorption density. In particular, the auxetic (",
+      "L1058: among the standalone lattices was only 0.023 \u00b1 0.004 MJ/m"
+    ]
+  },
+  {
+    "id": "P47",
+    "bib_key": "Nam2023_P47",
+    "category": "Hierarchical & Hybrid Truss-Shell Architectures",
+    "title": "3D printed octet plate-lattices for tunable energy absorption",
+    "authors": [
+      "Ryan Nam",
+      "Michael B. Jakubinek",
+      "Hamed Niknam",
+      "Meysam Rahmat",
+      "Behnam Ashrafi",
+      "Hani E. Naguib"
+    ],
+    "year": 2023,
+    "journal": "Materials & Design",
+    "volume": "228",
+    "issue": null,
+    "pages": "111835-111835",
+    "doi": "10.1016/j.matdes.2023.111835",
+    "cited_by": 63,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P47_hybrid_hier.txt",
+    "key_material_process_lines": [
+      "L119: dynamic loads [17\u201321]. Continuous density graded honeycomb",
+      "L122: the uniform density version [22]. Structures combining grading",
+      "L125: density grading of 3D printed architected lattices was shown to",
+      "L133: absorption ef\ufb01ciency ranges [26]. At a relative density of 0.33,"
+    ],
+    "key_geometry_test_lines": [
+      "L45: /C15 The in\ufb02uence of lattice unit cell",
+      "L133: absorption ef\ufb01ciency ranges [26]. At a relative density of 0.33,",
+      "L142: strut diameter [28]. The applied stiffness-based size optimization",
+      "L158: and stronger the same relative density [40]. The closed wall octet"
+    ],
+    "key_performance_lines": [
+      "L27: 3D printed octet plate-lattices for tunable energy absorption",
+      "L32: 3D printed octet plate-lattices for tunable energy absorption",
+      "L73: behavior reveals a near 10% increase of speci\ufb01c energy absorption (SEA) in the plate thickness graded",
+      "L126: increase their stiffness and energy absorption capabilities [25].",
+      "L134: 90% energy absorption ef\ufb01ciency could be exhibited in the archi-"
+    ]
+  },
+  {
+    "id": "P48",
+    "bib_key": "Davami2019_P48",
+    "category": "Lattice Compression & AM Energy Absorption",
+    "title": "Dynamic energy absorption characteristics of additively-manufactured shape-recovering lattice structures",
+    "authors": [
+      "Keivan Davami",
+      "Mehrdad Mohsenizadeh",
+      "Michael Munther",
+      "Tyler Palma",
+      "Ali Beheshti",
+      "Kasra Momeni"
+    ],
+    "year": 2019,
+    "journal": "Materials Research Express",
+    "volume": "6",
+    "issue": "4",
+    "pages": "045302-045302",
+    "doi": "10.1088/2053-1591/aaf78c",
+    "cited_by": 54,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P48_hybrid_hier.txt",
+    "key_material_process_lines": [
+      "L78: stiffness and low density [49\u201351]. Additively-manufactured metamaterials with complex structures and micro",
+      "L98: printed in an inverted stereolithography system (Form 2 Desktop SLA 3D Printer, Formlabs Inc., USA). Since",
+      "L159: Young\u2019s modulus, ultimate strength, and necking strain. Figure 2(c) shows the results of the tensile tests for the",
+      "L161: resin (ET \uf0a0=\uf0a00.5 GPa). These values are comparable with those reported by the manufacturer. It is noted in the"
+    ],
+    "key_geometry_test_lines": [
+      "L97: work, the stretch-dominated structures with an octet-truss unit cell were designed in SolidWorks and 3D",
+      "L102: 40\uf0a0\u00d7\uf0a040\uf0a0\u00d7\uf0a040 mm, with eight\u20145mm\uf0a0\u00d7\uf0a05mm\uf0a0\u00d7\uf0a05 mm unit cells repeated along each edge, creating a cube.",
+      "L108: An Instron 5969 dual column universal testing machine was used for the uniaxial strain rate-controlled",
+      "L143: The unit cell of the macrolattice structures and a representative of the 3D printed Tough specimen are illustrated"
+    ],
+    "key_performance_lines": [
+      "L73: Cellular materials are known for their potential in dynamic energy absorption [37\u201345]. Metamaterials, a",
+      "L77: for blast protection [46, 47] and impact energy absorption applications [48], while maintaining a relatively high",
+      "L159: Young\u2019s modulus, ultimate strength, and necking strain. Figure 2(c) shows the results of the tensile tests for the",
+      "L276: forces. A viscoelastic Kelvin-Voigt model material was considered with a Young\u2019s modulus of 1.88 GPa, a",
+      "L313: resistance as compared to the Gray polymer structure, with an observed peak energy absorption of 4.5 J when"
+    ]
+  },
+  {
+    "id": "P49",
+    "bib_key": "ElAsfoury2026_P49",
+    "category": "TPMS Sheet vs Strut Lattices",
+    "title": "Orientation driven design and mechanical optimization of gyroid TPMS lattice structures",
+    "authors": [
+      "Mohamed S. El\u2010Asfoury",
+      "Nehal E. El-Bedwehy",
+      "Mostafa H. Shazly",
+      "Ahmed Elkaseer"
+    ],
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "pages": "4373-4373",
+    "doi": "10.1038/s41598-026-35201-5",
+    "cited_by": 42,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P49_graded_tpms_PMC12864783.txt",
+    "key_material_process_lines": [
+      "L122: . Yang et al. designed Gyroid cellular structures with density gradients varying from 20% to 10% along specific axes, demonstrating enhanced energy absorption capacities and improved large-strain deformation protection before densification compared to uniformly structured counterparts",
+      "L282: The designs of gyroid structures have been exported from nTopology\u00a9 program as .stl files. The printing process is performed using the FFF process by a Creality Ender-3 S1 Pro printer with a 0.2 mm nozzle for optimal results. All designed structures (original Gyroid and 5-oriented gyroid) are fabricated using eSUN\u2122 PLA+. Figure",
+      "L344: ) Stress\u2013strain curve of a 3D-printed dog-bone sample (PLA), the sample geometry is shown in the inset.",
+      "L348: The material behavior was modeled as an elastic-plastic material model, based on experimental tensile test data of standard PLA specimens. The assigned material properties for PLA were: Young\u2019s modulus = 1031 MPa, Poisson\u2019s ratio = 0.34, and yield strength = 30.1 MPa, which are consistent with values reported previously"
+    ],
+    "key_geometry_test_lines": [
+      "L204: illustrates the variations in unit cell orientation angles. In model G1, for example, the",
+      "L218: -axis vector directions, resulting in tailored orientation of the unit cell. These configurations include in-plane rotations (rotation occurs within a given global plane, e.g., G1, G2), out-of-plane rotations (a component that extends into another axis, e.g., G3, G5), and compound diagonal alignments across multiple global planes (e.g., G4), as shown in Fig.",
+      "L220: b. The angle between the unit cell build axis and the z-axis changed approximately from 0 to 30, 60, 90, 120\u00b0, and 180\u00b0, for models G0, G1, G2, G3, G4, and G5, respectively. The variation in building directions fundamentally alters the internal channel alignment and surface normal vectors, thereby enabling control over structural anisotropy, load path distribution, and energy absorption characteristics.",
+      "L228: A compression test specimen with dimensions of 12 \u00d7 12 \u00d7 20 mm (+ 2 mm solid top and bottom plate layers) is designed with a unit cell size of 4 \u00d7 4 \u00d7 4 mm and a wall thickness of 0.4 mm (Fig."
+    ],
+    "key_performance_lines": [
+      "L122: . Yang et al. designed Gyroid cellular structures with density gradients varying from 20% to 10% along specific axes, demonstrating enhanced energy absorption capacities and improved large-strain deformation protection before densification compared to uniformly structured counterparts",
+      "L220: b. The angle between the unit cell build axis and the z-axis changed approximately from 0 to 30, 60, 90, 120\u00b0, and 180\u00b0, for models G0, G1, G2, G3, G4, and G5, respectively. The variation in building directions fundamentally alters the internal channel alignment and surface normal vectors, thereby enabling control over structural anisotropy, load path distribution, and energy absorption characteristics.",
+      "L314: ) was determined from the intersection of the stress-strain curve with a line offset by 0.2% strain from the linear region. The peak stress (\u03c3",
+      "L320: ) was calculated as the average stress between 20% and 40% strain. Also, the first drop in the stress (after the peak) was estimated. Energy absorption per unit volume, W, was computed using the following relation:",
+      "L348: The material behavior was modeled as an elastic-plastic material model, based on experimental tensile test data of standard PLA specimens. The assigned material properties for PLA were: Young\u2019s modulus = 1031 MPa, Poisson\u2019s ratio = 0.34, and yield strength = 30.1 MPa, which are consistent with values reported previously"
+    ]
+  },
+  {
+    "id": "P50",
+    "bib_key": "Rahman2021_P50",
+    "category": "Functionally Graded Metamaterials",
+    "title": "Energy Absorption and Mechanical Performance of Functionally Graded Soft\u2013Hard Lattice Structures",
+    "authors": [
+      "Hafizur Rahman",
+      "Ebrahim Yarali",
+      "Ali Zolfagharian",
+      "Ahmad Serjouei",
+      "Mahdi Bodaghi"
+    ],
+    "year": 2021,
+    "journal": "Materials",
+    "volume": "14",
+    "issue": "6",
+    "pages": "1366",
+    "doi": "10.3390/ma14061366",
+    "cited_by": 105,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P50_graded_tpms_PMC8000776.txt",
+    "key_material_process_lines": [
+      "L145: Today, to produce advanced mechanical meta-materials, additive manufacturing (AM) technology (or three-dimensional (3D) printing) opens a new window in the production of such sophisticated structures. The most popular AM methods for fabricating lattice structures with geometrical complexity are powder-based (e.g., powder bed laser fusion (PBLF)) and filament-based (e.g., fused deposition modeling (FDM)) [",
+      "L232: . They are made of either soft (TPC) or hard (PA12) materials. Indeed, changing the unit cell size gradually means alerting the relative density of the structures. In sample 2 (",
+      "L252: . In fact, by considering the regular honeycomb structure (sample 1), we design samples 6 and 7 with dual-material structures. As it can be seen in sample 6, half of the honeycomb unit cell (and the whole structure) is made of PA12 and the other side is made of TPC (",
+      "L261: ) polyamide\u2013thermoplastic co-polymer (PA12\u2013TPC) (sample 6) and ("
+    ],
+    "key_geometry_test_lines": [
+      "L232: . They are made of either soft (TPC) or hard (PA12) materials. Indeed, changing the unit cell size gradually means alerting the relative density of the structures. In sample 2 (",
+      "L234: b), the unit cell length is gradually/linearly decreased from the top and bottom towards the center. In sample 3 (",
+      "L236: c), the direction of changes is opposite of the sample 2. It means that the unit cell length is gradually/linearly increased from the perimeter of the structure to center. In sample 4 (",
+      "L238: d), there is a discrete and unidirectional unit cell size in the structures. Finally, in sample 5 ("
+    ],
+    "key_performance_lines": [
+      "L153: ]. Therefore, mechanical performance and energy absorption of two-dimensional (2D) and 3D lattice structures can be tuned by integrating graded size, multiple material (volume fraction of materials, soft-hard interactions and configurations) through rational design and triply periodic minimal surfaces (TPMS) or topology optimization [",
+      "L202: ]. The improvement of energy absorption of 2D lattice structures was experimentally and numerically investigated by gradual changes in the size of the unit cells [",
+      "L218: ]. Sometimes, by taking inspiration from the shape memory effect of smart materials, a reversible energy absorption in meta-materials can be achieved by 4D printing technology [",
+      "L367: Here, the mechanical tensile test and energy absorption of the five types of graded size lattice structures for TPC and PA12 are separately presented. The numerical results including mechanical uniaxial force-displacement and energy absorption and their comparison with the experimental data of the TPC-based structures are shown in",
+      "L445: , respectively. Similar to TPC, it can be seen that the mechanical performance and energy absorption of the structures with graded size are enhanced in comparison to the sample with regular honeycomb cells (sample 1). Regarding"
+    ]
+  },
+  {
+    "id": "P51",
+    "bib_key": "Li2019_P51",
+    "category": "TPMS Sheet vs Strut Lattices",
+    "title": "Comparison of Mechanical Properties and Energy Absorption of Sheet-Based and Strut-Based Gyroid Cellular Structures with Graded Densities",
+    "authors": [
+      "Dawei Li",
+      "Wenhe Liao",
+      "Ning Dai",
+      "Yi Min Xie"
+    ],
+    "year": 2019,
+    "journal": "Materials",
+    "volume": "12",
+    "issue": "13",
+    "pages": "2183",
+    "doi": "10.3390/ma12132183",
+    "cited_by": 244,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P51_graded_tpms_PMC6650998.txt",
+    "key_material_process_lines": [
+      "L110: ] studied the energy absorption capability of 3D printed negative stiffness honeycombs using selective laser sintering (SLS) technology with nylon material. According to the research results, the energy absorption capacity of the optimized negative stiffness honeycomb was comparable to that of the conventional honeycomb structure but has the advantages of being recyclable and reusable. In addition, Bates et al. [",
+      "L112: ] used a fused filament fabrication (FFF) 3D printing of two types of thermoplastic polyurethane (TPU) of hyper-elastic honeycomb structures with different relative densities. Then the in-plane energy absorption capacity of the structure was also studied. Besides, Habib et al. [",
+      "L141: ] and SLM (selective laser melting) Al-Si10-Mg materials [",
+      "L147: ] used SLM technology to fabricate the graded F2BCC lattice structure of Al-12Si material and carried out compression tests. The results also show that the total cumulative energy absorption per unit volume was higher in functionally graded lattice than in uniform lattice. Therefore, the above studies show that the graded structure has better energy absorption capacity than the uniform structure."
+    ],
+    "key_geometry_test_lines": [
+      "L785: Mechanical compression tests were performed to extract the mechanical behaviors of designed specimens. All samples were subjected to compression analysis using a TestResources 313 universal tester (USA) at room temperature with a 10 kN load cell with the crosshead loading rate to 10 mm/min, following the ASTM D695-15 standard ["
+    ],
+    "key_performance_lines": [
+      "L110: ] studied the energy absorption capability of 3D printed negative stiffness honeycombs using selective laser sintering (SLS) technology with nylon material. According to the research results, the energy absorption capacity of the optimized negative stiffness honeycomb was comparable to that of the conventional honeycomb structure but has the advantages of being recyclable and reusable. In addition, Bates et al. [",
+      "L112: ] used a fused filament fabrication (FFF) 3D printing of two types of thermoplastic polyurethane (TPU) of hyper-elastic honeycomb structures with different relative densities. Then the in-plane energy absorption capacity of the structure was also studied. Besides, Habib et al. [",
+      "L116: ] studied the energy absorption properties of a large-scale octet-based cellular structure fabricated by photocuring under reciprocating loading and revealed that the structure could recover its original shape after compression to 70% strain, and the structure energy absorption efficiency is 11% higher than aluminum foam. Besides, Habib et al. [",
+      "L147: ] used SLM technology to fabricate the graded F2BCC lattice structure of Al-12Si material and carried out compression tests. The results also show that the total cumulative energy absorption per unit volume was higher in functionally graded lattice than in uniform lattice. Therefore, the above studies show that the graded structure has better energy absorption capacity than the uniform structure.",
+      "L162: ] evaluated the energy absorption capacity of a uniform sheet-based gyroid based on different scales of Al-Si10-Mg materials made by SLM technology. Abueidda et al. ["
+    ]
+  },
+  {
+    "id": "P52",
+    "bib_key": "Saleh2022_P52",
+    "category": "TPMS Sheet vs Strut Lattices",
+    "title": "Compression Performance and Failure Analysis of 3D-Printed Carbon Fiber/PLA Composite TPMS Lattice Structures",
+    "authors": [
+      "Mustafa Saleh",
+      "Saqib Anwar",
+      "Abdulrahman M. Al-Ahmari",
+      "Abdullah Yahia AlFaify"
+    ],
+    "year": 2022,
+    "journal": "Polymers",
+    "volume": "14",
+    "issue": "21",
+    "pages": "4595",
+    "doi": "10.3390/polym14214595",
+    "cited_by": 161,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P52_graded_tpms_PMC9654767.txt",
+    "key_material_process_lines": [
+      "L4: [title-group] Compression Performance and Failure Analysis of 3D-Printed Carbon Fiber/PLA Composite TPMS Lattice Structures",
+      "L5: [article-title] Compression Performance and Failure Analysis of 3D-Printed Carbon Fiber/PLA Composite TPMS Lattice Structures",
+      "L33: [table-wrap] Table 1 Material compositions [ 31 , 32 ]. Material CAS No. Concentration, Weight % PLA Resin Carbon Fiber PLA 9051-89-02 100 0 PLA + CF (PLA Resin:9051-89-02, CF: 308063-67-4) >80 <20",
+      "L47: [td] (PLA Resin:9051-89-02, CF: 308063-67-4)"
+    ],
+    "key_geometry_test_lines": [
+      "L72: [caption] TPMS design: ( a ) unit cell types, ( b ) lattice structures and dimensions, ( c ) Primitive structure with 6 mm cell size (4 \u00d7 4 \u00d7 8 cells), and ( d ) Primitive structure with 12 mm cell size (2 \u00d7 2 \u00d7 4 cells). The numbers on the designs represent the number of unit cells that occupied the corresponding design along the x, y, and z directions.",
+      "L73: [p] TPMS design: ( a ) unit cell types, ( b ) lattice structures and dimensions, ( c ) Primitive structure with 6 mm cell size (4 \u00d7 4 \u00d7 8 cells), and ( d ) Primitive structure with 12 mm cell size (2 \u00d7 2 \u00d7 4 cells). The numbers on the designs represent the number of unit cells that occupied the corresponding design along the x, y, and z directions.",
+      "L228: [title] 3.1. Relative Density Characteristics",
+      "L321: [caption] Designed and printed TPMS structures at 8 mm cell size and 23% RD: ( a ) Primitive, ( b ) Gyroid, and ( c ) Diamond."
+    ],
+    "key_performance_lines": [
+      "L50: [table-wrap] Table 2 Properties of PLA and PLA + F filaments [ 31 , 32 ]. Properties PLA PLA + CF Density, g/cc 1.24 1.29 Tensile strength at break, MPa 56 48 Tensile Modulus, MPa 2865 4950 Tensile elongation at break, % 8 2",
+      "L226: [{http://www.w3.org/1998/Math/MathML}math] SEA = EA m",
+      "L339: [caption] Compressive modulus of the Diamond, Gyroid, and Primitive structures at ( a ) different RDs while cell size remained at 8 mm and ( b ) different cell sizes while RD% remained at 30%.",
+      "L340: [p] Compressive modulus of the Diamond, Gyroid, and Primitive structures at ( a ) different RDs while cell size remained at 8 mm and ( b ) different cell sizes while RD% remained at 30%.",
+      "L360: [title] 3.4. Specific Energy Absorption"
+    ]
+  },
+  {
+    "id": "P53",
+    "bib_key": "Liu2024_P53",
+    "category": "Eggshell Impact & Fracture Mechanics",
+    "title": "Mechanical design principles of avian eggshells for survivability",
+    "authors": [
+      "Fan Liu",
+      "Xihang Jiang",
+      "Zi Chen",
+      "Lifeng Wang"
+    ],
+    "year": 2024,
+    "journal": "Acta Biomaterialia",
+    "volume": "178",
+    "issue": null,
+    "pages": "233-243",
+    "doi": "10.1016/j.actbio.2024.02.036",
+    "cited_by": 21,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P53_eggshell_mech.txt",
+    "key_material_process_lines": [
+      "L389: and the pore density of the eggshell increases by about 12%[24]. During the incubation, avian",
+      "L521: probability density function. Three different probability density functions with E=0.5, 0.7",
+      "L653: modulus of 30.0 GPa and Poisson\u2019s ratio of 0.3) to define the material property. To get accurate",
+      "L756: [29] H. Rahn, C.V. Paganelli, Shell mass, thickness and density of avian eggs derived from the"
+    ],
+    "key_geometry_test_lines": [
+      "L357: two types of eggshells as shown in Figures S8A, S8B. An impactor with a speed of 2.7m/s hits",
+      "L636: The displacement rate for the compression test was 0.5 mm/min and the strain rate for the tensile",
+      "L642: Figure S10. The impactor moves downwards in the guide rail. Before contacting the eggshell, the",
+      "L809: Figure S2. The geometric parameters of the tensile specimen of the eggshell that used for"
+    ],
+    "key_performance_lines": [
+      "L653: modulus of 30.0 GPa and Poisson\u2019s ratio of 0.3) to define the material property. To get accurate"
+    ]
+  },
+  {
+    "id": "P54",
+    "bib_key": "Trnka2012_P54",
+    "category": "Eggshell Impact & Fracture Mechanics",
+    "title": "Effect of Loading Rate on Hen\u2019s Eggshell Mechanics",
+    "authors": [
+      "Jan Trnka",
+      "J. Buchar",
+      "Libor Severa",
+      "\u0160\u00e1rka Nedomov\u00e1",
+      "Pavla Stoklasov\u00e1"
+    ],
+    "year": 2012,
+    "journal": "Journal of Food Research",
+    "volume": "1",
+    "issue": "4",
+    "pages": "96",
+    "doi": "10.5539/jfr.v1n4p96",
+    "cited_by": 16,
+    "access_status": "FULL_TEXT_LOCAL",
+    "local_full_text_file": "P54_eggshell_mech.txt",
+    "key_material_process_lines": [
+      "L23: (loading rates 0.0167, 0.167, and 1.67 mm/s) and impact of a free-falling cylindrical bar (loading rates up to 17",
+      "L173: Table 3. Results of the compression test. Compression velocity = 1 mm/min (0.0167 mm/s)",
+      "L188: Table 4. Results of the compression test. Compression velocity 10 mm/min (0. 167 mm/s)",
+      "L210: Table 5. Results of the compression test. Compression velocity 100 mm/min (1.67 mm/s)"
+    ],
+    "key_geometry_test_lines": [
+      "L94: (TIRA GmbH, Deutschland). The compression speed 0.0167 m/s is the minimum value achievable at the TIRA",
+      "L173: Table 3. Results of the compression test. Compression velocity = 1 mm/min (0.0167 mm/s)",
+      "L188: Table 4. Results of the compression test. Compression velocity 10 mm/min (0. 167 mm/s)",
+      "L210: Table 5. Results of the compression test. Compression velocity 100 mm/min (1.67 mm/s)"
+    ],
+    "key_performance_lines": []
+  }
+]

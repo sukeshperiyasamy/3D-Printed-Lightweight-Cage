@@ -1,0 +1,1489 @@
+Orientation driven design and mechanical optimization of gyroid TPMS lattice structures - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Sci Rep
+. 2026 Jan 29;16:4373. doi:
+10.1038/s41598-026-35201-5
+Orientation driven design and mechanical optimization of gyroid TPMS lattice structures
+Mohamed S El-Asfoury
+Mohamed S El-Asfoury
+1
+Production Engineering and Mechanical Design Department, Faculty of Engineering, Port Said University, Port Fouad, 42526 Port Said Egypt
+Find articles by
+Mohamed S El-Asfoury
+1
+,
+Nehal E El-Bedwehy
+Nehal E El-Bedwehy
+1
+Production Engineering and Mechanical Design Department, Faculty of Engineering, Port Said University, Port Fouad, 42526 Port Said Egypt
+Find articles by
+Nehal E El-Bedwehy
+1
+,
+Mostafa Shazly
+Mostafa Shazly
+2
+Mechanical Engineering Department, Faculty of Engineering, The British University in Egypt, El-Sherouk City, 11837 Cairo Egypt
+Find articles by
+Mostafa Shazly
+2
+,
+Ahmed Elkaseer
+Ahmed Elkaseer
+1
+Production Engineering and Mechanical Design Department, Faculty of Engineering, Port Said University, Port Fouad, 42526 Port Said Egypt
+2
+Mechanical Engineering Department, Faculty of Engineering, The British University in Egypt, El-Sherouk City, 11837 Cairo Egypt
+Find articles by
+Ahmed Elkaseer
+1,
+2,
+✉
+Author information
+Article notes
+Copyright and License information
+1
+Production Engineering and Mechanical Design Department, Faculty of Engineering, Port Said University, Port Fouad, 42526 Port Said Egypt
+2
+Mechanical Engineering Department, Faculty of Engineering, The British University in Egypt, El-Sherouk City, 11837 Cairo Egypt
+✉
+Corresponding author.
+Received 2025 Jun 26; Accepted 2026 Jan 2; Collection date 2026.
+© The Author(s) 2026
+Open Access
+This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit
+http://creativecommons.org/licenses/by/4.0/
+.
+PMC Copyright notice
+PMCID: PMC12864783  PMID:
+41611782
+Abstract
+Triply Periodic Minimal Surface (TPMS) lattice structures, particularly Gyroid morphologies, are gaining attention for their high specific strength, energy absorption, and geometric adaptability. However, the large body of prior studies has focused on comparing different TPMS topologies or materials, with limited attention to how the build orientation of a single Gyroid structure influences its mechanical behavior. Addressing this gap, this study presents a novel design strategy by systematically varying the build orientation of Gyroid structures fabricated via Fused Filament Fabrication (FFF) using PLA-metal composite. Six models, termed G0 - G5, were created by altering orientation angles relative to the z-axis. Experimental and finite element analyses showed strong agreement and revealed that axially aligned models (G1, G3, G5) achieved significantly higher stiffness, strength, and energy absorption. Homogenization confirmed orientation-dependent anisotropy, and true stress analysis based on CAD-derived cross-sections improved stress accuracy. Increasing wall thickness induced a shift from bending- to stretch- and shear-dominated deformation. Power-law fitting of mechanical properties versus relative density achieved R² > 0.95, validating Gibson-Ashby scaling. These insights support tailored Gyroid designs for crashworthiness, aerospace, automotive and biomedical applications.
+Keywords:
+Triply periodic minimal surfaces (TPMS), Gyroid lattice structures, Structural orientation, Mechanical properties, Finite element analysis (FEA), Fused filament fabrication (FFF)
+Subject terms:
+Mechanical engineering, Polymers
+Introduction
+In a wide range of research domains aimed at mechanical applications, biological, and even aerospace applications, cellular solids demonstrate lightweight and superior energy absorption capability
+1
+,
+2
+. Due to their numerous benefits, including low weight with high specific strength, stiffness, and remarkable energy absorption capabilities, lightweight cellular materials have become widely used
+3
+. Triply Periodic Minimal Surfaces (TPMS) represent a promising class of open-cell cellular materials that have garnered considerable attention in recent years due to their exceptional mechanical and physical properties, coupled with mathematically controllable geometric topology. The essential characteristic of TPMS structures—featuring smooth surfaces with zero mean curvature—effectively mitigates stress concentration phenomena, making them particularly advantageous for engineering applications. TPMS structures exhibit several desirable properties, including high porosity, a large specific surface area, superior specific strength and stiffness, exceptional energy absorption, and fatigue resistance
+4
+. For a wide range of applications, TPMS metamaterials represent an excellent area of study. They are relevant in various disciplines, including thermodynamics (heat sinks)
+5
+, piezoelectricity
+6
+, permeability mechanics, elastic-plastic mechanics, acoustics (sound absorption, sound insulation, and vibration reduction)
+7
+–
+9
+, biomedical applications,
+10
+,
+11
+, among others. By integrating materials, lattice morphologies, volume fractions, and pore sizes, it is possible to create diverse patterns for various applications
+12
+. These advancements pave the way for lattice exploration, enabling the production of lattice structures with properties that surpass those of traditional engineering materials.
+The Gyroid lattice structure, a representative form within the class of TPMS lattice structures, is inspired by biological microstructures, particularly those found in butterfly wings
+13
+. It is distinguished by its exceptional specific strength coupled with low density. Additionally, the gyroid structure offers a comparatively larger connection area than other prevalent TPMS architectures, such as the Schwarz Diamond and Primitive structures, rendering it especially advantageous for fabricating graded cellular materials
+14
+,
+15
+. Yang et al. designed Gyroid cellular structures with density gradients varying from 20% to 10% along specific axes, demonstrating enhanced energy absorption capacities and improved large-strain deformation protection before densification compared to uniformly structured counterparts
+16
+. Furthermore, recent research highlights the Gyroid structure’s significant potential in optimizing energy absorption performance across diverse engineering applications
+17
+. Consequently, advancing the mechanical properties of Gyroid structures remains critically important.
+According to the precision of design of TPMS structures, the additive manufacturing process (AM) is a prime manufacturing processing candidate to produce these structures. It can produce customized designs with a complex curvature, in one operation, with high resolution, and using a wide range of materials
+18
+. One of the popular AM techniques is Fused Filament Fabrication (FFF). The materials used for this technique are mainly thermoplastics such as acrylonitrile butadiene styrene (ABS) and polylactic acid (PLA). Thermoplastic extrusion technologies are now affordable due to their simplicity and the availability of safe and inexpensive materials. In addition, the FFF technique enables fabrication of complex lattice structures using various thermoplastic materials, making it particularly suitable for producing TPMS structures with controlled mechanical properties for diverse engineering applications
+19
+.
+Several studies have been carried out to examine the mechanical properties of TPMS structures. Maskery et al. stated that the number of unit cells in TPMS lattice structures causes an increase in the elastic modulus. It is crucial to note that the applied loading orientation can alter the elastic modulus of the TPMS structure. The orientation of the TPMS geometry is a vital parameter for enhancing the elasticity of the final structure
+20
+. Abueidda et al.
+21
+,
+22
+analyzed the mechanical performance of TPMS structures through experimental and numerical simulation methods. By comparing the mechanical properties of Gyroid, Primitive, an I-graph-wrapped package (IWP)-TPMS structures, it is shown that Gyroid structures have the best energy absorption performance. Also, it achieves the highest strength compared to primitive, IWP, and Neovius structures. The gyroid structure with PLA or carbon fiber/PLA material exhibits better compression and energy absorption
+23
+. Additionally, Gyroid structures with lower densities show a comparatively reduced elastic modulus with stretched behavior
+24
+. According to Feng et al.
+2
+, the strength of the Diamond and Gyroid structure under dynamic loading was higher than the static results, which indicated that the structures present certain strain rate sensitivity. Under quasi-static loading, the Gyroid structure mostly experiences X-shaped deformation, with the shear deformation zone dispersed along the diagonal of the specimen. Rather, the diamond structure’s deformation behavior displays localized shear collapse characteristics, and the specimen’s 45◦ direction is mostly where the shear-like deformation localization region is found. The self-supporting nature of the Gyroid structure with its original form, renowned for its remarkable strength and energy absorption, makes it ideal for 3D printing applications. One of these promising applications is a helmet that was presented by Chao Bao et al.
+25
+. Also, Gyroid structures offer a homogeneous temperature distribution that makes them suitable for heat exchangers and thermal management in electronics cooling
+26
+. According to earlier research, the gyroid structure exhibits attractive mechanical characteristics. Besides, the altering of the main parameters is still a challenging task to optimize the mechanical requirements according to the application.
+Unlike most previous studies that either compared different TPMS topologies or investigated a single build orientation, the present work establishes a systematic orientation-driven design and validation framework for a single Gyroid architecture. Six distinct orientations (G0-G5) were parametrically generated to cover in-plane, out-of-plane, and compound rotations, enabling a quantitative assessment of orientation-induced anisotropy. The originality of this study lies in integrating experimental compression testing, finite element modeling, and directional homogenization to correlate build orientation with stiffness and energy absorption. Furthermore, by employing CAD-derived cross-sectional analysis to calculate true stress, the study ensures direct linkage between design geometry and as-printed performance. This integrated methodology advances the understanding of how additive-manufactured Gyroid lattices can be tailored for orientation-specific mechanical optimization across industrial and biomedical applications. Figure
+1
+shows the sequence of the present study.
+Fig. 1.
+Open in a new tab
+Graphical illustration of the study methodology sequence.
+Methodology and experimental work
+Design of the oriented gyroid
+TPMS lattice structures are defined with three parameters: unit cell type, unit cell size, and wall thickness. As a result, altering one or more of these factors will significantly alter the designed structure. The impact of unit cell orientation and wall thickness on the mechanical characteristics of the developed structures has been investigated in this study. For every design, a new layout is produced by changing the plane angle of the building unit cell about the z-axis. All lattice structures were generated using nTopology software. To achieve various lattice orientations, the local coordinate frame of each gyroid unit cell was systematically redefined. In nTopology, the frame is defined by three mutually perpendicular axes (
+,
+,
+), originating from a common reference point, set here at the global origin (0,0,0). The orientation of each gyroid model (G0–G5) was defined by adjusting the directions of the local
+and
+-axes, while the
+-axis direction is automatically established orthogonal to both
+and
+axes by the software. The specific vectors defining the frame axes for each gyroid model are summarized in Table
+1
+. To quantify the orientation differences between models, the angle between the unit cell planes was determined. Each gyroid orientation can be described by the angle between the normal vectors of its defining planes. The general equation of a plane passing through a point
+with a normal vector (
+) is given by:
+1
+Table 1.
+Frames of the unit cell planes.
+Model
+G0
+G1
+G2
+G3
+G4
+G5
+. axis
+(1,0,0)
+(1,1,0)
+(1,1,0)
+(1,0,0)
+(0,1,1)
+(1,0,1)
+. axis
+(0,1,0)
+(0,0,1)
+(0,1,1)
+(0,1,1)
+(1,1,0)
+(0,1,0)
+Open in a new tab
+To find the angle θ between two different orientations, the angle between their respective normal vectors was calculated using the following relationship:
+2
+Where A and B are the normal vectors derived from the cross product of each model’s frame axes (
+and
+vectors)
+27
+.
+Figure
+2
+illustrates the variations in unit cell orientation angles. In model G1, for example, the
+-axis of the building frame is defined by the vector (1, 1, 0), while the
+-axis is defined by (0, 0, 1). This configuration positions the
+-axis at a 45° angle within the global
+-plane, and aligns the
+-axis vertically along the global
+-direction (Fig.
+2
+a). Consequently, the
+-axis calculated as the cross product of the
+and
+vectors also lie at a 45° angle within the global
+-plane. Each model applies a unique combination of
+- and
+-axis vector directions, resulting in tailored orientation of the unit cell. These configurations include in-plane rotations (rotation occurs within a given global plane, e.g., G1, G2), out-of-plane rotations (a component that extends into another axis, e.g., G3, G5), and compound diagonal alignments across multiple global planes (e.g., G4), as shown in Fig.
+2
+b. The angle between the unit cell build axis and the z-axis changed approximately from 0 to 30, 60, 90, 120°, and 180°, for models G0, G1, G2, G3, G4, and G5, respectively. The variation in building directions fundamentally alters the internal channel alignment and surface normal vectors, thereby enabling control over structural anisotropy, load path distribution, and energy absorption characteristics.
+Fig. 2.
+Open in a new tab
+Different Gyroid unit cells with different orientations (
+a
+) Planes of G0 (green) and G1 (purple), (
+b
+) unit cells with different plane orientations.
+A compression test specimen with dimensions of 12 × 12 × 20 mm (+ 2 mm solid top and bottom plate layers) is designed with a unit cell size of 4 × 4 × 4 mm and a wall thickness of 0.4 mm (Fig.
+3
+). In addition to the original Gyroid structure, five designs of oriented gyroid structures were selected. The design structure was fabricated as 0.4 mm wall thickness and then expanded to 0.6 and 0.8 mm by numerical analysis.
+Fig. 3.
+Open in a new tab
+Designed compression test samples with different unit cell orientations.
+The relative density (ρ
+−
+) of each model was calculated according to the porosity of each CAD model. The porosity,
+P%
+, was calculated according to the following relation:
+3
+where V
+tot
+is the volume of the total solid volume enclosing the unit cell, V
+void
+is the void volume within the enclosing solid, and V
+solid
+is the volume of the cells, obtained from the CAD models. The obtain porosity for each model is listed in Table
+2
+.
+Table 2.
+The calculated porosity for the proposed structure models with different wall thicknesses.
+Porosity %
+Wall thick. [mm]
+0.4
+0.6
+0.8
+G0
+80.65
+70.88
+61.07
+G1
+80.45
+70.62
+60.73
+G2
+80.62
+70.91
+61.07
+G3
+80.44
+70.61
+60.70
+G4
+80.69
+70.96
+61.06
+G5
+80.28
+70.43
+60.50
+Open in a new tab
+Fabrication of TPMS structures
+The designs of gyroid structures have been exported from nTopology© program as .stl files. The printing process is performed using the FFF process by a Creality Ender-3 S1 Pro printer with a 0.2 mm nozzle for optimal results. All designed structures (original Gyroid and 5-oriented gyroid) are fabricated using eSUN™ PLA+. Figure
+4
+shows the printed gyroid specimens. The gyroid lattice geometries were developed following Design for Additive Manufacturing (DfAM) guidelines adapted to FFF processes, including minimum feature size ≥ 0.4 mm, self-support angles ≤ 45°, and layer-height-to-nozzle-diameter ratio ≤ 0.3. All models passed nTopology manufacturability checks and were experimentally validated: the printed specimens-maintained wall thickness within ± 0.03 mm of the CAD value, confirming dimensional fidelity and compliance with DfAM constraints. The printing parameters were set as follows: initial layer height of 0.16 while the remaining layer height set at 0.05 mm and a printing temperature of 205 °C, with the initial layer also printed at 220 °C temperature. The bed temperature was maintained at 65 °C. A gyroid infill pattern was utilized with a density of 100%. The print featured 5 outer walls and a print speed of 60 mm/s, while the initial layer was printed at 30 mm/s. The travel speed was set at 145 mm/s, with an initial layer travel speed of 50 mm/s. Printing acceleration was 450 mm/s², and travel acceleration was 1800 mm/s². Wall thickness was kept at 0.4 mm, with a retraction distance of 0.8 mm and a retraction speed of 45 mm/s. Finally, the flow rate was maintained at 98%. The main printing parameters are listed in Table
+3
+.
+Fig. 4.
+Open in a new tab
+Fabricated PLA Gyroid samples printed using FFF technique.
+Table 3.
+Printing parameters of the samples.
+Nozzle temperature [°C]
+Temperature of the bed [°C]
+Infill density %
+Printing speed [mm/s]
+205
+65
+100
+60
+Open in a new tab
+Morphology and mechanical properties
+The surface morphology and printing quality of the TPMS structural features were examined using scanning electron microscopy (SEM) with a TESCAN MIRA (Czech Republic). Prior to imaging, the specimens were coated with a thin layer of platinum to enhance conductivity. To evaluate the mechanical performance of the 3D-printed TPMS lattice structures (wall thickness: 0.4 mm), uniaxial compression tests were conducted in compliance with the ASTM D695-15 standard
+28
+. These tests were performed on a ZwickRoel testing system (GmbH & Co. KG, Ulm, Germany) equipped with a 10 kN load cell, applying a constant crosshead speed of 1 mm/min until a strain level of 50% was reached. A digital camera was employed to record the deformation during the compression testing, enabling detailed observation of the failure mechanisms. Each topology was tested using three identical samples. The load-displacement data recorded during testing were subsequently converted into nominal stress-strain curves for analysis.
+Different approaches are reported in literature for estimating the effective cross-sectional area used in stress calculations. One approach treats the lattice as a solid structure, while another accounts for the internal geometry by averaging multiple cross-sectional measurements
+22
+,
+29
+. In this study, two stress calculation methods were employed: (1) the conventional engineering stress (σ), based on the external dimensions as a bulk solid, and (2) true stress (σ
+t
+), using an adjusted method considering the mean of the cross-sectional area measurements along the gyroid structure. For the latter, the cross-sectional area was determined through geometric analysis using nTopology’s integrated computational tools. Cross-sectional planes were systematically generated at 1 mm intervals along the compression loading axis, and the solid (non-void) area was calculated for each slice to establish the equivalent load-bearing cross-sectional area of the gyroid structure. The arithmetic mean of these discrete measurements was subsequently employed in true stress calculations.
+The elastic modulus (E) was derived from the initial linear portion of the stress-strain curve using linear regression. The yield stress (σ
+y
+) was determined from the intersection of the stress-strain curve with a line offset by 0.2% strain from the linear region. The peak stress (σ
+max
+) was defined as the highest local stress achieved before a drop in stress levels. The specific value of this stress depends on the cell geometry and the relative density (ρ
+−
+) value before densification. The plateau stress (σ
+pL
+) was calculated as the average stress between 20% and 40% strain. Also, the first drop in the stress (after the peak) was estimated. Energy absorption per unit volume, W, was computed using the following relation:
+4
+where ε
+0
+is the upper limit of the compressive strain in percentage, which is the compressive strain 50%
+30
+.
+Numerical modeling
+A finite element (FE) model was developed to predict the structural response and to investigate the collapse behavior and deformation mechanisms of various gyroid lattice structures under uniaxial quasi-static compression. The simulations were conducted using the commercial software Simulia
+®
+2024, ABAQUS/Explicit module. The choice of ABAQUS/Explicit was motivated by several factors: (1) the complex gyroid geometry with intricate curved surfaces and potential self-contact during large deformation compression, (2) the progressive failure mechanism involving element deletion and material degradation, which is more robustly handled in explicit formulations, and (3) the quasi-static nature of the compression process up to 50% strain, which involves significant geometric nonlinearity and contact interactions that can cause convergence issues in implicit solvers
+31
+,
+32
+. To ensure the validity of the explicit dynamic solution for quasi-static conditions, the energy balance was carefully monitored throughout the analysis, and no mass scaling was applied. The kinetic energy was maintained below 5% of the internal energy throughout the deformation process, confirming that inertial effects were negligible, and the solution remained quasi-static in nature.
+The 3D gyroid geometries were generated and initially meshed using nTopology and exported to ABAQUS in a compatible format. For accurate results, tetrahedral elements with a mesh size of 0.2 mm were used, providing a balanced trade-off between capturing the complex curvature of the gyroid surfaces, ensuring agreement with experimental data, and minimizing computational cost. The modeled structures originally had a wall thickness of 0.4 mm, which was systematically increased to 0.6 mm and 0.8 mm, while maintaining the same lattice configuration along the three global axes. Details of the numerical model setup are illustrated in Fig.
+5
+a. The FEA model was created by placing the lattice structure between two rigidly designed plates. The bottom plate was fully constrained (all degrees of freedom restricted), while the upper plate was allowed to have a vertical displacement only, compressing the structure up to 50% of its initial height. A reference point was assigned to the upper plate to record the applied displacement and corresponding reaction force, which were subsequently used to generate engineering stress-strain curves.
+Fig. 5.
+Open in a new tab
+(
+a
+) FE model of gyroid lattice under uniaxial compression with rigid plates; vertical displacement applied via the top reference point (RP), bottom RP fully fixed, (
+b
+) Stress–strain curve of a 3D-printed dog-bone sample (PLA), the sample geometry is shown in the inset.
+The gyroid structures were meshed using ten-node modified quadratic tetrahedral elements (C3D10M), with the total element count ranging between 210,000 and 355,000. General contact conditions were applied throughout the model to ensure load transfer between the plates and lattice and to account for general-contact between lattice walls. The contact interaction was defined using “hard” normal behavior and a tangential “penalty” formulation with a friction coefficient of 0.3
+33
+.
+The material behavior was modeled as an elastic-plastic material model, based on experimental tensile test data of standard PLA specimens. The assigned material properties for PLA were: Young’s modulus = 1031 MPa, Poisson’s ratio = 0.34, and yield strength = 30.1 MPa, which are consistent with values reported previously
+34
+,
+35
+. The plastic behavior of PLA was defined by converting the tensile test engineering stress–strain curve (Fig.
+5
+b), measured from printed dog-bone samples to true stress–plastic strain. This data was used directly in the FEA material mode. Damage initiation was modeled using the ductile damage criterion. A linear damage evolution law and failure at which the material loses its load-carrying capacity was based on displacement at failure and was set to 0.05 mm. Element deletion was enabled to simulate material removal upon failure during the deformation process and prevent excessive deformation that may terminate the analysis.
+Results and discussion
+Morphology of as printed gyroid model
+The SEM image of the as-printed G0 model is shown in Fig.
+6
+. It confirms the successful fabrication of the gyroid lattice, accurately replicating the designed periodic porous architecture. In Fig.
+6
+a, the G0 sample exhibits a well-preserved gyroid geometry with continuous struts and interconnected pores, reflecting the high fidelity of the printing process at the macroscale. Figure
+6
+b reveals surface-level imperfections, including rough textures and partially fused filament layers, which are commonly associated with limitations characteristic of FFF technology
+36
+.
+Fig. 6.
+Open in a new tab
+(
+a
+) SEM micrograph of the gyroid design, (
+b
+) SEM close-up of the openings of the gyroid and strut.
+These defects are primarily attributed to factors such as infill overlap, limited nozzle resolution, and insufficient bonding between adjacent layers. Despite these challenges, the structure maintains overall geometric integrity. Minor variations in wall thickness, ranging from 0.393 mm to 0.421 mm, are likely due to material shrinkage and localized overlap during filament deposition. Such deviations influence the relative density and are linked to the interplay between design parameters, like unit cell size and wall thickness, and the resolution constraints of the 3D printing system
+37
+. Although potential improvements, such as using finer nozzles or adjusting the unit cell design, could minimize these discrepancies, such process optimization lies beyond the scope of this study.
+Homogenization analysis
+It is essential to quantify and visualize the degree of anisotropy of TPMS structures to optimize their mechanical performance across different application scenarios. Particularly in energy absorption and load-bearing applications, isotropic mechanical behavior ensures predictable and uniform response under multiaxial loading conditions, which is critical in applications such as medical implants, automotive, and aerospace safety structures
+38
+. A methodology to characterize anisotropy involves calculating the normalized elastic modulus E/E
+max
+in all spatial directions, where E is the local elastic modulus and E
+max
+is the maximum across all directions. For a perfectly isotropic material, the modulus surface is spherical (E = E
+max
+) with a Zener ratio of 1, indicating uniform properties
+39
+. In this study, these surfaces were generated using directional homogenization via nTopology software and are visualized in Fig.
+7
+(a-f).
+Fig. 7.
+Open in a new tab
+Homogenized relative elastic modulus for the proposed Gyroid models: (
+a
+) G0; (
+b
+) G1; (
+c
+) G2; (
+d
+) G3; (
+e
+) G4; (
+f
+) G5.
+As shown in Fig.
+7
+a, model G0 displays the most isotropic response, evidenced by the nearly spherical Young’s modulus surface, indicating uniform mechanical properties in all directions. This isotropy is advantageous for applications involving random or multi-axial loading. Models G1, G2, G3, and G4 show a gradual deviation from isotropy, with the Young’s modulus distributions indicating preferential stiffening along specific axes, as shown in Fig.
+7
+(b-e). This behavior aligns with known results where structural orientation relative to loading affects stiffness anisotropy
+40
+. Model G5 exhibits pronounced anisotropic behavior, Fig.
+7
+f, where the modulus is significantly higher along the vertical z-axis, consistent with the strut orientation observed in the unit cell geometry. Such behavior is beneficial when directional stiffness is desired, but may compromise energy absorption under off-axis loads
+41
+.
+Figure
+8
+presents a quantitative analysis of anisotropy variation across all gyroid orientations through three key metrics: the anisotropy ratio (E
+max
+/E
+min
+), normalized maximum elastic modulus (E
+max
+), and normalized minimum elastic modulus (E
+min
+). The anisotropy ratio reveals that G0 maintains the most isotropic behavior with a ratio of 1.12, while G5 exhibits the highest anisotropy at 1.37. Remarkably, the orientations (G1-G4) show relatively similar anisotropy levels ranging from 1.25 to 1.30, suggesting a plateau effect in directional dependence on rotation angles. The normalized maximum modulus demonstrates an individual pattern, starting high at G0 (0.105), decreasing to a minimum at G2 (0.072), then recovering toward G5 (0.071). Conversely, the normalized minimum modulus shows an inverse trend, beginning at G0, reaching a local minimum at G4, and partially recovering at G5. This matching behavior indicates that gyroid orientations create trade-offs between maximum stiffness in preferred directions and minimum compliance in weak directions
+42
+.
+Fig. 8.
+Open in a new tab
+The ratio of the maximum to minimum elastic modulus and the normalized elastic modulus for different Gyroid models.
+From a structural design perspective, G0 would be preferred in isotropic energy absorption systems (e.g., crash absorbers), whereas G5 could be suitable for applications requiring stiffness reinforcement along a primary axis, such as orthopedic implants or aerospace rib structures. Despite the apparent geometric complexity and lack of intuitive symmetry, most gyroid-based TPMS structures approximate cubic symmetry, although the anisotropic modulus surfaces reveal subtle variations.
+Experimental and FE validation
+A comparative analysis of the stresses obtained from FE and experimental (Exp) data was conducted for six 3D-printed TPMS lattice structures (G0-G5) with a wall thickness of 0.4 mm under uniaxial quasi-static compression, as illustrated in Fig.
+9
+. The results demonstrate a strong correlation between the FE predictions and experimental measurements, affirming the validity of the modeling assumptions. Particularly, the initial stress drop observed in the experimental stress-strain curves aligns closely with the FE results, indicating that the simulated boundary conditions, material model, and meshing accurately replicate the physical testing scenario.
+Fig. 9.
+Open in a new tab
+Stress-strain characteristics obtained from the experiment and FE for 0.4 mm thickness models (
+a
+) G0, G1, and G2, (
+b
+) G3, G4, and G5.
+The deviation between the response derived from the FE and the corresponding average experimental values ranged from 0.04% to 20%. The most significant discrepancies were observed in the plateau stress predictions across all models. This overestimation is particularly evident in the plastic region, a phenomenon frequently reported in literature and attributed to the omission of fabrication-induced imperfections in FE models
+43
+. These imperfections are known to reduce the critical buckling loads in structures under compression. As highlighted by Gonzalez and Nuno, neglecting manufacturing irregularities can result in an overestimation of the quasi-elastic stiffness of lattice structures by as much as a factor of 12 compared to experimental observations
+44
+,
+45
+.
+Mechanical properties
+The compression test results for the gyroid lattice structures with varying wall thicknesses, as depicted in Fig.
+10
+(a-f), reveal distinct stress-strain behaviors that reflect the influence of structural geometry on mechanical performance. Despite the symmetric boundary conditions applied in the FE model, some stress contours in Fig.
+10
+exhibit apparent asymmetric patterns. This asymmetry arises from several factors: (1) the inherent geometric complexity of the gyroid TPMS structure creates non-uniform load paths even under symmetric loading conditions, (2) the progressive failure mechanism involves localized buckling and strain localization that naturally develops along paths of least resistance, which may not align with the geometric centerline, and (3) the element deletion feature enabled in the damage model removes failed elements asymmetrically as plastic deformation progresses, contributing to the observed stress redistribution patterns
+46
+,
+47
+. Additionally, the different orientations of the gyroid unit cells (G1-G5) create varying internal architectures that fundamentally alter stress flow patterns, making perfect symmetry unlikely despite symmetric boundary conditions.
+Fig. 10.
+Open in a new tab
+Numerical compressive stress-strain curves of G- TPMS structures with different wall thickness, G0–G5, (
+a
+–
+f
+).
+For all configurations, the stress-strain curves exhibit three principal stages: an initial linear-elastic region, a peak stress marking the onset of structural yielding, and a post-yield plateau dominated by progressive cell wall collapse and densification. The densification stage is not evident because the structure was not compressed up to such a level of strain
+48
+. The magnitude of the peak stress and the nature of the post-yield response are both strongly influenced by wall thickness, reflecting the dependency of mechanical strength on the relative density (ρ
+−
+), in agreement with the classical scaling laws proposed by Gibson and Ashby
+49
+. For model G0 (Fig.
+10
+a), the stress-strain curve exhibits a pronounced initial peak stress ( from 2.5 to 3.8 MPa for 0.4 and 0.8 mm thickness), followed by a sharp decline and a subsequent plateau with oscillatory stress values around 1–2 MPa up to 0.5 strain. This behavior suggests a bending-dominated deformation mechanism, where such walled structure undergoes elastic buckling followed by progressive cell wall collapse, consistent with observations in low-density cellular solids
+33
+,
+50
+. The oscillatory plateau indicates energy dissipation through localized bending and folding of the lattice struts.
+As wall thickness increases, the initial peak stress increases up to 7.79 MPa for G3-0.8 thickness, for example (Fig.
+10
+d), with a gradual post-peak softening and a sustained plateau increase. The responses of G1, G3, and G4 show undulating stress patterns post-yield, while G2 and G5 exhibit a more pronounced upward trend, particularly beyond a strain of 0.3 (Fig.
+10
+c, f). This transition suggests a shift toward a mixed deformation mode, combining bending and stretching, driven by the increased wall thickness, enhancing strut rigidity. The stretching component becomes more dominant as thicker walls resist buckling, allowing load transfer through axial deformation, aligning with findings in thicker gyroid structures where stretching contributions increase with relative density
+51
+,
+52
+.
+The initial peak corresponds to the elastic limit, where the lattice deforms uniformly, followed by a stress drop due to the onset of localized instability (e.g., strut bending or shear band formation). The plateau region reflects progressive crushing, with the amplitude of oscillations decreasing as wall thickness increases, indicating reduced energy dissipation through bending. For G4 and G5, the rising stress at higher strains suggests densification, where cell walls begin to contact and bear load compressively, a behavior typical of cellular materials approaching full compaction
+53
+,
+54
+. The physical reason behind this behavior lies in the interplay of geometry and material properties: thinner walls favor bending due to lower bending stiffness, while thicker walls enhance axial stiffness, promoting a mixed or stretching-dominated response. These observations highlight the tunability of gyroid lattices for energy absorption applications, with wall thickness serving as a key design parameter to tailor deformation mechanisms.
+The mechanical characterization of the gyroid structures G0 through G5 under compressive loading was further supported by quantitative analysis of stiffness, strength, and energy absorption as a function of porosity, shown in Fig.
+11
+(a) through (e). As expected from cellular solid theory, a reduction in porosity (i.e., increasing in relative density and wall thickness) led to systematic enhancement in mechanical performance across all structures. For instance, Young’s modulus (E), shown in Fig.
+11
+a, increased substantially as relative density increased from 20% to 40%. At ~ 40% ρ־, G1 exhibited the highest stiffness (193 MPa), followed closely by G3 and G4 (both ∼187 MPa), increased by 134% and 125% over G0, respectively. The enhanced stiffness in G1 and G3 can be attributed to their relatively aligned and interconnected strut networks (Fig.
+3
+), enabling effective axial load transfer, a treat of stretch-dominated architectures. In contrast, the lower stiffness of G0 suggests a bending-dominated regime, where deformation occurs primarily via flexural modes of slender struts with limited load path continuity.
+Fig. 11.
+Open in a new tab
+Numerical mechanical properties of proposed TPMS lattices: (
+a
+) Young’s modulus, (
+b
+) Yield stress, (
+c
+) peak stress, (
+d
+) plateau strength, and (
+e
+) absorbed energy.
+Similarly, yield stress (σ
+y
+), as illustrated in Fig.
+11
+b, followed the same hierarchical trend. At 40% ρ־, G1 and G3 reached yield stresses above 5 MPa, while G0 remained below 3 MPa. This confirms the superior load-bearing initiation in topologies with structured strut alignment, where elastic instabilities are delayed due to geometric redundancy and localized confinement. Similar observations demonstrated that architected lattice materials with controlled alignment and periodicity exhibit enhanced initial stiffness and delayed onset of buckling due to structural redundancy and distribution of localized stress fields
+55
+. Likewise, Maskery et al. emphasized that well-aligned TPMS topologies, such as the gyroid, show greater resistance to elastic instability because of their continuous and triply periodic architecture, which promotes uniform load transfer and geometric confinement under compression
+56
+. Furthermore, Babaee et al. revealed that lattices with orientational symmetry and nodal connectivity exhibit strain-stiffening behavior that suppresses premature localized collapse
+57
+. The trend for maximum compressive strength (σ
+max
+), plotted in Fig.
+11
+c, further emphasizes the dominant role of topology under quasi-static compression. An enhancement over G0 by 105, 77, and 114% by he G3 model, as the thickness increases by 0.4, 0.6, and 0.8 mm, respectively.
+The plateau stress (σ
+PL
+), shown in Fig.
+11
+d, which reflects the sustained stress after yield during progressive collapse, reveals a more nuanced difference between the geometries. At 60% porosity, the σ
+PL
+values for the oriented structures were markedly higher than for G0, and the trends vary depending on the constituent topology, suggesting improved energy absorption and structural resilience. This is particularly critical for applications such as impact protection, where load must be dissipated over time without brittle failure. Most remarkably, the absorbed energy density (W), integrated over strain and shown in Fig.
+11
+e, presents a holistic view of performance by combining both strength and deformability. There is a clear modification in energy absorption per unit volume at ~ 20% ρ־, except for the G0 model. However, at both 40% and 30%, the values remain comparable. At higher porosity levels, the G1, G2, and G5 gyroid structures exhibited comparable energy absorption capacities; this trend closely follows their respective maximum peak stress behavior. The alignment between energy absorption and peak stress behavior implies that the dominant deformation mechanisms at high porosity are governed more by overall structural topology than by subtle geometrical differences, resulting in comparable stress distribution and failure modes across these designs. At a higher relative density (40%), G5 emerged as the best energy absorber (1.8 MJ/mm³), followed closely by G3 and G4. This is in direct alignment with the post-yield behavior observed in the corresponding stress-strain curves. The sustained load-bearing and progressive collapse in these models indicate a quasi-ductile failure mechanism, facilitated by interconnected gyroid strut networks after orientation.
+Across all metrics, the coupling of geometric design and relative density plays a crucial role in dictating deformation mechanisms. Stretch-dominated topologies (e.g., G1, G3, G5) benefit from structural alignment, high nodal connectivity, and axial stiffness, resulting in enhanced stiffness, strength, and energy absorption. In contrast, G0 and G2, with less favorable geometrical coherence, predominantly deform via bending, yielding lower mechanical performance despite similar porosities. These findings align well with the framework of architected materials design, where optimization of mechanical behavior is achieved not merely by increasing density but by judiciously tailoring internal geometry
+58
+. The strong correlation between experimental trends and theoretical predictions reinforces the effectiveness of TPMS-based structures, particularly gyroid families, in advanced lightweight structural applications.
+The stress-strain calculations were repeated using the actual cross-sectional area (CSA) extracted from the CAD models, sliced at 1 mm intervals along the height. Figure
+12
+(a-c) illustrate the variation in CSA along the normalized height coordinate for all studied TPMS lattice topologies (G0-G5). The normalized height axis is defined such that zero corresponds to the mid-height of the structure. The CSA values exclude contributions of the top and bottom solid plates. All TPMS configurations exhibit non-uniform CSA distributions along their vertical axis, except for G0 and G5, which maintain nearly constant CSA profiles throughout their height. These two topologies consistently exhibit the lowest CSA values across all thicknesses, indicating lower structural mass density and a more uniform material distribution along the building direction.
+Fig. 12.
+Open in a new tab
+Cross-sectional area variation of the topology along the height with different wall thickness, (
+a
+) 0.4 mm, (
+b
+) 0.6 mm and (
+c
+) 0.8 mm.
+In contrast, models G1 and G3 exhibit similar CSA profiles characterized by the highest peak values among all topologies-approximately 34.3, 49.5, and 69.2 mm² at wall thicknesses of 0.4, 0.6, and 0.8 mm, respectively. These values reflect localized regions of material accumulation, which may correspond to increased stiffness and load-bearing capacity. Meanwhile, G2 and G4 demonstrate more pronounced oscillations in their CSA profiles, suggesting higher geometric periodicity, which may lead to localized stress concentrations or deformation instabilities under loading. Despite these geometric differences, the average CSA values within each thickness group remain relatively close. For instance, at 0.4 mm wall thickness, average CSA values range between ~ 23 and ~ 28 mm². This narrow variation supports the use of average CSA for stress calculations, ensuring consistency across topologies and improving the reliability of comparative stress-strain analysis
+59
+,
+60
+.
+Figure
+13
+illustrates the true stress-strain behavior and corresponding energy absorption for TPMS-based lattice structures G0 to G5, evaluated using the actual as-printed cross-sectional area (CSA). This methodology enables a more accurate reflection of mechanical performance than nominal area calculations, which often overestimate stress by ignoring geometric variation along the specimen height. At 0.4 mm wall thickness (Fig.
+13
+a), G3 records the highest peak stress at 25.2 MPa, followed by G4 at 21.9 MPa. Meanwhile, G1 and G2 exhibit lower peak values, indicating moderate stiffness. The corresponding energy absorption ranks G3 (5.64 MJ/mm³) highest, highlighting the role of structural confinement and load path distribution, as shown in Fig.
+13
+b.
+Fig. 13.
+Open in a new tab
+Mechanical compression properties and absorbed energy for G0 to G5 lattice models, calculated using the as-printed cross-sectional area, for wall thickness (
+a
+,
+b
+) 0.4 mm, (
+c
+,
+d
+) 0.6 mm, and (
+e
+,
+f
+) 0.8 mm.
+At 0.6 mm thickness (Fig.
+13
+c, d), G5 overtakes all others in both peak stress (19.8 MPa) and energy absorption (4.8 MJ/mm³), suggesting that its near-uniform CSA becomes more mechanically effective at higher relative densities. This marks a 43% increase in stress and a 63% improvement in energy absorption compared to G0. G1-G4 maintain intermediate values, with less pronounced differences between them, indicating convergence of performance at this intermediate density range. At 0.8 mm thickness (Fig.
+13
+e, f), G5 continues to dominate, achieving a peak stress of 21.7 MPa and energy absorption of 5 MJ/mm³, while G0 remains the weakest performer. The data confirms that the mechanical efficiency of G5 scales significantly with thickness, likely due to improved connectivity and a transition from bending- to stretch-dominated behavior.
+When compared with previously discussed engineering stress-strain results (Fig.
+10
+), the current analysis reveals that at lower ρ
+−
+levels (~ 80% porosity, 0.4 mm thickness), localized material distribution or the nominal one didn’t affect the mechanical properties significantly. G3 recorded the peak stress level, while G4 showed the maximum plateau stress in both cases. In contrast, with increasing ρ
+−
+, G5 demonstrated a favorable trade-off between stiffness and energy absorption-an essential characteristic for applications requiring crashworthiness and structural integrity, as supported by the TPMS design. This is attributed to the uniform material distribution (present as CSA in this study) (Fig.
+12
+). This geometry-dependent difference can be explained by the internal material distribution, which affects the failure behavior and load-bearing capacity of the structure
+61
+. Specifically, Zhao et al. demonstrated that the progression of stress during the compression of TPMS structures is strongly influenced by how material is distributed along the loading axis
+62
+. Furthermore, Downing et al. enhanced the mechanical performance of TPMS lattices by strategically modifying the spatial distribution of material within the structure
+63
+. Therefore, internal material distribution is an important factor that affects the mechanical properties of TPMS structures; however, beyond lightweight structures (as in 0.4 mm in this study), it is not necessary.
+Deformation behavior
+The experimental and simulation compressive deformation and collapse behavior at progressive compressive strains (10%, 20%, 30%, and 50%) of different gyroid structures are shown in Fig.
+14
+. Obviously, the collapse behavior aligns with the previously observed mechanical performance and supports the classification of deformation regimes depending on structural topology and strut orientation. In the G0 structure (Fig.
+14
+a), deformation initiates with localized buckling at the mid-height region as early as 10–20% strain, with further loading resulting in the formation of a well-defined collapse band centered along the specimen axis. This is indicative of a bending-dominated mode, where structural instabilities emerge due to insufficient nodal connectivity and the lack of continuous load-bearing paths. The red dashed lines outlining the collapse region confirm the symmetry of failure and the evolution of plastic hinges, which is typical in open lattice designs. This behavior is consistent with G0’s low stiffness, yield strength, and peak stress reported earlier, confirming that the deformation energy is dissipated primarily through local flexural modes. Conversely, G1 exhibits a distinctly different behavior (Fig.
+14
+b), with deformation distributed over multiple horizontal layers and progressing gradually through the height of the structure. At early strain levels (10–20%), axial deformation is accommodated uniformly, while at 30% and beyond, localized buckling appears in discrete horizontal bands. This suggests a progressive collapse mechanism governed by stretch-dominated response, where axial struts resist deformation until geometric instability is triggered. It is worth mentioning that the relatively high yield stress and plateau stress of G1, particularly at ~ 60% porosity (0.8 mm wall thickness), corroborate this interpretation. The dense and aligned gyroid structure in G1 provides effective load paths and delays catastrophic collapse, supporting its superior performance in both strength and energy absorption, as demonstrated in Fig.
+10
+a-e.
+Fig. 14.
+Open in a new tab
+Progressive Compressive deformation and collapse behavior of TPMS Gyroid structures at nominal engineering strains of 10%, 20%, 30%, and 50%: (
+a
+) G0, (
+b
+) G1, (
+c
+) G2, (
+d
+) G3, (
+e
+) G4, and (
+f
+) G5.
+In the G2 model (Fig.
+14
+c), at 10% strain, minor structural distortion occurs, indicating early-stage elastic bending. By 20% strain, clear evidence of localized buckling and asymmetric deformation emerges-highlighted by the red dashed regions-where deformation initiates in weak zones lacking sufficient nodal reinforcement. This uneven strain localization results in partial layerwise collapse, suggesting a mixed-mode deformation dominated by bending with contributions from axial stretching. As shown in stress-strain results, G2 exhibits moderate E and σ
+y
+values relative to G1 and G3 but higher than G0, reflecting its intermediary performance. As the strain progresses to 30% and 50%, failure becomes more disordered, with several strut breakages and collapse bands evident across the central height. The structural integrity deteriorates due to unstable load redistribution, confirming that G2 lacks the structural redundancy required for progressive densification under high strain, limiting its energy absorption capacity. In contrast, G3 (Fig.
+14
+d) reveals a much more uniform and stable deformation profile. Across all strain levels (10% to 50%), the lattice exhibits layerwise compaction with no obvious signs of shear banding or asymmetric failure, suggesting a highly regular and isotropic load-bearing behavior. The FE results display consistent strain distribution with minimal concentration zones, implying that G3 maintains high structural integrity even under elevated strain. This performance directly correlates with highest mechanical performance across all porosity levels, particularly its high σ
+y
+and σ
+pl
+stresses, as previously observed in Fig.
+11
+b, d. G3’s architectural uniformity promotes quasi-homogeneous axial deformation, characteristic of a well-balanced stretch-bending hybrid regime, enabling it to perform effectively under cyclic or dynamic loading conditions. The lack of catastrophic collapse or brittle fracture up to 50% strain further positions G3 as a structurally robust and energy-efficient design.
+The G4 model (Fig.
+14
+e) exhibits an intermediate deformation pattern. At 20% strain, strain localization emerges at random zones across the cross-section, indicating structural inhomogeneity in response to compressive loading. The red-marked failure zones suggest that crack initiation and propagation occur along paths of least resistance, possibly due to geometrical irregularities or weak nodal connections. At 30–50% strain, large portions of the structure collapse asymmetrically, forming a non-uniform shear failure pattern. These observations are in agreement with the moderate mechanical performance of G4 seen earlier, as its plateau stress and absorbed energy values are slightly lower than G1 and G5 despite comparable porosity levels, highlighting the sensitivity of gyroid performance to topology arrangement.
+Particularly, G5 (Fig.
+14
+f) demonstrates a pronounced diagonal shear banding failure mode, emerging at 20% strain and intensifying with further loading. The red dashed lines clearly depict a collapse mechanism dominated by shear-induced instability, which aligns with the alternating gyroid layer orientation. The oblique failure planes suggest a mode similar to shear band formation in metallic foams, where load is redirected along inclined paths due to structural anisotropy. The deformation is primarily concentrated in a single diagonl layer, and only when the corresponding layer was fully compressed another layer started to collapse. The full densification of these progressive layers reflected by a prominent peak in the stress-strain curves. Despite the brittle-looking final fracture appearance, G5 maintains relatively high energy absorption throughout the deformation. The diagonal shear pattern contributes to the load redistribution, sustaining mechanical integrity under large strains before complete collapse.
+Hence, these deformation images reinforce the structure-property-processing relationship in architected models. G0’s bending-dominated collapse leads to early failure with minimal energy dissipation, while G1 and G5 exhibit stretch- and shear-dominated collapse, which supports high stress retention and progressive densification. G4’s performance sits in between, with behavior strongly influenced by internal irregularities and localized instabilities. The numerical model correlation with experimental validation enables a robust understanding of gyroid-based mechanical trends and confirms that geometrical design, governs deformation pathways and energy dissipation capacity.
+Mechanical properties-relative density relation analysis
+To complement the qualitative analysis of the compression stress-strain behavior, the mechanical performance of the gyroid lattice structures (G0 to G5) was quantitatively evaluated using the Gibson-Ashby model, which captures the established dependency of mechanical properties on the relative density, ρ
+−
+(ρ/ρs) of lattice structures through positive power-law relationships
+49
+,
+64
+. Normalized Young’s modulus E, yield stress σ
+y,
+and absorbed energy W are utilized to compare and analyze the compressive properties of the TPMS structures, which are expressed as:
+5
+6
+7
+where E
+S
+and σ
+y
+are Young’s modulus and yield strength of the bulk PLA. The coefficients C
+1
+; C
+2
+; C
+3
+and exponents n
+1
+; n
+2
+; n
+3
+differ for different TPMS geometries. These principles are well-established in literature and have been successfully applied to TPMS structures in prior studies
+16
+,
+65
+. The coefficients, exponents, and coefficients of determination (R²) obtained from power-law fitting of the mechanical properties for the various TPMS-based lattice structures are summarized in Table
+4
+. The fitting results demonstrated strong agreement with the Gibson-Ashby scaling model, with R² values exceeding 0.95 for both the elastic modulus and the yield strength, and 0.97 for absorption energy, confirming the robustness of the model in capturing the mechanical behavior of the structures.
+Table 4.
+Coefficients of power fitting analysis for mechanical properties of different G-models.
+Model
+E/Es
+σ
+y
+/σ
+ys
+W/σ
+ys
+C
+1
+n
+1
+R
+2
+C
+2
+n
+2
+R
+2
+C
+3
+n
+3
+R
+2
+G0
+0.15
+0.61
+0.98
+0.13
+0.45
+0.95
+0.06
+0.50
+0.96
+G1
+0.40
+0.77
+0.99
+0.36
+0.81
+0.98
+0.15
+1.09
+0.99
+G2
+0.68
+1.39
+0.99
+0.45
+1.04
+0.98
+0.16
+1.15
+0.99
+G3
+0.49
+1.05
+0.97
+0.41
+0.86
+0.97
+0.10
+0.70
+0.96
+G4
+0.38
+0.78
+0.95
+0.36
+0.82
+0.95
+0.11
+0.72
+0.97
+G5
+0.53
+1.21
+0.96
+0.54
+1.20
+0.99
+0.19
+1.26
+0.99
+Open in a new tab
+According to the Gibson-Ashby, the mechanical properties of lattice structures are closely influenced by their dominant deformation mode bending or stretch-dominated. For bending-dominated lattices, the relative elastic modulus scales with the square of the relative density (n
+1
+= 2), and the relative yield strength scales with the 1.5 power of the relative density (n
+2
+= 1.5), both characterized by a proportionality constant
+C₁
+49
+. In contrast, for stretch-dominated structures, both the relative modulus and strength exhibit a linear relationship with relative density (n
+1
+= n
+2
+= 1), governed by a different constant
+C₂
+64
+. Moreover, a more recent study identified bending-dominated lattice structures and proposed a narrower and more precise range for the proportionality constants compared to those originally suggested by the Gibson-Ashby model. In that study, C₁ for metallic open-celled bending-dominated lattices was reported to lie within the range 0.1–0.6, while C₂ remained consistent with the values predicted by the original model.
+For relative modulus (Fig.
+15
+a), the fitted exponents suggest a mixed-mode behavior, with deformation mechanisms involving both bending and stretching. G1-G5 follow closely aligned power-law trends, positioned between the classic stretch- and bending-dominated regimes, except G1 and G4, implying a semi-stiff response that balances energy absorption and stiffness. The fitted curves fall largely within or just above the bending-dominated range identified by Almor et al.
+66
+, rather than matching the original Gibson-Ashby upper limit.
+Fig. 15.
+Open in a new tab
+Log–log plots of power laws relating the: (
+a
+) relative elastic modulus and (
+b
+) relative yield strength, (
+c
+) relative energy of the Gyroid lattice structures to the relative density, and the range for bending-dominated and stretch-dominated structures stated by
+51,70
+.
+The relatively higher slopes confirm that elastic deformation in these structures is primarily governed by bending, particularly at lower relative densities. However, as density increases, certain topologies, most notably G5, begin to approach the upper bound, indicating a transition toward stretch-dominated behavior. This is likely due to increased load path connectivity and geometric constraints. For instance, based on the fitted equations, the compressive modulus of G5 is approximately 11% lower than that of G0 at a ρ
+−
+of 0.1. In contrast, at a ρ
+−
+of 0.4, G5 demonstrates a 99% increase in modulus over G0, indicating a significant stiffness enhancement at higher densities. Similarly, G1 and G4 exhibit modulus improvements of approximately 70% and 24%, respectively, compared to G0 at ρ/ρs = 0.1 and 0.4. These results emphasize that the designed topology enables a tunable mechanical response, offering a wide range of stiffness and deformation characteristics depending on the intended application.
+The relative yield strength of the lattice structures is accurately predicted within the predefined bounds for stretch-dominated behavior (Fig.
+15
+b). All models lie within the range specified by Alomar et al. for stretch‐dominated structures, while remaining well above the Gibson-Ashby bending‐dominated limits. Practically, this indicates that even very lightweight gyroids derive most of their initial stiffness and strength from axial strut action rather than bending. One contributing factor is that Gibson-Ashby proportionality constants were derived from experimental data, whereas this study uses ideal CAD models; in reality, additively manufactured lattices exhibit reduced elastic moduli due to defects such as partially melted powder particles and residual thermal stresses. Particularly, at the lowest relative density, G5 exhibits the smallest yield strength, but at the highest density it reaches a peak that is 146% higher than G0. At intermediate densities, G3 achieves the highest yield strength, with increases of 63%, 92%, and 116% over G0 at relative densities of 0.20, 0.30, and 0.40, respectively. Oriented gyroid variants (G1-G5) achieve higher yield strength than the base model G0 because rotating the minimal‐surface network aligns more ligaments with the loading axis, increasing their axial load‐bearing fraction and reducing bending moments. This alignment shortens unsupported strut lengths, raising the critical buckling stress, and creates more direct vertical load paths, thereby delaying local yielding.
+Across the tested density range, all gyroid variants show a clear upward trend in normalized energy absorption, specifically at greater relative density (ρ
+−
+> 0.2), as shown in Fig.
+15
+c. This behavior mirrors previously reported gyroid studies, which found that aligning ligaments closer to the loading axis not only boosts yield strength but also enhances progressive collapse and energy dissipation. Orienting the TPMS increases the number of struts that deform axially rather than by bending during compaction, thereby extending the plateau region of quasi-plastic collapse and raising the total energy absorbed before densification.
+Figure
+16
+illustrates the relationship between energy absorption and the normalized maximum stress (σ
+max
+/σ
+y
+) for the gyroid lattice structures G0 to G5. As earlier show, absorption energy, which increases with relative density, is best observed as long as the maximum conducted stress, is not just the initial maximum stress, but the true maximum during the portion of the stress-strain response utilized in the energy calculation
+67
+. Following this approach, absorption energy vs. the normalized maximum stress (divided by PLA yield strength) is shown in Fig.
+16
+. G0 lies in the lower-left corner, with the lowest stress ratio and energy absorption, indicating limited load-bearing and poor energy dissipation. This is consistent with its minimal material distribution and bending-dominated deformation under compression. G5 and G3 occupy the upper-right region, signifying the highest energy absorption and largest σ
+max
+/σ
+y
+ratios, suggesting that these structures exhibit stable, progressive deformation and delayed yielding, key for energy-absorbing applications. G5 stands out with the highest values, aligning with earlier findings that its performance improves significantly at higher relative densities due to its uniform material distribution and enhanced load-path connectivity. Hence, such behavior represents an ideal candidate for impact mitigation, protective structures, or bio-inspired load-damping systems, where controlled deformation and effective energy dissipation are critical.
+Fig. 16.
+Open in a new tab
+Correlation between absorption energy (W) and normalized maximum stress (σ
+max
+/σ
+y
+) for TPMS lattice structures (G0–G5).
+Undulations in the stress plateau have the undesirable effect of limiting absorption energy. In this manner, Fig.
+17
+illustrates the variation of the normalized first stress dip (First Dip/σₚₗ) as a function of relative density for the six TPMS lattice structures. The “first dip” refers to the initial post-yield stress drop that occurs after the elastic peak and before the onset of the plateau region in the stress-strain curve. It reflects early structural instability or collapses behavior under compressive loading. At lower densities (~ 0.2–0.3), G5 consistently exhibits the lowest normalized first dip, suggesting greater early instability, likely due to its more uniform cross-sectional area, which may reduce initial load path redundancy. In contrast, model G2, G3 and G4 show higher First Dip/σ
+pl
+values across all densities, indicating more stable collapse behavior and earlier engagement of the plateau regime, which is favorable for energy-absorbing applications. Hence, topologies like G3 and G4 offer a favorable balance between structural integrity and energy dissipation, while G5, despite its high overall performance, may be prone to early local collapse at lower densities.
+Fig. 17.
+Open in a new tab
+Variation of the normalized first stress dip (First Dip/σ
+pl
+) as a function of relative density (ρ/ρ
+s
+) for gyroid lattice structures G0-G5.
+Conclusion
+This study comprehensively examined the mechanical performance and energy absorption behaviour of gyroid-based Triply Periodic Minimal Surface (TPMS) lattice structures, focusing on the effects of build orientation and wall thickness through both experimental testing and finite element modelling. The key findings are summarised below:
+Finite Element Analysis (FEA) showed strong agreement with experimental data, validating the numerical approach for accurately predicting deformation behavior and supporting the optimization of TPMS-based designs.
+Gyroid structures with axially aligned struts at 30°, 90°, and 180° (G1, G3, G5, respectively) exhibited significantly enhanced stiffness, yield strength, and energy absorption, highlighting the critical role of orientation in optimizing load paths.
+A transition from bending- to stretch-dominated deformation was observed with increasing relative density, especially in the 90° (G3) and 180° (G5) oriented models, leading to improved load-bearing capacity and energy dissipation.
+The Gibson-Ashby power-law model accurately captured the mechanical property-density relationship, with high correlation (R² > 0.95), reinforcing its applicability to orientation-optimized TPMS lattices.
+Gyroid models oriented at 90° and 180° (G3 and G5) demonstrated exceptional energy absorption, indicating their suitability for impact-sensitive applications in automotive safety, aerospace structures, and biomedical implants.
+Despite strong overall performance, highly uniform topologies such as G5 at 180° showed early localized instabilities at lower densities, emphasizing the need to balance energy absorption with structural stability in lightweight design.
+Overall, this work emphasises the significance of geometric orientation and relative density in tailoring the mechanical behaviour of TPMS lattices, providing a solid foundation for developing next-generation architected materials across diverse engineering applications.
+Acknowledgements
+The authors gratefully acknowledge the British University in Egypt (BUE) for providing access to the Rescale cloud computing facility. Special thanks are extended to Dr. Sheriff Samy (BUE) for his scientific support in finite element analysis.
+Author contributions
+Mohamed S ElAsfoury: Formal Analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft; Nehal E ElBedwehy: Conceptualization, Formal Analysis, Investigation, Methodology, Software, Writing - original draft; Mostafa Shazly: Software, Investigation, Visualization, Writing - review & editing; Ahmed Elkaseer: Funding acquisition, Investigation, Project administration, Resources, Supervision, Visualization, Writing - review & editing.
+Funding
+Open access funding provided by The Science, Technology & Innovation Funding Authority (STDF) in cooperation with The Egyptian Knowledge Bank (EKB). This paper is based upon work supported by Science, Technology & Innovation Funding Authority (STDF) under grant number 48337.
+Data availability
+All the raw data supporting the conclusion of this paper was provided by the authors on request.
+Declarations
+Competing interests
+The authors declare no competing interests.
+Footnotes
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+References
+1.
+Schaedler, T. A. & Carter, W. B. Architected Cellular Materials. (2016). 10.1146/annurev-matsci-070115-031624 doi:10.1146/annurev-matsci-070115-031624.
+2.
+Feng, G., Li, S., Xiao, L. & Song, W. Mechanical properties and deformation behavior of functionally graded TPMS structures under static and dynamic loading.
+Int. J. Impact Eng.
+176
+, 104554 (2023).
+[
+Google Scholar
+]
+3.
+Li, F. et al. Enhancing impact resistance of hybrid structures designed with triply periodic minimal surfaces.
+Compos. Sci. Technol.
+245
+, 2023–2024 (2024).
+[
+Google Scholar
+]
+4.
+Ambekar, R. S. et al. Topologically engineered 3D printed architectures with superior mechanical strength.
+Mater. Today
+.
+48
+, 72–94 (2021).
+[
+Google Scholar
+]
+5.
+Modrek, M., Viswanath, A., Khan, K. A. & Ali, M. I. H. Abu Al-Rub, R. K. An optimization case study to design additively manufacturable porous heat sinks based on triply periodic minimal surface (TPMS) lattices.
+Case Stud. Therm. Eng.
+36
+, 102161 (2022).
+[
+Google Scholar
+]
+6.
+Xu, H., Min, Y., Chan, R. & Zhou, S. Piezoelectric properties of triply periodic minimum surface structures.
+200
+, (2020).
+7.
+Yang, W., An, J., Chua, C. K. & Zhou, K. Acoustic absorptions of multifunctional polymeric cellular structures based on triply periodic minimal surfaces fabricated by stereolithography.
+Virtual Phys. Prototyp.
+0
+, 1–8 (2020).
+[
+Google Scholar
+]
+8.
+Viet, N. V. & Zaki, W. Free vibration and buckling characteristics of functionally graded beams with triply periodic minimal surface architecture.
+Compos. Struct.
+274
+, 114342 (2021).
+[
+Google Scholar
+]
+9.
+Ekpelu, I. Kelvin. ‘Additively Manufactured Polymeric Surface-Based Lattice Structures for Vibration Attenuation.’ (2023).
+10.
+Pugliese, R. & Graziosi, S. Biomimetic scaffolds using triply periodic minimal surface-based porous structures for biomedical applications.
+SLAS Technol.
+28
+, 165–182 (2023).
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+Davoodi, E. et al. Additively Manufactured Metallic Biomaterials.
+Bioactive Materials
+vol. 15KeAi Communications Co., Ltd, (2022).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+12.
+Liu, F. et al. Functionally graded porous scaffolds in multiple patterns: new design method, physical and mechanical properties.
+Mater. Des.
+160
+, 849–860 (2018).
+[
+Google Scholar
+]
+13.
+Michielsen, K. & Stavenga, D. G. Gyroid cuticular structures in butterfly wing scales: biological photonic crystals.
+J. R Soc. Interface
+.
+5
+, 85–94 (2008).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+14.
+Qin, Z., Jung, G. S., Kang, M. J. & Buehler, M. J. The mechanics and design of a lightweight three-dimensional graphene assembly.
+Sci. Adv.
+3
+, 1–8 (2017).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+15.
+Dong, Z. & Zhao, X. Application of TPMS structure in bone regeneration.
+Eng. Regeneration
+.
+2
+, 154–162 (2021).
+[
+Google Scholar
+]
+16.
+Yang, L. et al. Continuous graded gyroid cellular structures fabricated by selective laser melting: Design, manufacturing and mechanical properties.
+Mater. Des.
+162
+, 394–404 (2019).
+[
+Google Scholar
+]
+17.
+Rostro-González, H. et al. Additive manufacturing gyroid structures used as crash energy management.
+Computation
+12
+, 248 (2024).
+[
+Google Scholar
+]
+18.
+Alawad, M. O. et al. 3D printing of MOF-303/PLA with engineered pore architectures via selective laser sintering for sustainable water harvesting.
+Mater. Today Commun.
+49
+, 114008 (2025).
+[
+Google Scholar
+]
+19.
+Horn, T. J. & Harrysson, O. L. A. Overview of current additive manufacturing technologies and selected applications.
+Sci. Prog
+.
+95
+, 255–282 (2012).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Maskery, I. et al. Effective design and simulation of surface-based lattice structures featuring volume fraction and cell type grading.
+Mater. Des.
+155
+, 220–232 (2018).
+[
+Google Scholar
+]
+21.
+Abueidda, D. W. et al. Mechanical properties of 3D printed polymeric cellular materials with triply periodic minimal surface architectures.
+122
+, 255–267 (2017).
+22.
+Abueidda, D. W. et al. Mechanical properties of 3D printed polymeric gyroid cellular structures : experimental and Fi nite element study.
+Mater. Des.
+165
+, 107597 (2019).
+[
+Google Scholar
+]
+23.
+Saleh, M., Anwar, S., Al-Ahmari, A. M. & Alfaify, A. Compression performance and failure analysis of 3D-Printed carbon Fiber/PLA composite TPMS lattice structures.
+Polymers (Basel)
+14, (2022).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+24.
+Araya, M., Jaskari, M., Rautio, T., Guillén, T. & Järvenpää, A. Assessing the compressive and tensile properties of TPMS-Gyroid and stochastic Ti64 lattice structures: A study on laser powder bed fusion manufacturing for biomedical implants.
+Journal Science: Adv. Mater. Devices
+9
+, (2024).
+25.
+Bao, C. et al. Enhancing helmet pressure sensing with advanced 3D printed gyroid architectures.
+Mater. Des.
+249
+, 113535 (2025).
+[
+Google Scholar
+]
+26.
+Dube Kerme, E., Hajialibabei, M., Ziad Saghir, M. & El-Ketan, O. Experimental investigation of porous gyroid structure: effect of cell size and porosity on performance.
+Therm. Sci. Eng. Progress
+.
+53
+, 102728 (2024).
+[
+Google Scholar
+]
+27.
+George, B. & Thomas, J.
+THoMaS’ CalCUlUS Early TraNSCENDENTalS
+Pearson Education,. (2006).
+28.
+Mishra, A. K., Chavan, H. & Kumar, A. Effect of material variation on the uniaxial compression behavior of FDM manufactured polymeric TPMS lattice materials.
+Mater. Today Proc.
+46
+, 7752–7759 (2021).
+[
+Google Scholar
+]
+29.
+Sokollu, B., Gulcan, O. & Konukseven, E. I. Mechanical properties comparison of strut-based and triply periodic minimal surface lattice structures produced by electron beam melting.
+Addit. Manuf.
+60
+, 103199 (2022).
+[
+Google Scholar
+]
+30.
+Ahmadi, S. et al. Additively manufactured Open-Cell porous biomaterials made from six different Space-Filling unit cells: the mechanical and morphological properties.
+Materials
+8
+, 1871–1896 (2015).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+31.
+Sala, R., Regondi, S. & Pugliese, R. Design data and finite element analysis of 3D printed Poly(ε-Caprolactone)-Based lattice scaffolds: influence of type of unit Cell, Porosity, and nozzle diameter on the mechanical behavior.
+Eng
+3
+, 9–23 (2021).
+[
+Google Scholar
+]
+32.
+Asadkandi, H. M., Holmedal, B., Hopperstad, O. S. & Mánik, T. Study of lattice structure anisotropy by crystal elasticity and plasticity FE simulations.
+Mech. Adv. Mater. Struct.
+1–13
+10.1080/15376494.2025.2479209 (2025).
+33.
+Nazir, A., Hussain, S., Ali, H. M. & Waqar, S. Design and mechanical performance of nature-inspired novel hybrid triply periodic minimal surface lattice structures fabricated using material extrusion.
+Mater. Today Commun.
+38
+, 108349 (2024).
+[
+Google Scholar
+]
+34.
+Schneider, J. & Kumar, S. Comparative performance evaluation of microarchitected lattices processed via SLS, MJ, and DLP 3D printing methods: experimental investigation and modelling.
+J. Mater. Res. Technol.
+26
+, 7182–7198 (2023).
+[
+Google Scholar
+]
+35.
+Ye, G., Bi, H., Li, Z. & Hu, Y. Compression performances and failure modes of 3D printed pyramidal lattice truss composite structures.
+Compos. Commun.
+24
+, 100615 (2021).
+[
+Google Scholar
+]
+36.
+Dey, A., Roan Eagle, I. N. & Yodo, N. A. Review on filament materials for fused filament fabrication.
+J. Manuf. Mater. Process.
+5
+, 69 (2021).
+[
+Google Scholar
+]
+37.
+Bhagia, S. et al. Critical review of FDM 3D printing of PLA biocomposites filled with biomass resources, characterization, biodegradability, upcycling and opportunities for biorefineries.
+Appl. Mater. Today
+.
+24
+, 101078 (2021).
+[
+Google Scholar
+]
+38.
+Maskery, I. & Ashcroft, I. A. The deformation and elastic anisotropy of a new gyroid-based honeycomb made by laser sintering.
+Addit. Manuf.
+36
+, 101548 (2020).
+[
+Google Scholar
+]
+39.
+Chen, Z. et al. On hybrid cellular materials based on triply periodic minimal surfaces with extreme mechanical properties.
+Mater. Des.
+183
+, 108109 (2019).
+[
+Google Scholar
+]
+40.
+Li, D., Liao, W., Dai, N. & Xie, Y. M. Comparison of mechanical properties and energy absorption of Sheet-Based and Strut-Based gyroid cellular structures with graded densities.
+Materials
+12
+, 2183 (2019).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+41.
+Vasile, A. et al. Fabrication, and compression testing of sandwich structures with novel TPMS-Based cores.
+Materials
+17
+, 5150 (2024).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+42.
+Khaderi, S. N., Deshpande, V. S. & Fleck, N. A. The stiffness and strength of the gyroid lattice.
+Int. J. Solids Struct.
+51
+, 3866–3877 (2014).
+[
+Google Scholar
+]
+43.
+Zadpoor, A. A. Mechanical performance of additively manufactured meta-biomaterials.
+Acta Biomater.
+85
+, 41–59 (2019).
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+44.
+Gonzalez, F. J. Q. & Nuno, N. Finite element modeling of manufacturing irregularities of porous materials.
+Biomaterials Biomech. Bioeng.
+3
+, 1–14 (2016).
+[
+Google Scholar
+]
+45.
+Radlof, W., Benz, C. & Sander, M. Numerical and experimental investigations of additively manufactured lattice structures under quasi-static compression loading.
+Material Des. & Process. Communications
+3
+, (2021).
+46.
+Kadkhodapour, J., Montazerian, H., Darabi, A. C., Zargarian, A. & Schmauder, S. The relationships between deformation mechanisms and mechanical properties of additively manufactured porous biomaterials.
+J. Mech. Behav. Biomed. Mater.
+70
+, 28–42 (2017).
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+47.
+Shingare, K. B. et al. Multifunctional TPMS-based interpenetrating phase composites: A comprehensive review of structure, properties, piezoelectricity and applications.
+Compos. Part. C: Open. Access.
+17
+, 100596 (2025).
+[
+Google Scholar
+]
+48.
+Sun, Q., Sun, J., Guo, K. & Wang, L. Compressive mechanical properties and energy absorption characteristics of SLM fabricated Ti6Al4V triply periodic minimal surface cellular structures.
+Mech. Mater.
+166
+, 104241 (2022).
+[
+Google Scholar
+]
+49.
+Gibson, L. J. & Ashby, M. F.
+Cellular Solids
+(Cambridge University Press, 1997). 10.1017/CBO9781139878326
+50.
+Mora Sierra, D. C., Astaraee, H., Guagliano, A. & Bagherifard, S. M. Numerical investigation of Ti6Al4V gradient lattice structures with tailored mechanical response.
+Adv Eng. Mater
+24
+, (2022).
+51.
+Mazur, M. et al. Mechanical properties of Ti6Al4V and AlSi12Mg lattice structures manufactured by Selective Laser Melting (SLM). in
+Laser Additive Manufacturing
+119–161 (Elsevier, 2017). 10.1016/B978-0-08-100433-3.00005-1
+52.
+Kadkhodapour, J. et al. Failure mechanisms of additively manufactured porous biomaterials: effects of porosity and type of unit cell.
+J. Mech. Behav. Biomed. Mater.
+50
+, 180–191 (2015).
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+53.
+Rege, A. Constitutive modeling of the densification behavior in Open-Porous cellular solids.
+Materials
+14
+, 2731 (2021).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+54.
+Borrero-López, A. M., Nicolas, V., Marie, Z., Celzard, A. & Fierro, V. A review of rigid polymeric cellular foams and their greener Tannin-Based alternatives.
+Polym. (Basel)
+.
+14
+, 3974 (2022).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+55.
+Hedayati, R., Sadighi, M., Mohammadi-Aghdam, M. & Zadpoor, A. A. Analytical relationships for the mechanical properties of additively manufactured porous biomaterials based on octahedral unit cells.
+Appl. Math. Model.
+46
+, 408–422 (2017).
+[
+Google Scholar
+]
+56.
+Maskery, I., Aboulkhair, N. T., Aremu, A. O., Tuck, C. J. & Ashcroft, I. A. Compressive failure modes and energy absorption in additively manufactured double gyroid lattices.
+Addit. Manuf.
+16
+, 24–29 (2017).
+[
+Google Scholar
+]
+57.
+Babaee, S. et al. 3D soft metamaterials with negative poisson’s ratio.
+Adv. Mater.
+25
+, 5044–5049 (2013).
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+58.
+Alkunte, S. et al. Advancements and challenges in additively manufactured functionally graded materials: A comprehensive review.
+J. Manuf. Mater. Process.
+8
+, 23 (2024).
+[
+Google Scholar
+]
+59.
+Araya, M., Jaskari, M., Rautio, T., Guillén, T. & Järvenpää, A. Assessing the compressive and tensile properties of TPMS-Gyroid and stochastic Ti64 lattice structures: A study on laser powder bed fusion manufacturing for biomedical implants.
+J. Science: Adv. Mater. Devices
+.
+9
+, 100663 (2024).
+[
+Google Scholar
+]
+60.
+Bogusz, P., Popławski, A., Stankiewicz, M. & Kowalski, B. Experimental research of selected lattice structures developed with 3D printing technology.
+Materials
+15
+, 378 (2022).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+61.
+Fu, J. et al. Improved light-weighting potential of SS316L triply periodic minimal surface shell lattices by micro laser powder bed fusion.
+Mater. Des.
+222
+, 111018 (2022).
+[
+Google Scholar
+]
+62.
+Zhao, M. et al. Mechanical and energy absorption characteristics of additively manufactured functionally graded sheet lattice structures with minimal surfaces.
+Int. J. Mech. Sci.
+167
+, 105262 (2020).
+[
+Google Scholar
+]
+63.
+Downing, D., Jones, A., Brandt, M. & Leary, M. Increased efficiency gyroid structures by tailored material distribution.
+Mater. Des.
+197
+, 109096 (2021).
+[
+Google Scholar
+]
+64.
+Ashby, M. F. The properties of foams and lattices.
+Philosophical Trans. Royal Soc. A: Math. Phys. Eng. Sci.
+364
+, 15–30 (2006).
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+65.
+Zhang, L. et al. Energy absorption characteristics of metallic triply periodic minimal surface sheet structures under compressive loading.
+Addit. Manuf.
+23
+, 505–515 (2018).
+[
+Google Scholar
+]
+66.
+Alomar, Z. & Concli, F. A review of the selective laser melting lattice structures and their numerical models.
+Adv Eng. Mater
+22
+, (2020).
+67.
+Shinde, M. et al. Towards an ideal energy absorber: relating failure mechanisms and energy absorption metrics in additively manufactured AlSi10Mg cellular structures under quasistatic compression.
+J. Manuf. Mater. Process.
+6
+, 140 (2022).
+[
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+All the raw data supporting the conclusion of this paper was provided by the authors on request.
+ACTIONS
+View on publisher site
+PDF (6.2 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

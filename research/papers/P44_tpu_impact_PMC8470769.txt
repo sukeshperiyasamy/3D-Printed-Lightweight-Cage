@@ -1,0 +1,990 @@
+Design of Hierarchical Architected Lattices for Enhanced Energy Absorption - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Materials (Basel)
+. 2021 Sep 17;14(18):5384. doi:
+10.3390/ma14185384
+Design of Hierarchical Architected Lattices for Enhanced Energy Absorption
+Mohamad Al Nashar
+Mohamad Al Nashar
+1
+Department of Mechanical and Aerospace Engineering, The Ohio State University, Columbus, OH 43210, USA; alnashar.1@osu.edu
+Find articles by
+Mohamad Al Nashar
+1
+,
+Alok Sutradhar
+Alok Sutradhar
+1
+Department of Mechanical and Aerospace Engineering, The Ohio State University, Columbus, OH 43210, USA; alnashar.1@osu.edu
+Find articles by
+Alok Sutradhar
+1,
+*
+Editor:
+Aniello Riccio
+1
+Author information
+Article notes
+Copyright and License information
+1
+Department of Mechanical and Aerospace Engineering, The Ohio State University, Columbus, OH 43210, USA; alnashar.1@osu.edu
+*
+Correspondence:
+sutradhar.1@osu.edu
+Roles
+Aniello Riccio
+:
+Academic Editor
+Received 2021 Aug 10; Accepted 2021 Sep 13; Collection date 2021 Sep.
+© 2021 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (
+https://creativecommons.org/licenses/by/4.0/
+).
+PMC Copyright notice
+PMCID: PMC8470769  PMID:
+34576608
+Abstract
+Hierarchical lattices are structures composed of self-similar or dissimilar architected metamaterials that span multiple length scales. Hierarchical lattices have superior and tunable properties when compared to conventional lattices, and thus, open the door for a wide range of material property manipulation and optimization. Using finite element analysis, we investigate the energy absorption capabilities of 3D hierarchical lattices for various unit cells under low strain rates and loads. In this study, we use fused deposition modeling (FDM) 3D printing to fabricate a dog bone specimen and extract the mechanical properties of thermoplastic polyurethane (TPU) 85A with a hundred percent infill printed along the direction of tensile loading. With the numerical results, we observed that the energy absorption performance of the octet lattice can be enhanced four to five times by introducing a hierarchy in the structure. Conventional energy absorption structures such as foams and lattices have demonstrated their effectiveness and strengths; this research aims at expanding the design domain of energy absorption structures by exploiting 3D hierarchical lattices. The result of introducing a hierarchy to a lattice on the energy absorption performance is investigated by varying the hierarchical order from a first-order octet to a second-order octet. In addition, the effect of relative density on the energy absorption is isolated by creating a comparison between a first-order octet lattice with an equivalent relative density as a second-order octet lattice. The compression behaviors for the second order octet, dodecahedron, and truncated octahedron are studied. The effect of changing the cross-sectional geometry of the lattice members with respect to the energy absorption performance is investigated. Changing the orientation of the second-order cells from 0 to 45 degrees has a considerable impact on the force–displacement curve, providing a 20% increase in energy absorption for the second-order octet. Analytical solutions of the effective elasticity modulus for the first- and second-order octet lattices are compared to validate the simulations. The findings of this paper and the provided understanding will aid future works in lattice design optimization for energy absorption.
+Keywords:
+architected materials, lattices, energy absorption, simulation, hierarchical structures
+1. Introduction
+Hierarchical cellular structures are ubiquitous in nature, featuring some unique mechanical properties. Inspired by these natural materials, cellular lattice structures such as honeycomb, sandwich cores, and foam have been created, and with the recent advent of additive manufacturing, newer topologies are being generated, and novel meta-materials are being formed. By creating hierarchical architected lattices at multiple scale lengths, mechanical properties and energy absorption can be tailored for high-performance applications. Energy absorption is an essential characteristic in the automotive and aerospace field, for example, for the crashworthiness of vehicles [
+1
+] or airplane fuselage [
+2
+]. Additionally, in the high-impact sports industry, efficient energy absorption is sought for designs of midsole and insole components in running shoes for comfort [
+3
+], and extreme sports helmet cushioning for safety [
+4
+,
+5
+].
+Lattices have emerged as the main candidates for energy absorption structures and have been extensively studied [
+6
+,
+7
+,
+8
+]. Lattice unit cells are typically designed to harness instabilities and maximize buckling to increase energy absorption [
+9
+,
+10
+]. Additive manufacturing has opened up new possibilities for designing new lattice architecture. Additively manufactured lattices have demonstrated high energy absorption performance that scales exponentially with the relative density in the order of 2.5–3 [
+11
+]. Recently, there has been a rise in novel lattice design works. Hierarchical engineered structures have complex geometric topologies, and because of advancements in the additive manufacturing field, such designs are now attainable. For instance, a lot of new compositions and materials are now possible to 3D print in addition to the rise in numerous parametric optimization schemes that improve the quality of the additive manufacturing process [
+12
+,
+13
+]. Jin et al. [
+14
+] studied the dynamic behavior and energy absorption performance of various lattice configurations and reported that face-centered cubic (FCC) configurations such as an octet unit cell outperform other lattice configurations such as body-centered cubic (BCC), diamond lattice structure (Dfcc), and hexagonal diamond lattice structure (Dhex) in terms of specific strength, specific modulus, and energy absorption. Al-Saedi et al. demonstrated improvements in mechanical properties and energy absorption efficiency over a wide range of loads when introducing a density gradation in lattices [
+15
+]. Tancogne-Dejean et al. studied metallic microlattice materials and demonstrated high specific energy absorption under static and dynamic loading [
+16
+]. Spear and Palazotto presented statistical modeling and studied the effect of lattice topology, cell size, cell density, and surface thickness on the mechanical properties of lattice structures.
+Furthermore, new lattice configurations with a multitude of base components are being studied, e.g., rod unit-based lattices [
+17
+], pyramidal material-filled tube lattices [
+18
+]. Lattices offer considerable design degrees of freedom, such as various unit cell geometries and slenderness ratios of trusses, which allows the designer to tailor their design to a specific impact scenario [
+5
+]. Broadly speaking, lattices can be tailored to achieve specific objectives, and hence, are titled architected lattices. Recent literature has demonstrated various examples of architected lattices that are potent in energy absorption applications [
+19
+,
+20
+,
+21
+]. In an effort to expand on architected lattices, 2D hierarchical lattices were introduced and studied first due to their simplified geometry and manufacturability when compared to 3D hierarchical lattices. Tsang et al. [
+22
+,
+23
+] demonstrated a reduction in von Mises stress and an increase in energy absorption for the second order hierarchical 2D tubular structure when compared to the first order tabular model. Additionally, it has been shown that 2D hierarchical honeycombs can provide twice the energy absorption when compared to regular 2D honeycomb structures [
+22
+,
+23
+]. Other examples of 2D hierarchical structures demonstrating superior mechanical properties can be found in [
+24
+,
+25
+,
+26
+].
+In light of recent advancements in additive manufacturing, 3D hierarchical lattices have emerged as a viable potential. Highly efficient compression bearing structures can be obtained using the principle of hierarchical design [
+27
+]. It has been reported that the specific stiffness and strength values of hierarchical lattices decrease exponentially with the increase in hierarchical order [
+28
+,
+29
+]. At nanoscale, experiments revealed theoretical scaling of structural strength and stiffness with relative density for hierarchical nanolattices compared to nonhierarchical nanolattices [
+28
+]. Hierarchical metamaterials demonstrated super elastic stretching and large tensile deformations before failure [
+30
+]. In addition, experimental results indicated that the mechanical properties of hierarchical lattices were not primarily determined by relative density, unlike those of conventional lattices, but varied with strut slenderness ratios [
+31
+]. Moreover, the effects of the hierarchical order, the lattice topology, and the relative density on the piezoelectric effect were investigated, and it was shown that second-order hierarchical metamaterials improve the piezoelectric energy harvesting figure of merit compared with those of first-order counterparts in terms of all reachable relative densities [
+32
+].
+In order to study the enhanced mechanical properties of hierarchical structures, we focus on studying energy absorption capabilities and the behavior of 3D printed hierarchical lattices by analyzing various unit cell types under low strain rates and loads. By using low strain rates and loads, we can capture the deformation precisely, and also time-dependent material models do not need to be considered. In this work, we first study the effect of introducing a hierarchy to an octet lattice; then, we select three specific unit cells and study the effect of unit cell geometry on the energy absorption, the effect of unit cell orientation on energy absorption, and the effect of changing the lattice members’ cross-section on energy absorption. For our numerical simulations, we select Young’s modulus of TPU 85A as 12 MPa (NinjaTek, D = 2.85 mm). Each specimen is subjected to compression loading up to 50% of the total original lattice height. Finally, we compare the scaling of the stiffness due to the introduction of a hierarchy between simulation results and analytical results.
+2. Materials and Methods
+2.1. Generation of Hierarchical Lattices
+The unit cells of hierarchical lattices are the smallest repeating building blocks in any lattice, and they can be based on different configurations, including but not limited to body-centered cubic (BCC), face-centered cubic (FCC), and simple cubic (SC). We used Rhinoceros 3D V5.0 to design all the lattices in this study. The design process starts with constructing the first order unit cell as a wireframe connecting the nodes of the unit cell. The wireframe of the first order is then given a thickness in the form of a solid circular rod of an adequate diameter to generate a B-rep model. The resultant first order B-rep is utilized as the design space for the second order unit cells to populate. The wireframe of the second order lattice can be converted to a B-rep by thickening the wireframe in the form of a solid circular rod. Moreover, the parametric design tool allows the user to change the orientation of the second order cells relative to the primary plane. The generation process of hierarchical lattices is depicted in
+Figure 1
+. The same methodology is followed to generate a second order octet, a second order truncated octahedron, and a second order dodecahedron lattice. The choices of the second order unit cell geometries were made to obtain a diverse set of unit cells with various numbers of nodes and connection links.
+Figure 1.
+Open in a new tab
+The generation process of hierarchical lattices.
+The geometric description shown in
+Figure 2
+is kept constant throughout the various designs in this study. We define d as the diameter of the links, L as the major length of the lattice, and D as the major diameter of the lattice, also referred to as the first-order diameter. Furthermore, the number of cells across L was maintained across all the designs in this study.
+Figure 2.
+Open in a new tab
+Geometric description of a hierarchical lattice.
+2.2. Finite Element Analysis
+The energy absorption characteristics of 3D hierarchical lattices are studied by conducting finite element analyses of compression through a rigid plate pressing against the lattices under low strain rates and loads. The simulations were conducted using ABAQUS (Dassault Systemes Corp, version 2018). The second-order hierarchical lattices possess highly nonlinear geometries and contain many links that may be prone to buckling and kinking [
+33
+]. In order to simulate this, nonlinear explicit analysis was used for the second order lattices, whereas implicit analysis was sufficient to simulate the first-order lattices. Instead of using solid continuum elements, beam elements were found to be more suitable to model thin links that exist in hierarchical lattices by providing 6 degrees of freedom per node, while being computationally less expensive when compared to solid continuum elements.
+Table 1
+summarizes the simulation parameters used for all first- and second-order lattices. For all simulations, to approximate the surface roughness of the printed layers for rubber-like materials, we assumed a hard contact condition for the normal behavior and a frictional contact for the tangential behavior with a coefficient of friction of 0.3 [
+34
+]. The normal and tangential contact behaviors are applied between the lattices and the rigid plates as well as for self-contact.
+Table 1.
+Simulation parameters for all first- and second-order lattices.
+Parameter
+1st Order
+2nd Order
+Material properties
+TPU 85A, E = 12 MPa [
+35
+], density 1.12 g/cc
+Solid member diameter
+6.25 mm
+1 mm
+Impact velocity
+20 mm/s
+Mesh element type
+B31
+(2-node linear beam element)
+B32
+(3-node quadratic beam element)
+Number of elements
+396
+28,752
+Analysis type
+Implicit
+Explicit
+Loading condition
+50% overall lattice strain
+Open in a new tab
+The bottom plate is assigned a fixed boundary condition, while the top plate is displaced 20 mm in the vertical direction to initiate a 50% overall lattice strain. We define the overall lattice strain as the change in lattice height divided by the original height of the lattice. For consistency and comparison, the same approach and boundary conditions were applied to the rest of the second-order lattices in this study.
+2.3. Material Characterization
+A material characterization study was carried out on a NinjaFlex thermoplastic polyurethane (TPU) 85A filament (NinjaTek, D = 2.85 mm) by conducting a tensile test of a dog bone specimen. The specimen is loaded in tension until failure.
+Figure 3
+demonstrates the TPU stress–strain curve and its important regions, such as the linear behavior region and the point where plasticity starts. Understanding how the TPU 85A material behaves will provide us with valuable information on what material models can be used in the finite element analysis.
+Figure 3.
+Open in a new tab
+(
+a
+) Experimental tensile test of a TPU dog bone specimen, (
+b
+) Instron 3343 tensile testing machine setup.
+TPU was the candidate of choice due to the mechanical properties it possesses. When compared to other fused deposition materials such as Polylactic acid (PLA) and Acrylonitrile butadiene styrene (ABS), TPU is capable of large deformations under small loads, sustaining high tensile strains before failure, as well as having the capability of being reused after high compression scenarios (50% overall lattice strain). Three dog bone specimens were tested under uniaxial tension to ensure consistency in fabrication and testing. The dog bone specimens were fabricated with a 100% infill and a printing direction parallel to the tensile force. It was observed that for the low-stress region (0 MPa–3 MPa), the behavior of the specimen material could be approximated as linear elastic.
+Thus, if the stresses in the lattice are under 3 MPa and nonlinearity exists, one can relate that to geometric nonlinearity effects (buckling, large displacements) and boundary condition nonlinearity effects (contact). The experimental Young’s modulus was found to be 15 MPa, which is close to the manufacturer’s specification of 12 MPa [
+35
+]. This variation can be caused by fabrication-related factors such as extruder temperature and nozzle diameter.
+3. Numerical Simulation
+3.1. Effect of Hierarchical Order on Energy Absorption
+In this section, the effect of hierarchical order on energy absorption is investigated. To compare the energy absorption performance independently of density, we define and compare a first-order lattice with the same relative density as a second-order lattice.
+Figure 4
+delineates the relationship between the force and the displacement for three different lattices. From each plot, one can calculate the overall compression stiffness K of each structure as:
+K
+=
+Δ
+F
+Δ
+x
+(1)
+and the energy absorbed during the low strain rate (20 mm/s) compression as:
+W
+=
+∫
+0
+d
+i
+s
+p
+l
+a
+c
+e
+m
+e
+n
+t
+F
+d
+x
+(2)
+Figure 4.
+Open in a new tab
+Compression behavior of 1st and 2nd order octet lattices.
+For the purpose of simplifying the terminology in this study, we refer to the first-order lattices as H1, and the second-order lattices as H2.
+Table 2
+summarizes the energy absorption of each lattice at the 35 N load mark using Equation (2).
+Table 2.
+Effect of introducing a hierarchy on the energy absorption.
+Lattice Design
+Energy Absorbed @ 35 N
+First order octet lattice
+0.06 J
+Second order octet lattice
+0.28 J
+First order octet with relative density as second order octet
+0.07 J
+Open in a new tab
+From
+Figure 4
+, we can see that the second-order octet has four to five times the energy absorption capacity under low loads, and up to 35 N when compared to the first-order lattices. The second-order octet reaches a plateau regime at an early loading stage (35 N) compared to both first-order octets. This is preferable compared to the linear behavior of the first-order octet, because in the second-order lattice, the energy is dissipated through the buckling of the lattice members, and the friction between the links upon interaction; this can be seen in
+Figure 5
+as ΔF.
+Figure 5.
+Open in a new tab
+Compression behavior for various 2nd order lattices.
+The relative density
+ρ
+/
+ρ
+s
+of the second-order lattice is about 0.29, while the first-order lattice has a density of 0.50. Here,
+ρ
+s
+is defined as the density of the solid material, and
+ρ
+is the density of the lattice. For single-order lattice structures, energy absorption capacity can be directly associated with lower relative density due to the structure being more deformable, and thus, be more effective at energy absorption. However, in
+Figure 4
+, it is observed that the first-order octet with an equivalent density of a second-order octet has four to five times less energy absorption capacity than the second-order octet.
+3.2. Effect of Unit Cell Geometry on Energy Absorption
+In this section, we study the effect of the unit cell geometry on the energy absorption capacity of hierarchical lattices; we analyze three different unit cells under compression and compare the energy absorbed up to a specific force.
+Figure 5
+demonstrates the effect of unit cell geometry on energy absorption. By varying the second order unit cell geometry, we can alter the compression behavior of the lattice. For instance, the second order octet demonstrated a pronounced buckling between the 10 mm and the 15 mm displacement marks, shown as ΔF in
+Figure 5
+. The second-order dodecahedron and truncated octahedron exhibited a foam-like behavior [
+36
+], with a smooth continuous nonlinear deformation throughout the 50% strain-imposed boundary condition. Comparing the energy absorption capacity of each lattice, we see that the truncated octahedron lattice curve covers the largest area at the 15 N mark.
+The volumetric energy absorption efficiency
+η
+, which is expressed as the ratio of the area under the force–displacement curve divided by the maximum force achieved up to a given displacement, can be used to compare different lattices [
+5
+]. The energy absorption efficiency is calculated using:
+η
+=
+∫
+0
+ε
+F
+d
+ε
+M
+a
+x
+(
+F
+(
+ε
+)
+)
+(3)
+where
+F
+is the force, and
+ε
+is the overall lattice strain. The results demonstrated in
+Table 3
+show that the volumetric energy efficiency decreases for lattices with the delayed flat plateau region. The volumetric energy efficiency of the second-order truncated octahedron lattice is higher than that of the dodecahedron lattice. Among the three different unit cells tested, we conclude that the truncated octahedron lattice is the superior option for energy absorption applications under the prescribed 15 N load condition. In comparison, the octet lattice can serve as a viable option for higher load scenarios due to its higher stiffness.
+Table 3.
+Energy absorption and volumetric energy absorption efficiency of various 2nd order hierarchical lattices.
+Unit Cell Geometry
+Energy Absorbed
+@ 15 N
+Volumetric
+Efficiency
+Factor
+η
+@ 15 N
+Octet
+0.03 J
+0.03
+Dodecahedron
+0.08 J
+0.12
+Truncated octahedron
+0.18 J
+0.30
+Open in a new tab
+Figure 6
+displays the compression behavior of each of the H1 and H2 lattices. The highly stressed H1 octet with a maximum stress of 4.4 MPa corresponds to the lattice with the lowest energy absorption capacity in
+Figure 5
+. Similarly, the lattice with the lowest von Mises stress (H2 truncated octahedron) corresponds to the lattice with the highest energy absorption capacity. The maximum von Mises stresses for the H1 octet, H2 octet, H2 dodecahedron, and H2 truncated octahedron are 4.4 MPa, 3.8 MPa, 3 MPa, and 2.8 MPa, respectively.
+Figure 6.
+Open in a new tab
+FEA von Mises stress contour plots for various lattices under compression of 50% overall lattice strain. (
+a
+) first order octet lattice, (
+b
+) second order octet lattice, (
+c
+) second order truncated octahedron lattice, (
+d
+) second order dodecahedron.
+It is important to note that the highest stress occurs at very few links (5% < of total lattice links) in the lattice, and the von Mises stresses at other regions of the lattices are much smaller (10–15% of maximum von Mises stress) than the highest local von Mises stress, thus experiencing a very negligible plastic deformation (5% < of lattice links experience plastic deformation). This can be seen from the colored stress contour plots in
+Figure 6
+; the results also strengthen the linear elastic model assumption used in the study. Moreover,
+Figure 6
+b above demonstrates a global buckling in the lattice, which explains the ΔF (drop) observed in
+Figure 5
+for the second-order octet lattice between the 10 mm and 15 mm displacement marks. We define global buckling as a buckling that causes a section of the lattice to collapse, unlike local buckling that occurs locally in lattice members without any global effect.
+3.3. Effect of Unit Cell Orientation on Energy Absorption
+In
+Figure 7
+, the force–displacement plot of the two second-order octet lattices is presented, which would enable us to study the compression behavior as well as the absorbed energy. One lattice had second-order cells making a 0-degree angle with the XY plane; the second lattice had second-order cells making a 45-degree angle with the XY plane. Here, we define the XY plane as the horizontal flat plane. The behavior of the second order lattice with respect to the orientation of the unit cell is investigated under compression. The 45-degree-oriented second-order lattice displayed less pronounced global buckling behavior between the 10 mm and 15 mm displacement marks.
+Figure 7.
+Open in a new tab
+Effect of unit cell orientation on the compression behavior and the energy absorption of H2 octet.
+However, a higher local buckling effect is demonstrated as ripples along the force–displacement curve. The overall energy absorption capacity of the 45-degree-oriented second-order octet lattice is about 20% greater than its non-oriented counterpart.
+3.4. Effect of Cross-Sectional Geometry of Lattice Members on Energy Absorption
+Figure 8
+depicts the effect of changing the cross-sectional geometry of the lattice members on the force–displacement curve for a solid square, solid circular, hollow circular, to hollow hexagonal on a second order octet lattice. The geometric description of each cross-section can be found in
+Table 4
+. The results show that for the hollow cross-sections, the buckling occurs consistently, with no abrupt changes in force; this can be seen in the region between the 10 mm to the 18 mm displacement marks. In comparison, the solid counterparts such as the solid circular pipe, and the solid square, exhibited an abrupt change in the transmitted force, demonstrated by ΔF in the plot.
+Figure 8.
+Open in a new tab
+Effect of lattice members’ cross-sectional geometry on energy absorption.
+Table 4.
+Summary of stiffness, magnitude of ΔF, and volumetric energy absorption efficiency 𝜼 for various member with different cross-sectional geometries of H2 octet lattice.
+Cross-Sectional
+Geometry
+Dimensions
+Stiffness K
+Max Magnitudeof the ΔF
+Volumetric Energy Absorption Efficiency η @ 50% Strain (20 mm Displacement)
+Solid square
+L = 1 mm
+8.8 N/mm
+20 N
+0.33
+Solid circular
+D = 1 mm
+6.6 N/mm
+12 N
+0.35
+Hollow circular
+R = 0.5 mm
+t = 0.125 mm
+4 N/mm
+5 N
+0.40
+Hollow hexagonal
+R = 0.5 mm
+t = 0.125 mm
+4 N/mm
+5 N
+0.40
+Open in a new tab
+The change in force ΔF can be interpreted as a change in the momentum rate, resulting in unwanted shocks, which is not preferable in energy absorption structural designs. The second-order octet lattice with hollow members recorded the highest energy absorption efficiency; this is because the hollow members are more prone to buckling when compared to their solid counterparts, and thus, the lattice will absorb more energy upon collapsing.
+Table 4
+summarizes the maximum magnitude of ΔF and the volumetric energy absorption efficiency with respect to the cross-sectional geometry of the lattice members.
+3.5. Comparing with Analytical Solution of an Octet Lattice
+The analytical solutions for the first-order and second-order octet lattices were investigated and compared to the numerical results discussed in
+Section 3.1
+. The effective relative density of a second-order octet lattice is obtained using the following equations [
+28
+,
+36
+],
+ρ
+¯
+(
+O
+c
+t
+e
+t
+)
+2
+=
+36
+Q
+−
+92
+Q
+3
+[
+25
+2
+π
+16
+(
+d
+1
+l
+1
+)
+2
+−
+(
+5.922
+)
+(
+d
+1
+l
+1
+)
+3
+]
+(4)
+ρ
+1
+¯
+=
+m
+V
+(5)
+E
+2
+n
+d
+o
+r
+d
+e
+r
+=
+E
+s
+C
+(
+ρ
+¯
+(
+O
+c
+t
+e
+t
+)
+2
+ρ
+s
+)
+2
+(6)
+E
+1
+s
+t
+o
+r
+d
+e
+r
+=
+E
+s
+C
+(
+ρ
+1
+¯
+5
+)
+(7)
+All the parameters used in the analytical solutions are summarized in
+Table 5
+. The relative density of the first order is obtained through the conventional way (see Equation (5)). Using Equations (6) and (7), we can obtain the effective elastic modulus for both the first- and second-order octet lattices. For both equations,
+C
+is a proportionality constant which is close to unity for
+ρ
+ρ
+s
+<
+0.3
+[
+36
+],
+E
+s
+is elastic modulus of the solid constituent material, and
+ρ
+s
+is the density of the solid constituent material.
+Table 5.
+Analytical parameters and results of the H1 and H2 octet.
+Symbol
+Description
+Value
+d
+1
+Diameter of second order member
+1 mm
+l
+1
+Length of second order member
+4.5 mm
+Q
+Number of unit cells across L/2
+7
+ρ
+s
+Density of solid material
+1.2 g/cc
+ρ
+1
+¯
+Density of first order lattice
+0.5 g/cc
+ρ
+¯
+(
+O
+c
+t
+e
+t
+)
+2
+Density of second order lattice
+0.13 g/cc
+E
+s
+Elastic modulus of solid material
+12 MPa
+E
+1
+s
+t
+o
+r
+d
+e
+r
+Effective elastic modulus of first order lattice
+1.2 MPa
+E
+2
+n
+d
+o
+r
+d
+e
+r
+Effective elastic modulus of second order lattice
+0.14 MPa
+Open in a new tab
+We compare the ratio
+E
+1
+E
+2
+=
+E
+1
+s
+t
+o
+r
+d
+e
+r
+E
+2
+n
+d
+o
+r
+d
+e
+r
+of the FEA solution with the analytical solution. The comparison allows us to validate the scaling of the effective material properties with respect to the order of hierarchy.
+E
+1
+and
+E
+2
+values for the analytical solution are obtained from Equations (6) and (7) respectively, while
+E
+1
+and
+E
+2
+values are obtained from the FEA simulation solution. For the FEA results, the ratio of
+E
+1
+/
+E
+2
+is 9.26, while the analytical solution yielded a
+E
+1
+/
+E
+2
+ratio of 8.57. The difference is within 7.5%, which can be attributed to approximations used in the contact model as well as the material model in the simulation.
+4. Conclusions
+This study investigated the design and energy absorption characteristics of 3D hierarchical lattices to create high-efficiency energy absorption designs. The influences of hierarchy order, unit cell geometry, cell orientation and cell cross-sectional geometry in the lattice structures were studied. We conclude that by introducing a hierarchy, the energy absorption performance of the lattice increases up to four to five times under low loads and strain rates. Through hierarchical arrangements, the number of lattice links that are prone to buckling increases, which facilitates mechanisms for energy absorption. We found that lowering the relative density by itself did not provide the best energy absorption capacity, but tailoring the second-order unit cells improved the energy absorption capacity under certain conditions. The second-order truncated octahedron lattice demonstrated the best energy absorption performance under low loads when compared to the octet and the dodecahedron second-order lattices. Changing the second-order unit cells’ orientation by tilting the cells 45 degrees with respect to the base XY plane caused a moderate increase in stiffness, and a 20% increase in energy absorption capacity. In addition, hollow members performed better than their solid counterparts in terms of energy absorption; reducing the material in the links reduces their stiffnesses, and therefore, facilitates the buckling behavior to absorb more energy. The findings of the study to understand the mechanical response of hierarchical lattices will help facilitate the design of superior energy absorbing structures.
+We believe that by implementing hierarchical lattices in the design of athletic shoes, football helmet pads, and other impact protection gear, valuable functional enhancements in energy absorption can be achieved. The future work of this study aims at implementing topology optimization algorithms on hierarchical lattices in order to obtain an optimized energy absorption lattice for a specific load scenario. In addition, since most energy absorption applications are associated with high-velocity impacts, such as protective equipment in sports and crashworthiness applications, the dynamic behavior of the hierarchical structures could be explored further with high strain rates.
+Acknowledgments
+We would like to acknowledge Teck Yang Koh for his assistance with the 3D printing of specimens and useful discussions.
+Author Contributions
+Conceptualization, M.A.N. and A.S.; methodology M.A.N. and A.S.; validation, investigation, writing—original draft preparation, M.A.N.; writing—review and editing M.A.N. and A.S.; supervision, project administration, funding acquisition, A.S. Both authors have read and agreed to the published version of the manuscript.
+Funding
+This research was funded by the College of Engineering and the Discovery Theme Initiative of the Ohio State University.
+Institutional Review Board Statement
+Not applicable.
+Informed Consent Statement
+Not applicable.
+Data Availability Statement
+The data presented in this study are available on request from the corresponding author.
+Conflicts of Interest
+The authors declare no conflict of interest. The funders had no role in thedesign of the study; in the collection, analyses, or interpretation of data; in the writing of the manuscript; or in the decision to publish the results.
+Footnotes
+Publisher’s Note:
+MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+References
+1.
+Alkhatib S.E., Matar M.S., Tarlochan F., Laban O., Mohamed A.S., Alqwasmi N. Deformation modes and crashworthiness energy absorption of sinusoidally corrugated tubes manufactured by direct metal laser sintering. Eng. Struct. 2019;201:109838. doi: 10.1016/j.engstruct.2019.109838.
+[
+DOI
+] [
+Google Scholar
+]
+2.
+Chen P.-W., Lin Y.-Y. Evaluation on crashworthiness and energy absorption of composite light airplane. Adv. Mech. Eng. 2018;10:1687814018794080. doi: 10.1177/1687814018794080.
+[
+DOI
+] [
+Google Scholar
+]
+3.
+Chiu H.T., Shiang T.Y. Effects of insoles and additional shock absorption foam on the cushioning properties of sport shoes. J. Appl. Biomech. 2007;23:119–127. doi: 10.1123/jab.23.2.119.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+Franklyn M., Laing S. Evaluation of military helmets and roof padding on head injury potential from vertical impacts. Traffic Inj. Prev. 2016;17:750–757. doi: 10.1080/15389588.2016.1146946.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Clough E.C., Plaisted T.A., Eckel Z.C., Cante K., Hundley J.M., Schaedler T.A. Elastomeric Microlattice Impact Attenuators. Matter. 2019;1:1519–1531. doi: 10.1016/j.matt.2019.10.004.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Wang Y., Ramirez B., Carpenter K., Naify C., Hofmann D.C., Daraio C. Architected lattices with adaptive energy absorption. Extrem. Mech. Lett. 2019;33:100557. doi: 10.1016/j.eml.2019.100557.
+[
+DOI
+] [
+Google Scholar
+]
+7.
+Ozdemir Z., Hernandez-Nava E., Tyas A., Warren J.A., Fay S.D., Goodall R., Todd I., Askes H. Energy absorption in lattice structures in dynamics: Experiments. Int. J. Impact Eng. 2016;89:49–61. doi: 10.1016/j.ijimpeng.2015.10.007.
+[
+DOI
+] [
+Google Scholar
+]
+8.
+Rahman H., Yarali E., Zolfagharian A., Serjouei A., Bodaghi M. Energy Absorption and Mechanical Performance of Functionally Graded Soft-Hard Lattice Structures. Materials. 2021;14:1366.  doi: 10.3390/ma14061366.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Harne R.L., Wang K.W.  Harnessing Bistable Structural Dynamics: For Vibration Control, Energy Harvesting and Sensing. Wiley; Hoboken, NJ, USA: 2017.
+[
+DOI
+] [
+Google Scholar
+]
+10.
+Yuan S., Chua C.K., Zhou K. 3D-Printed Mechanical Metamaterials with High Energy Absorption. Adv. Mater. Technol. 2019;4:1800419. doi: 10.1002/admt.201800419.
+[
+DOI
+] [
+Google Scholar
+]
+11.
+Pérez M., Carou D., Rubio E.M., Teti R. Current advances in additive manufacturing. Procedia CIRP. 2020;88:439–444. doi: 10.1016/j.procir.2020.05.076.
+[
+DOI
+] [
+Google Scholar
+]
+12.
+Picard M., Mohanty A.K., Misra M. Recent advances in additive manufacturing of engineering thermoplastics: Challenges and opportunities. RSC Adv. 2020;10:36058–36089. doi: 10.1039/D0RA04857G.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+13.
+Jin N., Wang F., Wang Y., Zhang B., Cheng H., Zhang H. Failure and energy absorption characteristics of four lattice structures under dynamic loading. Mater. Des. 2019;169:107655. doi: 10.1016/j.matdes.2019.107655.
+[
+DOI
+] [
+Google Scholar
+]
+14.
+Al-Saedi D.S.J., Masood S.H., Faizan-Ur-Rab M., Alomarah A., Ponnusamy P. Mechanical properties and energy absorption capability of functionally graded F2BCC lattice fabricated by SLM. Mater. Des. 2018;144:32–44. doi: 10.1016/j.matdes.2018.01.059.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Tancogne-Dejean T., Spierings A.B., Mohr D. Additively-manufactured metallic micro-lattice materials for high specific energy absorption under static and dynamic loading. Acta Mater. 2016;116:14–28. doi: 10.1016/j.actamat.2016.05.054.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Jing C., Zhu Y., Wang J., Wang F., Lu J., Liu C. Investigation on Morphology and Mechanical Properties of Rod Units in Lattice Structures Fabricated by Selective Laser Melting. Materials. 2021;14:3994.  doi: 10.3390/ma14143994.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+Huang Y., Zha W., Xue Y., Shi Z. Compressive Behaviour of Aluminium Pyramidal Lattice Material-Filled Tubes. Materials. 2021;14:3817.  doi: 10.3390/ma14143817.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Yu X., Pan L., Chen J., Zhang X., Wei P. Experimental and numerical study on the energy absorption abilities of trabecular–honeycomb biomimetic structures inspired by beetle elytra. J. Mater. Sci. 2019;54:2193–2204. doi: 10.1007/s10853-018-2958-0.
+[
+DOI
+] [
+Google Scholar
+]
+19.
+Najmon J.C., DeHart J., Wood Z., Tovar A. Cellular Helmet Liner Design through Bio-Inspired Structures and Topology Optimization of Compliant Mechanism Lattices. SAE Int. J. Transp. Saf. 2018;6:217–235. doi: 10.4271/2018-01-1057.
+[
+DOI
+] [
+Google Scholar
+]
+20.
+Pham M.-S., Liu C., Todd I., Lertthanasarn J. Damage-tolerant architected materials inspired by crystal microstructure. Nature. 2019;565:305–311. doi: 10.1038/s41586-018-0850-3.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Tsang H.H., Raza S. Impact energy absorption of bio-inspired tubular sections with structural hierarchy. Compos. Struct. 2018;195:199–210. doi: 10.1016/j.compstruct.2018.04.057.
+[
+DOI
+] [
+Google Scholar
+]
+22.
+Yin H., Huang X., Scarpa F., Wen G., Chen Y., Zhang C. In-plane crashworthiness of bio-inspired hierarchical honeycombs. Compos. Struct. 2018;192:516–527. doi: 10.1016/j.compstruct.2018.03.050.
+[
+DOI
+] [
+Google Scholar
+]
+23.
+Chen Q., Pugno N.M. In-plane elastic buckling of hierarchical honeycomb materials. Eur. J. Mech.-A/Solids. 2012;34:120–129. doi: 10.1016/j.euromechsol.2011.12.003.
+[
+DOI
+] [
+Google Scholar
+]
+24.
+Fan H., Luo Y., Yang F., Li W. Approaching perfect energy absorption through structural hierarchy. Int. J. Eng. Sci. 2018;130:12–32. doi: 10.1016/j.ijengsci.2018.05.005.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Zheng J., Zhao L., Fan H. Energy absorption mechanisms of hierarchical woven lattice composites. Compos. Part B Eng. 2012;43:1516–1522. doi: 10.1016/j.compositesb.2011.08.034.
+[
+DOI
+] [
+Google Scholar
+]
+26.
+Rayneau-Kirkhope D., Mao Y., Farr R. Optimization of fractal space frames under gentle compressive load. Phys. Rev. E. 2013;87:063204. doi: 10.1103/PhysRevE.87.063204.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+27.
+Meza L.R., Zelhofer A.J., Clarke N., Mateos A.J., Kochmann D.M., Greer J.R. Resilient 3D hierarchical architected metamaterials. Proc. Natl. Acad. Sci. USA. 2015;112:11502. doi: 10.1073/pnas.1509120112.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Yin S., Chen H., Li J., Yu T.X., Xu J. Effects of architecture level on mechanical properties of hierarchical lattice materials. Int. J. Mech. Sci. 2019:282–292. doi: 10.1016/j.ijmecsci.2019.04.051.
+[
+DOI
+] [
+Google Scholar
+]
+29.
+Zheng X., Smith W., Jackson J., Moran B., Cui H., Chen D., Ye J., Fang N., Rodriguez N., Weisgraber T., et al.  Multiscale metallic metamaterials. Nat. Mater. 2016;15:1100–1106. doi: 10.1038/nmat4694.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Sha Y., Jiani L., Haoyu C., Ritchie R.O., Jun X. Design and strengthening mechanisms in hierarchical architected materials processed using additive manufacturing. Int. J. Mech. Sci. 2018;149:150–163. doi: 10.1016/j.ijmecsci.2018.09.038.
+[
+DOI
+] [
+Google Scholar
+]
+31.
+Shi J., Akbarzadeh A.H. 3D Hierarchical lattice ferroelectric metamaterials. Int. J. Eng. Sci. 2020;149:103247. doi: 10.1016/j.ijengsci.2020.103247.
+[
+DOI
+] [
+Google Scholar
+]
+32.
+Wu Q., Vaziri A., Eydani M., Ghosh R., Ying G., Xingyu W., Ma L., Xiong J., Wu L. Lattice Materials with Pyramidal Hierarchy: Systematic Analysis and Three Dimensional Failure Mechanism Maps. J. Mech. Phys. Solids. 2018:125. doi: 10.1016/j.jmps.2018.12.006.
+[
+DOI
+] [
+Google Scholar
+]
+33.
+ABAQUS  . ABAQUS/Standard User’s Manual. Dassault Systemes Simulia Corp;  Johnston, RI, USA: 2018.
+[
+Google Scholar
+]
+34.
+NinjaTek  NinjaFlex® 3D Printing Filament. 1/9/2021.  [(accessed on 9 August 2021)].  Available online:
+https://ninjatek.com/wp-content/uploads/NinjaFlex-TDS.pdf
+.
+35.
+Shah Q., Topa A. Investigation of energy absorption capabilities of compressed and uncompressed crushable foams. Mech. Eng. J. 2015;2:14–00510. doi: 10.1299/mej.14-00510.
+[
+DOI
+] [
+Google Scholar
+]
+36.
+Gibson L.J., Ashby M.F.  Cellular Solids: Structure and Properties. 2nd ed. Cambridge University Press; Cambridge, UK: 1997.  (Cambridge Solid State Science Series).
+[
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+The data presented in this study are available on request from the corresponding author.
+ACTIONS
+View on publisher site
+PDF (3.5 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

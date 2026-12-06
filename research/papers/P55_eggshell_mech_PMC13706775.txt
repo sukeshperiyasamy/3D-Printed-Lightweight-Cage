@@ -1,0 +1,2136 @@
+Experimental and Mesoscale Numerical Investigation of Fracture Behavior in MICP-Cemented Sand Under Different Loading Conditions - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Materials (Basel)
+. 2026 Oct 20;19(20):4413. doi:
+10.3390/ma19204413
+Experimental and Mesoscale Numerical Investigation of Fracture Behavior in MICP-Cemented Sand Under Different Loading Conditions
+Yue Dai
+Yue Dai
+1
+School of Civil Engineering and Transportation, Foshan University, Foshan 528225, China; daiyue9611@sina.com (Y.D.); 2112211022@stu.fosu.edu.cn (P.H.)
+2
+School of Aerospace Engineering, Huazhong University of Science and Technology, Wuhan 430074, China; qqian@hust.edu.cn
+Methodology, Software, Data curation, Writing – original draft
+Find articles by
+Yue Dai
+1,
+2
+,
+Mayao Cheng
+Mayao Cheng
+1
+School of Civil Engineering and Transportation, Foshan University, Foshan 528225, China; daiyue9611@sina.com (Y.D.); 2112211022@stu.fosu.edu.cn (P.H.)
+Validation, Writing – original draft, Funding acquisition, Visualization
+Find articles by
+Mayao Cheng
+1,
+*
+,
+Xinhua Yang
+Xinhua Yang
+1
+School of Civil Engineering and Transportation, Foshan University, Foshan 528225, China; daiyue9611@sina.com (Y.D.); 2112211022@stu.fosu.edu.cn (P.H.)
+Conceptualization, Writing – review & editing, Funding acquisition, Visualization
+Find articles by
+Xinhua Yang
+1,
+*
+,
+Peifeng Huang
+Peifeng Huang
+1
+School of Civil Engineering and Transportation, Foshan University, Foshan 528225, China; daiyue9611@sina.com (Y.D.); 2112211022@stu.fosu.edu.cn (P.H.)
+Software, Formal analysis
+Find articles by
+Peifeng Huang
+1
+,
+Qin Qian
+Qin Qian
+2
+School of Aerospace Engineering, Huazhong University of Science and Technology, Wuhan 430074, China; qqian@hust.edu.cn
+Supervision
+Find articles by
+Qin Qian
+2
+Editor:
+Dwayne D Arola
+Author information
+Article notes
+Copyright and License information
+1
+School of Civil Engineering and Transportation, Foshan University, Foshan 528225, China; daiyue9611@sina.com (Y.D.); 2112211022@stu.fosu.edu.cn (P.H.)
+2
+School of Aerospace Engineering, Huazhong University of Science and Technology, Wuhan 430074, China; qqian@hust.edu.cn
+*
+Correspondence:
+mayaocheng@fosu.edu.cn
+(M.C.);
+yangxinh@fosu.edu.cn
+(X.Y.)
+Roles
+Yue Dai
+:
+Methodology, Software, Data curation, Writing – original draft
+Mayao Cheng
+:
+Validation, Writing – original draft, Funding acquisition, Visualization
+Xinhua Yang
+:
+Conceptualization, Writing – review & editing, Funding acquisition, Visualization
+Peifeng Huang
+:
+Software, Formal analysis
+Qin Qian
+:
+Supervision
+Dwayne D Arola
+:
+Academic Editor
+Received 2026 Sep 20; Revised 2026 Oct 17; Accepted 2026 Oct 19; Collection date 2026 Oct.
+© 2026 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the
+Creative Commons Attribution (CC BY) license
+.
+PMC Copyright notice
+PMCID: PMC13706775  PMID:
+42941153
+Abstract
+Highlights
+What are the main findings?
+A multiphase algorithm places sand and CaCO
+3
+polymorphs explicitly.
+A cohesive zone model (CZM)-based mesoscale FE model captures matrix cracking and interfacial debonding.
+Tension, shear, and compression show distinct macroscopic failure modes.
+What are the implications of the main findings?
+The framework links particle-scale packing to interface-dominated fracture in MICP sand.
+Weak interfaces and heterogeneous precipitates control crack paths and macroscopic failure modes.
+The 2D model applies mainly to low-confinement, monotonic loading conditions.
+Abstract
+Microbially induced calcium carbonate precipitation (MICP) can transform a loose sand mass into a cemented porous medium. To elucidate its deformation and failure behavior, we developed a two-dimensional mesoscale finite element model. The model integrates a novel multiphase random particle placement algorithm with a cohesive zone model (CZM) to explicitly represent the heterogeneous microstructure of sand grains and CaCO
+3
+. The model was used to simulate crack evolution and mechanical response under uniaxial tension, compression, and direct shear, with the results validated against experimental data. Under uniaxial compression, the simulated peak strength was approximately 2.65 MPa, compared with an experimental average of 2.53 MPa. The proposed model accurately represents the multiphase microstructure and captures the main mechanical response characteristics. The results show that the sand-grain arrangement has a limited influence on peak strength but significantly affects post-peak behavior by controlling crack propagation. The simulations reproduced distinct failure modes: brittle tensile rupture, quasi-brittle shear failure, and mixed quasi-brittle-frictional compressive failure with inclined shear bands. Across all loading conditions, a common mesoscale failure mechanism was identified: microcracks initiate in weak or stress-concentrated regions, propagate along CaCO
+3
+-sand interfaces, and coalesce into through-going fractures. This study enhances the understanding of mechanics of MICP-cemented sand and provides a mechanism-oriented mesoscale framework for future analyses.
+Keywords:
+MICP-cemented sand, multiphase particle placement, cohesive zone model (CZM), numerical-experimental comparison, crack propagation paths
+1. Introduction
+Microbially induced calcium carbonate precipitation (MICP) is an environmentally friendly, in situ ground improvement technique with tunable-structure modification capabilities, showing considerable potential in sand stabilization, fracture sealing and subsurface remediation [
+1
+]. MICP is a biomineralization process driven by ureolytic bacteria and other microorganisms, in which bacterial metabolism promotes CaCO
+3
+precipitation at particle contacts and along pore walls, forming bridging structures [
+2
+]. This process restructures the internal load-transfer network of the soil, thereby modifying porosity and permeability and enhancing macroscopic mechanical properties [
+3
+]. As CaCO
+3
+precipitates accumulate, they fill the pore space and form cementing bridges, causing the sand skeleton to gradually evolve from a frictional granular assembly to a cemented porous medium [
+4
+]. Grain contacts change from predominantly geometric, frictional contacts to CaCO
+3
+-bonded cohesive contacts, and the mechanical response shifts from that of an unstructured sand to a rock-like porous skeleton [
+5
+,
+6
+].
+Extensive physical experiments on MICP have been conducted in recent years. However, due to the complexity of the biomineralization process and the multitude of influencing factors, experimental results often exhibit significant scatter and occasional contradictions, making it difficult to derive unified guidelines for engineering practice [
+7
+]. The biochemical reactions of MICP [
+2
+,
+8
+] are governed by coupled microbial and chemical conditions, including bacterial strain and metabolic pathway [
+9
+,
+10
+], cell concentration and activity [
+11
+,
+12
+], pH and buffer system [
+13
+], temperature [
+14
+], calcium source type [
+15
+], Ca
+2+
+and urea concentrations and their ratio [
+12
+,
+16
+], regulating ions [
+17
+], nutrient composition [
+18
+], as well as soil pore size [
+19
+] and particle size distribution [
+20
+]. These parameters collectively control the spatial distribution, polymorph, volume fraction and interface properties of the MICP precipitates, which in turn strongly influence the macroscopic mechanical behavior of the cemented material [
+8
+,
+21
+]. Existing studies have mainly focused on tailoring process parameters to improve the strength and stiffness of MICP-treated soils [
+8
+]. Since the microstructure and composition of the precipitates can be manipulated via process control, clarifying the intrinsic links between microstructure and mechanical performance is of great importance for advancing MICP toward robust engineering applications.
+Although physical testing most accurately reflects real boundary and loading conditions, it suffers from long testing periods, high cost, limited repeatability, and difficulties in strictly isolating single variables, which poses challenges for revealing the underlying micromechanical mechanisms [
+22
+]. Numerical modeling, as an important complement to laboratory testing, has attracted increasing attention due to its efficiency, controllability, and rich data output. However, it remains in an early stage for MICP systems [
+23
+]. Existing numerical approaches for predicting the mechanical behavior of MICP-cemented materials can be broadly grouped into three categories: (1) Machine-learning-based models [
+24
+,
+25
+], which use large experimental datasets to train predictive models for strength and other properties. These models exhibit good fitting and generalization capability, but are essentially data-driven “black boxes” that provide limited insight into the causal relationships between microstructure and macroscopic behavior. (2) Discrete element method (DEM) models [
+26
+,
+27
+], which are well suited to capturing particle contacts and rearrangements at the grain scale. However, in many studies, CaCO
+3
+precipitation is simplified as an equivalent bond or as modified contact parameters, making it difficult to realistically represent the morphology, spatial heterogeneity, and multiphase nature of the precipitates, thereby limiting a deeper analysis of fracture paths and energy dissipation mechanisms [
+28
+]. (3) Continuum-scale coupled models [
+29
+,
+30
+,
+31
+], which adopt a bio-chemical-hydraulic-mechanical (BCHM) framework to describe the injection, transport, and reaction of biogrouts in saturated, deformable porous media. While these models are powerful for simulating reaction-transport processes, the mechanical response of the cemented skeleton is often treated in an equivalent manner, with insufficient attention paid to strength evolution and fracture mechanisms governed by the detailed microstructure of the precipitates [
+29
+]. In summary, current modeling approaches tend to emphasize either data-driven prediction, grain-scale contact mechanics, or coupled reaction-transport processes, and to varying degrees neglect the key microstructural features of MICP products, namely their multiphase, heterogeneous, and morphologically variable nature [
+32
+]. There is thus a clear need for models that can explicitly represent the microstructure of the precipitates and faithfully simulate their fracture process to more reliably investigate the mechanical performance of MICP-cemented materials.
+Experimental evidence shows that MICP precipitates constitute a multiphase composite composed of crystalline phases such as calcite, aragonite, and vaterite [
+33
+,
+34
+,
+35
+], together with amorphous calcium carbonate, bacterial bodies, and other amorphous components [
+36
+,
+37
+]. A key scientific challenge is therefore how to accurately characterize this multiphase, strongly heterogeneous structure at the mesoscale and reliably predict the macroscopic mechanical response under different stress conditions, including tension, compression, and shear [
+38
+]. To address this issue, the present study develops a mesoscale finite element modeling approach that combines multiphase random particle placement with a cohesive zone model (CZM). In this framework, sand grains and multiple CaCO
+3
+polymorphs (calcite, aragonite, and vaterite) are explicitly placed as discrete particles, while CZM elements are introduced to represent damage and fracture along interfaces within the amorphous matrix and between the matrix and the reinforcing particles. Using this method, a mesoscale model of MICP-cemented sand is constructed that reflects the realistic features of the precipitated structure. On this basis, uniaxial tension, uniaxial compression, and direct shear loadings are applied to the model to systematically investigate the deformation and failure behavior under different stress states. To validate the proposed model, MICP-cemented sand columns are prepared and subjected to corresponding tension, compression, and shear tests, with the fracture process captured by high-speed imaging. The applicability and limitations of the model are assessed by comparing the simulated and experimental stress–strain responses and crack patterns. This framework is intended for a mechanism-oriented analysis of mesoscale fracture in MICP-cemented sand.
+2. Methods
+2.1. Establishment of the Numerical Model for MICP-Cemented Sand
+2.1.1. Materials and Constitutive Model
+After MICP treatment, the precipitates form cementing bridges at grain contacts and within pore spaces. Consequently, the sand skeleton gradually evolves from a frictional granular assembly into a cemented porous medium, and load transfer between grains becomes increasingly governed by CaCO
+3
+bonds rather than by purely geometric and frictional contacts [
+2
+,
+3
+,
+4
+]. This transition motivates the representation of MICP-cemented sand as a particle-reinforced composite consisting of an equivalent cementing matrix and cohesive interfaces [
+39
+].
+In the present mesoscale model, a two-dimensional plane-stress finite element formulation is adopted. The MICP-cemented sand is idealized as a multiphase composite comprising sand grains, crystalline CaCO
+3
+particles, and an amorphous MICP matrix [
+40
+]. The crystalline particles include calcite, aragonite, and vaterite, which are explicitly represented as elastic reinforcement phases, while the amorphous MICP phase is treated as a continuous matrix [
+39
+].
+Following common practice in mesoscale models of concrete and asphalt mixtures containing random aggregates [
+41
+,
+42
+,
+43
+], pores and locally under-deposited regions below the selected mesoscale are not explicitly discretized. Instead, their homogenized mechanical effects are incorporated into the effective constitutive properties of the amorphous matrix. The matrix, therefore, represents the combined effects of amorphous calcium carbonate, bacterial residues, organic macromolecules, and submicron pores. The influence of these components is reflected in the effective elastic modulus, strength, and fracture energy of the matrix.
+Sand grains and crystalline CaCO
+3
+particles are treated as linear elastic solids, whereas damage and fracture are allowed within the amorphous matrix and along the matrix-particle interfaces [
+44
+,
+45
+]. These damage and debonding processes are described using a cohesive zone model (CZM) [
+46
+]. This idealization is supported by the fracture-surface SEM observations presented in
+Section 3.3
+, which show that most sand grains remain intact after failure, whereas cracking occurs mainly within the MICP precipitates and along the precipitate-sand interfaces. Therefore, under the low- or zero-confinement and monotonic loading conditions considered in this study, matrix cracking and interfacial debonding are regarded as the dominant failure mechanisms. It should be emphasized that the linear-elastic assumption applies only to the intact bulk response before cohesive damage initiation; the subsequent nonlinear response is governed by progressive cohesive damage within the MICP matrix and along matrix–particle interfaces.
+The elastic properties of the sand grains and crystalline CaCO
+3
+phases were taken from published experimental data [
+17
+,
+47
+,
+48
+,
+49
+,
+50
+,
+51
+,
+52
+], as summarized in
+Table 1
+. The adopted values include the elastic moduli, Poisson’s ratios, and densities of calcite, aragonite, vaterite, and sand grains. The amorphous MICP phase is also assumed to be linear elastic in its bulk state. Because its effective mechanical properties cannot be uniquely determined from the literature, their initial ranges were selected with reference to representative data for amorphous CaCO
+3
+and CaCO
+3
+-organic composite phases [
+53
+,
+54
+,
+55
+].
+Table 1.
+Basic material parameters of MICP-cemented sand.
+Material
+Elastic Modulus (GPa)
+Poisson’s Ratio
+Density (g/cm
+3
+)
+Calcite
+73.2
+0.3
+2.71
+Aragonite
+140
+0.32
+2.95
+Vaterite
+58
+0.28
+2.64
+MICP amorphous phase
+20
+0.2
+2.00
+Sand grain [
+49
+,
+51
+]
+40
+0.15
+2.70
+Open in a new tab
+A bilinear CZM was employed to describe cracking within the amorphous matrix and debonding along the interfaces between the amorphous phase and the crystalline CaCO
+3
+particles or sand grains [
+45
+,
+46
+]. The normal and tangential initial stiffnesses of the cohesive interfaces were estimated from the elastic moduli of the adjacent materials and the element size using commonly adopted empirical relations [
+56
+]. Initial ranges for the cohesive strengths and fracture energies were constrained using data from MICP-related interface shear and pull-out tests and studies of sand-cement interface fracture [
+44
+,
+57
+,
+58
+]. The three loading conditions were used jointly to constrain a single parameter set. The tensile, shear, and compressive stress-strain curves mainly informed the corresponding normal, tangential, and compressive CZM parameters, respectively. Parameter selection considered the peak-strength level, overall curve shape, and post-peak response holistically, rather than requiring an exact match to a single experimental quantity.
+Once the parameters were calibrated, all bulk material properties, CZM parameters, and boundary conditions were kept unchanged. Models A, B, and C differed only in their randomly generated particle arrangements. Model A was used during the calibration stage, whereas Models B and C were compared with the second and third experimental curves, which were not involved in parameter selection. Because the numerical particle distributions were not direct reconstructions of the actual specimen microstructures, these comparisons were intended to assess the out-of-sample consistency of the model in terms of response range, characteristic curve shape, and dominant failure mode, rather than to establish a one-to-one correspondence with individual specimens.
+The material properties and CZM parameters adopted in this study are summarized in
+Table 1
+and
+Table 2
+. The effective properties of the amorphous MICP phase and the interfaces depend strongly on the bacterial strain, calcium source, pH, grout composition, and curing conditions [
+21
+,
+59
+]. Therefore, the values listed in
+Table 1
+and
+Table 2
+should be regarded as equivalent parameters specific to the mixture and preparation procedure considered in this study, rather than as universal constants for all MICP systems. Applying this framework to other materials or treatment conditions would require corresponding experimental calibration before conducting quantitative analysis or prediction.
+Table 2.
+CZM parameters for the MICP amorphous phase and amorphous-particle interfaces.
+Material
+Initial Stiffness (GPa/μm)
+Tensile Strength (MPa)
+Tensile Fracture Energy (N/m)
+Compressive Strength (MPa)
+Compressive Fracture Energy (N/m)
+Shear Strength (MPa)
+Shear Fracture Energy (N/m)
+MICP amorphous phase
+120
+0.16
+2
+1.1
+8.0
+0.12
+0.9
+Amorphous-particle interface
+100
+0.15
+1.8
+1
+7.6
+0.11
+0.86
+Open in a new tab
+2.1.2. Construction of the Geometric Model by a Multiphase Random Particle Generation and Placement Algorithm
+To construct a two-dimensional geometric model of multiphase MICP-cemented sand, a multiphase random particle generation and placement algorithm is developed by extending the classical “two-phase circular particle placement algorithm” originally proposed for concrete mesoscale modeling [
+60
+,
+61
+]. The key extensions include: (1) introducing shape-correction factors to represent circular, square, and rectangular particles corresponding to sand grains and the different CaCO
+3
+polymorphs (calcite, vaterite, and aragonite); (2) enforcing prescribed phase-specific volume fractions and particle size ratios consistent with experimental measurements; and (3) generating a non-overlapping DEM-type multiphase packing in PFC2D that can be directly imported into a CZM-based FE mesh. The core concept is that circular particles are first generated and placed in a non-overlapping manner, and then these circles are inscribed to obtain sand grains and different CaCO
+3
+polymorph particles, as illustrated in
+Figure 1
+. This procedure can be implemented on the PFC2D discrete element platform. The detailed steps are as follows:
+Figure 1.
+Open in a new tab
+Geometric models and idealized particle-shape representation of MICP-cemented sand: (
+a
+) 100 μm × 100 μm model; (
+b
+) 200 μm × 100 μm model; (
+c
+) vaterite represented by a circle; (
+d
+) calcite represented by a square inscribed in the initially generated circle; and (
+e
+) aragonite represented by a rectangle with an aspect ratio of 2:1 inscribed in the initially generated circle.
+First, the number of particles for sand and different calcium carbonate crystal phases must be determined. In MICP-cemented sand, calcite crystals are typically blocky, aragonite crystals are prismatic, while sand grains and vaterite crystals are approximately spherical. Therefore, in the 2D mesoscale model of MICP-cemented sand, calcite grains are represented by squares, aragonite grains by rectangles with an aspect ratio of 2:1, and vaterite grains and sand grains by circles. Previous studies [
+26
+,
+27
+,
+62
+] have shown that the sand grain size in MICP-cemented sand is usually 5–10 times larger than the CaCO
+3
+crystal size. In this study, the sand grain size is taken as 22 μm and the CaCO
+3
+crystal size as 3.6 μm, giving a size ratio of 6.11. Experimental data for MICP-cemented sand columns [
+63
+,
+64
+,
+65
+] indicate that the sand volume fraction is typically about 65%, while the CaCO
+3
+crystal volume fraction ranges from 4% to 20%. Under the experimental conditions of this study, the measured CaCO
+3
+volume fraction of the MICP-cemented sand columns falls within 6.8–12.4%, within which the material no longer behaves as a purely granular medium but rather as a cemented porous medium. Since the precipitated CaCO
+3
+includes not only crystalline phases but also amorphous calcium carbonate, the total volume fraction of CaCO
+3
+crystals in the model is conservatively taken near the lower bound of this range, i.e., 7.5%.
+Based on the volume fractions of sand and the different CaCO
+3
+polymorphs (approximated as area fractions in 2D), the target placement area of each phase in the representative volume element (RVE) is first determined, and then the number of particles of each phase is obtained using the equivalent particle size and a shape correction factor. Let
+A
+d
+o
+m
+denote the RVE area. According to the experimental and literature results mentioned above, the volume fractions in the plane approximation are taken as
+ϕ
+s
+=
+0.65
+for sand and
+ϕ
+C
+a
+C
+O
+3
+=
+0.075
+for the total CaCO
+3
+crystals. The target placement areas of sand and CaCO
+3
+crystals are then:
+A
+s
+t
+a
+r
+g
+e
+t
+=
+ϕ
+s
+A
+d
+o
+m
+(1)
+A
+C
+a
+C
+O
+3
+t
+a
+r
+g
+e
+t
+=
+ϕ
+C
+a
+C
+O
+3
+A
+d
+o
+m
+(2)
+To distinguish different polymorphs, a phase fraction coefficient
+r
+i
+is introduced (satisfying
+∑
+r
+i
+=
+1
+), where
+i
+∈
+{
+V
+a
+,
+C
+c
+,
+A
+r
+}
+denotes vaterite, calcite, and aragonite, respectively. The target placement area of each polymorph is then:
+A
+i
+=
+r
+i
+⋅
+A
+C
+a
+C
+O
+3
+t
+a
+r
+g
+e
+t
+(3)
+To account for the effective area differences caused by different particle shapes, a shape correction factor
+k
+i
+is introduced and defined as the ratio of the actual effective particle area to the area of its circumscribed circle. Let
+d
+i
+denote the diameter of the circumscribed circle (equivalent diameter), whose area is
+π
+d
+i
+2
+/
+4
+. The effective area of a single particle of phase
+i
+can be written uniformly as:
+a
+i
+=
+k
+i
+⋅
+π
+d
+i
+2
+4
+a
+S
+=
+k
+S
+⋅
+π
+d
+S
+2
+4
+(4)
+where the shape correction factors
+k
+i
+for each phase are:
+Sand
+,
+vaterite
+(
+circular
+)
+:
+k
+S
+=
+k
+V
+a
+=
+1
+(5)
+Calcite
+(
+square
+)
+:
+k
+C
+c
+=
+2
+/
+π
+(6)
+Aragonite
+(
+rectangle
+)
+:
+k
+A
+r
+=
+4
+γ
+/
+[
+π
+(
+γ
+2
++
+1
+)
+]
+(7)
+where
+γ
+=
+w
+/
+h
+is the aspect ratio of the rectangle. The equivalent diameter of sand grains is taken as
+d
+S
+=
+22
+μ
+m
+, and the equivalent diameter of CaCO
+3
+crystals is taken as
+d
+C
+=
+3.6
+μ
+m
+(i.e.,
+d
+i
+=
+d
+C
+for Va, Cc and Ar). Once the target area
+A
+i
+of each phase and the effective area
+a
+i
+of a single particle are determined, the required number of particles of each phase is given by:
+N
+i
+=
+A
+i
+/
+a
+i
+N
+S
+=
+A
+s
+t
+a
+r
+g
+e
+t
+/
+a
+S
+(8)
+where
+⋅
+denotes the ceiling function, which rounds the calculated particle number up to the nearest integer so that the total placed area is not smaller than the prescribed target area.
+Second, the sand particles and the grains of various calcium carbonate crystal phases are generated and dispersed. Sand grains and CaCO
+3
+particles are generated and placed in the domain under two constraints: (1) particle centers are uniformly and randomly distributed within the prescribed domain; (2) no newly generated particle is allowed to overlap with any previously placed particle. Before generating circular particles, the rectangular model domain is defined by the coordinates of its two opposite corners, (
+x
+l
+,
+y
+l
+) and (
+x
+r
+,
+y
+r
+). Under the assumption of statistically homogeneous mesoscale heterogeneity, the center
+P
+n
+(
+x
+n
+,
+y
+n
+)
+of each particle is sampled from a uniform distribution, with probability density functions:
+f
+X
+(
+x
+)
+=
+1
+x
+r
+−
+x
+l
+,
+x
+∈
+x
+l
+,
+x
+r
+,
+0
+,
+o
+t
+h
+e
+r
+w
+i
+s
+e
+,
+(9)
+f
+Y
+(
+y
+)
+=
+1
+y
+r
+−
+y
+l
+,
+y
+∈
+[
+y
+l
+,
+y
+r
+]
+0
+,
+o
+t
+h
+e
+r
+w
+i
+s
+e
+,
+(10)
+To check for overlap between any two circular particles with centers and radii (
+x
+1
+,
+y
+1
+,
+r
+1
+) and (
+x
+2
+,
+y
+2
+,
+r
+2
+), the following criterion is used:
+(
+x
+1
+−
+x
+2
+)
+2
++
+(
+y
+1
+−
+y
+2
+)
+2
+≥
+r
+1
++
+r
+2
+(11)
+If this inequality is satisfied, the two circular particles do not overlap.
+After the initial placement, a brief dynamic relaxation step was applied to eliminate minor numerical penetrations caused by coordinate rounding and to achieve a stable particle configuration. A sufficiently high contact stiffness was assigned to both the particles and the model boundaries. Consequently, any slight particle-particle or particle-wall penetration generated a repulsive force, driving the particles to adjust until a stable and geometrically admissible packing was reached.
+Third, the initially generated circular particles are geometrically transformed into specific shapes to represent different CaCO
+3
+polymorphs. For calcite, a square is inscribed in the corresponding circle. For aragonite, a rectangle with an aspect ratio of approximately 2:1 is inscribed in the corresponding circle. Vaterite particles and sand grains retain their circular shapes. The particle data generated in PFC2D are exported and imported into ANSYS 2023 R2, where an APDL subroutine performs the corresponding geometric transformation, as illustrated in
+Figure 1
+c–e In this way, a multiphase CaCO
+3
+particle assembly with realistic geometric shapes is constructed.
+At this point, the mesoscale heterogeneous geometric model of the MICP-cemented sand is fully established, as shown in
+Figure 1
+. The proposed modeling and generation procedure can be readily extended from two-phase to three- or four-phase systems: once the volume fraction, particle size distribution, and shape factor of each phase are specified, the algorithm can automatically determine the phase proportions and perform geometric placement, thereby accurately controlling polymorph ratios while incorporating the effects of inscribed particle morphology.
+2.1.3. CZM Criterion and Establishment of the Finite Element Model
+In the present model, the MICP-cemented sand is idealized as a particle-reinforced composite: sand grains together with calcite, aragonite, and vaterite crystals are treated as the reinforcing phases, while the amorphous phase-composed of amorphous calcium carbonate (ACC), bacterial residues, and organic macromolecules-serves as the matrix. The interfaces between the matrix and reinforcing particles are mechanically weak and tend to fail under loading. The cohesive zone model (CZM) is therefore used to describe damage initiation and crack propagation within the amorphous matrix and along matrix–particle interfaces [
+66
+]. In the present implementation, no single macroscopic crack path is prescribed. Cohesive elements are distributed within the amorphous MICP matrix and along matrix–particle interfaces, forming a network of potential fracture paths. The actual crack path develops through the progressive damage and failure of cohesive elements that satisfy the local traction–separation criterion and is therefore controlled by the local stress field and mesoscale heterogeneity. In the CZM framework, the bulk material remains elastic, while damage is represented by virtual cohesive interfaces. A bilinear traction–separation law is adopted [
+67
+]. The basic concept of the bilinear CZM is that the interface response is initially linear elastic, with stiffness governed by the prescribed normal and tangential initial stiffnesses. When the traction reaches a specified peak strength, damage initiates; thereafter, the traction degrades linearly with increasing separation until it drops to zero, corresponding to complete interface failure. The area under the traction-separation curve represents the fracture energy, which characterizes the energy dissipated during interface fracture. Therefore, crack propagation is governed not only by the local traction state but also by the fracture energy associated with cohesive separation. Regions with lower cohesive resistance require less energy for complete separation and are consequently more likely to develop into preferential fracture paths. By assigning distinct peak strengths and fracture energies in the normal and tangential directions and adopting an appropriate mixed-mode fracture criterion, the model can simultaneously capture interface opening (Mode I) and sliding (Mode II) fracture behavior. On this basis, a bilinear CZM is employed in this study to describe damage and fracture within the amorphous matrix and along the interfaces between the amorphous phase and the various particle phases, thereby enabling mesoscale simulation of the interface-dominated failure behavior of MICP-cemented sand under different loading conditions.
+In the MICP-cemented sand column tests conducted by Zhao et al. [
+68
+], the volume fractions of vaterite, aragonite, and calcite in the precipitated CaCO
+3
+particles were approximately 87.8%, 10.6% and 1.6%, respectively. In the present model, the prescribed area fractions were 65.0% for sand grains and 7.5% for the total crystalline CaCO
+3
+phase. Accordingly, the nominal area fractions of vaterite, aragonite, and calcite were 6.585%, 0.795%, and 0.120%, respectively, while the remaining 27.5% of the domain was assigned to the equivalent amorphous MICP matrix. The same prescribed phase fractions were used in all numerical cases of this research. These cases differ only in the randomly generated spatial arrangement of the particles.
+To perform numerical simulations of uniaxial tension/compression and direct shear, two types of two-dimensional MICP-cemented sand models with overall sizes of 100 μm × 100 μm and 200 μm × 100 μm were generated using the proposed multiphase random particle generation and placement algorithm, as shown in
+Figure 1
+a,b. To investigate the influence of sand-particle distribution on the mechanical behavior of the cemented sand, each of the two model sizes was generated three times with different random seeds, resulting in three MICP-cemented sand finite element models with distinct sand-grain configurations. Under the plane stress assumption, the domains were discretized using solid triangular elements. Cohesive elements governed by a bilinear traction-separation CZM were inserted within the amorphous CaCO
+3
+matrix and along the interfaces between the amorphous phase and the crystalline particles, as illustrated in
+Figure 2
+[
+41
+].
+Figure 2.
+Open in a new tab
+Finite element models of MICP-cemented sand with different sand-particle distributions: (
+a
+–
+c
+) models of size 100 μm × 100 μm; (
+d
+–
+f
+) models of size 200 μm × 100 μm.
+The boundary conditions are set as follows: to perform uniaxial tension and compression simulations, the bottom edge of the 100 μm × 100 μm MICP-cemented sand model is constrained in the vertical direction, and the horizontal displacement at the bottom center is also fixed. A prescribed vertical displacement of 0.06 μm is then applied at the top edge in the upward or downward direction to generate tensile or compressive loading, as shown in
+Figure 3
+a. For direct shear simulations, the top and bottom edges of the left half of the 200 μm × 100 μm model are constrained in both the horizontal and vertical directions, while a vertical downward displacement of 0.06 μm is applied to the top edge of the right half, as illustrated in
+Figure 3
+b. To mitigate the mesh dependence of the numerical results [
+60
+], a series of trial analyses with different mesh sizes were conducted. It was found that an element size of 2.5 μm provides an appropriate balance between computational accuracy and efficiency.
+Figure 3.
+Open in a new tab
+Finite element models of MICP-cemented sand: (
+a
+) 100 μm × 100 μm; (
+b
+) 200 μm × 100 μm.
+The stress–strain responses were obtained from the force–displacement data extracted from the finite element simulations. An out-of-plane thickness of 1 μm was assumed for all two-dimensional models. The nominal stress was calculated by dividing the resultant reaction force by the nominal cross-sectional area of the model, and the nominal strain was calculated by dividing the prescribed displacement by the initial model height:
+σ
+=
+F
+b
+t
+,
+ε
+=
+∆
+H
+(12)
+where
+F
+is the resultant reaction force,
+b
+is the model width,
+t
+=
+1
+μ
+m
+is the assumed model thickness,
+ε
+is the prescribed displacement, and
+H
+is the initial model height. For direct shear, the same normalization procedure was used, with the shear reaction force and applied shear displacement used to obtain the nominal shear stress and shear strain. This procedure was applied consistently to the simulated stress-strain curves mentioned later.
+2.1.4. CZM Parameter Sensitivity and Model Robustness
+To evaluate the sensitivity of the model to uncertainties in the CZM parameters, all cohesive parameters assigned to the MICP matrix and matrix–particle interfaces were uniformly scaled relative to their baseline values. These parameters include the initial stiffness, tensile strength, tensile fracture energy, compressive strength, compressive fracture energy, shear strength, and shear fracture energy. The scaled parameter was defined as
+P
+λ
+=
+λ
+P
+0
+(13)
+where
+P
+0
+is the baseline value listed in
+Table 2
+and
+λ
+is the scaling factor. Three values,
+λ
+=
+0.9
+,
+1.0
+and 1.1, were considered. Thus,
+λ
+=
+0.9
+means that each CZM parameter was reduced to 90% of its baseline value.
+The particle distribution, mesh, and boundary conditions were kept unchanged. The resulting stress–strain curves and final crack paths under tension, shear, and compression are compared in
+Figure 4
+.
+Figure 4.
+Open in a new tab
+Crack paths and stress–strain responses of MICP-cemented sand under different CZM parameter scaling factors: (
+a
+–
+c
+) tensile models with λ = 1.0, 0.9 and 1.1, respectively; (
+d
+–
+f
+) direct shear models with λ = 1.0, 0.9 and 1.1, respectively; (
+g
+–
+i
+) uniaxial compression models with λ = 1.0, 0.9 and 1.1, respectively; (
+j
+–
+l
+) stress–strain curves under tension, direct shear and uniaxial compression, respectively. Here, λ denotes the uniform scaling factor applied to the CZM parameters of the MICP matrix and matrix-particle interfaces.
+As shown in
+Figure 4
+j–l, the initial ascending branches are nearly identical under all three loading conditions, indicating that a ±10% variation in the CZM parameters has little influence on the initial elastic response. Differences become more evident after damage initiation. Reducing the parameters to 0.9 times the baseline values lowers the peak stresses and leads to earlier softening and failure. The lower peak of Tension A-0.9 is caused by the reduced cohesive resistance. With lower cohesive strength and fracture resistance, damage initiates at a lower applied load and propagates more rapidly, resulting in an earlier loss of load-carrying capacity and a lower tensile peak. Increasing them to 1.1 times the baseline values raises the peak stresses and corresponding peak strains, while improving the post-peak load-carrying capacity. These results show that the CZM parameters mainly affect damage initiation, peak strength, and post-peak softening, but have limited influence on the initial stiffness.
+The main crack paths remain largely consistent across all parameter sets. In
+Figure 4
+a–c, the tensile cracks are approximately perpendicular to the loading direction and propagate mainly through the matrix and along matrix-particle interfaces while bypassing sand grains. In
+Figure 4
+d–f, the shear cracks remain concentrated within the prescribed shear region and develop into through-going shear bands. In
+Figure 4
+g–i, the compression cracks form inclined shear bands with local deflection. Although the parameter changes affect crack opening, local deflection, and branching, they do not significantly alter the location, overall direction, or dominant failure mode of the main cracks.
+Overall, varying the CZM parameters by ±10% changes the predicted peak strength and post-peak response but does not alter the dominant crack paths or interface-controlled failure mechanisms under tension, shear, and compression. This indicates that the main conclusions regarding crack evolution and failure modes are not merely artifacts of a specific calibrated parameter set but remain reasonably robust within the investigated parameter range.
+2.1.5. Assumptions and Applicability of the Modeling
+The present study employs a 2D plane-stress finite element model to represent a typical mesoscale section of MICP-cemented sand. The model focuses on the effects of multiphase composition and particle distribution on the stress–strain response, crack paths, and failure modes. Under monotonic uniaxial tension, direct shear, and unconfined compression, the specimens generally develop a dominant crack band or shear band whose overall direction can be identified from a representative section. Therefore, the 2D model retains the essential mesoscale features at a relatively low computational cost and can effectively describe crack initiation, deflection, coalescence, and propagation.
+Sand grains and crystalline CaCO
+3
+particles are treated as linear elastic phases, while damage and fracture are allowed within the amorphous MICP matrix and along the matrix-particle interfaces. This assumption is supported by the higher stiffness of the sand grains and crystalline particles relative to the weak cementing phase and its interfaces.
+Section 3.3
+also demonstrate that most sand grains remain intact after failure, whereas cracks mainly propagate through the MICP deposits and along the precipitate-sand interfaces. Thus, under the low- or zero-confinement and monotonic loading conditions considered here, matrix cracking and interfacial debonding are regarded as the dominant failure mechanisms. Local brittle fracture of crystalline precipitates is not modeled separately, and its average effect is represented indirectly through the effective properties of the matrix and interfaces.
+These assumptions introduce several limitations. First, the 2D model cannot fully represent 3D grain coordination, out-of-plane cementing bridges, or spatial load-bearing networks. This may affect the predicted stiffness, peak strength, and local stress distribution. In real specimens, cracks may deflect, branch, merge, or bypass particles through the specimen thickness, whereas cracks in the present model are restricted to the modeling plane. Therefore, the predicted crack-initiation sites, crack length, tortuosity, and energy dissipation may differ from those in real 3D specimens.
+Second, the model does not explicitly account for particle sliding, rolling, interlocking, or crushing, nor for frictional contact and fragment reloading after interface failure. Consequently, it cannot reproduce stiffness degradation caused by particle crushing under high stress or high confinement, and it may underestimate the residual load-carrying capacity during the post-peak stages of shear and compression. These mechanisms become increasingly important at large deformation, when particle rearrangement, frictional interlocking, and recontact may dominate the mechanical response.
+In addition, the actual MICP deposits are spatially nonuniform because of solution transport, bacterial attachment, local pore-throat geometry, and grain-contact conditions. Local pores, weakly cemented regions, and variations in deposit thickness are not explicitly reconstructed in the present model. Their average mechanical effects are instead incorporated into the effective elastic modulus, strength, and fracture energy of the amorphous MICP matrix. This simplification may affect the local crack-initiation site, crack branching pattern, crack tortuosity, and scatter in peak strength. Therefore, the model is not intended to precisely predict the local crack path or peak strength of an individual specimen.
+Overall, the model is mainly applicable to weakly to moderately cemented materials under low or zero confinement and monotonic quasi-static loading, where matrix cracking and interfacial debonding dominate failure. It can be used to analyze the initial response, dominant crack direction, main failure modes, and relative differences among mesoscale structures. However, it is not intended for high confinement, large deformation, significant particle crushing, strong frictional rearrangement, cyclic loading, or impact loading, nor for the precise prediction of 3D crack morphology, post-peak residual strength, or absolute fracture-energy dissipation. Within this range of applicability, the model reasonably captures the transverse tensile fracture, direct-shear band development, and inclined compressive shear failure observed in the experiments.
+2.2. MICP-Cemented Sand Under Tensile, Shear, and Compressive Loading
+2.2.1. Materials
+The bacterium used in this study was Sporosarcina pasteurii (ATCC 11859, American Type Culture Collection), obtained from the China General Microbiological Culture Collection Center (Shanghai, China). The bacterial suspension was cultured in the laboratory following the procedure below: (1) The strain was inoculated into a liquid growth medium containing, per liter, 20 g yeast extract, 10 g NH
+4
+Cl, 10 mg MnSO
+4
+·H
+2
+O, and 24 mg NiCl
+2
+·6H
+2
+O, and the pH was adjusted to 8.5 using 1 M NaOH; (2) The culture was incubated in a shaking incubator at 30 °C and 200 rpm for approximately 18–24 h; (3) When the optical density of the culture at 600 nm (OD
+600
+) reached 1.5–2.0, the bacterial suspension was considered ready for MICP treatment, as shown in
+Figure 5
+b.
+Figure 5.
+Open in a new tab
+Preparation procedure for MICP-cemented sand columns.
+Yeast extract and MnSO
+4
+·H
+2
+O were supplied by Macklin Biochemical Co., Ltd. (Shanghai, China). NH
+4
+Cl, NiCl
+2
+·6H
+2
+O, and NaOH were obtained from Sinopharm Group (Shanghai, China). Calcium acetate and urea were purchased from Xilong Scientific Co., Ltd. (Foshan, China), nutrient broth from Beijing Aoboxing Bio-tech Co., Ltd. (Beijing, China), and NaHCO
+3
+from Tianjin Baishi Chemical Co., Ltd. (Tianjin, China). The sand used for preparing the MICP-cemented sand columns was locally sourced river sand from Foshan, China, sieved to a particle size range of 0.35–0.50 mm, as shown in
+Figure 5
+c.
+2.2.2. Preparation of MICP-Cemented Sand Columns
+The cementation solution for the MICP reaction was prepared by dissolving 0.5 M urea and 0.5 M Ca(CH
+3
+COO)
+2
+, with 3 g/L nutrient broth as a carbon and energy source, and 10 g/L NH
+4
+Cl and 2.12 g/L NaHCO
+3
+added to buffer the pH. The materials used are shown in
+Figure 5
+a.
+The MICP-cemented sand columns were prepared using an immersion method as follows. (1) Specimen preparation: Dried and sieved sand was placed into transparent acrylic cylindrical molds. The molds were gently tapped to compact the sand column and approximate a naturally deposited state, as shown in
+Figure 5
+d. (2) Bacterial inoculation: The sand columns were fully immersed in the bacterial suspension for 3.5 h to ensure thorough penetration of the pores and sufficient attachment of cells to grain surfaces and pore walls. The columns were then removed and left to stand at room temperature for 0.5 h to promote bacterial adsorption and fixation. (3) Precipitation: The inoculated sand columns were subsequently transferred into the cementation solution and completely immersed, as illustrated in
+Figure 5
+e. The MICP reaction was carried out at 30 °C, with each reaction cycle lasting approximately 20 h. During this period, bacteria hydrolyzed urea to produce CO
+3
+2−
+, which combined with Ca
+2+
+in solution to precipitate CaCO
+3
+and form bonds between sand grains. To increase the amount of cementation, three precipitation cycles were performed in total. After each immersion, the columns were removed and gently rinsed to remove free ions from the surface, and then re-immersed in fresh cementation solution. (4) Curing and drying: After completing all precipitation cycles, the sand columns were kept at 30 °C for 24 h to allow further CaCO
+3
+crystal growth and interface bonding. Finally, the specimens were dried in a vacuum oven at 60 °C for 12 h to obtain the final samples for mechanical testing, as shown in
+Figure 5
+f.
+The experimental program was designed as a controlled numerical–experimental comparison rather than a parametric optimization study. Therefore, the MICP treatment conditions were kept fixed, while the loading mode was varied among tension, direct shear, and compression. Three replicate specimens were tested under each loading condition. The repeated tests were used to examine the consistency of the dominant failure mode within each loading condition. Because local MICP heterogeneity can also affect the detailed crack path, the experiments are used here to provide representative mechanical responses and qualitative fracture patterns rather than to establish loading mode as the exclusive factor controlling fracture morphology.
+2.2.3. Tensile, Compressive and Shear Tests and Observation of the Failure Process
+To characterize the mechanical behavior and failure evolution of MICP-cemented sand columns under different loading conditions, uniaxial tension, uniaxial compression, and direct shear tests were conducted, and the entire failure process was recorded using a high-speed imaging system. The test setups and measurement procedures are described below.
+(1)
+Uniaxial tensile test
+The tensile behavior of MICP-cemented sand columns was examined using a custom-made axial tension fixture, as shown in
+Figure 6
+a. Both ends of each specimen were wrapped with a thin epoxy layer to form an I-shaped profile, and the fixture gripped the epoxy-wrapped ends so that the load could be transferred uniformly along the specimen axis. The tests were performed on an electronic universal testing machine (BLD1026, Bolaide, Dongguan, China) under displacement control at a loading rate of 2 mm/min. During testing, load and crosshead displacement were recorded in real time and converted into tensile stress–strain curves. Each test was continued until complete failure of the specimen.
+Figure 6.
+Open in a new tab
+Setups for tensile, compressive and shear tests, and observation of the failure process.
+(2)
+Direct shear test
+Shear behavior was evaluated using a direct shear fixture. As shown in
+Figure 6
+b, the fixture consists of a clamping unit on the left and a loading rod on the right, with the tip of the loading rod machined flat. The clamping unit was kept fixed, while the loading rod applied a vertical displacement under displacement control at a rate of 2 mm/min, inducing shear failure in the central part of the specimen. The system continuously recorded shear force and displacement, from which shear stress–strain curves were obtained. The tests were carried out until the specimens were fully sheared through.
+(3)
+Uniaxial compression test
+Uniaxial compression tests were conducted on an electronic universal testing machine (WDW-200, Kexin, Changchun, China), using steel platens to apply axial compressive load to the top and bottom ends of the specimens, as shown in
+Figure 6
+c. The loading was displacement-controlled at a rate of 2 mm/min. Prior to testing, the specimen ends were ground flat to reduce eccentric loading and minimize end-friction effects on the results. Load and displacement were recorded in real time and used to calculate compressive stress–strain curves. Each test was continued until the specimen was completely crushed or failed.
+(4)
+High-speed imaging system
+To capture the full fracture process, a high-speed camera system (FASTCAM SA-Z, Photron, San Diego, CA, USA) was employed for all three types of tests, as illustrated in
+Figure 6
+d. The camera settings were as follows: frame rate 500 fps; image resolution 520 × 520 pixels; and illumination provided by a high-intensity LED panel to ensure clear visualization of crack edges. The recorded images were post-processed using a threshold-based segmentation procedure to generate binary crack maps, which enabled clear identification of crack initiation and propagation in the brittle and quasi-brittle failure processes of the MICP-cemented sand columns. All experimental data and crack evolution observations were subsequently compared with the finite element simulation results to evaluate the reliability of the model in terms of strength prediction, failure mode reproduction, and consistency of crack paths.
+2.2.4. Determination of CaCO
+3
+Content
+To determine the actual CaCO
+3
+content in the specimens, acid dissolution tests were performed on representative MICP-cemented sand columns. First, specimens after mechanical testing were dried in an oven at 60 °C to constant mass, and the dried mass
+m
+0
+was recorded. The specimens were then immersed in a dilute hydrochloric acid solution to fully dissolve the CaCO
+3
+. After the reaction was completed, the remaining sand grains were rinsed with distilled water and dried again to constant mass, and the residual mass
+m
+1
+was recorded. The mass fraction of CaCO
+3
+can be calculated as:
+ω
+C
+a
+C
+O
+3
+=
+m
+0
+−
+m
+1
+m
+0
+(14)
+In total, five samples were taken from different positions along the MICP-cemented sand columns. The measured CaCO
+3
+mass fractions ranged from 6.9% to 12.6%. Considering the typical densities of CaCO
+3
+and sand as
+ρ
+C
+a
+C
+O
+3
+=
+2.71
+g
+/
+c
+m
+3
+and
+ρ
+S
+=
+2.65
+g
+/
+c
+m
+3
+, respectively, the corresponding volume fraction of CaCO
+3
+can be obtained from the mass fraction as:
+ϕ
+C
+a
+C
+O
+3
+=
+ω
+C
+a
+C
+O
+3
+/
+ρ
+C
+a
+C
+O
+3
+ω
+C
+a
+C
+O
+3
+/
+ρ
+C
+a
+C
+O
+3
++
+1
+−
+ω
+C
+a
+C
+O
+3
+/
+ρ
+S
+(15)
+For the specimens in this study, the CaCO
+3
+volume fraction is thus approximately 6.8–12.4%. This range is consistent with previously reported CaCO
+3
+contents for MICP-cemented sands prepared under similar mixture proportions and treatment conditions, indicating that the overall cementation level of the specimens falls within a typical range for engineering applications.
+3. Results and Discussion
+3.1. Mechanical Response and Crack Evolution Behavior
+3.1.1. Comparison Between Numerical Simulation and Experimental Results Under Uniaxial Tension
+Figure 7
+compares the experimental and numerical stress–strain curves of MICP-cemented sand columns under uniaxial tension. In terms of overall shape, both results exhibit a typical brittle fracture response. The three experimental curves (
+Figure 7
+a) are relatively steep and drop sharply after reaching the peak load. The three numerical curves (
+Figure 7
+b) all show an initial linear elastic stage, followed by a short non-linear softening segment, and then rapid post-peak instability.
+Figure 7.
+Open in a new tab
+(
+a
+) Tensile stress–strain curves from experiments; (
+b
+) tensile stress–strain curves from the finite element models.
+However, noticeable differences arise between the experimental and numerical curves in strength level, strain scale, and post-peak softening behavior. First, the numerically predicted peak tensile strength (average ≈ 0.160 MPa) is significantly higher than that of the present test series (average ≈ 0.049 MPa), indicating that the model overestimates the tensile capacity of the tested specimens. Although the simulated strength falls within ranges reported in previous studies, this only indicates that its order of magnitude is reasonable and does not replace direct comparison with the present experiments. The discrepancy is mainly attributed to the use of uniform interface properties, the absence of large pores and continuous weakly cemented zones, the two-dimensional and scale simplifications, and the overly idealized random microstructure. The scatter in the experimental peak strengths is mainly attributed to the non-uniform MICP deposition and local weakly cemented regions, whereas the numerical models use uniform material and interface properties and therefore show much smaller variation in peak strength. This difference reflects the idealization of the current model rather than a numerical error. Therefore, the model is more suitable for analyzing interface-dominated tensile failure and crack paths than for accurately predicting the peak tensile strength of the tested specimens. Nevertheless, reported tensile strengths of MICP-cemented sands in the literature typically fall in the range of 0.1–0.3 MPa [
+63
+,
+68
+,
+69
+], and the numerical results of this study lie within this range. Second, the experimental peak strains are on the order of 10
+−2
+, whereas the numerical peak strains are on the order of 10
+−5
+, indicating a clear difference in strain magnitude. This discrepancy is mainly attributed to the way strain is measured in the tests: the experimental strain is obtained by dividing the crosshead displacement of the testing machine by the overall specimen height, and therefore includes not only the tensile deformation of the specimen itself, but also deformation and compliance from the grips, epoxy end caps, and other components (e.g., sensors), which amplifies the apparent global strain. Therefore, the composition of the simulated and experimental responses is different, and they cannot be compared. This is consistent in the shear and compression tests. Third, the numerical curves in
+Figure 7
+b exhibit a more extended post-peak softening branch, i.e., the specimens retain some load-carrying capacity after the peak, whereas the experimental curves drop almost instantaneously after the peak, indicating more abrupt failure. This difference implies that the CZM interface parameters in the model promote a relatively stable crack propagation process, while the specimens prepared by the immersion method exhibit pronounced heterogeneity, with numerous pores and weakly cemented zones. Once a propagating crack encounters such weak regions, it can rapidly cut through the section, leading to a steeper post-peak drop in the experimental curves. It is worth noting that the uniaxial tensile tests on MICP-cemented sand conducted by Nafisi et al. [
+64
+] also show tensile stress–strain curves with a pronounced post-peak softening tail, which is consistent with the numerical results in this study and further supports the credibility of the simulation.
+Figure 8
+shows the crack paths after tensile failure for the three models with different sand-particle distributions. For clarity, the deformation is magnified by a factor of 300. A comparison of the crack patterns in these three models leads to the following observations. First, in all cases, the cracks propagate approximately perpendicular to the loading direction, indicating that tensile failure of the cemented sand is governed by the maximum principal tensile stress. Second, crack initiation and propagation occur mainly along the interfaces between the CaCO
+3
+precipitates and sand grains, as well as within the precipitates themselves. Since the interfaces are modeled using a CZM, once the damage variable reaches the critical value, the interface undergoes an opening-sliding failure; the cracks then bypass the sand grains along their boundaries rather than cutting through them, resulting in a typical interfacial debonding failure mode. Third, the sand particle distribution has a pronounced influence on the selection of crack paths. When propagating cracks are blocked by larger sand grains, the crack trajectories are forced to deflect, leading to more tortuous paths. In such cases, adjacent cracks must bypass the sand grains before coalescing, resulting in a longer and more gradual post-peak softening branch. This behavior corresponds to a longer post-peak descending branch in the stress–strain curve and improved tensile load-carrying capacity and crack resistance, as observed in the curve of model Tensile A (
+Figure 7
+b) and its crack pattern (
+Figure 8
+a). In contrast, when adjacent cracks link with little obstruction, rapid crack localization produces a steeper post-peak decline, as seen in models Tensile B and Tensile C (
+Figure 8
+b,c). These results indicate that the post-peak descending branch of the stress–strain curve is more sensitive to the microstructure and crack path, and that the scatter observed in the descending branch is mainly attributable to differences in crack propagation processes.
+Figure 8.
+Open in a new tab
+Crack paths after tensile failure for three models with different sand-particle distributions: (
+a
+) Tensile A; (
+b
+) Tensile B; (
+c
+) Tensile C.
+Figure 9
+a–f presents the crack evolution process and corresponding binarized crack maps for three MICP-cemented sand columns under uniaxial tension. Several observations can be made. First, in all specimens, the cracks propagate approximately perpendicular to the loading direction, which is consistent with the numerical results. Similar experimental findings were also reported by Nafisi et al. [
+64
+] and Zeng et al. [
+69
+], who observed that under uniaxial tension, the fracture planes in MICP-cemented sands are nearly orthogonal to the loading direction. Second, the crack paths exhibit a tortuous pattern rather than a perfectly straight through-crack, which agrees with the simulations. This tortuosity arises because the non-uniformity of MICP leads to spatial variations in interface strength; cracks tend to initiate in regions with thinner cementation layers or lower CaCO
+3
+content, and then propagate along these weak zones. As loading progresses, neighboring cracks coalesce to form a zigzag crack band. This correspondence indicates that the interface strength settings in the CZM successfully capture the weak-interface effects induced by the heterogeneous MICP deposition observed in the experiments.
+Figure 9.
+Open in a new tab
+Crack evolution process and binarized crack identification for three MICP-cemented sand columns under tensile loading: (
+a
+,
+b
+) Tensile 1; (
+c
+,
+d
+) Tensile 2; (
+e
+,
+f
+) Tensile 3.
+3.1.2. Comparison Between Numerical Simulation and Experimental Results Under Direct Shear
+Figure 10
+compares the experimental and numerical stress–strain curves of MICP-cemented sand columns under direct shear. In terms of overall shape, the three experimental curves (
+Figure 10
+a) exhibit a typical quasi-brittle response: the shear stress increases approximately linearly at first, followed by a rapid drop after reaching the peak. The three numerical curves (
+Figure 10
+b) also show a clear softening stage, with a relatively fast post-peak decay, consistent with a quasi-brittle interface-softening response. The ascending branches of the three simulated curves almost coincide, whereas their softening and descending segments progressively diverge. Overall, the numerical model reproduces the quasi-brittle shear behavior reasonably well.
+Figure 10.
+Open in a new tab
+(
+a
+) Shear stress–strain curves from experiments; (
+b
+) shear stress–strain curves from the finite element models.
+Nevertheless, differences are observed between the experimental and numerical curves in terms of strength level, strain scale, and softening characteristics. First, the simulated peak shear stresses (average ≈ 0.115 MPa) fall within the range of shear strength values reported in previous MICP studies (0.02–0.8 MPa) [
+70
+,
+71
+,
+72
+,
+73
+], and the experimental peak stresses of this study (average ≈ 0.510 MPa) also lie within this interval. However, the current model still underestimates the macroscopic shear strength of the specimens. This discrepancy may arise from the simplified treatment of shear mechanisms. While the model employs the CZM to describe matrix cracking and matrix-particle debonding, it does not fully account for frictional sliding, surface roughness, particle interlocking, or the reloading of residual cementing bridges after interface failure. Furthermore, in the direct shear tests, fixture constraints may also introduce additional normal stresses near the shear zone, thereby increasing the apparent shear strength of the experimental specimens. The scatter in the experimental shear peaks has the same origin as discussed for the tensile tests, mainly reflecting the heterogeneous MICP deposition and local weakly cemented regions. Second, the experimental peak strains are on the order of 10
+−2
+, whereas the simulated peak strains are on the order of 10
+−5
+, which is similar to the discrepancy observed in tension. Third, the simulated curves are more idealized, exhibiting a nearly linear ascending branch, a smooth peak, and a relatively regular softening stage, while the experimental curves tend to drop more abruptly after the peak. This suggests that the chosen CZM interface parameters in the model promote relatively stable shear crack propagation, whereas the real specimens, prepared by immersion, contain numerous pores and weakly cemented zones; once a propagating shear crack interacts with these weak regions, rapid localization and sudden loss of load-carrying capacity can occur, resulting in a steeper post-peak drop in the experiments.
+Figure 11
+a shows the onset of cracking in the third shear model (Shear C). The crack-initiation state was identified from the damage evolution of the cohesive elements, and the first principal stress distribution was extracted at the same load step. Under direct shear loading, the crack initiates near the top of the shear plane and then propagates along a direction inclined at approximately 45
+°
+to the shear plane. This indicates that, in the early stages of crack initiation and propagation, crack growth is governed by the maximum principal tensile stress. A similar phenomenon was reported by Yin et al. [
+74
+] in their experimental and numerical investigation of direct shear cracking in asphalt mixtures.
+Figure 11
+b presents the distribution of the first principal stress at the moment of crack initiation in model Shear C, clearly showing that both the crack initiation site and the subsequent propagation path are located within regions of high first principal stress.
+Figure 11.
+Open in a new tab
+Shear model Shear C: (
+a
+) crack initiation; (
+b
+) first principal stress distribution(The stress values are shown in N/μm
+2
+in the finite-element output,
+1
+N
+/
+μ
+m
+2
+=
+10
+6
+M
+P
+a
+, e.g., “1e-7” means “0.1 MPa”).
+Figure 12
+shows the deformed configurations of three MICP-cemented sand models with different sand-particle distributions after direct shear failure. For clarity, the deformation is magnified by a factor of 2000. Several observations can be made. First, in all three models, the final fracture paths almost coincide with the shear plane. This indicates that, although crack initiation is initially governed by the maximum principal tensile stress, crack propagation during the main shear failure stage is controlled by the maximum shear stress, and the cracks continue to grow along the shear plane in a tortuous manner. Second, due to the packing of sand grains and the multiphase nature of the precipitates, the stress field in the vicinity of the shear plane is highly heterogeneous. Local stress concentrations promote crack deflection, giving rise to tortuous crack paths; in addition, the arrangement of sand grains influences crack propagation, such that when a propagating crack encounters a sand grain, it tends to bypass the grain rather than cutting through it. Third, crack initiation and propagation occur mainly along the interfaces between the CaCO
+3
+precipitates and sand grains, as well as within the precipitates themselves, exhibiting a typical interfacial debonding failure mode.
+Figure 12.
+Open in a new tab
+Crack paths after shear failure for three models with different sand-particle distributions: (
+a
+) Shear A; (
+b
+) Shear B; (
+c
+) Shear C.
+Figure 13
+a–f shows the crack evolution process and corresponding binarized crack maps for three MICP-cemented sand columns under direct shear loading. All three specimens exhibit crack development patterns that are consistent with the numerical results. First, cracks initiate in the vicinity of the shear plane and, with increasing shear displacement, progressively propagate along this plane to form a stable shear band. Second, the crack paths are tortuous and tend to bypass sand grains rather than cutting straight through them, eventually leading to a distinct single-sided or double-sided shear-slip failure. Similarly, Kariminia et al. [
+75
+] and Jia et al. [
+76
+] reported that, under direct shear loading, the fracture surface of MICP-cemented sand is parallel to the shear plane and that the sand grains on the fracture surface remain largely intact, indicating that cracks propagate mainly along the interfaces between sand grains and precipitates, as well as within the precipitated CaCO
+3
+. The experiments and simulations exhibit qualitative agreement in the dominant crack direction, shear band location, and final through-going crack pattern.
+Figure 13.
+Open in a new tab
+Crack evolution process and binarized crack identification for three MICP-cemented sand columns under shear loading: (
+a
+,
+b
+) Shear 1; (
+c
+,
+d
+) Shear 2; (
+e
+,
+f
+) Shear 3.
+3.1.3. Comparison Between Numerical Simulation and Experimental Results Under Uniaxial Compression
+Figure 14
+compares the experimental and numerical stress–strain curves of MICP-cemented sand columns under uniaxial compression. In terms of overall shape, the three experimental curves (
+Figure 14
+a) exhibit a typical brittle-frictional mixed failure behavior. The pre-peak ascending branches are very steep, indicating high equivalent stiffness of the specimens in the initial compression stage. Near the peak, some specimens show more than one local maximum (e.g., Compression 2 and Compression 3 in
+Figure 14
+a), implying that multiple shear bands may form during loading; local failures and subsequent load redistribution occur alternately, leading to fluctuations in the curve around the peak. After the peak, the stress drops rapidly and clear softening is observed. However, in contrast to the tensile and shear tests, the stress does not fall immediately to zero: a noticeable residual strength is maintained and then gradually decays, forming a relatively long tail. This indicates that, although cementation bridges progressively fail in the post-peak stage, the compressed, fragmented particles remain in contact, rearrange, and form new load-bearing structures, thus providing significant residual load-carrying capacity. The three numerical curves under uniaxial compression (
+Figure 14
+b) also display a typical quasi-brittle failure response. They show an almost ideal linear elastic ascending branch before reaching a distinct peak, followed by a post-peak descending segment. Compared with the experiments, the numerical curves exhibit a faster decay of the residual branch, reflecting the fact that mechanisms such as particle frictional interlocking and reloading of crushed fragments are not fully represented in the present model. The simulated peak stresses (average ≈ 2.65 MPa) are in good agreement with both the test results of this study (average ≈ 2.53 MPa) and previously reported compressive strengths of MICP-cemented sands (typically in the range of 1–3 MPa) [
+63
+,
+68
+,
+69
+]. The scatter in the experimental compressive peaks can be attributed to the same MICP heterogeneity discussed for the tensile tests. Overall, the numerical model reproduces the quasi-brittle behavior and peak strength level under uniaxial compression well, supporting the reliability of the simulation results.
+Figure 14.
+Open in a new tab
+(
+a
+) Compressive stress–strain curves from experiments; (
+b
+) compressive stress–strain curves from the finite element models.
+Figure 15
+shows the deformed configurations of three models with different sand-particle distributions after compressive failure. For clarity, the deformation is magnified by a factor of 5000. In all three models, the final fracture paths are inclined at approximately 45
+°
+to the loading direction, indicating that the failure is governed by the maximum shear stress and can be classified as shear-dominated failure. Similarly, Nafisi et al. [
+64
+] and Yan et al. [
+77
+] reported that, under uniaxial compression, the fracture planes in MICP-cemented sand are inclined at about 45
+°
+to the loading direction. A comparison of the crack paths under different sand-particle distributions shows the following. First, regardless of the specific sand arrangement, cracking occurs primarily along the interfaces between the CaCO
+3
+precipitates and sand grains, as well as within the precipitates themselves. Second, the sand particle distribution has a pronounced influence on the initiation sites and propagation paths of cracks. When a propagating crack is disturbed or blocked by larger sand grains, the crack path deviates locally and then returns to its original propagation direction after bypassing the obstacle, resulting in a tortuous fracture pattern.
+Figure 15.
+Open in a new tab
+Crack paths after compressive failure for three models with different sand-particle distributions: (
+a
+) Compression A; (
+b
+) Compression B; (
+c
+) Compression C.
+Figure 16
+a–f presents the crack evolution process and corresponding binarized crack maps for three MICP-cemented sand columns under uniaxial compression. It can be observed that, first, at the middle to late stages of loading, distinct inclined shear bands develop, with their overall orientation forming an angle of approximately 45
+°
+to the loading direction, accompanied by local bulging and spalling of the specimens. Second, the binarized images show multiple crack branches and local coalescence, for example in specimen Compression 1 (
+Figure 16
+b), indicating that failure does not occur along a single planar shear surface; instead, once a primary shear band forms, several secondary cracks initiate and link up with it. This multi-crack pattern suggests the presence of numerous locally weakly cemented zones and reflects crack deflection as cracks bypass grain-scale obstacles, followed by the coalescence of multiple cracks into a through-going fracture. Overall, the experimental and numerical results show qualitative agreement in the dominant crack inclination and connectivity, although the local crack branches and tortuous paths vary across individual specimens.
+Figure 16.
+Open in a new tab
+Crack evolution process and binarized crack identification for three MICP-cemented sand columns under compressive loading: (
+a
+,
+b
+) Compression 1; (
+c
+,
+d
+) Compression 2; (
+e
+,
+f
+) Compression 3.
+It should be emphasized that the mesoscale model developed in this study is based on a two-dimensional plane-stress assumption and does not explicitly account for three-dimensional effects such as pore connectivity in the thickness direction, particle interlocking and rearrangement, or out-of-plane crack twisting and branching. As a result, the representation of post-peak “fragmentation and reloading”, multi-crack interaction, and complex three-dimensional splitting patterns is necessarily simplified. Nevertheless, the model successfully captures the characteristic mechanical response types and dominant failure modes under all three loading conditions. These predictions are consistent with the observations from high-speed imaging and crack identification, indicating that, within the scope of the present study, the 2D model provides a reasonable description of interface-governed failure and the role of the multiphase structure in MICP-cemented sand.
+3.2. Differences in Failure Modes of the Multiphase MICP Structure Under Different Loading Conditions
+By comprehensively analyzing the three representative loading conditions, namely uniaxial tension, direct shear, and uniaxial compression, the distinct failure modes of MICP-cemented sand under different stress states can be clearly identified.
+Under uniaxial tension, failure is governed by the maximum principal tensile stress and manifests as a typical interface-controlled opening-mode brittle fracture. The crack path is approximately perpendicular to the loading direction, and the residual strength after failure is very low.
+Under direct shear, the failure process exhibits a combined tensile-shear character. Crack initiation is mainly controlled by the principal tensile stress, whereas crack propagation is subsequently governed by the maximum shear stress, leading to the formation of a tortuous shear band along the shear plane. The response is quasi-brittle, dominated by interface cracking with frictional residual strength.
+Under uniaxial compression, failure is controlled by the maximum shear stress, with inclined shear bands forming at an angle of about 45° to the loading direction. Friction and interlocking between particles provide significant residual load-carrying capacity after the peak, resulting in a quasi-brittle-frictional mixed failure mode.
+Despite the differences in macroscopic failure patterns, the underlying mesoscale fracture processes follow a common mechanism: cracks preferentially initiate and propagate in mechanically weak regions, namely within the CaCO
+3
+precipitates and along the CaCO
+3
+-sand interfaces, while the sand grains themselves remain essentially intact. The weak-interface effect and the heterogeneous nature of the MICP at the mesoscale fundamentally control the locations of crack initiation, the crack propagation paths, and ultimately the observed differences in macroscopic failure modes.
+3.3. Failure Mechanism
+To verify the failure mechanisms of MICP-cemented sand under uniaxial tension, direct shear, and uniaxial compression at the microscopic scale, SEM observations were performed on the fracture surfaces of failed specimens, as shown in
+Figure 17
+. The observed morphologies provide direct evidence for interpreting the underlying mechanisms.
+Figure 17.
+Open in a new tab
+SEM images of fracture surfaces of MICP-cemented sand. (
+a
+–
+d
+) Interfacial debonding between MICP precipitates and sand grains, with intact grain surfaces and detached CaCO
+3
+fragments; (
+e
+,
+f
+) Brittle fracture and heterogeneous distribution of MICP precipitates, showing plate-like and blocky fragments in locally concentrated cementation zones.
+From the viewpoint of interfacial bonding,
+Figure 17
+a–d show that the sand grain surfaces on the fracture plane are generally smooth and intact, without obvious signs of tensile splitting or crushing. In contrast, a large amount of blocky, lamellar, or debris-like MICP precipitates remain around the grains. This indicates that cracks preferentially propagate along the interfaces between the precipitates and sand grains, and that failure is mainly controlled by interfacial debonding rather than by the fracture of the sand grains themselves or the uniform failure of a continuous cemented layer. This observation is highly consistent with the numerical prediction that CZM interface elements fail preferentially in the model.
+Regarding the brittle fracture of the precipitates,
+Figure 17
+e,f show regions where the precipitates appear as stacked lamellae or blocks; locally, relatively flat facets, cleavage surfaces, and fine fragments can be observed, which are typical features of brittle fracture. This suggests that, in stress concentration zones, the MICP precipitates themselves undergo local cracking or crushing. Such fragmentation weakens the local bridging effect and facilitates faster coalescence of interface cracks.
+Regarding the heterogeneity of the precipitates, an overall inspection of
+Figure 17
+a–f shows that the coverage of the precipitates on sand-grain surfaces and the filling of pore spaces are highly non-uniform and discontinuous. Some regions are densely cemented, whereas others are sparsely cemented or even uncemented. These weakly cemented zones act as natural stress concentrators and low-strength paths, where microcracks are prone to initiate and preferentially propagate.
+In summary, combining the numerical simulations with the SEM observations, a unified failure mechanism for MICP-cemented sand can be formulated as follows: under external loading, microcracks first initiate in weakly cemented regions or at stress concentration sites; subsequently, cracks propagate mainly along the lower-strength interfaces between the precipitates and sand grains, bypassing the grains; during this process, local brittle fracture of the precipitates provides “shortcuts” that promote crack linkage. Ultimately, multiple microcracks coalesce into macroscopic through-going fractures, leading to global failure of the cemented structure.
+4. Conclusions
+In this study, a classical two-phase random aggregate placement scheme was extended into a multiphase random particle placement algorithm tailored for MICP-cemented sand, and combined with a CZM-based finite element framework to construct a mesoscale fracture model that explicitly captures the multiphase precipitation features. Together with systematic mechanical tests, this model was used to investigate the deformation and failure behavior of MICP-cemented sand under different stress states. The main conclusions are as follows:
+(1)
+The finite element approach developed in this work, which integrates the extended multiphase random particle placement algorithm with a cohesive zone model, can effectively represent the heterogeneous multiphase meso-structure of MICP-cemented sand and capture the main response characteristics and crack propagation behavior under uniaxial tension, direct shear, and uniaxial compression. Compared with conventional two-phase aggregate models, the proposed algorithm explicitly places sand grains and multiple CaCO
+3
+polymorphs with prescribed volume fractions, size ratios, and shapes, by first generating a DEM-type packing and then importing it into a CZM-based FE mesh, thereby providing a generic workflow that links particle-scale packing with interface-dominated fracture simulation.
+(2)
+The sand particle distribution is a key mesoscale factor governing the mechanical response and fracture evolution of MICP-cemented sand. The simulations show that the sand particle distribution has limited influence on the linear elastic segment and peak strength of the stress–strain curves, but significantly affects the post-peak failure stage. Crack deflection and bypassing caused by particle obstruction mainly affect crack coalescence and post-peak softening.
+(3)
+The macroscopic failure modes of MICP-cemented sand differ markedly under different stress states. Tensile failure is characterized by interface-controlled brittle fracture, with cracks perpendicular to the loading direction. Shear failure exhibits quasi-brittle behavior, with a damage band forming along the shear plane. Compressive failure shows a quasi-brittle-frictional mixed mode, with inclined shear bands at approximately 45° to the loading direction.
+(4)
+Despite the differences in macroscopic patterns, the mesoscale failure mechanisms under the three loading conditions share a common feature: microcracks initiate in weakly cemented zones or stress concentration regions, then propagate mainly along the interfaces between precipitates and sand grains and bypass the grains; local brittle fracture of the precipitates accelerates crack linkage, and multiple microcracks eventually coalesce into macroscopic through-going fractures, leading to global structural failure.
+Overall, the proposed multiphase particle placement-CZM finite element framework deepens the understanding of the mechanical behavior and fracture mechanisms of MICP-cemented sand and provides a mesoscale framework for analyzing interface-dominated fracture in MICP-cemented materials.
+Author Contributions
+Conceptualization, X.Y.; methodology, Y.D.; software, Y.D. and P.H.; validation, M.C. and X.Y.; formal analysis, P.H.; data curation, Y.D.; writing—original draft preparation, Y.D. and M.C.; writing—review and editing, X.Y.; visualization, M.C.; supervision, Q.Q.; funding acquisition, X.Y. and M.C. All authors have read and agreed to the published version of the manuscript.
+Data Availability Statement
+The original contributions presented in this study are included in the article. Further inquiries can be directed to the corresponding authors.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Funding Statement
+This research was funded by the National Natural Science Foundation of China, grant numbers 52578467 and 12072120, the Natural Science Foundation of Guangdong Province, grant number 2025A1515011334 and the University Innovation Team Project of Guangdong Province, grant number 2023KCXTD032.
+Footnotes
+Disclaimer/Publisher’s Note:
+The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+References
+1.
+Choi S.-G., Chang I., Lee M., Lee J.-H., Han J.-T., Kwon T.-H. Review on Geotechnical Engineering Properties of Sands Treated by Microbially Induced Calcium Carbonate Precipitation (MICP) and Biopolymers. Constr. Build. Mater. 2020;246:118415. doi: 10.1016/j.conbuildmat.2020.118415.
+[
+DOI
+] [
+Google Scholar
+]
+2.
+Zhang K., Tang C.-S., Jiang N.-J., Pan X.-H., Liu B., Wang Y.-J., Shi B. Microbial-induced Carbonate Precipitation (MICP) Technology: A Review on the Fundamentals and Engineering Applications. Environ. Earth Sci. 2023;82:229. doi: 10.1007/s12665-023-10899-y.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+3.
+Dejong J.T., Soga K., Kavazanjian E., Burns S., Van Paassen L.A., Al Qabany A., Aydilek A., Bang S.S., Burbank M., Caslake L.F., et al.  Biogeochemical Processes and Geotechnical Applications: Progress, Opportunities and Challenges. Géotechnique. 2013;63:287–301. doi: 10.1680/geot.SIP13.P.017.
+[
+DOI
+] [
+Google Scholar
+]
+4.
+He J., Liu Y., Liu L., Yan B., Li L., Meng H., Hang L., Qi Y., Wu M., Gao Y. Recent Development on Optimization of Bio-Cementation for Soil Stabilization and Wind Erosion Control. Biogeotechnics. 2023;1:100022. doi: 10.1016/j.bgtech.2023.100022.
+[
+DOI
+] [
+Google Scholar
+]
+5.
+Cui M.-J., Zheng J.-J., Zhang R.-J., Lai H.-J., Zhang J. Influence of Cementation Level on the Strength Behaviour of Bio-Cemented Sand. Acta Geotech. 2017;12:971–986. doi: 10.1007/s11440-017-0574-9.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Karimian A., Hassanlourad M. Mechanical Behaviour of MICP-Treated Silty Sand. Bull. Eng. Geol. Environ. 2022;81:285. doi: 10.1007/s10064-022-02780-2.
+[
+DOI
+] [
+Google Scholar
+]
+7.
+Wong P.Y., Mal J., Sandak A., Luo L., Jian J., Pradhan N. Advances in Microbial Self-Healing Concrete: A Critical Review of Mechanisms, Developments, and Future Directions. Sci. Total Environ. 2024;947:174553. doi: 10.1016/j.scitotenv.2024.174553.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+8.
+Fu T., Saracho A.C., Haigh S.K. Microbially Induced Carbonate Precipitation (MICP) for Soil Strengthening: A Comprehensive Review. Biogeotechnics. 2023;1:100002. doi: 10.1016/j.bgtech.2023.100002.
+[
+DOI
+] [
+Google Scholar
+]
+9.
+Salehi P., Dabbagh H., Ashengroph M. Effects of Microbial Strains on the Mechanical and Durability Properties of Lightweight Concrete Reinforced with Polypropylene Fiber. Constr. Build. Mater. 2022;322:126519. doi: 10.1016/j.conbuildmat.2022.126519.
+[
+DOI
+] [
+Google Scholar
+]
+10.
+Erşan Y.Ç., Hernandez-Sanabria E., Boon N., de Belie N. Enhanced Crack Closure Performance of Microbial Mortar through Nitrate Reduction. Cem. Concr. Compos. 2016;70:159–170. doi: 10.1016/j.cemconcomp.2016.04.001.
+[
+DOI
+] [
+Google Scholar
+]
+11.
+Rong H., Wei G., Ma G., Zhang Y., Zheng X., Zhang L., Xu R. Influence of Bacterial Concentration on Crack Self-Healing of Cement-Based Materials. Constr. Build. Mater. 2020;244:118372. doi: 10.1016/j.conbuildmat.2020.118372.
+[
+DOI
+] [
+Google Scholar
+]
+12.
+Al Qabany A., Soga K., Santamarina C. Factors Affecting Efficiency of Microbially Induced Calcite Precipitation. J. Geotech. Geoenviron. Eng. 2012;138:992–1001. doi: 10.1061/(ASCE)GT.1943-5606.0000666.
+[
+DOI
+] [
+Google Scholar
+]
+13.
+Mortensen B.M., Haber M.J., DeJong J.T., Caslake L.F., Nelson D.C. Effects of Environmental Factors on Microbial Induced Calcium Carbonate Precipitation. J. Appl. Microbiol. 2011;111:338–349. doi: 10.1111/j.1365-2672.2011.05065.x.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+14.
+Sun X., Miao L., Tong T., Wang C. Study of the Effect of Temperature on Microbially Induced Carbonate Precipitation. Acta Geotech. 2019;14:627–638. doi: 10.1007/s11440-018-0758-y.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Choi S.-G., Wu S., Chu J. Biocementation for Sand Using an Eggshell as Calcium Source. J. Geotech. Geoenviron. Eng. 2016;142:6016010. doi: 10.1061/(ASCE)GT.1943-5606.0001534.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Zhao Q., Li L., Li C., Li M., Amini F., Zhang H. Factors Affecting Improvement of Engineering Properties of MICP-Treated Soil Catalyzed by Bacteria and Urease. J. Mater. Civ. Eng. 2014;26:4014094. doi: 10.1061/(ASCE)MT.1943-5533.0001013.
+[
+DOI
+] [
+Google Scholar
+]
+17.
+Xu X., Guo H., Cheng X., Li M. The Promotion of Magnesium Ions on Aragonite Precipitation in MICP Process. Constr. Build. Mater. 2020;263:120057. doi: 10.1016/j.conbuildmat.2020.120057.
+[
+DOI
+] [
+Google Scholar
+]
+18.
+Fang C., He J., Achal V., Plaza G. Tofu Wastewater as Efficient Nutritional Source in Biocementation for Improved Mechanical Strength of Cement Mortars. Geomicrobiol. J. 2019;36:515–521. doi: 10.1080/01490451.2019.1576804.
+[
+DOI
+] [
+Google Scholar
+]
+19.
+Cheng L., Cord-Ruwisch R., Shahin M.A. Cementation of Sand Soil by Microbially Induced Calcite Precipitation at Various Degrees of Saturation. Can. Geotech. J. 2013;50:81–90. doi: 10.1139/cgj-2012-0023.
+[
+DOI
+] [
+Google Scholar
+]
+20.
+Xiao Y., Zhao C., Sun Y., Wang S., Wu H., Chen H., Liu H. Compression Behavior of MICP-Treated Sand with Various Gradations. Acta Geotech. 2021;16:1391–1400. doi: 10.1007/s11440-020-01116-2.
+[
+DOI
+] [
+Google Scholar
+]
+21.
+Xiao Y., He X., Zaman M., Ma G., Zhao C. Review of Strength Improvements of Biocemented Soils. Int. J. Geomech. 2022;22:03122001. doi: 10.1061/(ASCE)GM.1943-5622.0002565.
+[
+DOI
+] [
+Google Scholar
+]
+22.
+He T., Chen J., Lou X. Microbially Induced Calcite Precipitation (MICP): Mechanisms, Engineering Applications, and Pathway to Field-Scale Deployment—A Comprehensive Review. Front. Microbiol. 2026;17:1928040.  doi: 10.3389/fmicb.2026.1928040.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+23.
+Harran R., Terzis D., Laloui L. Mechanics, Modeling, and Upscaling of Biocemented Soils: A Review of Breakthroughs and Challenges. Int. J. Geomech. 2023;23:3123004. doi: 10.1061/IJGNAI.GMENG-8446.
+[
+DOI
+] [
+Google Scholar
+]
+24.
+Kolawole O., Assaad R.H., Adams M.P., Ngoma M.C., Anya A., Assaf G. Coupled Experimental Assessment and Machine Learning Prediction of Mechanical Integrity of MICP and Cement Paste as Underground Plugging Materials. Biogeotechnics. 2023;1:100020. doi: 10.1016/j.bgtech.2023.100020.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Kumar N., Kumar A. Experimental Investigation and Prediction of Shear Strength Parameters in MICP-Treated Copper Slag Using the Machine Learning Approach. Constr. Build. Mater. 2025;492:143074. doi: 10.1016/j.conbuildmat.2025.143074.
+[
+DOI
+] [
+Google Scholar
+]
+26.
+Gong L., Liu L., Xu Y., Zhu S., Hao T. A Discrete Element Simulation Considering Calcite Crystal Shape to Investigate the Mechanical Behaviors of Bio-Cemented Sands. Constr. Build. Mater. 2023;368:130398. doi: 10.1016/j.conbuildmat.2023.130398.
+[
+DOI
+] [
+Google Scholar
+]
+27.
+Wu H., Wu W., Liang W., Dai F., Liu H., Xiao Y. 3D DEM Modeling of Biocemented Sand with Fines as Cementing Agents. Int. J. Numer. Anal. Methods Geomech. 2023;47:212–240. doi: 10.1002/nag.3466.
+[
+DOI
+] [
+Google Scholar
+]
+28.
+Feng K., Montoya B.M., Evans T.M. Discrete Element Method Simulations of Bio-Cemented Sands. Comput. Geotech. 2017;85:139–150. doi: 10.1016/j.compgeo.2016.12.028.
+[
+DOI
+] [
+Google Scholar
+]
+29.
+Fauriel S., Laloui L. A Bio-Chemo-Hydro-Mechanical Model for Microbially Induced Calcite Precipitation in Soils. Comput. Geotech. 2012;46:104–120. doi: 10.1016/j.compgeo.2012.05.017.
+[
+DOI
+] [
+Google Scholar
+]
+30.
+Zhu X., Wang J., Wang H., Li Y. A Numerical Model of the MICP Multi-Process Considering the Scale Size. PLoS ONE. 2024;19:e0297195.  doi: 10.1371/journal.pone.0297195.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+31.
+Bhukya P.K., Adla N., Arnepalli D.N. Numerical Optimisation of Microbially Induced Calcite Precipitation (MICP) Injection Strategies for Sealing the Aquifer’s Leakage Paths for CO2 Geosequestration Application. Adv. Water Resour. 2024;193:104800. doi: 10.1016/j.advwatres.2024.104800.
+[
+DOI
+] [
+Google Scholar
+]
+32.
+Wang X., Nackenhorst U. Micro-Feature-Motivated Numerical Analysis of the Coupled Bio-Chemo-Hydro-Mechanical Behaviour in MICP. Acta Geotech. 2022;17:4537–4553. doi: 10.1007/s11440-022-01544-2.
+[
+DOI
+] [
+Google Scholar
+]
+33.
+Seifan M., Berenjian A. Microbially Induced Calcium Carbonate Precipitation: A Widespread Phenomenon in the Biological World. Appl. Microbiol. Biotechnol. 2019;103:4693–4708. doi: 10.1007/s00253-019-09861-5.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+34.
+Zehner J., Røyne A., Sikorski P. Calcite Seed-Assisted Microbial Induced Carbonate Precipitation (MICP) PLoS ONE. 2021;16:e0240763.  doi: 10.1371/journal.pone.0240763.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+35.
+Benzerara K., Menguy N., López-García P., Yoon T.-H., Kazmierczak J., Tyliszczak T., Guyot F., Brown G.E. Nanoscale Detection of Organic Signatures in Carbonate Microbialites. Proc. Natl. Acad. Sci. USA. 2006;103:9440–9445. doi: 10.1073/pnas.0603255103.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+36.
+Fang X., Yang Y., Chen Z., Liu H., Xiao Y., Shen C. Influence of Fiber Content and Length on Engineering Properties of MICP-Treated Coral Sand. Geomicrobiol. J. 2020;37:582–594. doi: 10.1080/01490451.2020.1743392.
+[
+DOI
+] [
+Google Scholar
+]
+37.
+Gu Z., Chen Q., Wang L., Niu S., Zheng J., Yang M., Yan Y. Morphological Changes of Calcium Carbonate and Mechanical Properties of Samples during Microbially Induced Carbonate Precipitation (MICP) Materials. 2022;15:7754.  doi: 10.3390/ma15217754.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+38.
+Lin H., Suleiman M.T., Brown D.G., Kavazanjian E. Mechanical Behavior of Sands Treated by Microbially Induced Carbonate Precipitation. J. Geotech. Geoenviron. Eng. 2016;142:4015066. doi: 10.1061/(ASCE)GT.1943-5606.0001383.
+[
+DOI
+] [
+Google Scholar
+]
+39.
+Huang P., Yang X., Dai Y. Effect Evaluation of Repairing Cement-Mortar Microbeams by Microbial Induced Carbonate Precipitation. AMB Express. 2025;15:66. doi: 10.1186/s13568-025-01881-x.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+40.
+Clarà Saracho A., Haigh S.K., Hata T., Soga K., Farsang S., Redfern S.A.T., Marek E. Characterisation of CaCO3 Phases during Strain-Specific Ureolytic Precipitation. Sci. Rep. 2020;10:10168. doi: 10.1038/s41598-020-66831-y.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+41.
+Wang Z.M., Kwan A.K.H., Chan H.C. Mesoscopic Study of Concrete I: Generation of Random Aggregate Structure and Finite Element Mesh. Comput. Struct. 1999;70:533–544. doi: 10.1016/S0045-7949(98)00177-1.
+[
+DOI
+] [
+Google Scholar
+]
+42.
+Wang X.F., Yang Z.J., Yates J.R., Jivkov A.P., Zhang C. Monte Carlo Simulations of Mesoscale Fracture Modelling of Concrete with Random Aggregates and Pores. Constr. Build. Mater. 2015;75:35–45. doi: 10.1016/j.conbuildmat.2014.09.069.
+[
+DOI
+] [
+Google Scholar
+]
+43.
+Du C., Lu G., Wang H., Sun Y., Liu P., Wang D., Leischner S., Oeser M. Effect of Filler on Performance of Porous Asphalt Pavement Using Multiscale Finite Element Method. Int. J. Pavement Eng. 2022;23:3244–3254. doi: 10.1080/10298436.2021.1888090.
+[
+DOI
+] [
+Google Scholar
+]
+44.
+Ham S.-M., Martinez A., Han G., Kwon T.-H. Grain-Scale Tensile and Shear Strengths of Glass Beads Cemented by MICP. J. Geotech. Geoenviron. Eng. 2022;148:04022068. doi: 10.1061/(ASCE)GT.1943-5606.0002863.
+[
+DOI
+] [
+Google Scholar
+]
+45.
+Ponnusami S.A., Turteltaub S., van der Zwaag S. Cohesive-Zone Modelling of Crack Nucleation and Propagation in Particulate Composites. Eng. Fract. Mech. 2015;149:171–190. doi: 10.1016/j.engfracmech.2015.09.050.
+[
+DOI
+] [
+Google Scholar
+]
+46.
+Naguib M.E., Gad S.I., Megahed M., Agwa M.A. Insights into Particle Dispersion and Damage Mechanisms in Functionally Graded Metal Matrix Composites with Random Microstructure-Based Finite Element Model. Sci. Rep. 2024;14:20835. doi: 10.1038/s41598-024-70247-3.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+47.
+Chen C.C., Lin C.C., Liu L.G., Sinogeikin S.V., Bass J.D. Elasticity of Single-Crystal Calcite and Rhodochrosite by Brillouin Spectroscopy. Am. Miner. 2001;86:1525–1529. doi: 10.2138/am-2001-11-1222.
+[
+DOI
+] [
+Google Scholar
+]
+48.
+Ševčík R., Šašek P., Viani A. Physical and Nanomechanical Properties of the Synthetic Anhydrous Crystalline CaCO3 Polymorphs: Vaterite, Aragonite and Calcite. J. Mater. Sci. 2018;53:4022–4033. doi: 10.1007/s10853-017-1884-x.
+[
+DOI
+] [
+Google Scholar
+]
+49.
+Wang H., He X., Zhou M., Wei B., Wu W., Zhou G., He J. A Study on the Tensile Fracture Behavior of Polypropylene Fiber Reinforced Concrete Based on a Microscale Model. Constr. Build. Mater. 2024;417:135291. doi: 10.1016/j.conbuildmat.2024.135291.
+[
+DOI
+] [
+Google Scholar
+]
+50.
+Cheng M.Y., Yang J., Zeng Y., Wang T., Guo J.Y. Study on the seepage characteristics and influencing factors of microbially stabilized gap-graded sand using coupled CFD-DEM. Comput. Geotech. 2026;192:107867. doi: 10.1016/j.compgeo.2025.107867.
+[
+DOI
+] [
+Google Scholar
+]
+51.
+Zhang C., Yang X., Gao H., Zhu H. Heterogeneous Fracture Simulation of Three-Point Bending Plain-Concrete Beam with Double Notches. Acta Mech. Solida Sin. 2016;29:232–244. doi: 10.1016/S0894-9166(16)30158-6.
+[
+DOI
+] [
+Google Scholar
+]
+52.
+Luo C., Yang X., Li J. Mechanical Properties of Single-Crystal Calcite and Their Temperature and Strain-Rate Effects. Materials. 2022;15:4613.  doi: 10.3390/ma15134613.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+53.
+Gorna K., Hund M., Vučak M., Gröhn F., Wegner G. Amorphous Calcium Carbonate in Form of Spherical Nanosized Particles and Its Application as Fillers for Polymers. Mater. Sci. Eng. A. 2008;477:217–225. doi: 10.1016/j.msea.2007.05.045.
+[
+DOI
+] [
+Google Scholar
+]
+54.
+Freeman C.L., Harding J.H. The Transformation of Amorphous Calcium Carbonate to Calcite and Classical Nucleation Theory. J. Cryst. Growth. 2023;603:126978. doi: 10.1016/j.jcrysgro.2022.126978.
+[
+DOI
+] [
+Google Scholar
+]
+55.
+Bruno M. A Two-Step Nucleation Model Based on Diffuse Interface Theory (DIT) to Explain the Non-Classical View of Calcium Carbonate Polymorph Formation. CrystEngComm. 2019;21:4918–4924. doi: 10.1039/C9CE00610A.
+[
+DOI
+] [
+Google Scholar
+]
+56.
+Alfano G., Crisfield M.A. Finite Element Interface Models for the Delamination Analysis of Laminated Composites: Mechanical and Computational Issues. Int. J. Numer. Methods Eng. 2001;50:1701–1736. doi: 10.1002/nme.93.
+[
+DOI
+] [
+Google Scholar
+]
+57.
+Gao K., Lin H., Suleiman M.T., Bick P., Babuska T., Li X., Helm J., Brown D.G., Zouari N. Shear and Tensile Strength Measurements of CaCO3 Cemented Bonds between Glass Beads Treated by Microbially Induced Carbonate Precipitation. J. Geotech. Geoenviron. Eng. 2023;149:04022117. doi: 10.1061/(ASCE)GT.1943-5606.0002927.
+[
+DOI
+] [
+Google Scholar
+]
+58.
+Cheng M.Y., Yang J., Ma G. Evaluation on the internal erosion resistance of gap-graded sand reinforced by microbially induced carbonate precipitation. Acta Geotech. 2026 doi: 10.1007/s11440-025-02920-4.
+[
+DOI
+] [
+Google Scholar
+]
+59.
+Chen L., Song Y., Huang J., Lai C., Jiao H., Fang H., Zhu J., Song X. Critical Review of Solidification of Sandy Soil by Microbially Induced Carbonate Precipitation (MICP) Crystals. 2021;11:1439.  doi: 10.3390/cryst11121439.
+[
+DOI
+] [
+Google Scholar
+]
+60.
+Yang S.F., Yang X.H., Yin A.Y., Jiang W. Three-Dimensional Numerical Evaluation of Influence Factors of Mechanical Properties of Asphalt Mixture. J. Mech. 2012;28:569–578. doi: 10.1017/jmech.2012.65.
+[
+DOI
+] [
+Google Scholar
+]
+61.
+Yin A., Yang X., Yang S., Jiang W. Multiscale Fracture Simulation of Three-Point Bending Asphalt Mixture Beam Considering Material Heterogeneity. Eng. Fract. Mech. 2011;78:2414–2428. doi: 10.1016/j.engfracmech.2011.06.001.
+[
+DOI
+] [
+Google Scholar
+]
+62.
+Yang P., O’Donnell S., Hamdan N., Kavazanjian E., Neithalath N. 3D DEM Simulations of Drained Triaxial Compression of Sand Strengthened Using Microbially Induced Carbonate Precipitation. Int. J. Geomech. 2017;17:4016143. doi: 10.1061/(ASCE)GM.1943-5622.0000848.
+[
+DOI
+] [
+Google Scholar
+]
+63.
+Choi S.-G., Wang K., Chu J. Properties of Biocemented, Fiber Reinforced Sand. Constr. Build. Mater. 2016;120:623–629. doi: 10.1016/j.conbuildmat.2016.05.124.
+[
+DOI
+] [
+Google Scholar
+]
+64.
+Nafisi A., Mocelin D., Montoya B.M., Underwood S. Tensile Strength of Sands Treated with Microbially Induced Carbonate Precipitation. Can. Geotech. J. 2020;57:1611–1616. doi: 10.1139/cgj-2019-0230.
+[
+DOI
+] [
+Google Scholar
+]
+65.
+Yao D., Wu J., Wang G., Wang P., Zheng J.-J., Yan J., Xu L., Yan Y. Effect of Wool Fiber Addition on the Reinforcement of Loose Sands by Microbially Induced Carbonate Precipitation (MICP): Mechanical Property and Underlying Mechanism. Acta Geotech. 2021;16:1401–1416. doi: 10.1007/s11440-020-01112-6.
+[
+DOI
+] [
+Google Scholar
+]
+66.
+Chen J., Ouyang X., Sun X. Numerical Investigation of Asphalt Concrete Fracture Based on Heterogeneous Structure and Cohesive Zone Model. Appl. Sci. 2022;12:11150.  doi: 10.3390/app122111150.
+[
+DOI
+] [
+Google Scholar
+]
+67.
+Wang X., Yang Z., Jivkov A.P. Monte Carlo Simulations of Mesoscale Fracture of Concrete with Random Aggregates and Pores: A Size Effect Study. Constr. Build. Mater. 2015;80:262–272. doi: 10.1016/j.conbuildmat.2015.02.002.
+[
+DOI
+] [
+Google Scholar
+]
+68.
+Zhao Y., Xiao Z., Fan C., Shen W., Wang Q., Liu P. Comparative Mechanical Behaviors of Four Fiber-Reinforced Sand Cemented by Microbially Induced Carbonate Precipitation. Bull. Eng. Geol. Environ. 2020;79:3075–3086. doi: 10.1007/s10064-020-01756-4.
+[
+DOI
+] [
+Google Scholar
+]
+69.
+Zeng H., Yin L.-Y., Tang C.-S., Zhu C., Cheng Q., Li H., Lv C., Shi B. Tensile Behavior of Bio-Cemented, Fiber-Reinforced Calcareous Sand from Coastal Zone. Eng. Geol. 2021;294:106390. doi: 10.1016/j.enggeo.2021.106390.
+[
+DOI
+] [
+Google Scholar
+]
+70.
+Zhang X., Chen Y., Liu H., Zhang Z., Ding X. Performance Evaluation of a MICP-Treated Calcareous Sandy Foundation Using Shake Table Tests. Soil Dyn. Earthq. Eng. 2020;129:105959. doi: 10.1016/j.soildyn.2019.105959.
+[
+DOI
+] [
+Google Scholar
+]
+71.
+Behzadipour H., Pakbaz M.S., Ghezelbash G.R. Effects of Biocementation on Strength Parameters of Silty and Clayey Sands. Bioinspired Biomim. Nanobiomater. 2019;9:24–32. doi: 10.1680/jbibn.19.00002.
+[
+DOI
+] [
+Google Scholar
+]
+72.
+Chen Y., Zhao L., Zi J., Han J., Zhang C. Investigation on the Shear Behavior and Mechanism of MICP-Treated Loess Soil. Geofluids. 2024;2024:8001743. doi: 10.1155/2024/8001743.
+[
+DOI
+] [
+Google Scholar
+]
+73.
+Hu J., Fan F., Huang L., Yu J. Experimental Study on Enhancing the Mechanical Properties of Sandy Soil by Combining Microbial Mineralization Technology with Silty Soil. Materials. 2024;17:2362.  doi: 10.3390/ma17102362.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+74.
+Yin A., Yang X., Zeng G., Gao H. Experimental and Numerical Investigation of Fracture Behavior of Asphalt Mixture under Direct Shear Loading. Constr. Build. Mater. 2015;86:21–32. doi: 10.1016/j.conbuildmat.2015.03.099.
+[
+DOI
+] [
+Google Scholar
+]
+75.
+Kariminia T., Rowshanzamir M.A., Abtahi S.M., Soleimanian-Zad S., Bak H.M., Baghbanan A. Soil Microbial Improvement Using Enriched Vinasse as a New Abundant Waste. Sci. Rep. 2023;13:22279. doi: 10.1038/s41598-023-49401-w.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+76.
+Jia Q., Ma H., Dong Z. Preliminary Study on Double-Sided Direct Shear Test of Microbial Mortar. Structures. 2024;62:106204. doi: 10.1016/j.istruc.2024.106204.
+[
+DOI
+] [
+Google Scholar
+]
+77.
+Yan Y., Tang Y., Xu G., Lian J., Fu D. Study on the Relationship between Mechanical Properties and Mesostructure of Microbial Cemented Sand Bodies. Adv. Mater. Sci. Eng. 2019;2019:3684645. doi: 10.1155/2019/3684645.
+[
+DOI
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+The original contributions presented in this study are included in the article. Further inquiries can be directed to the corresponding authors.
+ACTIONS
+View on publisher site
+PDF (51.0 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

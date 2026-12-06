@@ -1,0 +1,449 @@
+[journal-title-group] Materials Materials (Basel)
+[journal-title] Materials
+[abbrev-journal-title] Materials (Basel)
+[title-group] Effect of Internal Microstructure Distribution on Quasi-Static Compression Behavior and Energy Absorption of Hollow Truss Structures
+[article-title] Effect of Internal Microstructure Distribution on Quasi-Static Compression Behavior and Energy Absorption of Hollow Truss Structures
+[contrib-group] Ren Huilan 1 Shen Haiting 1 Ning Jianguo 1 *
+[label] 1
+[label] *
+[p] Correspondence: jgning@bit.edu.cn
+[month] 11
+[month] 11
+[license-p] Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( http://creativecommons.org/licenses/by/4.0/ ).
+[abstract] Abstract In this work, hollow truss structures with different internal microstructure distributions, i.e., basic hollow truss structure (specimen HT), hollow truss structure with internal microstructure at joints (specimen HTSJ), and hollow truss structure with internal microstructure on tube walls (specimen HTSW), were designed and manufactured using a selective laser melting technique. The effect of internal microstructure distribution on quasi-static compressive behavior and energy absorption was investigated by experimental tests and numerical simulations. The experimental results show that compressive strength and specific compressive strength of specimen HTSW increase by nearly 50% and 14% compared to specimen HT, and its energy absorption per volume and mass also increase by 52% and 15% at a strain of 0.5, respectively. However, the parameters of specimen HTSJ exhibit limited improvement or even a decrease in different degrees in comparison to specimen HT. The numerical simulation indicates that internal microstructures change the bearing capacity and structural weaknesses of the cells, resulting in the different mechanical properties and energy absorptions of the specimens. Based on the internal microstructure design in this study, adding microstructures into the internal weaknesses of the cells parallel to the loading direction is an effective way to improve the compressive properties, energy absorption and compressive stability of hollow truss structures. Keywords: hollow truss structure, internal microstructure distribution, compressive behavior, energy absorption capacity
+[title] Abstract
+[p] In this work, hollow truss structures with different internal microstructure distributions, i.e., basic hollow truss structure (specimen HT), hollow truss structure with internal microstructure at joints (specimen HTSJ), and hollow truss structure with internal microstructure on tube walls (specimen HTSW), were designed and manufactured using a selective laser melting technique. The effect of internal microstructure distribution on quasi-static compressive behavior and energy absorption was investigated by experimental tests and numerical simulations. The experimental results show that compressive strength and specific compressive strength of specimen HTSW increase by nearly 50% and 14% compared to specimen HT, and its energy absorption per volume and mass also increase by 52% and 15% at a strain of 0.5, respectively. However, the parameters of specimen HTSJ exhibit limited improvement or even a decrease in different degrees in comparison to specimen HT. The numerical simulation indicates that internal microstructures change the bearing capacity and structural weaknesses of the cells, resulting in the different mechanical properties and energy absorptions of the specimens. Based on the internal microstructure design in this study, adding microstructures into the internal weaknesses of the cells parallel to the loading direction is an effective way to improve the compressive properties, energy absorption and compressive stability of hollow truss structures.
+[p] Keywords: hollow truss structure, internal microstructure distribution, compressive behavior, energy absorption capacity
+[custom-meta-group] status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no
+[p] Received 2020 Oct 17; Accepted 2020 Nov 9; Collection date 2020 Nov.
+[title] 1. Introduction
+[p] Compared with solid structures, porous structures have a significant advantage in terms of specific stiffness/strength and specific surface area resulting in excellent energy absorption capacity, thermal management and acoustic insulation. Thus, they are widely used in many engineering applications as energy absorbers, lightweight structural components, thermal transfer/shields and biological bone grafts [ 1 , 2 , 3 , 4 ]. Although matrix material and relative density are important factors to determine the properties of porous structures, diverse cellular structures are the main reason why porous structures become integrated structure-function engineering materials. Hence, it is necessary to investigate the effect of porous structure on properties.
+[p] Conventional porous structures contain a large number of randomly distributed pores, and the shape, size and distribution of the pores are usually irregular. For example, Tane et al. [ 5 ] produced porous iron using the continuous-zone-melting method in a pressurized nitrogen and hydrogen atmosphere, and the pore size and location of the corresponding specimen were stochastic. Xia et al. [ 6 ] manufactured closed-cell aluminum foams using the melt foam method, and the cross-section of the cell shape was a polygon with uncertain sides. Previous research has shown that stochastic pores are not conducive to obtaining high compressive properties for porous structures due to higher stress concentration and earlier local failures, while ordered porous structures exhibit relatively uniform stress distribution and excellent mechanical properties in the family of porous structures [ 7 , 8 ]. Hence, more and more researchers are focusing on the study of ordered porous structures.
+[p] In recent years, a variety of ordered porous structures can be fabricated with the advent and development of the additive manufacturing (AM) technique, especially the rapid development of selective laser melting (SLM). SLM technology, which is one of the advanced AM processes, is widely used in manufacturing metal porous structures due to its short process cycle and wide molding range [ 9 ]. The ordered porous structures with different cells, such as rhombic dodecahedron [ 10 ], octahedral [ 11 ], diamond [ 12 ] cubic [ 12 ], body-centered cubic [ 13 ], crystal-line lattice [ 14 ], and honeycomb [ 15 ], have been developed and widely concerned in previous work. These studies mainly focus on the effect of cellular structures on mechanical performance. With AM technology maturing, in addition to the various structural design and mechanical properties, more works starts to investigate how to obtain an ideal structure with excellent compressive properties and energy absorption when they are used as lightweight structure components and energy absorption devices [ 16 , 17 , 18 ]. At present, most of the porous structure designs that are widely concerned are solid strut structures. However, only a small number of people pay attention to the hollow strut structures, and some studies have shown that hollow strut structures can achieve better compression performance compared to foam and solid strut structures of a similar relative density [ 19 ]. For example, Douglas et al. [ 20 ] compared hollow and solid truss pyramidal sandwich structures with the same relative density of 2.8%, and results indicated that the peak stress of the hollow truss structures was approximately twice than that of the solid. Evans et al. [ 21 ] theoretically studied the energy absorption characteristics of hollow tube microlattice structures and demonstrated that the hollow tube microlattice structures presented promising performance indices due to the higher second area moments of hollow struts. Additionally, Liu et al. [ 22 ] further found that the dynamic energy absorption of hollow microlattice structures was significantly higher than the quasi-static. Zhao et al. [ 23 ] concluded that the energy absorption of the hollow structures can be significantly enhanced by inertial stabilization, a shock wave effect and strain rate hardening effect under dynamic loading.
+[p] Although hollow strut structures present a significant advantage of compression performance in the porous structure family, how to further promote the energy absorption potential of hollow strut structures is still a challenging task. Liu et al. [ 24 ] designed the hollow microlattice structures and proposed several strategies to improve the energy absorption indices: (1) tube wall with gradient thickness can generate plastic buckling from top to bottom during compression, thereby avoiding a sudden collapse of hollow struts and improving energy absorption capacity; (2) using tube with gradient variation of radius makes the plastic deformation propagate progressively and raises the energy absorption density by over 40%; (3) hollow microlattice with water filler strengthens the microlattice via circumference expansion and suppression local wrinkles increases the volume energy absorption density by more than 100%.
+[p] In this work, an innovative design method was introduced to improve the compressive properties and energy absorption of hollow strut structures. Namely, the interior of hollow struts was redesigned through adding a series of tubular internal microstructures to strengthen resistance to external load, which was expected to obtain an effective way to improve compression performance from within the hollow struts. Thereafter, a series of hollow truss structures with different internal structures were designed and manufactured using the selective laser melting technique. Quasi-static compression experiments were carried out so as to investigate how the mechanical behavior and energy absorption of the hollow truss structures change with the different internal microstructures. This study was expected to demonstrate that a reasonable addition of internal microstructures was conducive to improving the compressive properties and energy absorption capability for hollow truss structures.
+[title] 2. Materials and Methods
+[title] 2.1. Design of Hollow Truss Structures
+[p] Hollow truss structures were modeled by the Solidworks software (2014sp 1.0, Dassault aircraft company, Paris, France) in this work. Axisymmetric semi-unit cells and full-size specimens were exhibited in Figure 1 to clearly show the structural characteristics. Each cell was repeated along the normal coordinate axis, and three-unit cells in each axis were patterned to obtain a full-size truss structure. It can be observed that the truss structures were generated using the network struts. Meanwhile, the joint regions were strengthened by chamfers to avoid easy breakage in these positions.
+[label] Figure 1
+[caption] Semi-cellular models and corresponding design specimens: ( a ) semi-cellular model of hollow truss, ( b ) basic hollow truss structure (specimen HT), ( c ) semi-cellular model with tubular microstructures at joint, ( d ) hollow truss structure with internal microstructures at joints (specimen HTSJ), ( e ) semi-cellular model with tubular microstructures on tube walls, and ( f ) hollow truss structure with internal microstructures on tube walls (specimen HTSW).
+[p] Semi-cellular models and corresponding design specimens: ( a ) semi-cellular model of hollow truss, ( b ) basic hollow truss structure (specimen HT), ( c ) semi-cellular model with tubular microstructures at joint, ( d ) hollow truss structure with internal microstructures at joints (specimen HTSJ), ( e ) semi-cellular model with tubular microstructures on tube walls, and ( f ) hollow truss structure with internal microstructures on tube walls (specimen HTSW).
+[p] The first group of truss structures was composed using hollow struts as shown in Figure 1 a,b, and the second group of truss structures was constructed by hollow struts with orthogonal tubular microstructures at the joints, which are displayed in Figure 1 c,d. The third group of truss structures was strengthened by tubular microstructures on the tube walls of hollow struts, and the corresponding structural characteristics are presented in Figure 1 e,f. Herein, it should be pointed out that the tubular microstructure positions of the second and third groups of specimens were completely complementary. For the convenient record, the three groups of specimens (basic hollow truss structure, hollow truss structure with internal microstructure at joints, and hollow truss structure with internal microstructure on tube walls) were named in sequence: specimen HT, specimen HTSJ and specimen HTSW, which are exhibited in Figure 1 b,d,f, respectively. The dimension of unit cells was 5 × 5 × 5 mm 3 ( L = W = H = 5 mm ), and radius R of the chamfer is 1.3 mm. At the same time, the internal geometrical parameters of the cells are listed in Table 1 .
+[{http://www.w3.org/1998/Math/MathML}math] 5 × 5 × 5 mm 3
+[{http://www.w3.org/1998/Math/MathML}msup] mm 3
+[{http://www.w3.org/1998/Math/MathML}math] L = W = H = 5 mm
+[{http://www.w3.org/1998/Math/MathML}math] R
+[table-wrap] Table 1 Details of design parameters of the specimens. Specimen D ( m m ) d 1 ( m m ) d 2 ( m m ) H 1 ( m m ) L 1 ( mm ) HT 2.4 1.6 - - - HTSJ 2.4 1.6 0.8 2.5 2.5 HTSW 2.4 1.6 0.8 2.5 2.5 Note: structural parameters (D, d 1 , d 2 , H 1 , L 1 ) were marked in Figure 1 a,c,e.
+[label] Table 1
+[caption] Details of design parameters of the specimens.
+[p] Details of design parameters of the specimens.
+[th] Specimen
+[th] D ( m m )
+[{http://www.w3.org/1998/Math/MathML}math] D ( m m )
+[th] d 1 ( m m )
+[{http://www.w3.org/1998/Math/MathML}math] d 1 ( m m )
+[th] d 2 ( m m )
+[{http://www.w3.org/1998/Math/MathML}math] d 2 ( m m )
+[th] H 1 ( m m )
+[{http://www.w3.org/1998/Math/MathML}math] H 1 ( m m )
+[th] L 1 ( mm )
+[{http://www.w3.org/1998/Math/MathML}math] L 1 ( mm )
+[td] HT
+[td] 2.4
+[td] 1.6
+[td] -
+[td] -
+[td] -
+[td] HTSJ
+[td] 2.4
+[td] 1.6
+[td] 0.8
+[td] 2.5
+[td] 2.5
+[td] HTSW
+[td] 2.4
+[td] 1.6
+[td] 0.8
+[td] 2.5
+[td] 2.5
+[p] Note: structural parameters (D, d 1 , d 2 , H 1 , L 1 ) were marked in Figure 1 a,c,e.
+[title] 2.2. Fabrication and Tests
+[p] The designed hollow truss structures were fabricated using Ti-6Al-4V powder in the present study. The Ti-6Al-4V powder was grade 23 with spherical particle sizes of 20–63 μm. The manufacturing process was carried out by using selective laser melting (FS121M, Farsoon High-technology company, Changsha, China). The approach most utilized for describing the manufacturing process is though the volumetric energy density (E), which is expressed as follows:
+[label] (1)
+[{http://www.w3.org/1998/Math/MathML}math] E = P v · h · t
+[p] where P , v , h , and t represent laser power, scanning speed, hatch spacing, and layer thickness, respectively. The detailed processing parameters applied to the present manufacturing process are listed in Table 2 . Three duplicates were prepared for the design of each group. Table 3 lists the measured parameters ( ρ ) of the printed specimens. The measured densities of the specimens were calculated by dividing the volume of hollow truss structures with the mass of measured specimens. In general, the relative density ( ρ ¯ ) was determined as follow [ 13 ]:
+[{http://www.w3.org/1998/Math/MathML}math] P
+[{http://www.w3.org/1998/Math/MathML}math] v
+[{http://www.w3.org/1998/Math/MathML}math] h
+[{http://www.w3.org/1998/Math/MathML}math] t
+[{http://www.w3.org/1998/Math/MathML}math] ρ
+[{http://www.w3.org/1998/Math/MathML}math] ρ ¯
+[label] (2)
+[{http://www.w3.org/1998/Math/MathML}math] ρ ¯ = ρ / ρ 0 × 100 %
+[p] Here ρ 0 is the density of the matrix Ti-6Al-4V material (4.35 g/cm 3 ).
+[{http://www.w3.org/1998/Math/MathML}math] ρ 0
+[sup] 3
+[table-wrap] Table 2 The process parameters used for manufacturing hollow truss structures. Process Parameters Values Laser power (W) 190 Scanning speed ( mm / s ) 900 Hatch spacing (μm) 100 Layer thickness (μm) 30 Volumetric energy density ( J · mm − 3 ) 70
+[label] Table 2
+[caption] The process parameters used for manufacturing hollow truss structures.
+[p] The process parameters used for manufacturing hollow truss structures.
+[th] Process Parameters
+[th] Values
+[td] Laser power (W)
+[td] 190
+[td] Scanning speed ( mm / s )
+[{http://www.w3.org/1998/Math/MathML}math] mm / s
+[td] 900
+[td] Hatch spacing (μm)
+[td] 100
+[td] Layer thickness (μm)
+[td] 30
+[td] Volumetric energy density ( J · mm − 3 )
+[{http://www.w3.org/1998/Math/MathML}math] J · mm − 3
+[{http://www.w3.org/1998/Math/MathML}msup] mm − 3
+[td] 70
+[table-wrap] Table 3 Measured parameters of the printed specimens. Specimen V o l u m e ( m m 3 ) Mass ( g ) Density ρ ( g / c m 3 ) Relative Density ρ ¯ ( % ) HT 15.12 × 15.07 × 15.08 4.03 ± 0.16 1.19 ± 0.04 28.26 ± 0.66 HTSJ 15.10 × 15.18 × 15.06 4.85 ± 0.23 1.43 ± 0.07 34.07 ± 0.81 HTSW 15.19 × 15.15 × 15.07 5.31 ± 0.31 1.57 ± 0.03 37.16 ± 0.78
+[label] Table 3
+[caption] Measured parameters of the printed specimens.
+[p] Measured parameters of the printed specimens.
+[th] Specimen
+[th] V o l u m e ( m m 3 )
+[{http://www.w3.org/1998/Math/MathML}math] V o l u m e ( m m 3 )
+[{http://www.w3.org/1998/Math/MathML}msup] m 3
+[th] Mass ( g )
+[{http://www.w3.org/1998/Math/MathML}math] Mass ( g )
+[th] Density ρ ( g / c m 3 )
+[{http://www.w3.org/1998/Math/MathML}math] Density ρ ( g / c m 3 )
+[{http://www.w3.org/1998/Math/MathML}msup] m 3
+[th] Relative Density ρ ¯ ( % )
+[{http://www.w3.org/1998/Math/MathML}math] Relative Density ρ ¯
+[{http://www.w3.org/1998/Math/MathML}math] ( % )
+[td] HT
+[td] 15.12 × 15.07 × 15.08
+[{http://www.w3.org/1998/Math/MathML}math] 15.12 × 15.07 × 15.08
+[td] 4.03 ± 0.16
+[{http://www.w3.org/1998/Math/MathML}math] 4.03 ± 0.16
+[td] 1.19 ± 0.04
+[{http://www.w3.org/1998/Math/MathML}math] 1.19 ± 0.04
+[td] 28.26 ± 0.66
+[{http://www.w3.org/1998/Math/MathML}math] 28.26 ± 0.66
+[td] HTSJ
+[td] 15.10 × 15.18 × 15.06
+[{http://www.w3.org/1998/Math/MathML}math] 15.10 × 15.18 × 15.06
+[td] 4.85 ± 0.23
+[{http://www.w3.org/1998/Math/MathML}math] 4.85 ± 0.23
+[td] 1.43 ± 0.07
+[{http://www.w3.org/1998/Math/MathML}math] 1.43 ± 0.07
+[td] 34.07 ± 0.81
+[{http://www.w3.org/1998/Math/MathML}math] 34.07 ± 0.81
+[td] HTSW
+[td] 15.19 × 15.15 × 15.07
+[{http://www.w3.org/1998/Math/MathML}math] 15.19 × 15.15 × 15.07
+[td] 5.31 ± 0.31
+[{http://www.w3.org/1998/Math/MathML}math] 5.31 ± 0.31
+[td] 1.57 ± 0.03
+[{http://www.w3.org/1998/Math/MathML}math] 1.57 ± 0.03
+[td] 37.16 ± 0.78
+[{http://www.w3.org/1998/Math/MathML}math] 37.16 ± 0.78
+[p] The structures of specimen HT, which was selected as the representative of all printed specimens, were observed by a Scanning Electron Microscope (SEM, S-4800, Hitachi Limited, Tokyo, Japan). It can be found that the morphologies of the local surface were slightly different, as shown in Figure 2 . Melted powder adhesion was clearly observed in the structural outer surface, and, especially, the adhesion of powder particles on the side surfaces was more serious than the top surface and the bottom surface. In fact, the adhesion of powder affects the dimensional accuracy of fabricated structures [ 25 ]. In this work, to minimize the effect of adhesion particles on mechanical responses, all specimens were loaded along the top surface and bottom surface, which was also the printing orientation of the specimens. The electron universal testing machine (WDW-300, Changchun Kexin Company, Changchun, China) was employed to perform the compression tests at a strain rate of 10 −3 s −1 . Moreover, a high definition digital camera (i-SPEED 3, Olympus corporation, Tokyo, Japan) was utilized to record the deformation behavior of the specimens during the compression.
+[sup] −3
+[sup] −1
+[label] Figure 2
+[caption] Macro- and micro-observations: ( a ) printed specimen HT, ( b ) top local surface, ( c ) bottom local surface, and ( d , e ) side local surfaces.
+[p] Macro- and micro-observations: ( a ) printed specimen HT, ( b ) top local surface, ( c ) bottom local surface, and ( d , e ) side local surfaces.
+[p] The following compressive properties of hollow truss structures were determined according to ISO13314-2011: quasi-elastic gradient (E), yield strength ( σ y ), first maximum compressive strength ( σ c ) and plateau stress ( σ p ). The quasi-elastic gradient is the gradient of the straight line in the linear-elastic stage. The yield strength is the 0.2% offset yield stress. The first maximum compressive strength is defined from the initial peak stress in the stress–strain curve. The plateau stress is calculated as the mean stress between 20% and 40% compressive strain.
+[{http://www.w3.org/1998/Math/MathML}math] σ y
+[{http://www.w3.org/1998/Math/MathML}math] σ c
+[{http://www.w3.org/1998/Math/MathML}math] σ p
+[title] 3. Results
+[p] Compression tests were performed to investigate the compressive properties and deformation behavior of the hollow truss structures. The engineering stress–strain curves and the corresponding deformation process are exhibited in Figure 3 . In terms of specimen HT, the stress–strain curve exhibits typical three-stage characteristics. The first stage is the linear-elastic stage where the stress increases almost linearly with increasing strain, and the specimen is initially deformed by elastic buckling of vertical struts ( Figure 3 (a-A)). Then, the curve reaches yield strength and slowly increases to the first maximum compressive strength. At the same time, plastic yield occurs in the vertical struts of the specimen ( Figure 3 (a-B)). Afterwards, the second stage is initiated following a post-yield softening up to the onset of densification, and this stage known as the plateau stage and is accompanied by significant stress fluctuations. In this stage, each stress drop corresponds to the collapse of a random pore layer. For example, when the compressive strain is 13% ( Figure 3 (a-C)), specimen HT exhibits a brittle fracture in the corresponding pore layers. Subsequently, the rest of the structure supports load until the strain approaches 20% ( Figure 3 (a-D)), and the next collapse layer is crushed. The collapse mode is seen as the failure mode of layer-by-layer manner. At last, the compressive curve enters into the densification stage where the stress starts to increase exponentially. Meanwhile, the specimen is gradually forced into self-contact resulting in the porous structure being squeezed into bulk solids.
+[label] Figure 3
+[caption] The stress–strain curves and deformation characteristics of the different specimens ( a ) specimen HT, ( b ) specimen HTSJ and ( c ) specimen HTSW.
+[p] The stress–strain curves and deformation characteristics of the different specimens ( a ) specimen HT, ( b ) specimen HTSJ and ( c ) specimen HTSW.
+[p] Similar compressive characteristics are presented in the loading process of specimens HTSJ and HTSW. However, there are still some differences between the specimens. (i) Specimen HTSW exhibits a remarkably higher yield strength and first maximum compressive strength ( Figure 3 c). Meanwhile, the plateau stress of specimen HTSW shows relatively stable fluctuations compared to specimens HT and HTSJ. (ii) The collapse positions of specimen HT and HTSJ are located in the middle of struts ( Figure 3 (a-C,b-C)), but specimen HTSW is collapsed in joint regions of truss structures ( Figure 3 (c-B)). (iii) The fracture surfaces of the collapsed struts for specimens HT and HTSJ show an angle of 45° from the loading direction. In contrast, the fracture of specimen HTSW is nearly parallel to the loading direction. (iv) The collapse layers of specimen HT and HTSJ occur in horizontal relative movement during the collapse, and the inclinations of the deformed specimens are 25° and 27° at a strain of 0.4 ( Figure 3 (a-E) and Figure 3 (b-E)), respectively. Nevertheless, the collapse layers of specimen HTSW extend around the loading direction ( Figure 3 (c-E)) and the inclination of specimen HTSW is nearly 13° (nearly half the inclination of the deformed specimens HT and HTSJ), which exhibits the relatively superior structural stability of specimen HTSW during the compression.
+[title] 4. Discussion
+[title] 4.1. Effect of Internal Microstructures on Mechanical Properties
+[p] The mechanical parameters of different specimens determined according to ISO13314-2011 are compared in Table 4 . Herein, specific parameters are applied by dividing the measured density of truss structures with corresponding mechanical parameters of the specimens to highlight the effect of internal microstructures. Meanwhile, a dimensionless parameter is called the stress drop coefficient ( θ ), expressed as θ = Δ σ / σ c to characterize the stability of plateau stress [ 26 ]. Here, Δ σ is the difference value between the first maximum compressive strength and the adjacent valley stress.
+[{http://www.w3.org/1998/Math/MathML}math] θ
+[{http://www.w3.org/1998/Math/MathML}math] θ = Δ σ / σ c
+[{http://www.w3.org/1998/Math/MathML}math] Δ σ
+[table-wrap] Table 4 Mechanical parameters of the different specimens. Specimen E E / ρ σ y σ y / ρ σ c σ c / ρ σ p σ p / ρ θ HT-1# 2137.25 1789.99 128.10 107.29 162.57 136.16 124.35 104.15 0.82 HT-2# 2233.46 1870.57 131.02 109.73 167.52 140.30 113.45 95.02 0.76 HT-3# 2330.63 1951.95 135.18 113.22 163.68 137.09 107.15 89.74 0.83 Average 2237.50 1873.95 131.72 110.31 163.59 137.00 112.88 94.51 0.78 Stand. dev. 93.13 78.00 3.46 2.91 3.93 3.30 5.73 9.64 0.05 HTSJ-1# 2569.43 1788.05 145.85 101.50 170.00 118.30 161.45 112.35 0.79 HTSJ-2# 2507.29 1751.77 151.08 105.14 176.09 122.54 160.95 112.00 0.91 Average 2518.60 1745.02 149.21 103.83 173.11 120.47 161.31 112.25 0.82 Stand. dev. 51.37 43.03 3.36 1.31 2.98 2.07 0.36 0.25 0.09 HTSW-1# 2830.74 1799.58 199.33 126.72 242.37 154.08 161.95 102.96 0.54 HTSW-2# 2643.13 1680.31 193.29 122.88 244.38 155.36 171.00 108.71 0.44 HTSW-3# 2641.07 1679.00 193.02 122.71 247.12 157.10 180.00 114.43 0.50 Average 2701.02 1717.11 197.57 125.60 244.61 155.51 169.87 107.99 0.47 Stand. dev. 129.72 82.47 4.55 2.89 2.51 1.59 −10.13 6.44 0.07 Note: the units of parameters and specific parameters are MPa and MPa · g − 1 · cm 3 , respectively.
+[label] Table 4
+[caption] Mechanical parameters of the different specimens.
+[p] Mechanical parameters of the different specimens.
+[th] Specimen
+[th] E
+[{http://www.w3.org/1998/Math/MathML}math] E
+[th] E / ρ
+[{http://www.w3.org/1998/Math/MathML}math] E / ρ
+[th] σ y
+[{http://www.w3.org/1998/Math/MathML}math] σ y
+[th] σ y / ρ
+[{http://www.w3.org/1998/Math/MathML}math] σ y / ρ
+[th] σ c
+[{http://www.w3.org/1998/Math/MathML}math] σ c
+[th] σ c / ρ
+[{http://www.w3.org/1998/Math/MathML}math] σ c / ρ
+[th] σ p
+[{http://www.w3.org/1998/Math/MathML}math] σ p
+[th] σ p / ρ
+[{http://www.w3.org/1998/Math/MathML}math] σ p / ρ
+[th] θ
+[{http://www.w3.org/1998/Math/MathML}math] θ
+[td] HT-1#
+[td] 2137.25
+[td] 1789.99
+[td] 128.10
+[td] 107.29
+[td] 162.57
+[td] 136.16
+[td] 124.35
+[td] 104.15
+[td] 0.82
+[td] HT-2#
+[td] 2233.46
+[td] 1870.57
+[td] 131.02
+[td] 109.73
+[td] 167.52
+[td] 140.30
+[td] 113.45
+[td] 95.02
+[td] 0.76
+[td] HT-3#
+[td] 2330.63
+[td] 1951.95
+[td] 135.18
+[td] 113.22
+[td] 163.68
+[td] 137.09
+[td] 107.15
+[td] 89.74
+[td] 0.83
+[td] Average
+[td] 2237.50
+[td] 1873.95
+[td] 131.72
+[td] 110.31
+[td] 163.59
+[td] 137.00
+[td] 112.88
+[td] 94.51
+[td] 0.78
+[td] Stand. dev.
+[td] 93.13
+[td] 78.00
+[td] 3.46
+[td] 2.91
+[td] 3.93
+[td] 3.30
+[td] 5.73
+[td] 9.64
+[td] 0.05
+[td] HTSJ-1#
+[td] 2569.43
+[td] 1788.05
+[td] 145.85
+[td] 101.50
+[td] 170.00
+[td] 118.30
+[td] 161.45
+[td] 112.35
+[td] 0.79
+[td] HTSJ-2#
+[td] 2507.29
+[td] 1751.77
+[td] 151.08
+[td] 105.14
+[td] 176.09
+[td] 122.54
+[td] 160.95
+[td] 112.00
+[td] 0.91
+[td] Average
+[td] 2518.60
+[td] 1745.02
+[td] 149.21
+[td] 103.83
+[td] 173.11
+[td] 120.47
+[td] 161.31
+[td] 112.25
+[td] 0.82
+[td] Stand. dev.
+[td] 51.37
+[td] 43.03
+[td] 3.36
+[td] 1.31
+[td] 2.98
+[td] 2.07
+[td] 0.36
+[td] 0.25
+[td] 0.09
+[td] HTSW-1#
+[td] 2830.74
+[td] 1799.58
+[td] 199.33
+[td] 126.72
+[td] 242.37
+[td] 154.08
+[td] 161.95
+[td] 102.96
+[td] 0.54
+[td] HTSW-2#
+[td] 2643.13
+[td] 1680.31
+[td] 193.29
+[td] 122.88
+[td] 244.38
+[td] 155.36
+[td] 171.00
+[td] 108.71
+[td] 0.44
+[td] HTSW-3#
+[td] 2641.07
+[td] 1679.00
+[td] 193.02
+[td] 122.71
+[td] 247.12
+[td] 157.10
+[td] 180.00
+[td] 114.43
+[td] 0.50
+[td] Average
+[td] 2701.02
+[td] 1717.11
+[td] 197.57
+[td] 125.60
+[td] 244.61
+[td] 155.51
+[td] 169.87
+[td] 107.99
+[td] 0.47
+[td] Stand. dev.
+[td] 129.72
+[td] 82.47
+[td] 4.55
+[td] 2.89
+[td] 2.51
+[td] 1.59
+[td] −10.13
+[td] 6.44
+[td] 0.07
+[p] Note: the units of parameters and specific parameters are MPa and MPa · g − 1 · cm 3 , respectively.
+[{http://www.w3.org/1998/Math/MathML}math] · g − 1 ·
+[{http://www.w3.org/1998/Math/MathML}msup] g − 1
+[sup] 3
+[p] It can be seen from Table 4 that specimen HTSW exhibits superior compressive properties. For instance, the yield strength, first maximum compressive strength and plateau stress of specimen HTSW increase by nearly 50% in comparison to specimen HT. At the same time, the increase ratios of specific yield strength, specific first maximum compressive strength and specific plateau stress of specimen HTSW are 14% compared to the corresponding parameters of specimen HT. However, the yield strength and first maximum compressive strength of specimen HTSJ only experience a close to 10% increase compared to specimen HT. Meanwhile, the specific yield strength and specific first maximum compressive strength of specimen HTSJ are even lower than those of specimen HT. This indicates that adding microstructures into tube walls of the hollow truss structure (such as specimen HTSW) is more conducive to improving the compressive properties. Additionally, the stress drop coefficients of the different specimens are compared, and the coefficient of specimen HTSW is significantly lower than the other two sets of specimens. A lower coefficient of stress drop means a better compression stability to some extent. Apparently, specimen HTSW presents a relatively excellent compression stability during the collapse.
+[p] In order to reveal the reason for the differences in compressive properties of the specimens, LS-DYNA was employed to describe the compressive behavior [ 27 ]. Finite element models of unit cells for specimens HT, HTSJ, and HTSW were established, and the elastic-plastic material model was applied to describe the behavior of matrix material. The parameters are as follows: density ρ = 4.35 g / cm 3 , elastic modulus E = 110 GPa , yield strength σ y = 1080 MPa , and Poisson’s ratio μ = 0.3 . The cells were loaded from the top surface to bottom surface at a fixed strain rate of 10 −3 s −1 . Figure 4 shows the stress distribution of cells and sectional views. It can be seen that the stress concentration of the cells for specimens HT and the HTSJ mainly occurs in the struts along the loading direction, while the stress concentration of the cell for specimen HTSW appears at the joint region. The sectional views clearly show the internal geometry of the different cells and the stress concentration regions are very close to structural weaknesses parallel to the loading direction, as shown in Figure 4 b,d,f. It should be noted that the internal microstructures of specimen HTSW reinforce the structural weakness of hollow struts, while the internal microstructures of specimen HTSJ strengthen the non-weak regions of hollow struts. Stress-strain curves of the different cells were extracted from the numerical simulation as shown in Figure 5 , and the results show that the compressive stresses were all increased with the addition of microstructures inside the cells. Thus, it can be concluded that adding different internal microstructures changes the structural weaknesses of the original cells and leads to the different bearing capacities of the cells. Moreover, compared to the cell of specimen HTSJ, the compressive stress of the cell for specimen HTSW is higher. This indicates that strengthening the internal weakness of the cells parallel to the loading direction is a more effective way to improve the mechanical properties. Therefore, specimen HTSW presents superior mechanical properties in all specimens due to strengthening the internal weaknesses of the cells.
+[{http://www.w3.org/1998/Math/MathML}math] ρ = 4.35 g / cm 3
+[{http://www.w3.org/1998/Math/MathML}msup] cm 3
+[{http://www.w3.org/1998/Math/MathML}math] E = 110 GPa
+[{http://www.w3.org/1998/Math/MathML}math] σ y = 1080 MPa
+[{http://www.w3.org/1998/Math/MathML}math] μ = 0.3
+[sup] −3
+[sup] −1
+[label] Figure 4
+[caption] Stress distribution and sectional view ABCD at the strain of 3%: ( a , b ) the cell of specimen HT, ( c , d ) the cell of specimen HTSJ, and ( e , f ) the cell of specimen HTSW.
+[p] Stress distribution and sectional view ABCD at the strain of 3%: ( a , b ) the cell of specimen HT, ( c , d ) the cell of specimen HTSJ, and ( e , f ) the cell of specimen HTSW.
+[label] Figure 5
+[caption] Stress-strain curves of the different cells obtained by numerical simulation.
+[p] Stress-strain curves of the different cells obtained by numerical simulation.
+[title] 4.2. Effect of Internal Microstructures on Deformation Failure
+[p] Although the specimens exhibit the same failure mode in a layer-by-layer manner during compression, there are still some differences affected by internal microstructures such as collapse position, fracture surface, etc. In order to visually reveal the effect of internal microstructures on deformation failure, a numerical simulation is used to describe the collapse process. Herein, maximum shear strain failure criterion is applied, which is set to 0.15 total shear strain. The collapse process of local cells is only simulated, which is enough to reveal the failure characteristics of hollow truss structures.
+[p] Figure 6 exhibits the stress distribution and deformation state of the local cells for specimens HT and HTSJ to reveal the effect of internal microstructures on collapse positions. It can be vividly seen that the hollow struts parallel to the loading direction are the main bearing microstructures based to the stress distribution, which can be clearly observed at the strain of 0.02. Then, the hollow struts between the upper and lower cells collapsed in the middle of struts as the strain increased to 0.12. In order to fully reveal the failure characteristics, a sectional view ABCD of the local cells was extracted. It can be observed that the stress concentration of specimen HT is obvious in the hollow struts parallel to the loading direction. The stress concentration regions also correspond to the structural weaknesses of the cells, which are marked by the black arrow in Figure 6 a. Afterwards, the collapse position appears in the structural weaknesses. The internal microstructures of specimen HTSJ reinforce the joint regions (non-weak regions of the cell), and the stress concentration also occurs in the hollow struts as shown in Figure 6 b. From the failure mechanism of specimens HT and HTSJ, it can be concluded that the structural weaknesses (the middle of hollow struts) parallel to the loading direction cause the stress concentration and lead to the collapse of hollow struts. Actually, the collapse position is largely determined by the structural weakness in the loading direction.
+[label] Figure 6
+[caption] Stress distribution and deformation state predicated by numerical simulation: ( a ) the local cells of specimen HT and ( b ) the local cells of specimen HTSJ.
+[p] Stress distribution and deformation state predicated by numerical simulation: ( a ) the local cells of specimen HT and ( b ) the local cells of specimen HTSJ.
+[p] Figure 7 displays the deformation evolution of the unit cell for specimen HTSW. It intuitively shows that the stress concentration mainly occurs at the joint region of the cell, which can be clearly observed at the strain of 0.04. Compared to the hollow struts of specimen HT, the hollow struts of specimen HTSW are strengthened by internal microstructures. The joint region of specimen HTSW becomes the structural weakness, and the stress concentration mainly occurs in the region marked by the black arrow in Figure 7 . With the compressive strain increasing, the joint region gradually collapses. Then, the hollow strut inserts into the abdomen of the joint region, and the collapsed cell extends around the loading direction. Therefore, it can be summarized that the failure mechanism of hollow truss structures is closely related to the structural weaknesses parallel to the loading direction. Different internal microstructures change the structural weaknesses inside the cells, cause the different stress concentrations and affect the collapse position of truss structures. In fact, the collapse of the cell around the loading direction is conducive to obtaining better compressive stability of the specimens during the collapse, which can be confirmed by the aforementioned stress drop coefficient.
+[label] Figure 7
+[caption] Stress distribution and deformation evolution of unit cell for specimen HTSW.
+[p] Stress distribution and deformation evolution of unit cell for specimen HTSW.
+[p] Moreover, the internal microstructures affect the characteristics of the fracture surfaces of the specimens. The fracture surfaces of the struts for specimens HT and HTSJ show the angle of 45° from the loading direction, while the fracture surface of specimen HTSW is almost parallel to the loading direction. The fracture surface with a 45° angle of inclination can be attributed to the development of maximum shear stress, which is oriented diagonally to the direction of compression [ 28 ]. The failure mechanism can be revealed from the plastic deformation of larger grains. The larger grains within the material deform with a rotation that gives rise to localized softening and is propagated along the diagonal surface [ 28 , 29 ]. It should be pointed out that the fracture surface of the simulated struts shown in Figure 6 is a failure to describe the 45° shear angle due to grid interference, but this does not affect revealing the failure characteristics of the cells.
+[title] 4.3. Effect of Internal Microstructures on Energy Absorption
+[p] The effect of internal microstructures on the energy absorption of a hollow truss structure is investigated in this section. It is expected that a more ideal energy-absorbing structure will be obtained through the internal design of hollow truss structures. Here, the energy absorption is determined as [ 23 ]:
+[label] (3)
+[{http://www.w3.org/1998/Math/MathML}math] W v = ∫ 0 ε σ ( ε ) d ε
+[{http://www.w3.org/1998/Math/MathML}msubsup] ∫ 0 ε
+[label] (4)
+[{http://www.w3.org/1998/Math/MathML}math] W m = ∫ 0 ε σ ( ε ) d ε ρ
+[{http://www.w3.org/1998/Math/MathML}msubsup] ∫ 0 ε
+[p] where W v and W m are the energy absorption capacity (energy absorption per unit volume) and specific energy absorption (energy absorption per unit mass), respectively. ε is the specified strain and σ is the compressive stress. Besides, energy absorption efficiency is also investigated to evaluate the energy absorption behavior which can be expressed as [ 30 ]:
+[{http://www.w3.org/1998/Math/MathML}math] W v
+[{http://www.w3.org/1998/Math/MathML}math] W m
+[{http://www.w3.org/1998/Math/MathML}math] ε
+[{http://www.w3.org/1998/Math/MathML}math] σ
+[label] (5)
+[{http://www.w3.org/1998/Math/MathML}math] η = ∫ 0 ε σ ( ε ) d ε σ max ε
+[{http://www.w3.org/1998/Math/MathML}msubsup] ∫ 0 ε
+[p] where σ max is the maximum stress before the specified strain.
+[{http://www.w3.org/1998/Math/MathML}math] σ max
+[p] Figure 8 presents the energy absorption capacity and specific energy absorption at different strains. Figure 8 a shows that specimen HTSW has an excellent energy absorption capacity compared to specimens HT and HTSJ. For example, the energy absorption capacity of specimen HTSW increases that of specimen HT by 52% and that of specimen HTSJ by 30% at a strain of 0.5, respectively. The reason is that specimen HTSW strengthens the structural weaknesses of specimen HT, improves the compressive stability of plateau stress, and so significantly increases the energy absorption capacity. This indicates that strengthening internal weaknesses of truss structures are conducive to improving energy absorption per unit volume.
+[label] Figure 8
+[caption] Energy absorbed at different strains: ( a ) energy absorption per unit volume and ( b ) energy absorption per unit mass.
+[p] Energy absorbed at different strains: ( a ) energy absorption per unit volume and ( b ) energy absorption per unit mass.
+[p] Deshpande [ 2 ] grouped the porous structures into two categories: stretch-dominated structures and bending-dominated structures. Here, for a comprehensive comparison, the W v − ε curves of bending-dominated structures (diamond [ 12 ], rhombic dodecahedron [ 31 ]), stretching-dominated structures (cubic [ 12 ] and truncated cuboctahedron [ 12 ]) and titanium foam [ 32 ] were obtained to compare the energy absorption capacity of the hollow truss structures (stretch-dominated structure in this work). It is worth noting that the matrix material of bending-dominated and stretching-dominated structures is all Ti-6Al-4V, and their relative densities range from 24% to 37%. Although the relative density of the diamond structure, cubic structure, titanium foam, specimen HTSJ and HTSW are very close, specimen HTSW exhibits a stronger energy absorption capacity than the other specimens. In fact, this further verifies that strengthening the internal weaknesses of the hollow truss structures does help to improve the energy absorption capacity.
+[{http://www.w3.org/1998/Math/MathML}math] W v − ε
+[p] Considering the effect of specimen mass, the specific energy absorption W m of all specimens is presented in Figure 8 b. The W m − ε curves show that specimen HTSW has the highest specific energy absorption during compression. For example, the energy absorption per unit mass of specimen HTSW increases that of specimen HT by 15%, and that of specimen HTSJ by 18% at the strain of 0.5. Specimen HTSW reinforces the structural weaknesses of the hollow struts, improves the stability of plateau stress, and increases the energy absorption capacity per unit mass. This reveals that strengthening the internal weaknesses of the hollow truss structure is also good for improving energy absorption per unit mass.
+[{http://www.w3.org/1998/Math/MathML}math] W m
+[{http://www.w3.org/1998/Math/MathML}math] W m − ε
+[p] Figure 9 presents the η − ε curve characteristics of the specimens including the rising stage, the stable stage and the declining stage. In the rising stage of the curve, the energy absorption efficiency increases rapidly. Next, a relatively steady stage of the energy absorption efficiency within a wide strain range, which is related to the plateau stage of the compressive stress–strain curve, is found. At the declining stage, the energy absorption efficiency gradually decreases. Specimen HT has the most superior energy absorption efficiency including the highest efficiency peak and later decay behavior, resulting from its relatively stable plateau stress and wide strain range. Although the energy absorption efficiency of specimen HTSW takes second place, its η − ε curve has minimal fluctuation over the entire strain range, which shows that specimen HTSW presents the best stability during compression. This shows to some extent that strengthening the internal weaknesses of the hollow truss structure is beneficial to improve compressive stability in the energy absorption process.
+[{http://www.w3.org/1998/Math/MathML}math] η − ε
+[{http://www.w3.org/1998/Math/MathML}math] η − ε
+[label] Figure 9
+[caption] The energy absorption efficiency of the specimens.
+[p] The energy absorption efficiency of the specimens.
+[title] 5. Conclusions
+[p] In this work, hollow truss structures with different internal microstructure distributions were successfully fabricated using the selective laser melting technique. The effect of internal microstructure distribution on compressive behavior and energy absorption was investigated. Conclusions were drawn as follows:
+[label] (1)
+[p] When the internal microstructures are distributed in the structural weaknesses of the cells parallel to the loading direction, the compressive strength and specific compressive strength of basic hollow truss structures can be increased by nearly 50% and 14%, respectively. However, when the non-weak regions of the cells are reinforced by internal microstructures, the compressive properties of the specimen exhibit limited improvement or even a decrease in different degrees.
+[label] (2)
+[p] By analyzing the failure characteristics, it can be found that internal microstructures change the structural weaknesses inside the cells, cause the different stress distributions and lead to the different collapse positions of hollow truss structures. Besides, the specimens that collapse at joint regions exhibit more excellent compressive stability during the collapse.
+[label] (3)
+[p] Strengthening the structural weaknesses inside the cells can improve the bearing capacity and the compressive stability of hollow truss structures, so it is conducive to increasing the energy absorption per unit volume and mass.
+[label] (4)
+[p] Adding microstructures into the internal weaknesses of the cells parallel to loading direction is an effective way to improve the compressive properties, energy absorption and compressive stability of hollow truss structures.
+[title] Acknowledgments
+[p] Thanks for the financial support from the National Natural Science Foundation of China. (No. 11872124).
+[title] Author Contributions
+[p] Conceptualization, H.S. and H.R.; Methodology, H.S.; Software, H.R.; Validation, J.N., and H.R.; Writing—original draft preparation, H.S.; Writing—review and editing, H.R.; Supervision, J.N.; project administration, J.N.; funding acquisition, H.R. All authors have read and agreed to the published version of the manuscript.
+[title] Funding
+[p] This research was funded by the National Natural Science Foundation of China, grant number 11872124.
+[title] Conflicts of Interest
+[p] The authors declare no conflict of interest.
+[title] Footnotes
+[fn-group] Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+[p] Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+[title] References
+[label] 1.
+[label] 2.
+[label] 3.
+[label] 4.
+[label] 5.
+[label] 6.
+[label] 7.
+[label] 8.
+[label] 9.
+[label] 10.
+[label] 11.
+[label] 12.
+[label] 13.
+[label] 14.
+[label] 15.
+[label] 16.
+[label] 17.
+[label] 18.
+[label] 19.
+[label] 20.
+[label] 21.
+[label] 22.
+[label] 23.
+[label] 24.
+[label] 25.
+[label] 26.
+[label] 27.
+[label] 28.
+[label] 29.
+[label] 30.
+[label] 31.
+[label] 32.

@@ -17,10 +17,59 @@ import manifold3d
 
 from cad.octet_truss import (
     LatticeGraph,
+    _hollow_strut_manifold,
     _is_point_in_exclusion,
     _segment_intersects_exclusion,
     _strut_manifold,
 )
+
+
+def build_geodesic_icosahedral_freq2(
+    center: np.ndarray,
+    radius_mm: float,
+) -> tuple[np.ndarray, list[tuple[int, int]]]:
+    """Build Frequency-2 subdivided icosahedron vertices (42) and edges (120) on a sphere."""
+    phi = 0.5 * (1.0 + math.sqrt(5.0))
+    raw_verts = [
+        (-1, phi, 0), (1, phi, 0), (-1, -phi, 0), (1, -phi, 0),
+        (0, -1, phi), (0, 1, phi), (0, -1, -phi), (0, 1, -phi),
+        (phi, 0, -1), (phi, 0, 1), (-phi, 0, -1), (-phi, 0, 1),
+    ]
+    verts: list[np.ndarray] = []
+    for x, y, z in raw_verts:
+        v = np.array([x, y, z], dtype=np.float64)
+        verts.append(v / np.linalg.norm(v))
+
+    faces = [
+        (0, 11, 5), (0, 5, 1), (0, 1, 7), (0, 7, 10), (0, 10, 11),
+        (1, 5, 9), (5, 11, 4), (11, 10, 2), (10, 7, 6), (7, 1, 8),
+        (3, 9, 4), (3, 4, 2), (3, 2, 6), (3, 6, 8), (3, 8, 9),
+        (4, 9, 5), (2, 4, 11), (6, 2, 10), (8, 6, 7), (9, 8, 1),
+    ]
+    mid_cache: dict[tuple[int, int], int] = {}
+
+    def get_mid(a: int, b: int) -> int:
+        key = (min(a, b), max(a, b))
+        if key not in mid_cache:
+            m = verts[a] + verts[b]
+            m /= np.linalg.norm(m)
+            mid_cache[key] = len(verts)
+            verts.append(m)
+        return mid_cache[key]
+
+    edge_set: set[tuple[int, int]] = set()
+    for a, b, c in faces:
+        ab = get_mid(a, b)
+        bc = get_mid(b, c)
+        ca = get_mid(c, a)
+        for u, v in (
+            (a, ab), (ab, b), (b, bc), (bc, c), (c, ca), (ca, a),
+            (ab, bc), (bc, ca), (ca, ab),
+        ):
+            edge_set.add((min(u, v), max(u, v)))
+
+    pts = center[None, :] + radius_mm * np.asarray(verts, dtype=np.float64)
+    return pts, sorted(edge_set)
 
 
 def _compute_lattice_bounds(cfg: dict[str, Any]) -> tuple[np.ndarray, np.ndarray]:
@@ -80,8 +129,53 @@ def _prune_and_finalize_graph(
     cfg: dict[str, Any],
     custom_radii: dict[tuple[int, int], float] | None = None,
 ) -> LatticeGraph:
-    """Filter cavity intersections, prune dangling stubs, and build LatticeGraph."""
-    nodes_arr = np.asarray(node_coords, dtype=np.float64)
+    """Merge near-coincident nodes, filter cavity intersections, prune dangling stubs, and build LatticeGraph."""
+    raw_nodes = np.asarray(node_coords, dtype=np.float64)
+    # Merge vertices within 0.45 mm so clipped geodesic / frame nodes never create zero-length beams
+    merge_tol = float(cfg.get("node_merge_tol_mm", 0.45))
+    merged_pts: list[np.ndarray] = []
+    map_idx = np.zeros(len(raw_nodes), dtype=int)
+    grid_buckets: dict[tuple[int, int, int], list[int]] = {}
+    for idx_n, pt in enumerate(raw_nodes):
+        bk = (int(round(pt[0] / merge_tol)), int(round(pt[1] / merge_tol)), int(round(pt[2] / merge_tol)))
+        found = -1
+        for dx_b in (-1, 0, 1):
+            for dy_b in (-1, 0, 1):
+                for dz_b in (-1, 0, 1):
+                    for cand in grid_buckets.get((bk[0] + dx_b, bk[1] + dy_b, bk[2] + dz_b), []):
+                        if float(np.linalg.norm(merged_pts[cand] - pt)) < merge_tol:
+                            found = cand
+                            break
+                    if found >= 0:
+                        break
+                if found >= 0:
+                    break
+            if found >= 0:
+                break
+        if found < 0:
+            found = len(merged_pts)
+            merged_pts.append(pt)
+            grid_buckets.setdefault(bk, []).append(found)
+        map_idx[idx_n] = found
+
+    nodes_arr = np.asarray(merged_pts, dtype=np.float64)
+    merged_custom: dict[tuple[int, int], float] = {}
+    dedup_edges: set[tuple[int, int]] = set()
+    for u, v in edge_set:
+        mu, mv = int(map_idx[u]), int(map_idx[v])
+        if mu == mv:
+            continue
+        if float(np.linalg.norm(nodes_arr[mu] - nodes_arr[mv])) < 0.5:
+            continue
+        ek = (min(mu, mv), max(mu, mv))
+        dedup_edges.add(ek)
+        if custom_radii:
+            ok = (min(u, v), max(u, v))
+            if ok in custom_radii:
+                merged_custom[ek] = max(merged_custom.get(ek, 0.0), float(custom_radii[ok]))
+    edge_set = dedup_edges
+    custom_radii = merged_custom if custom_radii else None
+
     Lz = float(cfg["external_size_mm"][2])
     base_r = 0.5 * float(cfg["strut_diameter_mm"])
 
@@ -123,6 +217,22 @@ def _prune_and_finalize_graph(
         else:
             radii.append(_graded_radius(active_nodes[u_new], active_nodes[v_new], cfg))
 
+    # Optional hollow-strut inner bore radii (applied only where outer radius permits >= min wall thickness)
+    hollow_ratio = float(cfg.get("hollow_ratio", 0.52 if cfg.get("architecture") in ("hollow_strut", "aegis") else 0.0))
+    min_wall_mm = float(cfg.get("hollow_min_wall_mm", 0.72))
+    min_hollow_outer_r = float(cfg.get("hollow_min_outer_r_mm", 1.35))
+    inner_radii: np.ndarray | None = None
+    if hollow_ratio > 0.05:
+        ir_list = []
+        for r_o in radii:
+            if r_o >= min_hollow_outer_r:
+                r_i = min(r_o - min_wall_mm, hollow_ratio * r_o)
+                ir_list.append(max(0.0, float(r_i)))
+            else:
+                ir_list.append(0.0)
+        if any(v > 0.15 for v in ir_list):
+            inner_radii = np.asarray(ir_list, dtype=np.float64)
+
     tags = []
     for pt in active_nodes:
         if pt[2] <= 1e-5:
@@ -137,6 +247,7 @@ def _prune_and_finalize_graph(
         edges=active_edges,
         radii=np.asarray(radii, dtype=np.float64),
         node_tags=tags,
+        inner_radii=inner_radii,
     )
 
 
@@ -178,7 +289,7 @@ def build_architecture_graph(cfg: dict[str, Any]) -> LatticeGraph:
     include_mid_horiz = bool(cfg.get("include_mid_horiz_frame", True))
     include_top_bot_frame = bool(cfg.get("include_top_bot_frame", True))
 
-    if arch in ("octet_uniform", "octet_graded", "fcc"):
+    if arch in ("octet_uniform", "octet_graded", "fcc", "hollow_strut"):
         is_fcc_only = arch == "fcc"
         for i in range(nx):
             for j in range(ny):
@@ -444,6 +555,104 @@ def build_architecture_graph(cfg: dict[str, Any]) -> LatticeGraph:
                                 for sy in (0, 1):
                                     add_edge(c[(sx, sy, 0)], c[(sx, sy, 1)])
 
+    elif arch in ("geodesic", "aegis"):
+        # Dual geodesic dome + graded exterior load frame + AEGIS hollow axial perimeter stabilization
+        ext = np.array(cfg["external_size_mm"], dtype=np.float64)
+        cav_c = np.array(cfg["egg_cavity"]["center_mm"], dtype=np.float64)
+        r_cav = 0.5 * float(cfg["egg_cavity"]["sphere_diameter_mm"])
+        r_open = 0.5 * float(cfg.get("egg_insertion_opening", {}).get("opening_diameter_mm", 51.0))
+
+        r_in_shell = float(cfg.get("geo_inner_r_mm", r_cav + 3.8))
+        r_out_shell = float(cfg.get("geo_outer_r_mm", 0.5 * min(ext[0], ext[1]) - 3.2))
+        d_col = float(cfg.get("d_vert_mm", 3.45 if arch == "aegis" else 2.85))
+        d_geo_in = float(cfg.get("d_geo_inner_mm", 2.05))
+        d_geo_out = float(cfg.get("d_geo_outer_mm", 2.15))
+        d_brace = float(cfg.get("d_diag_mm", 2.10))
+
+        def _clip_or_redirect(p: np.ndarray) -> np.ndarray:
+            q = p.copy()
+            if q[2] >= cav_c[2] - 1.0:
+                rxy = math.hypot(float(q[0] - cav_c[0]), float(q[1] - cav_c[1]))
+                if rxy < r_open + 3.0:
+                    ang = math.atan2(float(q[1] - cav_c[1]), float(q[0] - cav_c[0])) if rxy > 1e-4 else 0.0
+                    q[0] = cav_c[0] + (r_open + 3.0) * math.cos(ang)
+                    q[1] = cav_c[1] + (r_open + 3.0) * math.sin(ang)
+                    q[2] = min(ext[2], max(q[2], ext[2] - 8.0))
+            if q[2] < 4.5:
+                q[2] = 0.0
+            elif q[2] > ext[2] - 4.5:
+                q[2] = ext[2]
+            q[0] = float(np.clip(q[0], origin[0], origin[0] + span[0]))
+            q[1] = float(np.clip(q[1], origin[1], origin[1] + span[1]))
+            return q
+
+        pts_in, ed_in = build_geodesic_icosahedral_freq2(cav_c, r_in_shell)
+        pts_out, ed_out = build_geodesic_icosahedral_freq2(cav_c, r_out_shell)
+        nids_in = [get_pt_node(("gi", i), _clip_or_redirect(pts_in[i])) for i in range(len(pts_in))]
+        nids_out = [get_pt_node(("go", i), _clip_or_redirect(pts_out[i])) for i in range(len(pts_out))]
+        for u, v in ed_in:
+            add_edge(nids_in[u], nids_in[v], radius=0.5 * d_geo_in)
+        for u, v in ed_out:
+            add_edge(nids_out[u], nids_out[v], radius=0.5 * d_geo_out)
+        for i in range(len(pts_in)):
+            add_edge(nids_in[i], nids_out[i], radius=0.5 * d_brace)
+        for u, v in ed_in:
+            add_edge(nids_in[u], nids_out[v], radius=0.5 * d_brace)
+
+        # Perimeter axial columns on 4x4 grid boundary (12 perimeter columns -> ~31 mm pitch -> short, high-Euler spans!)
+        n_edge_pts = int(cfg.get("geo_face_divs", 3))  # 3 segments per edge -> 12 perimeter columns
+        ring_xy: list[tuple[float, float]] = []
+        for s in range(n_edge_pts):
+            ring_xy.append((origin[0] + s * span[0] / n_edge_pts, origin[1]))
+        for s in range(n_edge_pts):
+            ring_xy.append((origin[0] + span[0], origin[1] + s * span[1] / n_edge_pts))
+        for s in range(n_edge_pts):
+            ring_xy.append((origin[0] + span[0] - s * span[0] / n_edge_pts, origin[1] + span[1]))
+        for s in range(n_edge_pts):
+            ring_xy.append((origin[0], origin[1] + span[1] - s * span[1] / n_edge_pts))
+
+        n_tiers = int(cfg.get("geo_column_tiers", 4))
+        col_nodes: list[list[int]] = []
+        for c_i, (cx_p, cy_p) in enumerate(ring_xy):
+            tier_ids = [get_pt_node(("gc", c_i, kz), np.array([cx_p, cy_p, ext[2] * kz / n_tiers])) for kz in range(n_tiers + 1)]
+            col_nodes.append(tier_ids)
+            for kz in range(n_tiers):
+                add_edge(tier_ids[kz], tier_ids[kz + 1], radius=0.5 * d_col)
+
+        n_cols = len(ring_xy)
+        for idx_r in range(n_cols):
+            ca, cb = idx_r, (idx_r + 1) % n_cols
+            for kz in range(n_tiers + 1):
+                if kz in (0, n_tiers) or include_mid_horiz:
+                    add_edge(col_nodes[ca][kz], col_nodes[cb][kz], radius=0.5 * float(cfg.get("d_horiz_mm", 1.75)))
+            for kz in range(n_tiers):
+                add_edge(col_nodes[ca][kz], col_nodes[cb][kz + 1], radius=0.5 * d_brace)
+                add_edge(col_nodes[cb][kz], col_nodes[ca][kz + 1], radius=0.5 * d_brace)
+
+        # Couple outer & inner geodesic shells into nearest perimeter columns + platen bearing anchors
+        all_col_nids = [nid for tier in col_nodes for nid in tier]
+        all_col_pts = np.asarray([node_coords[n] for n in all_col_nids])
+        for go_nid in nids_out:
+            p_go = node_coords[go_nid]
+            dists = np.linalg.norm(all_col_pts - p_go[None, :], axis=1)
+            for nn_idx in np.argsort(dists)[:3]:
+                add_edge(go_nid, all_col_nids[int(nn_idx)], radius=0.5 * d_brace)
+
+        # Direct vertical support piers beneath lower & above upper geodesic crown rings
+        for gn_list in (nids_in, nids_out):
+            bot_cands = sorted(gn_list, key=lambda idx: node_coords[idx][2])[:8]
+            top_cands = sorted(gn_list, key=lambda idx: -node_coords[idx][2])[:8]
+            for idx in bot_cands:
+                p_cur = node_coords[idx]
+                if p_cur[2] > 1.0:
+                    p_plat = get_pt_node(("gp_b", idx), np.array([p_cur[0], p_cur[1], 0.0]))
+                    add_edge(idx, p_plat, radius=0.5 * d_geo_out)
+            for idx in top_cands:
+                p_cur = node_coords[idx]
+                if p_cur[2] < ext[2] - 1.0:
+                    p_plat = get_pt_node(("gp_t", idx), np.array([p_cur[0], p_cur[1], ext[2]]))
+                    add_edge(idx, p_plat, radius=0.5 * d_geo_out)
+
     else:
         raise ValueError(f"Unsupported graph architecture: {arch}")
 
@@ -537,8 +746,20 @@ def build_graph_solids(
     node_scale = float(cfg.get("junction_node_scale", 1.20))
 
     parts: list[manifold3d.Manifold] = []
-    for (u, v), r in zip(graph.edges, graph.radii):
-        parts.append(_strut_manifold(graph.nodes[u], graph.nodes[v], float(r), segments=seg))
+    bore_cutters: list[manifold3d.Manifold] = []
+    drain_r = float(cfg.get("hollow_drain_port_r_mm", 0.0))
+    if graph.inner_radii is not None:
+        for (u, v), r_o, r_i in zip(graph.edges, graph.radii, graph.inner_radii):
+            outer_m, bore_m = _hollow_strut_manifold(
+                graph.nodes[u], graph.nodes[v], float(r_o), float(r_i),
+                segments=seg, drain_port_radius=drain_r,
+            )
+            parts.append(outer_m)
+            if bore_m is not None:
+                bore_cutters.append(bore_m)
+    else:
+        for (u, v), r in zip(graph.edges, graph.radii):
+            parts.append(_strut_manifold(graph.nodes[u], graph.nodes[v], float(r), segments=seg))
 
     # Nodal junction spheres scaled cleanly to local max connecting strut radius
     node_max_r = np.zeros(len(graph.nodes), dtype=np.float64)
@@ -555,6 +776,9 @@ def build_graph_solids(
     parts.extend(plate_parts)
 
     combined = manifold3d.Manifold.batch_boolean(parts, manifold3d.OpType.Add)
+    if bore_cutters:
+        bores_all = manifold3d.Manifold.batch_boolean(bore_cutters, manifold3d.OpType.Add)
+        combined = combined - bores_all
     combined = combined ^ manifold3d.Manifold.cube([Lx, Ly, Lz], center=False)
 
     # Subtract central cavity sphere and top egg shaft

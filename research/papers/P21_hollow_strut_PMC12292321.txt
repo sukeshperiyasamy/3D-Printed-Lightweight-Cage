@@ -1,0 +1,869 @@
+[journal-title-group] Biomimetics
+[journal-title] Biomimetics
+[subj-group] Review
+[title-group] Biomimetic Lattice Structures Design and Manufacturing for High Stress, Deformation, and Energy Absorption Performance
+[article-title] Biomimetic Lattice Structures Design and Manufacturing for High Stress, Deformation, and Energy Absorption Performance
+[contrib-group] https://orcid.org/0000-0002-2808-0415 Tuninetti Víctor 1 * Narayan Sunny 2 Ríos Ignacio 3 https://orcid.org/0000-0002-7922-1847 Menacer Brahim 4 https://orcid.org/0000-0001-5995-5926 Valle Rodrigo 5 https://orcid.org/0000-0002-8919-6980 Al-lehaibi Moaz 6 https://orcid.org/0000-0003-4043-4682 Kaisan Muhammad Usman 7 https://orcid.org/0009-0007-3174-2858 Samuel Joseph 8 https://orcid.org/0000-0002-4542-3731 Oñate Angelo 9 https://orcid.org/0000-0002-5853-0448 Pincheira Gonzalo 10 https://orcid.org/0000-0001-9987-8144 Mertens Anne 11 https://orcid.org/0000-0002-3903-5898 Duchêne Laurent 12 https://orcid.org/0000-0002-0009-1665 Garrido César 13
+[contrib-group] Kamboj Nikhil Academic Editor
+[label] 1
+[label] 2
+[label] 3
+[label] 4
+[label] 5
+[label] 6
+[label] 7
+[label] 8
+[label] 9
+[label] 10
+[label] 11
+[label] 12
+[label] 13
+[corresp] * Correspondence: victor.tuninetti@ufrontera.cl
+[label] *
+[month] 7
+[month] 7
+[month] 2
+[month] 3
+[month] 3
+[month] 07
+[month] 07
+[month] 07
+[license-p] Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ).
+[abstract] Lattice structures emerged as a revolutionary class of materials with significant applications in aerospace, biomedical engineering, and mechanical design due to their exceptional strength-to-weight ratio, energy absorption properties, and structural efficiency. This review systematically examines recent advancements in lattice structures, with a focus on their classification, mechanical behavior, and optimization methodologies. Stress distribution, deformation capacity, energy absorption, and computational modeling challenges are critically analyzed, highlighting the impact of manufacturing defects on structural integrity. The review explores the latest progress in hybrid additive manufacturing, hierarchical lattice structures, modeling and simulation, and smart adaptive materials, emphasizing their potential for self-healing and real-time monitoring applications. Furthermore, key research gaps are identified, including the need for improved predictive computational models using artificial intelligence, scalable manufacturing techniques, and multi-functional lattice systems integrating thermal, acoustic, and impact resistance properties. Future directions emphasize cost-effective material development, sustainability considerations, and enhanced experimental validation across multiple length scales. This work provides a comprehensive foundation for future research aimed at optimizing biomimetic lattice structures for enhanced mechanical performance, scalability, and industrial applicability.
+[p] Lattice structures emerged as a revolutionary class of materials with significant applications in aerospace, biomedical engineering, and mechanical design due to their exceptional strength-to-weight ratio, energy absorption properties, and structural efficiency. This review systematically examines recent advancements in lattice structures, with a focus on their classification, mechanical behavior, and optimization methodologies. Stress distribution, deformation capacity, energy absorption, and computational modeling challenges are critically analyzed, highlighting the impact of manufacturing defects on structural integrity. The review explores the latest progress in hybrid additive manufacturing, hierarchical lattice structures, modeling and simulation, and smart adaptive materials, emphasizing their potential for self-healing and real-time monitoring applications. Furthermore, key research gaps are identified, including the need for improved predictive computational models using artificial intelligence, scalable manufacturing techniques, and multi-functional lattice systems integrating thermal, acoustic, and impact resistance properties. Future directions emphasize cost-effective material development, sustainability considerations, and enhanced experimental validation across multiple length scales. This work provides a comprehensive foundation for future research aimed at optimizing biomimetic lattice structures for enhanced mechanical performance, scalability, and industrial applicability.
+[kwd-group] lattice structures additive manufacturing mechanical optimization energy absorption computational modeling biomimetic materials topology optimization smart materials hierarchical lattices multi-scale experimental validation
+[funding-group] This research received no external funding.
+[custom-meta-group] pmc-status-qastatus 0 pmc-status-live yes pmc-status-embargo no pmc-status-released yes pmc-prop-open-access yes pmc-prop-olf no pmc-prop-manuscript no pmc-prop-legally-suppressed no pmc-prop-has-pdf yes pmc-prop-has-supplement no pmc-prop-pdf-only no pmc-prop-suppress-copyright no pmc-prop-is-real-version no pmc-prop-is-scanned-article no pmc-prop-preprint no pmc-prop-in-epmc yes pmc-license-ref CC BY
+[title] 1. Introduction
+[p] Cellular materials, encompassing foams, honeycombs, and lattices, are characterized by their porous formations. Lattice structures, a subset of cellular materials, are characterized by interconnected elements—struts, beams, surfaces, or complex geometries—arranged in a periodic grid-like pattern within a 1D, 2D, or 3D spatial configuration. These organized networks comprise repeating unit cells whose shape, size, and arrangement dictate the structure’s overall properties. Visualizations include a chain of repeating segments (1D), a planar grid such as a square, rectangular, or triangular mesh (2D), or a complex 3D network (e.g., cubic, tetrahedral, octet-truss structures, and triply periodic minimal surfaces). The periodic and organized nature of these interconnected elements imbues lattices with unique mechanical properties, including high strength-to-weight ratios, efficient load distribution, and tailorable energy absorption capabilities [ 1 , 2 , 3 , 4 , 5 , 6 ]. These structures are not a novel human invention; they are extensively found in nature ( Figure 1 ). The rich repertoire of lattice structures evolved in nature to fulfill specific functions. For instance, spider webs ( Figure 1 a) exhibit exceptional tensile strength and energy absorption capabilities, enabling prey capture while withstanding environmental stresses. Cellulose networks ( Figure 1 b) form the structural foundation of plant cell walls, providing rigidity and resilience to plants [ 7 ]. Honeycomb structures observed in beehives ( Figure 1 c) demonstrate optimized space utilization and material efficiency, representing a highly efficient design. Human bones ( Figure 1 d) exhibit a trabecular lattice structure that combines strength and flexibility for weight-bearing and impact resistance. By studying these natural examples, researchers have been inspired to replicate similar architectures in synthetic materials. These bio-inspired lattice structures are applied in diverse fields, including aerospace, biomedicine, and automotive, where weight reduction without compromising structural integrity is a priority. Understanding the principles behind naturally occurring lattice structures allows engineers to optimize designs for enhanced mechanical properties, energy absorption, and functionality.
+[p] Cellular structures found several applications in fields of design, aerospace, automotive, and other engineering purposes due to their structural integrity and light weight [ 9 , 10 , 11 , 12 ]. The structure can be either a closed-cell or an open-cell type. In a closed-cell structure, solid plates separate the pores from each other, whereas in an open-cell structure, the pores are interconnected. Cellular structures can be classified into foams, honeycombs, and lattices. Cellular structures such as foams are often used as protective materials due to their high energy absorption capacity [ 13 , 14 ]. For instance, an impact shock test was developed to investigate properties of polyethylene (PE) foams to predict the failure modes and final fracture [ 14 ]. The graphite foam has high thermal conductivity and low density, so its use has been proposed for heat exchangers used for vehicle cooling application [ 15 ]. Flexible piezoelectric sensors based on honeycomb graphene macro-films were used to detect human movements [ 16 ]. Lattice frame materials such as octet, tetrakaidecahedron, face diagonal-cube, and cube were studied for turbine edge cooling applications [ 17 ]. Face diagonal-cube lattice structures demonstrated higher heat transfer coefficients and pressure drop values compared to cube lattices, despite cube structures exhibiting superior overall thermo-hydraulic performance due to lower pumping power requirements [ 17 ]. Recently, it was found that a bio-inspired robotic system builds high-strength lattice structures significantly more efficiently than additive manufacturing, achieving up to 131% greater compression strength and 180% higher elastic modulus [ 18 ].
+[p] Compared to conventional materials, lattice structures offer numerous advantages, including lower density, lighter weight, higher stiffness and strength, enhanced energy absorption, and superior acoustic insulation [ 19 ]. These properties make them well-suited for applications in aerospace [ 20 ], automotive [ 21 ], ship making [ 22 ], medicine [ 23 ], architectural design [ 24 ], and biomedical engineering [ 25 ].
+[p] In the biomedical field, lattice structures find applications particularly in the design of orthopedic implants as shown in Figure 2 . Traditional solid implants, such as hip or knee replacements, can cause stress shielding, where the stiffness of the implant causes the surrounding bone to weaken over time. Lattice implants, on the other hand, can be designed to match the porosity and stiffness of natural bone, promoting better integration and reducing the risk of implant failure.
+[p] Figure 2 a depicts the foundational layer of a spinal implant created through electron beam melting, highlighting the precise additive manufacturing process. Ti6Al4V, a titanium alloy, is commonly used for orthopedic implants due to its biocompatibility, excellent mechanical properties, including high strength [ 26 ] and low modulus [ 27 ], and corrosion resistance [ 28 ]. Visualizing the single-layer build emphasizes the controlled deposition of the material, which allows for complex geometries and customized designs.
+[p] Intricate lattice structures achievable with electron beam melting (EBM), including stochastic, trabecular, and engineered designs, are shown in Figure 2 b. Stochastic lattices have a random pore distribution, offering potential advantages in mimicking the natural irregularities of bone. Trabecular lattices, inspired by the porous structure of cancellous bone, aim to replicate its interconnected network for enhanced bone ingrowth and mechanical stability. Engineered lattices, such as the octet-truss lattice [ 29 ], provide precise control over pore size, shape, and distribution, enabling optimization for specific mechanical and biological properties. These diverse lattice designs offer a range of mechanical properties and porosities, allowing for customization to match the specific requirements of the implant site and patient needs. The intricate designs achievable with EBM facilitate the creation of implants that promote bone ingrowth and reduce stress shielding [ 30 ].
+[p] In the aerospace industry, weight reduction is a constant pursuit. Every gram of excess weight in an aircraft or spacecraft translates to increased fuel consumption and reduced payload capacity. Lattice structures offer a promising solution to this challenge, thanks to their high strength-to-weight ratio and stiffness. By replacing solid components with optimized porous structures, aerospace engineers can create parts that are significantly lighter without sacrificing structural integrity. At the University of La Frontera, researchers developed a new type of optimization to create lightweight porous material that is 2.5 times stronger than traditional non optimized porous materials [ 31 ]. At MIT, researchers reported a lightweight lattice structure that is 10 times stiffer than traditional lightweight foams or honeycombs [ 32 ]. The optimized technique combined with the stiffer lightweight lattice structure from carbon fiber-reinforced polymers could be combined to create a new class of ultralight aircraft components such as fuselage panels, wind turbine blades, or satellite structures. In addition, topology-optimized lattice structures inspired by cuttlefish bone demonstrated to outperform conventional materials [ 33 ]. Therefore, research could explore the synergistic effect of the different reported strategies including biomimetic design strategies of lattice structures [ 33 ], the proposed optimization from Rilling et al. [ 31 ], to enhance the reported lightweight lattice structures in advanced carbon fiber composites structures [ 32 ] to improve stiffness and mechanical properties for high-stress applications.
+[p] Some successfully created parts demonstrate the advantages of lattice structures. For example, in the rocket engine in Figure 3 a (a one-piece rocket propulsion engine from CellCore GmbH, Berlin, Germany, and Nikon SLM Solutions, Lübeck, Germany), weight was reduced by replacing solid walls with lattice structures. This not only decreases the overall mass, which is crucial in aerospace applications, but also improves performance by maximizing the heat exchange surface area. Products such as heat exchangers and engine blocks benefit from both the light weight and increased surface area provided by lattice structures. The metal lattice structure, fabricated by laser powder bed fusion, demonstrates the intricate geometries that can be achieved with additive manufacturing. Another example is the bracket in Figure 3 b, a spider-shaped bracket designed by Materialise, Leuven, Belgium, in collaboration with Altair, Troy, MI, USA, and Renishaw, Wotton-under-Edge, UK. This titanium bracket, with a hybrid lattice structure inspired by biological structures, connects the corners of architectural glass panels, offering a lightweight yet strong solution with desirable thermal behavior. The biologically inspired design optimizes the use of materials while maintaining structural integrity.
+[p] A porous material energy-absorbing structure based on the ground of a biomimetic spider web structure was designed [ 34 ]. Reducing the cross-sectional diameter of the spiral resulted in a decrease in energy absorption. The honeycomb structures were applied to design of biomimetic bone scaffold [ 35 ]. The elastic modulus of the scaffolds matched with that of the elastic modulus of human cancellous bone, but the yield strength was much higher than that of the femoral neck [ 35 ]. An optimized model concerning both heat transfer and mechanical performances was presented to design the LS cooling channel with a variable aspect ratio in gas turbine blades [ 36 ]. The novel design had better heat transfer features, load-bearing capacity, and lightweight performances. Elastically isotropic plate and tube hybrid lattice structure was designed for a sound isolation panel [ 37 ]. Higher sound insulation up to 32 dB was found that was attributed to Helmholtz resonance and Bragg’s scattering. The development of biomimetic sound-absorbing components was developed using laser-sintered pine/phenolic resin composites, inspired by wood’s porous structure [ 38 ]. Results demonstrate that microstructural porosity enhances broadband sound absorption, particularly in mid-high frequencies with optimized performance through structural tuning and cavity design.
+[p] Figure 4 presents a summary of the applications of these lattice structures in industries such as aerospace, automotive, and biomedical engineering. In lightweight aerospace components, they are used to reduce fuel consumption without compromising safety or performance. In automotive design, they are applied in crash absorbers and structural reinforcements to enhance passenger safety while minimizing vehicle weight. Biomedical applications include implants and scaffolds, where lattice structures promote bone in-growth and ensure biocompatibility.
+[p] The aim of this review is to provide a comprehensive analysis of lattice structures, focusing on their classification, properties, and applications. Drawing inspiration from natural designs, it explores how bio-inspired approaches could address critical engineering challenges. The scope also includes evaluating features such as load-bearing capacity, deformation, energy absorption, and the influence of manufacturing defects on performance. The review highlights advancements in additive manufacturing, hierarchical lattice designs, and smart materials to enhance structural functionality and adaptability. Key research gaps addressed in biomimetic design of lattice structures include predictive modeling, optimization of manufacturing processes, multi-scale experimental validation, and the integration of adaptive materials for achieving cost-effective and scalable material design innovations.
+[title] 2. Current Design, Classification, and Manufacturing Methods of Lattice Structures
+[p] The properties of lattice structures depend on the geometry of cells, densities, sizes, dimensions, and arrangements. Based on the topology, they can be classified as the strut-based or surface-based cells. Strut-based lattice structures are comprised of struts and nodes. Figure 5 summarizes strut-based unit cells for lattice generation, encompassing both bio-inspired and engineered structures. Bio-inspired structure such as Voronoi, Kelvin cell, diamond, rhombic, and octahedral structures mimic the organization of biological systems and natural formations. On the other hand, engineered structures, such as the body-centered cubic, simple cubic, octet-trapezoidal, hexagonal, cuboctahedron, and truncated octahedron structures, prioritize mechanical optimization. It is important to note that some structures such as the diamond lattice can be considered both bio-inspired (found in crystallography) and engineered for structural applications.
+[p] Among the various strut-based unit cell shapes shown in Figure 5 , body-centered cubic (BCC) lattice structures are widely studied due to their ease of fabrication. Extensive research focused on improving their mechanical properties and optimizing their designs. A hybrid lattice structure combining face-centered cubic (FCC) and BCC unit cells has been shown to increase strength by 74% compared to a pure BCC structure [ 50 ]. Additionally, design optimization of a T-BCC lattice structure has been performed to maximize stiffness [ 51 ]. Further advancements in BCC lattices explored structural modifications to enhance mechanical performance. A newly improved BCC lattice structure has been developed to improve load-bearing capacity by reducing stress concentrations [ 52 ]. Comparative studies of various BCC topologies demonstrated that a BCCZ structure exhibits a 62% increase in stress-carrying capacity [ 53 ]. Additionally, tapered strut designs in BCC structures have been investigated to mitigate stress concentrations at the nodes [ 54 ]. Recent advancements in computational methods also contributed to lattice design improvements. A deep learning-based approach has been used to tailor mechanical properties, optimizing design for enhanced stiffness, strength, and isotropy [ 55 ]. The behavior of additively manufactured Ti6Al4V BCC lattice structures has been studied, showing that while heat treatment had no effect on mechanical properties, strut diameter significantly influenced strength, toughness, and failure modes [ 56 ]. Beyond BCC lattices, researchers explored alternative strut-based designs to improve energy absorption and mechanical efficiency. A modified rhombic dodecahedron lattice structure with enhanced energy absorption and mechanical properties was developed by altering strut cross-sections, and its performance was validated using 3D-printed samples and finite element analysis (FEA) [ 57 ]. A parametric method for Voronoi-based lattice design was proposed, establishing a functional relationship between porosity, seed point density, and beam radius [ 58 ]. Additionally, a periodic array-based scaffold modeling approach was introduced, where the topological structure of Voronoi cells was controlled using polyhedron volume (V), face-centered scaling factor (F1), and body-centered scaling factor (F2). The mechanical properties of these scaffolds were quantified using compressive testing and simulations [ 59 ]. The influence of unit cell topology on the mechanical properties, printability, and permeability of lattice-inspired Voronoi-based metamaterials (LIVMs) has been further investigated, showing that thickness-graded Ti6Al4V Voronoi structures exhibit increased compressive strength with densification [ 60 , 61 ]. Additionally, studies on tapered beam designs in octet-truss and truncated octahedron unit cells revealed improvements in elastic modulus and reductions in elastic anisotropy [ 62 ]. The energy absorption capacity of the rhombic dodecahedron lattice was found to be higher than that of Kelvin and truncated cuboctahedron lattice structures based on selective laser melting (SLM) fabrication using AISI 316L material [ 63 ]. Lastly, the bending behavior of Ti6Al4V octet-truss lattice structures fabricated using EBM was studied to provide a simplified model to predict their mechanical performance [ 64 ].
+[p] Surface-based lattice structures are generated from predefined surfaces or geometries, where the lattice is designed to follow surface contours and boundaries, optimizing material distribution and mechanical properties. These triply periodic minimal surfaces (TPMS) are considered bioinspired designs because they mimic naturally occurring geometries found in biological systems. These surfaces minimize material usage while maintaining structural efficiency, similar to biological membranes, trabecular bone, and cellular structures in living organisms. Mathematical equations, particularly partial differential equations, are commonly used to create minimal surfaces for lattices [ 65 ]. Trigonometric equations can be used to define the lattice pattern or layout, allowing the creation of complex structures, periodic or non-periodic, with precise control of their geometry and performance characteristics. Modifying the equation controls the shape, size, and density of the 3D structure. Figure 6 shows a summary of surface-based lattice shapes.
+[p] Triply periodic minimal surfaces are a popular choice and are defined by mathematical functions that satisfy these equations. By adjusting parameters within these equations, such as cell size, shape, density, or other geometrical features such as strut thickness or surface smoothness, the final lattice structure can be precisely controlled [ 69 , 70 , 71 ] ( Figure 7 ). Numerical methods and computer tools are often employed to approximate solutions and visualize complex TPMS structures, allowing for precise control and tailored designs.
+[p] The design of lattice structures is governed by application-specific requirements such as mechanical strength, energy absorption, heat dissipation, and biocompatibility. Computational tools such as FEA, topology optimization, and machine learning-based generative design enable the development of highly optimized lattice structures tailored for specific loads and environments. Advanced design software, including Autodesk Within, nTopology, Netfabb, Materialise Magics, Siemens NX, and Altair Inspire, have been instrumental in facilitating lattice design automation, allowing engineers to explore novel topologies that were previously unachievable.
+[p] The fabrication of lattice structures relies on various manufacturing techniques, which can be categorized as conventional subtractive methods, additive manufacturing (AM), hybrid manufacturing approaches, and alternative fabrication techniques. A comparison of these methods is presented in Table 1 .
+[p] Conventional methods, such as machining, drilling, and etching, involve the removal of material from a solid block to create lattice structures [ 3 , 72 ]. While these methods allow high precision, they are limited in scalability and complexity, particularly for intricate internal geometries. Additionally, material waste is a significant drawback, making them less efficient compared to AM techniques. AM revolutionized lattice fabrication, enabling complex geometries through layer-by-layer deposition. Popular AM techniques for lattice structures include SLM and EBM, which are suitable for metallic lattices with high precision, but are prone to residual stresses and porosity [ 46 ]; fused deposition modeling (FDM), which is used for polymer-based lattice structures, offering flexibility but lower resolution; and stereolithography (SLA), which produces high-accuracy lattice structures mainly in polymeric materials. Despite its advantages, AM is prone to defects, such as porosity, surface irregularities, and anisotropic properties, which necessitate post-processing treatments such as heat treatment, hot isostatic pressing (HIP), and surface polishing. Hybrid AM integrates additive and subtractive manufacturing techniques to enhance structural accuracy and mechanical performance. For example, a lattice structure may be 3D printed and then machined for improved surface finish and dimensional accuracy. Hybrid AM combines the flexibility of AM with the precision of subtractive methods, but its complexity and cost remain higher than standalone techniques. Several alternative manufacturing approaches have been explored to address specific scalability, material diversity, and cost challenges associated with AM. Investment casting assisted by additive manufacturing involves AM to create a mold, which is then used for casting metallic lattices [ 73 ], offering advantages such as suitability for intricate geometries and better material flexibility than direct AM, but challenges include susceptibility to porosity, heterogeneity, and increased costs due to combined AM/casting processes. The direct foaming process introduces gas bubbles into a molten material to create lightweight, open-cell lattice structures [ 74 ], which is cost-effective and applicable to metals and ceramics, but challenges include difficult pore size control, heterogeneity, and defect formation due to inconsistent bubble dispersion. Wire-woven methods create strong, interconnected lattice structures from metallic wires [ 75 ], providing a high strength-to-weight ratio and good pore control but facing limited scalability for 3D complex geometries and low production efficiency. Powder metallurgy compacts and sinters metallic powder to form lattice structures [ 76 ], offering precise porosity control and material flexibility but being expensive for large-scale production and constrained in size due to sintering limitations. A study by Richard and Kwok [ 77 ] explored the rapid investment casting method for fabricating lattice topologies, including rhombohedral, Kelvin cell, cubic, and octet-truss structures, with findings indicating that lattices with higher node connections exhibited increased porosity and premature solidification, leading to compromised mechanical performance, whereas optimized element distribution improved mechanical integrity and reduced defects. Computational modeling played a crucial role in refining lattice manufacturing methods. A study by Chen et al. [ 46 ] systematically analyzed and optimized additive manufacturing parameters to improve mechanical performance. Machine learning algorithms have been applied to predict manufacturing defects, optimize process parameters, and enhance lattice designs for specific applications [ 78 ]. Advanced X-ray micro-computed tomography has been utilized to characterize macro- and meso-scale defects in AM-fabricated lattices [ 73 ], while optical and scanning electron microscopy provided insights into microstructural properties, allowing further optimization of AM techniques. Despite significant advancements, challenges remain in lattice structure manufacturing, particularly in terms of scalability, where AM-based lattice structures remain limited in large-scale production, defect mitigation requiring advanced process optimization to address porosity, residual stress, and dimensional inaccuracies, multi-material fabrication where future research should explore multi-material AM for functionally graded lattices, and computational-driven optimization where integrating AI and digital twin models could improve the predictive accuracy of lattice manufacturing processes. The evolution of lattice structure manufacturing has been driven by advances in additive manufacturing, hybrid approaches, and alternative fabrication techniques. While AM offers unparalleled design freedom, manufacturing defects and scalability challenges necessitate ongoing research into optimization strategies, computational design integration, and novel hybrid techniques. The future of lattice fabrication will likely rely on multi-scale modeling, AI-driven optimization, and high-precision manufacturing technologies to further enhance mechanical performance and expand practical applications in biomedical, aerospace, and structural engineering.
+[title] 3. Manufacturing Defects in LPBF-Fabricated Lattice Structures: Causes, Measurement Techniques, and Mitigation Strategies
+[p] Lattice structures produced through laser powder bed fusion (LPBF) additive manufacturing processes can induce several manufacturing defects depending on the complexity of their geometry and the limitations of the fabrication device. Defect formation in laser powder bed fusion is a significant concern, impacting the structural integrity and performance of fabricated parts, especially lattice structures. Several factors influence defect formation, including melt pool instabilities, heating/cooling dynamics, and inconsistencies in energy input. These factors can lead to three main defect types: porosity, residual stresses, and surface defects. Porosity arises from incomplete melt powder ( Figure 8 a) or trapped gases within the rapidly cooling melt pool. These gases may originate from voids in the initial powder bed or from the evaporation of low melting-point components. Existing ridges or protrusions ( Figure 8 b) on previously solidified layers can also trap gases and contribute to porosity formation. Incomplete melting, a subset of porosity defects, occurs when insufficient energy input prevents complete powder melting, resulting in irregular voids containing unmelted powder. This can affect multiple layers if the melt pool fails to penetrate and remelt the underlying material fully. In materials prone to oxidation, the formation of oxide layers further hinders wettability and exacerbates melt-related defects. Residual stresses develop due to the steep thermal gradients and rapid cooling rates inherent to the LPBF process. The rapid solidification of the melt pool leads to variations in thermal contraction across the part, generating internal stresses. Specifically, within lattice structures, LPBF defects manifest as dimensional inaccuracies, surface irregularities, and porosity ( Figure 8 c). Dimensional inaccuracies primarily stem from process-induced variations in strut diameters, nodal distortions, and orientation-dependent deviations within the lattice structure [ 79 ]. Surface irregularities can include roughness, balling, and the aforementioned protrusions, which can act as stress concentrators and reduce mechanical performance. Porosity, as discussed earlier, weakens the struts and compromises the overall structural integrity of the lattice.
+[p] Extensive research has shown that horizontal struts experience significant oversizing, often exceeding their designed dimensions, whereas vertical struts are prone to undersizing due to incomplete fusion and insufficient energy absorption [ 79 ]. Additionally, material accumulation at nodes leads to deviations from the intended geometry, which may negatively impact mechanical properties. Surface irregularities, including stair-stepping effects and surface protrusions, are exacerbated in down-skin surfaces due to the overhanging nature of the features, leading to localized overheating and poor heat dissipation. Down-skin surfaces exhibit significantly higher roughness than up-skin surfaces. This is due to weaker direct powder support, which, in turn, results in excessive heat build-up and interaction with loose powder. These factors contribute to increased material adhesion, melt pool instability, and uneven solidification. Porosity, the critical defect influencing mechanical integrity, occurs due to gas entrapment and insufficient melting, with its prevalence increasing in horizontal struts and nodal regions where thermal gradients are most extreme [ 79 ]. These defects collectively reduce mechanical strength, introduce stress concentrations, and negatively impact fatigue resistance.
+[p] The measurement techniques used to evaluate these defects include X-ray computed tomography (XCT), scanning electron microscopy (SEM), and optical microscopy. XCT has proven to be the most comprehensive tool for evaluating all three defect types, allowing for detailed analysis of dimensional deviations, surface topography, and internal porosity. However, XCT is limited by resolution constraints, particularly in detecting micro-porosity, and requires long acquisition times. Optical microscopy and SEM, while effective for analyzing surface features and strut morphologies, are constrained by the inability to penetrate internal lattice regions.
+[p] Strategies to minimize manufacturing defects include optimized design constraints, process parameter tuning, and post-processing techniques. Design optimizations such as adjusting strut diameters based on orientation-dependent deviations and incorporating functionally graded lattice structures have been shown to significantly reduce dimensional inaccuracies [ 79 , 80 , 81 ]. Process parameter adjustments, including optimizing laser power and scanning speed, help mitigate strut oversizing and surface defects, with controlled energy density for ensuring uniform material consolidation [ 82 , 83 , 84 ]. Post-processing techniques, particularly chemical etching [ 85 , 86 ] and hot isostatic pressing [ 87 ], could be effective in reducing surface irregularities and eliminating residual porosity.
+[p] Despite these advancements, research challenges remain in fully characterizing and predicting defect formation, particularly in complex geometries and multi-material lattice systems, highlighting the need for further investigation into in situ monitoring and adaptive process controls.
+[title] 4. Performance Analysis of Lattice Structures
+[p] Stress-based performance evaluation of lattice structures involves several key steps, beginning with an investigation into the optimized stiffness and strength of the lattice design. This process includes optimization to address scale separation and size effects, ensuring that mechanical properties remain consistent across different structural scales. Advanced generative design techniques, such as multi-agent systems (MAS) [ 88 ], FEA [ 4 , 89 ], and response surface methods (RSM) [ 90 ], are commonly employed to enhance the design methodology. Additionally, adaptive modifications based on non-uniform stress distribution further refine the structural integrity, while surrogate models, such as decision tree algorithms, are utilized to predict the stress–strain response with improved accuracy.
+[p] Metallic lattice structures are renowned for their exceptional energy absorption capabilities, making them ideal for aerospace and transportation applications. Recent studies delved into various design strategies to enhance these properties. Wang et al. [ 91 ] introduced a hierarchical circular-cell lattice structure, demonstrating that such configurations significantly improve mechanical properties and energy absorption capacity. Their findings suggest that incorporating hierarchical designs can lead to superior performance under compressive loads. Similarly, Top et al. [ 92 ] investigated functionally graded lattice structures (FGLSs) and found that varying the density and orientation of unit cells within the lattice enhances mechanical performance. This gradation allows for tailored energy absorption characteristics, which are crucial for impact mitigation in dynamic environments. In another study, hybrid lattice structures combining different unit cell geometries were explored to overcome the limitations of single-lattice designs. The research demonstrated that these hybrid configurations exhibit superior energy absorption under compressive loads, highlighting their potential for applications requiring high impact resistance [ 93 ]. Furthermore, the design of hierarchical architected lattices has been shown to enhance energy absorption efficiency. By introducing multiple levels of hierarchy within the lattice structure, a four to fivefold increase in energy absorption was achieved under low loads and strain rates, showing promising results for high-speed and energy impact applications [ 94 ]. Recently, a bio-inspired curved-elliptical (BCE) lattice structure was introduced to enhance the mechanical performance and deformation stability of lightweight three-dimensional lattice architectures, addressing the inherent trade-off between strength and stiffness [ 95 ]. BCE lattice specimens were fabricated using SLM and subjected to quasi-static compression tests, complemented by FE simulations for validation. The results demonstrate that BCE lattices exhibit a bending-dominated delocalized deformation mode, preventing catastrophic collapse and enabling controlled energy dissipation. By optimizing design parameters such as the number of peaks (N) and curve amplitude (A), the BCE lattice structure achieved a specific energy absorption (SEA) of 24.6 J/g at a relative density of 8%, marking a 48.5% improvement over the octet lattice and a 297.6% increase compared to the BCC lattice. Additionally, its crushing force efficiency (CFE) surpassed those of the octet and BCC lattices by 34.9% and 15.8%, respectively [ 95 ]. N refers to the quantity of wave-like curvatures along a single strut of the lattice unit cell, with a higher N generally enhancing deformation control and mechanical stability. Parametric studies confirmed that adjusting N and A significantly influences the compression deformation mode, stiffness, and fracture resistance, integrating the advantages of tensile-dominated and bending-dominated lattice structures. These findings demonstrate the potential of bio-inspired BCE lattice structures for aerospace, automotive, and impact-absorbing applications, offering optimized mechanical performance, lightweight design, and structural stability through SLM-based fabrication and numerical optimization. Despite this progress, a full characterization and defect-free or defect formation predictions, particularly in complex geometries and multi-material lattice systems, are still not fully reached. Ongoing research should focus on in situ monitoring and adaptive process controls to ensure manufacturing consistency and structural integrity of innovative design and manufacturing approaches that optimize and enhance the energy absorption properties of metallic lattice structures for critical applications.
+[p] To analyze and tailor the performance of lattice structure under deformation loads, computational and numerical analysis is generally applied. The deformation patterns can be classified into quasi-static, transition, and dynamic modes [ 96 ]. The deformation modes obtained with simulated computer models show that a local “I”-shaped deformation zone improves the energy absorption capacity of lattice. Zhang et al. simulated pomelo peel-inspired hierarchical honeycomb to show that the SEA of the hierarchical honeycomb under out-of-plane and in-plane compression conditions was 1.5 times more than the traditional honeycomb, and the equivalent platform stress was 2.5 times higher than that of the traditional structure [ 97 ]. Lu et al. [ 98 ] simulated hierarchical chiral structures to show that plateau stress and energy absorption efficiency of the anti-tetrachiral structure were higher than those of the hexachiral structure. Further numerical studies by Habib et al. [ 99 ] with nonlinear FEA analyzed crushing response and energy absorption characteristics. The tensile buckling-dominated structure had strong stiffness and strength, but lower energy absorption performance. The simulations of Lin et al. [ 100 ] proved that the triangular hierarchical honeycomb performed and absorbed at least twice the energy. Pyramidal lattice structures of three strut materials prepared by 3D printing combined with investment casting and direct metal additive manufacturing eliminated stress fluctuations in plateau stages [ 101 ].
+[p] Machine learning (ML) models have been increasingly used to predict SEA and mean crushing force (MCF) in polycrystalline-like lattice structures made of different steels [ 102 ]. ANSYS 2023 R1 finite element modeling considering elastic–plastic and the hardening behavior of the materials and geometrical non-linearity was used to study the energy absorption and stiffness in various lattice structures [ 103 , 104 , 105 ]. Surface quality and geometric discrepancy of NiTi lattice struts made by laser powder bed fusion were studied, with a focus on fatigue-related stress concentration factors [ 106 ]. The results show that strut diameters and inclination angles played a significant role in geometry inaccuracy, surface texture, and stress concentration factor distribution on the surface.
+[p] A simulation-driven design tool was developed to design metal lattices with a target compressive stress–strain curve. The design tool was applied to five distinct curves and validated via manufacturing and testing of an optimized design. The unit cell aspect ratio and strut taper design variables improved strength and energy absorption in lattices [ 107 ]. Node stress concentration is a key factor affecting the mechanical performance of lattice structures [ 108 ]. An equal-strength body-centered cubic (ES-BCC) lattice structure was additively manufactured using 316L stainless steel via SLM. The results of a mechanical compression test and FEA reveal that the failure location of the ES-BCC structure changed from the nodes to the center of the struts. At the same density, the energy absorption, elastic modulus, and yield strength of the ES-BCC structure increased by 11.89%, 61.80%, and 53.72% compared to the BCC structure, respectively [ 108 ].
+[p] Dara et al. [ 109 ] reveal that stress concentration at nodes has a significant impact on the stability of plateau stress, deformation modes, and energy absorption capacity in lattice structures. The study emphasizes various strategies to mitigate the effects of stress concentration, including optimizing lattice topology, utilizing graded structures, and employing post-processing techniques. By reducing stress localization at nodes, these approaches improve the structural integrity of lattice structures, delay the onset of densification, and enhance impact resistance. In particular, fillets at strut intersections are an effective way to distribute stress more evenly ( Figure 9 ), reducing failure risks and improving load-carrying capacity [ 109 , 110 , 111 ]. Optimizing node geometry with graded fillets while taking into account creep and buckling constraints further improves structural performance, minimizing stress concentrations and increasing overall durability.
+[p] Residual stresses developed during AM can influence the mechanical performance of structural components. In particular, AM induces residual stresses in lattice structures, affecting their mechanical performance [ 112 ]. These stresses come from thermal gradients and material phase changes during the printing process. Residual stresses affect deformation behavior in lattice structures, producing warping, bar curvature, and node deviation, particularly in low-density and BCC topologies. In the case of SLA printing, the stresses are primarily caused by polymerization shrinkage and differences in resin solidification rates [ 112 ]. Several experimental techniques can be used to quantify the effects of residual stresses. Digital image correlation (DIC) provides strain measurements during testing, enabling the identification of stress-induced distortions. XRD and Raman spectroscopy can detect internal stresses in polymer-based structures. Thermomechanical analysis (TMA) evaluates the expansion/contraction behavior to understand that shrinkage-induced stresses and FEA with inherent deformation methods can correlate experimental results with simulation-based stress predictions. By integrating these methods, the optimization of lattice structure design and manufacturing processes can be achieved.
+[p] FE simulations for plate and cube-shape geometries in convergence were compared to experimental residual stress results available in the literature [ 113 ]. Results show that lattice geometry affects the distribution and magnitude of residual stresses. The lattice samples made by 3D printing were observed experimentally and validated numerically by using FEA [ 114 ]. Experimental data were compared with those obtained from ANSYS material designer simulations for their linear elasticity. Then, compressive strength and stiffness were taken from the experimental data. Remarkably, among all three specimens, octet structure had a good dynamic behavior and tended to resonate at much higher frequencies than the other samples. Additionally, in terms of compressive strength, cubic structure had the highest value [ 114 ]. Gradient hollow-strut octet lattice structures produced through LPBF were also studied for their mechanical behavior, particularly in relation to geometrical parameter effects on yield strength, Young’s modulus, and energy absorption [ 115 ]. These parameters were then optimized using FEA to enhance structural efficiency. DIC experimental technique in addition to FEM were investigated in 316 L stainless steel lattice structures of different geometries manufactured by laser-based PBF and subjected to shear loading [ 116 ]. The stiffness of the lattice structure under shear does not follow the Maxwell’s equations. BCE lattice specimens with different parameters were fabricated using SLM technology [ 95 ]. FE numerical simulations demonstrate that the proposed BCE lattice structures exhibited stronger mechanical performance and more stable deformation modes that can be adjusted through parameter tuning [ 95 ]. An arc-shaped strut lattice structure made from thermoplastic polyurethane (TPU) material using fused deposition modeling process was tested under uniaxial compression [ 117 ]. The energy absorption parameters were compared with other TPU structures in the reported literature.
+[p] To evaluate the ability of the lattice structures to withstand compressive loads before failure, the compressive strength of the lattice ( σ ∗) is computed. It is influenced by factors such as geometry, material properties, and relative density. In contrast, the strength of the solid material ( σ s ) refers to the compressive strength of the bulk material from which the lattice is made, without considering its porous or cellular architecture. The ratio σ ∗/ σ s is a key parameter in assessing the mechanical efficiency of lattice structures, helping to determine how much strength is retained compared to the solid material while benefiting from weight reduction and material savings. Table 2 summarizes the relative compressive strength ( σ ∗/ σ s ) and specific energy absorption of lattice structures according to Gibson–Ashby equations. The SEA of lattice structures, measured in MJ/kg, was computed using the Gibson–Ashby framework, which relates lattice material properties to their relative density. SEA is defined as the energy absorbed per unit mass and is calculated using the relationship S E A = ( σ ∗/ ρ ∗) = ( σ s / ρ s )·( ρ ∗/ ρ s ) 0.5, where σ ∗ is the compressive strength of the lattice, ρ ∗ is the density of the lattice, σ s is the compressive strength of the bulk material, and ρ s is the density of the bulk material. The ratio ρ ∗/ ρ s represents the relative density of the lattice, which directly influences its mechanical behavior. In this study, stainless steel (316L) was selected as the reference bulk material, with an assumed compressive strength of 200 MPa and density of 8000 kg/m 3 . The Gibson–Ashby model suggests an exponent of 0.5 for stretch-dominated lattices, indicating that SEA scales with the square root of relative density. The computed SEA values reveal that higher-density lattices tend to absorb more energy, which is crucial for applications in crashworthiness, impact protection, and lightweight structural optimization ( Figure 10 ).
+[sup] 3
+[p] A clear trend is observed where higher relative density lattices exhibit greater strength, stiffness, and energy absorption. For example, the octet-truss lattice [ 104 ] with a relative density of 0.23 achieves the highest relative strength (0.110), energy absorption (0.056), and stiffness (0.053), emphasizing its superior mechanical efficiency for load-bearing applications. Conversely, low-density lattices, such as the NiTi lattice struts [ 106 ] with a relative density of 0.14, exhibit the lowest values for these parameters, highlighting the trade-off between mass reduction and mechanical integrity. Considering lattice structures categorized as being bending-dominated (e.g., honeycombs, pyramidal, and polymeric lattices) and stretch-dominated (e.g., octet, BCC, and graded lattice structures), the data of Table 2 confirm that stretch-dominated lattices, such as the octet-truss and equal-strength BCC, outperform bending-dominated counterparts in terms of strength and stiffness, as they distribute loads more efficiently along their structural elements. For instance, the equal-strength BCC lattice [ 108 ] exhibits a relative strength of 0.076, surpassing that of traditional honeycomb structures (0.058–0.070), which rely on bending deformation. These results validate the superior load-bearing potential of stretch-dominated designs, particularly in high-performance applications such as aerospace and crashworthiness engineering.
+[p] A critical consideration for lattice structures is their energy absorption capacity, particularly in impact-resistant and crash energy management applications. The functionally graded lattice [ 103 ] and the arc-shaped strut lattice (Patel and Pandey, 2024 [ 117 ]) demonstrate improved SEA while maintaining moderate stiffness, making them suitable for shock-absorbing applications. Table 2 also highlights that hierarchical designs, such as the gradient hollow-strut octet lattice [ 115 ], improve both energy absorption and structural stability, reinforcing the advantages of multi-scale architectures.
+[p] The trade-off analysis in lattice design for engineering applications shown in Figure 8 allows for summarizing the comparison of the different analyzed lattice shapes in terms of strength, stiffness, and energy absorption. While high-density stretch-dominated lattices provide excellent mechanical performance, they may not always be ideal for applications requiring extreme mass reduction. In contrast, low-density honeycomb-based lattices offer lightweight solutions with moderate mechanical properties, making them preferable for applications where energy dissipation and impact resilience are prioritized over absolute strength. The performance trends observed in the Table 2 align with theoretical predictions from the Gibson–Ashby model and reinforce the importance of lattice topology and relative density optimization. The results suggest that stretch-dominated lattices should be prioritized for applications demanding high strength and stiffness-to-weight ratios, while hierarchical and functionally graded lattices are more suitable for impact and energy absorption scenarios. These findings provide a framework for optimizing lattice structures in aerospace, biomedical, and automotive industries, where a balance between weight savings, mechanical performance, and energy dissipation is crucial. These studies highlight the critical role of numerical and experimental validation in advancing lattice structure design. Ongoing research continues to refine fabrication techniques, optimize energy absorption, and address residual stress concerns for more reliable and efficient lattice-based applications in various engineering fields.
+[title] 5. Optimization Strategies for Lattice Structures: Computational Methods, Bio-Inspired Approaches, and Advanced Manufacturing Integration
+[p] Optimizing lattice structures for high performance involves tailoring their geometric parameters (cell size, shape, and topology) and material properties to meet specific application requirements. This often means maximizing properties such as strength-to-weight ratio, stiffness, energy absorption, or thermal conductivity, while minimizing weight and material usage. Early work on lattice structures focused on simpler geometries, such as honeycombs and foams. Analytical methods and empirical formulas were used to estimate their mechanical properties. The lack of advanced computational tools limited the complexity of designs and the scope of optimization. However, this period established the fundamental understanding of the relationship between lattice geometry and performance. Currently, new optimization techniques integrated in computational tools such as FEA [ 118 ] allows for evaluating lattice behavior under various loading conditions.
+[p] Previous research focused on optimizing the mechanical behavior or lattice specimens subjected to quasi-static and dynamic compression loading [ 119 ] using both regular and three different variants of SS 316L lattice structures with gradually changed topologies (discrete, increase, and decrease), and designed and additively manufactured with the use of the selective laser melting technique ( Figure 11 ). The results show significant higher compressive strength and energy absorption performance compared to regular lattice structure. A gradient lattice structure has been designed based on multiscale topology optimization [ 120 ], constructing various types of volume parametric lattice. An anisotropic design and optimization method was also developed for conformal gradient lattice structures, with an adaptive orientation and variable period. These resulting anisotropic conformal lattice structures were much stiffer than uniform and directly mapped designs [ 120 ].
+[p] Topology optimization methods, including density-based and level-set approaches, enable the automatic generation of optimal lattice designs based on specified objectives and constraints [ 105 , 121 ]. Response surface optimization techniques [ 122 ] efficiently explore the design space to identify optimal parameter combinations combined with additive manufacturing such as laser powder bed fusion, and the fabrication of complex lattice structures and the realization of designs previously impossible to manufacture are achieved [ 123 ].
+[p] The integration of bio-inspired design principles led to the development of novel lattice structures with enhanced performance characteristics. Notable work Kladovasilakis et al. from [ 118 ] explored topology optimization of orthopedic hip implants using bioinspired lattice structures and FEA. Starting with the incompatibility of solid metal implants with bone tissue, the investigated Voronoi, Gyroid, and Schwarz Diamond lattices to reduce weight, increase porosity, and enhance mechanical efficiency showed that Schwarz Diamond topology demonstrated superior strength and minimal stress concentration under in vivo loads. With the integration of this bioinspired design and engineering optimization, the study successfully created lightweight, porous implants mimicking trabecular bone structure validated through FEA simulations for determining stress distribution, safety factors, and overall performance. The lattice structures are demonstrated to reduce material usage by up to 38%, while maintaining load-bearing capacity and the functional gradation further enhanced performance.
+[p] Research has been exploring machine learning (ML) algorithms to accelerate the optimization process and discover new high-performing lattice topologies. ML-based models were used to analyze the design variables effecting performance of lattice structures [ 124 ]. A machine learning-based approach accelerates the design and characterization of lattices by enabling accurate prediction of effective metamaterial properties through regression models such as random forest, while facilitating optimized microstructure design using the aquila optimizer. This expedites the discovery of microstructures with diverse and outstanding characteristics, significantly reducing simulation time and improving the efficiency of developing tailored metamaterials [ 125 ]. A neutral network has also been proposed for design of lattice metamaterials [ 126 ]. A generative approach was used to accelerate the optimization process [ 127 ]. Optimized structures showed stiffness improvement by 59%, strength increase by 49%, toughness improvement by 106%, and isotropy increase by 645%. The artificial intelligence process needed relatively few simulation calls [ 128 ]. A new lattice core for sandwich structures was designed using machine learning, producing unit cells with a significantly higher load capacity than traditional designs, such as the octet cell, achieving 261–308% higher buckling resistance and 13–35% greater flexural strength [ 129 ]. ML was used to print the shape memory polymer (SMP) metamaterials [ 130 ] and to fabricate spatially varying lattice structures [ 131 ]. A machine learning model trained on simulated data may provide fast and approximate predictions, but its reliability for experimental validation depends on the fidelity of the training data [ 26 , 132 ]. This is particularly relevant for lattice structures, where simulations that incorporate simplifications (e.g., inherent strain methods) or omit real-world manufacturing imperfections such as microstructural variations, thermal gradients, and process instabilities may lead to reduced predictive accuracy and limited generalizability [ 133 ]. To improve reliability, training should incorporate experimental data, uncertainty quantification, and domain adaptation techniques. Hybrid approaches combining FEM-generated and real-world data enhance robustness, while techniques such as transfer learning can refine predictions for new manufacturing conditions.
+[p] The future of lattice optimization lies in integrating advanced simulation techniques, artificial intelligence, and novel manufacturing processes. Multi-scale modeling will enable more accurate predictions of lattice behavior across different length scales. Machine learning will automate the design process for identifying the optimal cell designs and structures, and even discovering new lattice topologies. Advancements in additive manufacturing, such as 4D printing, will open up new possibilities for creating lattice structures with tailored functionalities and adaptive properties [ 134 ]. The integration of smart materials and embedded sensors will enable the creation of responsive and adaptive lattice structures.
+[p] Continued research into optimizing lattice structures for specific applications, such as biomedical implants [ 135 ], lightweight aerospace components [ 118 ], and energy absorption systems [ 136 ], will further drive innovation in this field. Evolution in the field has to pass from simple analytical methods to advanced computational techniques integrated with the innovative additive manufacturing capabilities. Topology optimization technique, focusing on finding the optimal distribution of material within a given design space, aims to maximize performance while minimizing weight ( Figure 12 ). The common approaches include the following: density-based methods, level-set methods, and evolutionary algorithms. Density-based methods represent the design space as a density field and iteratively optimize the density distribution [ 105 ]. Level-set methods use an implicit function to represent the boundaries of the structure and evolve the function to optimize the shape [ 121 ]. Evolutionary structural optimization gradually removes less stressed material while reinforcing highly stressed areas. Heuristic-based methods use rules of thumb and experience to guide the optimization process. Size and shape optimization focuses on optimizing the dimensions and shapes of individual lattice elements (struts, beams, etc.) or the overall lattice structure, parameterizing the geometry and using optimization algorithms to find the best parameter values [ 2 , 5 , 122 ]. Multi-scale optimization technique considers the behavior of the lattice structure at different length scales [ 137 ], from the microstructural level to the macroscopic component level, aiming to optimize the material properties and microstructure of the lattice material in addition to the overall geometry [ 138 ].
+[p] Bio-inspired optimization, the most fascinating method, draws inspiration from natural structures, such as honeycombs, trabecular bone, and plant stems, to design and optimize lattice structures. It involves mimicking the hierarchical organization and adaptive properties of natural materials [ 118 ]. To accelerate the optimization process and discover novel lattice designs, machine learning-based optimization is the emerging technique. A machine learning algorithm can also be used to predict the performance of different lattice configurations, guide the search for optimal designs, and even generate new design concepts [ 141 ]. However, the choice of optimization approach depends on the specific performance objectives, manufacturing constraints, and the level of detail required in the design. Other review articles adding valuable resources for summarizing the state-of-the-art in a particular optimization field are given here for the reader [ 121 , 142 ].
+[title] 6. Challenges in the Design and Performance of Biomimetic Lattice Structures
+[p] One of the primary challenges in the design of biometric lattice structures is stress distribution and resistance. Unlike conventional engineered lattices, biometric structures often incorporate irregularities that can lead to localized stress concentrations. The key factors contributing to stress-related challenges include heterogeneous load distribution, material inhomogeneity, fatigue and failure mechanisms, and anisotropic properties [ 143 ]. Studies contrast the performance of regular lattices, such as octet or cubic cell designs, with natural-inspired configurations such as trabecular bone structures. Research findings suggest that stress hot spots tend to form in transition regions where geometries shift from one pattern to another. Although these regions offer localized reinforcement in biological systems, in engineered lattice structures, they can become sites for early failure.
+[p] Deformation behavior is another critical challenge in the application of biometric lattice designs. Natural lattice structures exhibit an intricate balance between flexibility and rigidity, but replicating this behavior in artificial systems remains complex. The main issues encountered include the transition between elastic and plastic regimes, geometry-induced constraints, scaling effects, and manufacturing-induced defects. Contrasting studies have shown that while biomimetic lattices such as those inspired by bone structures can exhibit improved compliance, they also display unpredictable deformation modes under high strain rates. Additionally, research into honeycomb-inspired and fractal-derived lattices indicates that deformation properties can vary significantly with small changes in geometric parameters [ 144 ].
+[p] Energy absorption is a crucial performance metric in applications such as crash structures, protective equipment, and medical implants. While natural lattices evolved to optimize energy absorption, engineered versions face the following challenges: complex collapse mechanisms, the interplay between material properties and lattice architecture, strain rate sensitivity, and the density versus performance trade-off. Studies contrasting bio-inspired and traditional engineering lattice structures reveal that certain natural patterns, such as the hierarchical cellular structures found in wood or trabecular bone, provide superior energy absorption per unit mass. However, implementing such structures in synthetic materials introduces fabrication and scalability challenges, limiting their practical applications. The unit cell topology can be simplified to adapt it to the available manufacturing process [ 145 ]. For example, in the work by Oliveira et al. [ 146 ], the design and manufacturing of sandwich panels is shown through two-dimensional structures inspired by hierarchical structures. In this way, to preserve their mechanical qualities, their original deformation mechanism is sought [ 147 ]. In particular, the deformation mechanism of auxetic structures is dominated by the bending of their re-entrant elements [ 148 ]. In this way, it is possible to design two-dimensional cells whose bending of their re-entrant elements maintains the same stiffness condition as a hierarchical structure [ 149 ]. The findings from Singh et al. [ 150 ] provide insight into the behavior of sandwich panels and can help engineers optimize their design for engineering applications. Studies have shown that the stiffness and energy absorption in sandwich panels are superior to those of hierarchical structures [ 151 , 152 ]. Focusing on these critical pathways allows for the reduction in geometrical complexity while retaining the necessary stiffness and strength [ 153 ].
+[p] FEA is frequently used to study lattice structures, but its effectiveness is hampered by computational constraints and convergence issues when dealing with highly complex biomimetic geometries. Biomimetic structures exhibit anisotropic properties [ 33 ], complicating predictive modeling. Additionally, additive manufacturing introduces defects such as porosity, micro-voids, and layer adhesion inconsistencies, altering mechanical properties. Considering defect distributions in lattice structures can improve accuracy in performance predictions.
+[p] Strut-based lattice structures consist of interconnected slender members forming a network of open cells, with common configurations including BCC, FCC, and octet-truss designs. These structures are known for their high stiffness-to-weight ratios and are widely utilized in applications requiring lightweight yet strong materials. However, the mechanical performance of strut-based lattices is highly sensitive to the dimensions and connectivity of the struts. Manufacturing imperfections, such as variations in strut thickness or incomplete bonding at nodes, can significantly degrade their mechanical properties. Zhang et al. [ 154 ] demonstrated using micro-CT analysis and an image-based finite cell method using a Lemaitre damage model that has defects such has porosity and dimensional inaccuracies in additively manufactured strut-based lattices, adversely affecting their compressive strength and stiffness.
+[p] Intentional porosity in lattice structures can be strategically controlled to improve performance, whereas unintentional voids in additively manufactured bulk materials act as stress concentrators and reduce mechanical stability. Optimized lattice designs allow for improved mechanical strength [ 115 ], tailored energy absorption [ 90 ], and controlled deformation under load. Unlike randomly distributed voids in bulk materials [ 155 , 156 ], which introduce unpredictable weaknesses, structured porosity in lattices ensures efficient stress redistribution and increased resistance to mechanical failure [ 31 , 49 , 104 ].
+[p] Surface-based lattice structures, in contrast, rely on continuous surfaces that partition space into distinct regions, often derived from TPMS. Examples include gyroid, diamond, and Schwarz-P surfaces. These designs offer smooth transitions and inherent structural stability, leading to superior mechanical performance in certain applications. Surface-based lattices exhibit unique stress distributions and volume fractions, contributing to higher energy absorption capacities and improved mechanical properties compared to their strut-based counterparts. Li et al. [ 157 ] explored various TPMS-based designs for bone tissue engineering and found that adjusting the size and volume fraction of these surfaces allowed for tuning stiffness and yield strength to match different bone types. The choice between strut-based and surface-based lattice structures depends on specific application requirements, including mechanical performance, manufacturability, and functional integration. Strut-based lattices are relatively straightforward to design and fabricate using additive manufacturing techniques. However, they are more susceptible to stress concentrations and manufacturing defects, which can compromise their structural integrity. Surface-based lattices, while offering smoother stress distributions and potentially better mechanical properties, present challenges in design complexity and fabrication precision. Advanced modeling and simulation tools are essential to accurately predict the behavior of these complex geometries under various loading conditions [ 4 , 8 , 118 , 158 ].
+[title] 7. Open Challenges in Predictive Modeling, Additive Manufacturing, and Multi-Scale Validation of Biomimetic Lattice Structures
+[p] Several unresolved issues remain in the field of biometric lattice design, necessitating further research in the following areas: predictive modeling and simulation, optimization of additive manufacturing techniques, multi-scale experimental validation, integration of smart materials, and all associated scalability due to the infancy of the research area.
+[title] 7.1. Predictive Modeling and Simulation
+[p] Despite significant progress on predictive modeling and simulation, current models face limitations that hinder their ability to accurately predict the complex behaviors of lattice structures under various conditions.
+[p] Biomimetic lattice structures often exhibit intricate geometries and heterogeneous material properties, making it challenging to predict their mechanical performance accurately. Traditional modeling approaches may not capture the nuanced interactions within these complex architectures. Recent studies explored the use of ML to address these challenges. For instance, researchers demonstrated the use of ML-based approaches to build and interpret surrogate models for mechanical performance, aiming to accelerate the design process of lattice structures [ 124 ].
+[p] In addition, AM processes used to fabricate the lattice structures can introduce defects and variability that can significantly affect mechanical properties. Understanding and predicting these influences are crucial for reliable design. For instance, multiscale experiments and predictive modeling research highlighted how AM processes impact the failure characteristics of lattice structures, emphasizing the need for advanced modeling techniques to account for these factors [ 159 ].
+[p] The design space for lattice structures is vast, encompassing numerous variables such as unit cell topology, relative density, and material selection. Exploring this high-dimensional space efficiently requires advanced predictive models. One strategy that has shown some progress is the integration of machine learning with traditional computational techniques [ 124 ] to optimize design variables and speed up the computational design process for lattices, allowing the exploration of millions of potential design options.
+[p] Surrogate models, a type of data-driven model, approximate the behavior of complex systems for faster analysis and optimization. Using these models could improve the efficiency of high-fidelity simulations of lattice structures in the iterative design processes. ML approaches and surrogate models have been shown to effectively predict mechanical properties and guide the design process of various lattice structures [ 160 ]. Incorporating data-driven methods into the predictive modeling can also increase the accuracy with large data sets to inform the model development [ 78 ].
+[p] Despite the benefits of surrogate models and data-driven approaches, more robust computational models are needed to accurately predict stress, deformation, and energy absorption in complex biomimetic lattices. Advancing predictive modeling and simulation for biomimetic lattice structures is imperative to overcome current limitations related to complex geometries, manufacturing-induced variability, expansive design spaces, computational demands, and the integration of data-driven methodologies. Focused research in these areas will lead to more accurate predictions of mechanical behavior, facilitating the development of optimized, reliable lattice structures for various demanding applications such as aerospace, automotive, and medical industries.
+[title] 7.2. Optimization of Additive Manufacturing Techniques
+[p] The optimization of AM techniques for lattice structures is a critical area necessitating further research due to several persistent challenges that impact the mechanical performance and reliability of these structures. Despite advancements in AM, issues such as manufacturing defects, geometric inaccuracies, and limited understanding of process–structure–property relationships continue to hinder the full realization of lattice structures’ potential. One significant concern is the prevalence of defects inherent to AM processes, such as porosity, incomplete fusion, and residual stresses, which can compromise the mechanical integrity of lattice structures. Zhang et al. [ 154 ] highlighted that defects such as porosity and dimensional inaccuracies in additively manufactured strut-based lattices adversely affect their compressive strength and stiffness. The necessity for optimized manufacturing parameters to mitigate defect formation is clear. Geometric deviations from the intended design are another critical issue. Factors such as thermal distortions and layer-wise fabrication can lead to dimensional inaccuracies, affecting the performance of lattice structures. As discussed in previous sections, the demonstrated deviations in strut dimensions due to manufacturing processes could lead to significant discrepancies between designed and actual mechanical properties; therefore, a precise control and optimization of manufacturing parameters is required to ensure geometric fidelity. Furthermore, the complex relationship between process parameters and material properties in AM is not yet fully understood. Boursier Niutta et al. [ 161 ] emphasized that the interplay between factors such as laser power, scanning speed, and hatch spacing significantly influences the microstructure and, consequently, the mechanical properties of the fabricated lattice structures. This complexity, similarly encountered in other AM processes [ 82 , 162 , 163 ] necessitates comprehensive studies to develop optimized parameter sets tailored for specific lattice designs and materials.
+[p] Controversies also exist regarding the optimal design of lattice structures for AM. While some studies advocate for topology optimization to achieve lightweight yet strong structures, others point out the challenges in manufacturing the resulting complex geometries. The difficulties discussed by Top et al. [ 92 ] are in fabricating functionally graded lattice structures, particularly dimensional deviations in fine geometries. While design optimization strategies can lead to superior performance of lattice structures in general, the associated manufacturing issues, particularly for complex biomimetics design, often offset these benefits.
+[p] In conclusion, the optimization of additive manufacturing techniques for lattice structures remains a not fully developed research area. Addressing manufacturing defects, ensuring geometric accuracy, and deepening the understanding of process–structure–property relationships are clearly essential steps toward realizing the full potential of lattice structures and complex bio-inspired design for practical applications.
+[title] 7.3. Multi-Scale Experimental Validation
+[p] More extensive physical testing is required to validate numerical simulations and refine design principles for biometric lattices. Multi-scale experimental validation is crucial for understanding the behavior of biomimetic lattice structures across different length scales, from the microstructural level to the macroscopic performance. Current research often relies heavily on computational models, which, while powerful, require empirical validation to ensure accuracy and reliability. The importance of the validation and demonstrating experimental corroboration prevents models from failing to capture critical failure mechanisms inherent in complex lattice geometries. However, comprehensive multi-scale experimental studies are scarce, primarily due to the challenges associated with fabricating and testing specimens at varying scales. This gap leads to a limited understanding of scale-dependent behaviors, such as the transition from elastic to plastic deformation and the influence of microstructural defects on overall mechanical performance. Future research should focus on developing standardized multi-scale testing methodologies, using in situ high-resolution SEM and X-ray microtesting and nanomechanical testing. Advanced manufacturing devices to produce test specimens that accurately represent the hierarchical nature of biomimetic lattices with reduced defects are also required. Such efforts will enhance the manufacturing quality of lattice structures, predictive capability of computational models, and inform the design of more resilient structures and critical parts.
+[title] 7.4. Integration of Smart Materials and Scalability Weakness
+[p] The incorporation of shape-memory alloys [ 164 , 165 ], auxetic materials [ 5 , 89 , 166 ], and adaptive composites [ 2 ] could enhance the performance of biometric lattices in dynamic environments. Incorporating smart materials into biomimetic lattice structures offers the potential for adaptive and responsive systems capable of real-time performance optimization. Smart materials, such as shape memory alloys and piezoelectric composites, can provide functionalities such as self-healing, vibration damping, and adaptive stiffness. Despite these advantages, the integration of smart materials into lattice architectures remains underexplored. Demonstration of the potential of diagnostic capabilities of smart materials in detecting faults and cracks in structural health monitoring has shown progress [ 167 ]. However, challenges such as material compatibility, manufacturing complexities, and the need for reliable control mechanisms hindered widespread adoption [ 168 ]. Controversies also exist regarding the long-term durability and fatigue performance of smart materials within lattice structures, with some studies reporting degradation under cyclic loading conditions. The integration of piezoelectric materials into lattice structures can improve fatigue resistance by enabling self-healing mechanisms, which counteract damage accumulation under cyclic loading [ 167 ]. The piezoelectric effect allows these materials to generate electrical charges in response to mechanical stress, which can stimulate healing processes and delay crack propagation. However, activating self-healing mechanisms can introduce stress concentration points, potentially leading to new fatigue cracks. To mitigate this, ensuring uniform healing and material compatibility is essential. Advanced fabrication techniques, such as multi-material additive manufacturing, facilitate the seamless integration of piezoelectric components, minimizing the risk of stress concentration points. While piezoelectric-enabled self-healing shows promise for improving the fatigue life of lattice structures, further research is needed to optimize fabrication processes and control mechanisms. Future studies should focus on developing robust algorithms for self-healing activation and conducting long-term performance evaluations to ensure the durability and reliability of these adaptive systems.
+[p] Functionally graded lattices embedded with phase change materials (PCMs) present an opportunity for enhancing thermal insulation in aerospace applications. The integration of PCMs within metallic lattice structures allows for efficient thermal energy storage and temperature regulation, as the metallic framework enhances heat transfer to and from the PCM [ 169 , 170 , 171 ]. However, this approach introduces significant challenges in material compatibility and manufacturing precision. The overall thermal performance of PCM–lattice composites depends on the lattice topology, PCM distribution, and additive manufacturing tolerances [ 172 ]. Process-induced defects, such as dimensional inaccuracies and incomplete encapsulation of PCM, may lead to unintended thermal inconsistencies. Furthermore, existing semi-analytical models for these composites require extensive experimental validation to account for deviations in the manufactured structures [ 169 ]. Addressing these issues through advanced multi-material printing techniques and improved predictive modeling will be crucial for developing effective thermal management solutions in aerospace applications.
+[p] Concluding this section, the practical application of biomimetic lattice structures is often limited by challenges related to scalability and cost efficiency as it is a still-active field of research. While additive manufacturing enabled the production of complex lattice geometries, scaling these processes for large-scale applications remains challenging due to inherent fabrication time, cost, and manufacturing defects. Investigating cost-effective manufacturing approaches and scaling strategies will be crucial in transitioning biomimetic lattice structures from laboratory research to real-world applications.
+[title] 8. Conclusions
+[p] This work presents a systematic review of lattice structures, analyzing their classifications, properties, and applications. Lattice structures have broad industrial relevance, particularly in aerospace, biomedical engineering, and mechanical design, due to their high strength-to-weight ratio, energy absorption capabilities, and structural efficiency. Firstly, various types of lattice structures were classified and compared. Secondly, the mechanical behavior of these structures, including their stress distribution, deformation capacity, and energy absorption potential, was reviewed. Poisson’s ratio and topology optimization of lattice structures emerged as major research areas, with significant focus on strut-based architectures.
+[p] The reviewed works indicated that the biometric design of lattice structures presents substantial challenges, particularly in the areas of stress concentration, deformation predictability, and energy absorption under impact conditions. Current computational models, while effective for preliminary analysis, often fail to capture real-world mechanical behavior accurately. Discrepancies arise due to unaccounted manufacturing defects, residual stresses, and microstructural inconsistencies inherent in additive manufacturing processes.
+[p] Despite these challenges, significant progress has been made in recent years. Advanced manufacturing techniques, such as hybrid additive manufacturing and functionally graded lattice designs, enhanced mechanical reliability and customization capabilities. Notable research demonstrated improvements in hierarchical lattice structures, which exhibit superior stiffness and energy absorption compared to traditional designs. Studies also identified promising trends in integrating reinforcement mechanisms, such as node reinforcement strategies and multi-scale topology optimization, to improve mechanical stability. Furthermore, the development of smart and adaptive lattice structures, incorporating piezoelectric and shape memory materials, demonstrated potential for self-healing, real-time monitoring, and tunable mechanical responses. These advancements suggest promising directions for the next generation of biomimetic lattice materials.
+[title] 9. Future Research
+[p] Future research must address several key areas to fully unlock the potential of these structures. Firstly, the refinement of predictive computational models is essential. The integration of machine learning algorithms and AI-driven optimization techniques can significantly enhance the accuracy of lattice simulations by accounting for manufacturing defects, residual stresses, and multi-scale mechanical interactions. Secondly, improvements in manufacturing reliability remain a crucial focus. Reducing the high costs associated with advanced fabrication processes, minimizing variability in production quality, and developing scalable methods for mass production are necessary steps for broader industrial adoption. Thirdly, further investigation into novel material combinations and hybrid lattice structures can enhance mechanical performance while maintaining lightweight characteristics. This includes exploring high-entropy alloys, ceramic–metal composites, and bioinspired polymers.
+[p] The potential of multi-functional lattice structures also remains largely untapped. Future research should also focus on integrating thermal regulation, acoustic dampening, and impact resistance properties into a single lattice system. This could lead to revolutionary applications in space exploration, high-performance sports equipment, and biomedical implants. Additionally, the exploration of multi-scale experimental validation is critical for bridging the gap between theoretical predictions and real-world performance. Standardized testing protocols must be developed to assess mechanical reliability across different length scales. Finally, economic and environmental considerations must be addressed. The energy-intensive nature of additive manufacturing poses sustainability concerns, necessitating the development of more efficient production techniques. Cost-effective material sourcing and recycling strategies for lattice structures should also be explored to improve the commercial viability of these materials. In conclusion, biomimetic lattice structures hold immense potential for revolutionizing multiple engineering fields. While notable progress has been achieved, challenges remain in refining computational accuracy, manufacturing scalability, and material efficiency. Through targeted research in these domains, the next generation of lattice materials can be designed for superior mechanical performance, cost-effectiveness, and sustainability, leading to widespread real-world applications.
+[fn-group] Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+[p] Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+[title] Conflicts of Interest
+[p] The authors declare that they have no competing/financial conflict of interests in this paper.
+[title] References
+[label] 1.
+[person-group] Yin H. Zhang W. Zhu L. Meng F. Liu J. Wen G.
+[article-title] Review on Lattice Structures for Energy Absorption Properties
+[label] 2.
+[person-group] Garrido C. Pincheira G. Valle R. Fernández J. Tuninetti V.
+[article-title] Plastic Deformation Behavior and Energy Absorption Performance of a Composite Metamaterial Based on Asymmetric Auxetic Lattices
+[label] 3.
+[person-group] Bustos F. Hinojosa J. Olivos A.
+[article-title] Numerical Characterization and Experimental Validation of Steel Plate Shear Yielding Damper
+[label] 4.
+[person-group] Ríos I. Martínez A. Saggionetto E. Mertens A. Duchêne L. Habraken A.M. Tuninetti V.
+[article-title] Numerical Modeling of the Compressive Behavior of 316L Body-Centered Cubic Lattice Structures
+[label] 5.
+[person-group] Valle R. Pincheira G. Tuninetti V. Garrido C. Treviño C. Morales J.
+[article-title] Evaluation of the Orthotropic Behavior in an Auxetic Structure Based on a Novel Design Parameter of a Square Cell with Re-Entrant Struts
+[label] 6.
+[person-group] Valle R. Pincheira G. Tuninetti V. Fernandez E. Uribe-Lam E.
+[article-title] Design and Characterization of Asymmetric Cell Structure of Auxetic Material for Predictable Directional Mechanical Response
+[label] 7.
+[person-group] Hindi S.S.Z. Abohassan R.A.
+[article-title] Cellulose Triacetate Synthesis from Cellulosic Wastes by Heterogeneous Reactions
+[label] 8.
+[person-group] Liao C. Tian Y. Xu W. Zhang J. Sun Z. Liu Z.
+[article-title] Cushioning Performance of the Biomimetic Cobweb Cushioning Silicone Pad
+[label] 9.
+[person-group] Dara A. Bahubalendruni M.V.A.R. Johnney Mertens A. Balamurali G.
+[article-title] Numerical and Experimental Investigations of Novel Nature Inspired Open Lattice Cellular Structures for Enhanced Stiffness and Specific Energy Absorption
+[label] 10.
+[person-group] Gibson L.J. Ashby M.F.
+[label] 11.
+[person-group] Ataollahi S.
+[article-title] A Review on Additive Manufacturing of Lattice Structures in Tissue Engineering
+[label] 12.
+[person-group] Bernard A.R. ElSayed M.S.A.
+[article-title] Design, Manufacturing, and Analysis of Periodic Three-Dimensional Cellular Materials for Energy Absorption Applications: A Critical Review
+[label] 13.
+[person-group] Avalle M.
+[article-title] A Generic Model to Assess the Efficiency Analysis of Cellular Foams
+[label] 14.
+[person-group] Yang B. Zuo Y. Chang Z.
+[article-title] Evaluation of Energy Absorption Capabilities of Polyethylene Foam under Impact Deformation
+[label] 15.
+[person-group] Lin W. Sundén B. Yuan J.
+[article-title] A Performance Analysis of Porous Graphite Foam Heat Exchangers in Vehicles
+[label] 16.
+[person-group] Zheng H. Li Y. He D. Wen P. Yan S.
+[article-title] High-Performance Flexible Piezoelectric Sensors Based on Honeycomb Graphene Macro-Film Exploiting Auxetic Mechanical Property
+[label] 17.
+[person-group] Kaur I. Aider Y. Nithyanandam K. Singh P.
+[article-title] Thermal-Hydraulic Performance of Additively Manufactured Lattices for Gas Turbine Blade Trailing Edge Cooling
+[label] 18.
+[person-group] Dhote G.M. Selvaraj K. Jain A. Rajendran S.
+[article-title] Nature Inspires Biomimetic Robots to Build Lattice Structures of Unprecedented Strength
+[label] 19.
+[person-group] Großmann A. Gosmann J. Mittelstedt C.
+[article-title] Lightweight Lattice Structures in Selective Laser Melting: Design, Fabrication and Mechanical Properties
+[label] 20.
+[person-group] Khan N. Riccio A.
+[article-title] A Systematic Review of Design for Additive Manufacturing of Aerospace Lattice Structures: Current Trends and Future Directions
+[label] 21.
+[person-group] Aslan B. Yıldız A.R.
+[article-title] Optimum Design of Automobile Components Using Lattice Structures for Additive Manufacturing
+[label] 22.
+[person-group] Armanfar A. Alper Tasmektepligil A. Kilic R.T. Demir S. Cam S. Karafi Y. El Majd B.A. Gunpinar E.
+[article-title] Embedding Lattice Structures into Ship Hulls for Structural Optimization and Additive Manufacturing
+[label] 23.
+[person-group] Nogueira P. Lopes P. Oliveira L. Alves J.L. Magrinho J.P.G. de Deus A.M. Vaz M.F. Silva M.B.
+[article-title] Evaluation of Lattice Structures for Medical Implants: A Study on the Mechanical Properties of Various Unit Cell Types
+[label] 24.
+[person-group] Zechmeister C. Gil Pérez M. Dambrosio N. Knippers J. Menges A.
+[article-title] Extension of Computational Co-Design Methods for Modular, Prefabricated Composite Building Components Using Bio-Based Material Systems
+[label] 25.
+[person-group] Mahmoud D. Elbestawi M.A.
+[article-title] Lattice Structures and Functionally Graded Materials Applications in Additive Manufacturing of Orthopedic Implants: A Review
+[label] 26.
+[person-group] Tuninetti V. Forcael D. Valenzuela M. Martínez A. Ávila A. Medina C. Pincheira G. Salas A. Oñate A. Duchêne L.
+[article-title] Assessing Feed-Forward Backpropagation Artificial Neural Networks for Strain-Rate-Sensitive Mechanical Modeling
+[label] 27.
+[person-group] Tuninetti V. Sepúlveda H. Beecher C. Rojas-Ulloa C. Oñate A. Medina C. Valenzuela M.
+[article-title] A Combined Experimental and Numerical Calibration Approach for Modeling the Performance of Aerospace-Grade Titanium Alloy Products
+[label] 28.
+[person-group] Tuninetti V. Fuentes G. Oñate A. Narayan S. Celentano D. García-Herrera C. Menacer B. Pincheira G. Garrido C. Valle R.
+[article-title] Computational Shape Design Optimization of Femoral Implants: Towards Efficient Forging Manufacturing
+[label] 29.
+[person-group] Feng J. Liu B. Lin Z. Fu J.
+[article-title] Isotropic Octet-Truss Lattice Structure Design and Anisotropy Control Strategies for Implant Application
+[label] 30.
+[person-group] Zhang X.Z. Leary M. Tang H.P. Song T. Qian M.
+[article-title] Selective Electron Beam Manufactured Ti-6Al-4V Lattice Structures for Orthopedic Implant Applications: Current Status and Outstanding Challenges
+[label] 31.
+[person-group] Rilling S. Ríos I. Gómez Á. Valenzuela M. Oñate A. Tuninetti V.
+[article-title] Optimized Infill Density through Topological Optimization Increases Strength of Additively Manufactured Porous Polylactic Acid
+[label] 32.
+[person-group] Cheung K.C. Gershenfeld N.
+[article-title] Reversibly Assembled Cellular Composite Materials
+[label] 33.
+[person-group] Hu Z.
+[article-title] Biomimetic Design and Topology Optimization of Discontinuous Carbon Fiber-Reinforced Composite Lattice Structures
+[label] 34.
+[person-group] Zhang D. Wang J.
+[article-title] Porous Material Energy Absorbing Structure Based on Spider Web Biomimetic Structure
+[label] 35.
+[person-group] Wang S. Shi Z. Liu L. Huang Z. Li Z. Liu J. Hao Y.
+[article-title] Honeycomb Structure Is Promising for the Repair of Human Bone Defects
+[label] 36.
+[person-group] Xu L. Ruan Q. Shen Q. Xi L. Gao J. Li Y.
+[article-title] Optimization Design of Lattice Structures in Internal Cooling Channel with Variable Aspect Ratio of Gas Turbine Blade
+[label] 37.
+[person-group] Li X. Zhao M. Yu X. Wei Chua J. Yang Y. Lim K.M. Zhai W.
+[article-title] Multifunctional and Customizable Lattice Structures for Simultaneous Sound Insulation and Structural Applications
+[label] 38.
+[person-group] Zou L. Zhang A. Liu Z. Du P. Guo Y.
+[article-title] The Sound Absorption Performance of Laser-Sintered Composite Biomimetic Wood Porous Structures
+[label] 39.
+[person-group] Miao X. Hu J. Xu Y. Su J. Jing Y.
+[article-title] Review on Mechanical Properties of Metal Lattice Structures
+[label] 40.
+[person-group] McDonnell B. Errico V. Posa P. Angelastro A. Furman A. O’Hara E. Campanelli S.L. Harrison N.
+[article-title] Bi-Metallic Lattice Structures Manufactured via an Intralayer Multi-Material Powder Bed Fusion Method
+[label] 41.
+[person-group] Yin H. Meng F. Zhu L. Wen G.
+[article-title] Optimization Design of a Novel Hybrid Hierarchical Cellular Structure for Crashworthiness
+[label] 42.
+[person-group] Zhang J. Xie Y. Li Z. Ye G. Zhang C. Wang T. Wang L.
+[article-title] Comparison of Out-of-Plane Compression Performance of Cellular Structures with Different Configuration: Hexagon, Re-Entrant, Chirality
+[label] 43.
+[person-group] Ghannadpour S.A.M. Mahmoudi M. Hossein Nedjad K.
+[article-title] Structural Behavior of 3D-Printed Sandwich Beams with Strut-Based Lattice Core: Experimental and Numerical Study
+[label] 44.
+[person-group] Nazir A. Hussain S. Ali H.M. Waqar S.
+[article-title] Design and Mechanical Performance of Nature-Inspired Novel Hybrid Triply Periodic Minimal Surface Lattice Structures Fabricated Using Material Extrusion
+[label] 45.
+[person-group] Babaee S. Jahromi B.H. Ajdari A. Nayeb-Hashemi H. Vaziri A.
+[article-title] Mechanical Properties of Open-Cell Rhombic Dodecahedron Cellular Structures
+[label] 46.
+[person-group] Chen L.-Y. Liang S.-X. Liu Y. Zhang L.-C.
+[article-title] Additive Manufacturing of Metallic Lattice Structures: Unconstrained Design, Accurate Fabrication, Fascinated Performances, and Challenges
+[label] 47.
+[person-group] Chen J.K. Wu M.W. Cheng T.L. Chiang P.H.
+[article-title] Continuous Compression Behaviors of Selective Laser Melting Ti-6Al-4V Alloy with Cuboctahedron Cellular Structures
+[label] 48.
+[person-group] Guo S. Teng Z. Kitazono K.
+[article-title] Excellent Compression Strength and Energy Absorption of Additively Manufactured Porous Titanium with Trapezo-Rhombic Dodecahedron Cell
+[label] 49.
+[person-group] Guo S. Zhao R. Li B. Zhang G. Yang D. Yue X. Guo X. Tang H. Zhang F.
+[article-title] A Gradient Disordered Cellular Porous Ti-6Al-4V Alloy Fabricated by Powder Bed Fusion with High Energy Absorption and Low Anisotropy
+[label] 50.
+[person-group] Rahimi S. Asghari M.
+[article-title] Design and Evaluation of Two Proposed Hybrid FCC-BCC Lattice Structures for Enhanced Mechanical Performance
+[label] 51.
+[person-group] Wang Z. Jiang X. Yang G. Song B. Sha H.
+[article-title] Design and Mechanical Performance Analysis of T-BCC Lattice Structures
+[label] 52.
+[person-group] Cheng Z. Zhang X. Yan K. Zhao Y. Cui J.
+[article-title] An Improved BCC Lattice Structure for Vibration Isolation in Extreme Environment
+[label] 53.
+[person-group] Kokil-Shah S. Sur A. Shah M. Darvekar S.K.
+[article-title] Performance Prediction of Different BCC Lattice Structures under Static Loading: An Experimental Approach
+[label] 54.
+[person-group] Zhao M. Zhang D.Z. Li Z. Zhang T. Zhou H. Ren Z.
+[article-title] Design, Mechanical Properties, and Optimization of BCC Lattice Structures with Taper Struts
+[label] 55.
+[person-group] Liu C. Ni R. Ji K. Zhao A. Sun X. Wu H.
+[article-title] Improving Mechanical Properties of Lattice Structures Using Nonuniform Hollow Struts
+[label] 56.
+[person-group] Cardeña A. Sancho R. Barba D. Gálvez F.
+[article-title] Dynamic Behaviour of Additively Manufactured Ti6Al4V BCC Lattice-Based Structures
+[label] 57.
+[person-group] Cao X. Duan S. Liang J. Wen W. Fang D.
+[article-title] Mechanical Properties of an Improved 3D-Printed Rhombic Dodecahedron Stainless Steel Lattice Structure of Variable Cross Section
+[label] 58.
+[person-group] Lei H.Y. Li J.R. Xu Z.J. Wang Q.H.
+[article-title] Parametric Design of Voronoi-Based Lattice Porous Structures
+[label] 59.
+[person-group] Zou S. Gong H. Gao J.
+[article-title] Additively Manufactured Multilevel Voronoi-Lattice Scaffolds with Bonelike Mechanical Properties
+[label] 60.
+[person-group] Han C. Wang Y. Wang Z. Dong Z. Li K. Song C. Cai C. Yan X. Yang Y. Wang D.
+[article-title] Enhancing Mechanical Properties of Additively Manufactured Voronoi-Based Architected Metamaterials via a Lattice-Inspired Design Strategy
+[label] 61.
+[person-group] Bregoli C. Fiocchi J. Mehrpouya M. Vergani L.M. Tuissi A. Biffi C.A.
+[article-title] Mechanical Response of LPBFed TI64 Thickness Graded Voronoi Lattice Structures
+[label] 62.
+[person-group] Qi D. Yu H. Liu M. Huang H. Xu S. Xia Y. Qian G. Wu W.
+[article-title] Mechanical Behaviors of SLM Additive Manufactured Octet-Truss and Truncated-Octahedron Lattice Structures with Uniform and Taper Beams
+[label] 63.
+[person-group] Saremian R. Badrossamay M. Foroozmehr E. Kadkhodaei M. Forooghi F.
+[article-title] Experimental and Numerical Investigation on Lattice Structures Fabricated by Selective Laser Melting Process under Quasi-Static and Dynamic Loadings
+[label] 64.
+[person-group] Di Caprio F. Franchitti S. Borrelli R. Bellini C. Di Cocco V. Sorrentino L.
+[article-title] Ti-6Al-4V Octet-Truss Lattice Structures under Bending Load Conditions: Numerical and Experimental Results
+[label] 65.
+[person-group] Arsentev M. Topalov E. Balabanov S. Sysoev E. Shulga I. Akhmatnabiev M. Sychov M. Skorb E. Nosonovsky M.
+[article-title] Crystal-Inspired Cellular Metamaterials and Triply Periodic Minimal Surfaces
+[label] 66.
+[person-group] Khanna P. Sood S. Mishra P. Bharadwaj V. Aggarwal A. Singh S.J.
+[article-title] Analysis of Compression and Energy Absorption Behaviour of SLM Printed AlSi10Mg Triply Periodic Minimal Surface Lattice Structures
+[label] 67.
+[person-group] Araghi M. Nayebi A. Rokhgireh H.
+[article-title] Laser Powder Bed Fusion Manufactured TPMS Cellular Structures: Failure Modeling by Using Initial Damage Concept and Continuum Damage Mechanics Model
+[label] 68.
+[person-group] Novak N. Borovinšek M. Al-Ketan O. Ren Z. Vesenjak M.
+[article-title] Impact and Blast Resistance of Uniform and Graded Sandwich Panels with TPMS Cellular Structures
+[label] 69.
+[person-group] Zhang L. Hu Z. Wang M.Y. Feih S.
+[article-title] Hierarchical Sheet Triply Periodic Minimal Surface Lattices: Design, Geometric and Mechanical Performance
+[label] 70.
+[person-group] Zhao M. Li X. Zhang D.Z. Zhai W.
+[article-title] TPMS-Based Interpenetrating Lattice Structures: Design, Mechanical Properties and Multiscale Optimization
+[label] 71.
+[person-group] Guo X. Ding J. Li X. Qu S. Song X. Fuh J.Y.H. Lu W.F. Zhai W.
+[article-title] Enhancement in the Mechanical Behaviour of a Schwarz Primitive Periodic Minimal Surface Lattice Structure Design
+[label] 72.
+[person-group] Bustos F. Hinojosa J. Tuninetti V.
+[article-title] Computational Comparison of Performance of Different Steel Plate Shear Yielding Dampers
+[label] 73.
+[person-group] Carneiro V.H. Rawson S.D. Puga H. Meireles J. Withers P.J.
+[article-title] Additive Manufacturing Assisted Investment Casting: A Low-Cost Method to Fabricate Periodic Metallic Cellular Lattices
+[label] 74.
+[person-group] Luukkonen T. Yliniemi J. Sreenivasan H. Ohenoja K. Finnilä M. Franchin G. Colombo P.
+[article-title] Ag- or Cu-Modified Geopolymer Filters for Water Treatment Manufactured by 3D Printing, Direct Foaming, or Granulation
+[label] 75.
+[person-group] Kang K.-J.
+[article-title] Wire-Woven Cellular Metals: The Present and Future
+[label] 76.
+[person-group] Li Y. Yang C. Zhao H. Qu S. Li X. Li Y.
+[article-title] New Developments of Ti-Based Alloys for Biomedical Applications
+[label] 77.
+[person-group] Richard C.T. Kwok T.H.
+[article-title] Analysis and Design of Lattice Structures for Rapid-Investment Casting
+[label] 78.
+[person-group] Dong G. Tang Y. Zhao Y.F.
+[article-title] A Survey of Modeling of Lattice Structures Fabricated by Additive Manufacturing
+[label] 79.
+[person-group] Echeta I. Feng X. Dutton B. Leach R. Piano S.
+[article-title] Review of Defects in Lattice Structures Manufactured by Powder Bed Fusion
+[label] 80.
+[person-group] Melancon D. Bagheri Z.S. Johnston R.B. Liu L. Tanzer M. Pasini D.
+[article-title] Mechanical Characterization of Structurally Porous Biomaterials Built via Additive Manufacturing: Experiments, Predictive Models, and Design Maps for Load-Bearing Bone Replacement Implants
+[label] 81.
+[person-group] Decker T. Kedziora S.
+[article-title] Optimizing the Thickness of Functionally Graded Lattice Structures for High-Performance Energy Absorption: A Case Study Based on a Bicycle Helmet
+[label] 82.
+[person-group] Jardin R.T. Tuninetti V. Tchuindjang J.T. Duchêne L. Hashemi N. Tran H.S. Carrus R. Mertens A. Habraken A.M.
+[article-title] Optimizing Laser Power of Directed Energy Deposition Process for Homogeneous AISI M4 Steel Microstructure
+[label] 83.
+[person-group] Liu Y. Shan Z. Yang X. Jiao H. Huang W.
+[article-title] Effect of Scanning Strategies on the Microstructure and Mechanical Properties of Ti-22Al-25Nb Alloy Fabricated through Selective Laser Melting
+[label] 84.
+[person-group] Kim M. Han S.J. Kang H.S. Bang G.B. Lee T.W. Kim G.H. Kim W.R. Sung S. Kwon O. Kim H.G.
+[article-title] Optimization of Hatch Spacing for Improved Build Rate and High Density Preservation in Laser Powder Bed Fusion of Pure Titanium
+[label] 85.
+[person-group] Van Hooreweder B. Apers Y. Lietaert K. Kruth J.-P.
+[article-title] Improving the Fatigue Performance of Porous Metallic Biomaterials Produced by Selective Laser Melting
+[label] 86.
+[person-group] Melle D. Pessard E. Morel F. Bellett D. Adamski F. Billardon R.
+[article-title] Effect of Chemical Etching Time on the Fatigue Behavior of Ti-6Al-4V Produced by Laser Powder Bed Fusion
+[label] 87.
+[person-group] Adelmann B. Hellmann R.
+[article-title] Mechanical Properties of LPBF-Built Titanium Lattice Structures—A Comparative Study of As-Built and Hot Isostatic Pressed Structures for Medical Implants
+[label] 88.
+[person-group] Liu F. Chen M. Liu S. Xiang Z. Huang S. Lim E.G. Zhang S.
+[article-title] Stress-Driven Generative Design and Numerical Assessment of Customized Additive Manufactured Lattice Structures
+[label] 89.
+[person-group] Ríos I. Garrido C. Pincheira G. Tuninetti V.
+[article-title] Challenges of Compression Test Simulations of a Resin-Filled Auxetic Polylactic Acid Structure
+[person-group] Saavedra Flores E.I. Astroza R. Das R.
+[label] 90.
+[person-group] Wu B. Chen Q. Liu F. Chen M. Lu Y. Jiang D. Yi Y.
+[article-title] Study on Dynamic Mechanics of Node-Enhanced Graded Lattice Structure and Application Optimization in Automobile Energy Absorbing Box
+[label] 91.
+[person-group] Wang M. Zhang J. Wang W.
+[article-title] Compression and Deformation Behaviors of Hierarchical Circular-Cell Lattice Structure with Enhanced Mechanical Properties and Energy Absorption Capacity
+[label] 92.
+[person-group] Top N. Şahin İ. Gökçe H.
+[article-title] The Mechanical Properties of Functionally Graded Lattice Structures Derived Using Computer-Aided Design for Additive Manufacturing
+[label] 93.
+[person-group] Park S.J. Lee J.H. Yang J. Moon S.K. Son Y. Park J.
+[article-title] Enhanced Energy Absorption of Additive-Manufactured Ti-6Al-4V Parts via Hybrid Lattice Structures
+[label] 94.
+[person-group] Al Nashar M. Sutradhar A.
+[article-title] Design of Hierarchical Architected Lattices for Enhanced Energy Absorption
+[label] 95.
+[person-group] Guo Z. Yang F. Li L. Wu J.
+[article-title] Bio-Inspired Curved-Elliptical Lattice Structures for Enhanced Mechanical Performance and Deformation Stability
+[label] 96.
+[person-group] He Q. Feng J. Zhou H.
+[article-title] A Numerical Study on the In-Plane Dynamic Crushing of Self-Similar Hierarchical Honeycombs
+[label] 97.
+[person-group] Zhang W. Yin S. Yu T.X. Xu J.
+[article-title] Crushing Resistance and Energy Absorption of Pomelo Peel Inspired Hierarchical Honeycomb
+[label] 98.
+[person-group] Lu Q. Qi D. Li Y. Xiao D. Wu W.
+[article-title] Impact Energy Absorption Performances of Ordinary and Hierarchical Chiral Structures
+[label] 99.
+[person-group] Habib F.N. Iovenitti P. Masood S.H. Nikzad M.
+[article-title] Fabrication of Polymeric Lattice Structures for Optimum Energy Absorption Using Multi Jet Fusion Technology
+[label] 100.
+[person-group] Yin H. Huang X. Scarpa F. Wen G. Chen Y. Zhang C.
+[article-title] In-Plane Crashworthiness of Bio-Inspired Hierarchical Honeycombs
+[label] 101.
+[person-group] Zhang H. Wang X. Shi Z. Xue J. Han F.
+[article-title] Compressive and Energy Absorption Properties of Pyramidal Lattice Structures by Various Preparation Methods
+[label] 102.
+[person-group] Sari A. Askar S. Rodriguez-Benites C. Rajabovich T.Y.
+[article-title] Machine Learning-Aided Examination of Energy Absorption and Mechanical Properties in Steel Lattice Structures
+[label] 103.
+[person-group] Rahman H. Yarali E. Zolfagharian A. Serjouei A. Bodaghi M.
+[article-title] Energy Absorption and Mechanical Performance of Functionally Graded Soft–Hard Lattice Structures
+[label] 104.
+[person-group] Li Y. Jiang D. Zhao R. Wang X. Wang L. Zhang L.C.
+[article-title] High Mechanical Performance of Lattice Structures Fabricated by Additive Manufacturing
+[label] 105.
+[person-group] Almesmari A. Alagha A.N. Naji M.M. Sheikh-Ahmad J. Jarrar F.
+[article-title] Recent Advancements in Design Optimization of Lattice-Structured Materials
+[label] 106.
+[person-group] Zheng M. Ghabraie K. Yang Y. Elambasseril J. Xu W. Wang Y.
+[article-title] Quantitative Surface Characterisation and Stress Concentration of Additively Manufactured NiTi Lattice Struts
+[label] 107.
+[person-group] McDonnell B. O’Hara E.M. Harrison N.M.
+[article-title] Simulation-Driven-Design of Metal Lattice Structures for a Target Stress–Strain Curve
+[label] 108.
+[person-group] Liu Z. Zhao R. Tao C. Wang Y. Liang X.
+[article-title] Mechanical Performance of a Node-Reinforced Body-Centered Cubic Lattice Structure: An Equal-Strength Concept Design
+[label] 109.
+[person-group] Dara A. Mertens A.J. Gunji B. Bahubalendruni M.V.A.R.
+[article-title] Quasi-Static and Dynamic Response of Open Lattice Structures for Enhanced Plateau Stresses: Simulation and Experiment Validation
+[label] 110.
+[person-group] Yang C. Shahverdi Moghaddam H. Keshavanarayana S.R. Horner A.L.
+[article-title] An Analytical Approach to Characterize Uniaxial In-Plane Responses of Commercial Hexagonal Honeycomb Core under Large Deformations
+[label] 111.
+[person-group] Araghi M. Rokhgireh H. Nayebi A.
+[article-title] Experimental and FEM Investigation of BCC Lattice Structure under Compression Test by Using Continuum Damage Mechanics with Micro-Defect Closure Effect
+[label] 112.
+[person-group] Doodi R. Gunji B.M.
+[article-title] An Experimental and Numerical Investigation on the Performance of Novel Hybrid Bio-Inspired 3D Printed Lattice Structures for Stiffness and Energy Absorption Applications
+[label] 113.
+[person-group] Bruggeman K. Klingbeil N. Palazotto A.
+[article-title] Residual Stress Generation in Additive Manufacturing of Complex Lattice Geometries
+[label] 114.
+[person-group] Onyibo E.C. Gazioglu A. Ahmed A.A.M. Ameer A.A.A. Abdelrahman M.E.B. Oladipupo O.A. Sarkon G.K. Sahmani S. Safaei B.
+[article-title] Experimental and Numerical Investigations on Uniaxial-Stress Ductility Failure of Additive Manufactured Lattice Structures Based on Frequency Fatigue Technique
+[label] 115.
+[person-group] Ge J. Song Y. Chen Z. Zhuo Y. Wei T. Ge C. Cheng Y. Liu M. Jia Q.
+[article-title] Effect of Geometrical Parameters on the Mechanical Performance of Bamboo-Inspired Gradient Hollow-Strut Octet Lattice Structure Fabricated by Additive Manufacturing
+[label] 116.
+[person-group] Lee G. Jeong S.G. Kwon J. Ahn S.Y. SaGong M.J. Lee K.-A. Kim H.S.
+[article-title] Shear Deformation Behavior of Additively Manufactured 316L Stainless Steel Lattice Structures
+[label] 117.
+[person-group] Patel B.H. Pandey P.M.
+[article-title] Design, Manufacturing, and Deformation Behavior of Novel Bio-Inspired Lattice Structures with Arc-Shaped Strut Configurations
+[label] 118.
+[person-group] Kladovasilakis N. Tsongas K. Tzetzis D.
+[article-title] Finite Element Analysis of Orthopedic Hip Implant with Functionally Graded Bioinspired Lattice Structures
+[label] 119.
+[person-group] Sienkiewicz J. Płatek P. Jiang F. Sun X. Rusinek A.
+[article-title] Investigations on the Mechanical Response of Gradient Lattice Structures Manufactured via Slm
+[label] 120.
+[person-group] Chen L. Che J. Liang S. Wang Y.
+[article-title] Multiscale Topology Optimization of Gradient Lattice Structure Based on Volume Parametric Modeling
+[label] 121.
+[person-group] Pan C. Han Y. Lu J.
+[article-title] Design and Optimization of Lattice Structures: A Review
+[label] 122.
+[person-group] Paudel A.C. Doranga S. Li Y. Khanal M.
+[article-title] System Identification and Dynamic Analysis of the Propulsion Shaft Systems Using Response Surface Optimization Technique
+[label] 123.
+[person-group] Zhang X. Zhou H. Shi W. Zeng F. Zeng H. Chen G.
+[article-title] Vibration Tests of 3D Printed Satellite Structure Made of Lattice Sandwich Panels
+[label] 124.
+[person-group] Gongora A.E. Friedman C. Newton D.K. Yee T.D. Doorenbos Z. Giera B. Duoss E.B. Han T.Y.J. Sullivan K. Rodriguez J.N.
+[article-title] Accelerating the Design of Lattice Structures Using Machine Learning
+[label] 125.
+[person-group] Liu W. Xu G. Fan W. Lyu M. Xia Z.
+[article-title] Machine-Learning-Based Characterization and Inverse Design of Metamaterials
+[label] 126.
+[person-group] Zhao M. Li X. Yan X. Zhou N. Pang B. Peng B. Zeng Z.
+[article-title] Machine Learning Accelerated Design of Lattice Metamaterials for Customizable Energy Absorption
+[label] 127.
+[person-group] Lee S. Zhang Z. Gu G.X.
+[article-title] Deep Learning Accelerated Design of Mechanically Efficient Architected Materials
+[label] 128.
+[person-group] Garland A.P. White B.C. Jensen S.C. Boyce B.L.
+[article-title] Pragmatic Generative Optimization of Novel Structural Lattice Metamaterials with Machine Learning
+[label] 129.
+[person-group] Challapalli A. Li G.
+[article-title] Machine Learning Assisted Design of New Lattice Core for Sandwich Structures with Superior Load Carrying Capacity
+[label] 130.
+[person-group] Teimouri A. Challapalli A. Konlan J. Li G.
+[article-title] Machine Learning Assisted Design and Optimization of Plate-Lattice Structures with Superior Specific Recovery Force
+[label] 131.
+[person-group] Wu C. Luo J. Zhong J. Xu Y. Wan B. Huang W. Fang J. Steven G.P. Sun G. Li Q.
+[article-title] Topology Optimisation for Design and Additive Manufacturing of Functionally Graded Lattice Structures Using Derivative-Aware Machine Learning Algorithms
+[label] 132.
+[person-group] Oñate A. Sanhueza J.P. Zegpi D. Tuninetti V. Ramirez J. Medina C. Melendrez M. Rojas D.
+[article-title] Supervised Machine Learning-Based Multi-Class Phase Prediction in High-Entropy Alloys Using Robust Databases
+[label] 133.
+[person-group] Doodi R. Gunji B.M.
+[article-title] Prediction and Experimental Validation Approach to Improve Performance of Novel Hybrid Bio-Inspired 3D Printed Lattice Structures Using Artificial Neural Networks
+[label] 134.
+[person-group] Wan X. Xiao Z. Tian Y. Chen M. Liu F. Wang D. Liu Y. Bartolo P.J.D.S. Yan C. Shi Y.
+[article-title] Recent Advances in 4D Printing of Advanced Materials and Structures for Functional Applications
+[label] 135.
+[person-group] Teimouri M. Mahbod M. Asgari M.
+[article-title] Topology-Optimized Hybrid Solid-Lattice Structures for Efficient Mechanical Performance
+[label] 136.
+[person-group] Jared B.H. Aguilo M.A. Beghini L.L. Boyce B.L. Clark B.W. Cook A. Kaehr B.J. Robbins J.
+[article-title] Additive Manufacturing: Toward Holistic Design
+[label] 137.
+[person-group] Cibrario L. Gastaldi C. Delprete C. Cozza I.F.
+[article-title] Mechanical Design of Lattice Metamaterials: A Multiscale Homogenization-Based Operational Procedure
+[label] 138.
+[person-group] Costa M.R. Sohouli A. Suleman A.
+[article-title] Multi-Scale and Multi-Material Topology Optimization of Gradient Lattice Structures Using Surrogate Models
+[label] 139.
+[person-group] Ntintakis I. Stavroulakis G.E.
+[article-title] Infill Microstructures for Additive Manufacturing
+[label] 140.
+[person-group] Fu J. Shu Z. Gao L. Zhou X.
+[article-title] A Hybrid Level Set Method for the Topology Optimization of Functionally Graded Structures
+[label] 141.
+[person-group] Vigliotti A. Pasini D.
+[article-title] Structural Optimization of Lattice Materials
+[label] 142.
+[person-group] Lee D. Chen W. Wang L. Chan Y.C. Chen W.
+[article-title] Data-Driven Design for Metamaterials and Multiscale Systems: A Review
+[label] 143.
+[person-group] Zargarian A. Esfahanian M. Kadkhodapour J. Ziaei-Rad S. Zamani D.
+[article-title] On the Fatigue Behavior of Additive Manufactured Lattice Structures
+[label] 144.
+[person-group] Zhu Y. Deng J. Xiong W. You T. Zhou W.
+[article-title] Koch Hierarchical Honeycomb: A Fractal-Based Design for Enhanced Mechanical Performance and Energy Absorption
+[label] 145.
+[person-group] McCracken A. Sadeghian P.
+[article-title] Corrugated Cardboard Core Sandwich Beams with Bio-Based Flax Fiber Composite Skins
+[label] 146.
+[person-group] Oliveira P.R. May M. Panzera T.H. Hiermaier S.
+[article-title] Bio-Based/Green Sandwich Structures: A Review
+[label] 147.
+[person-group] Wang Z. Jing L. Ning J. Zhao L.
+[article-title] The Structural Response of Clamped Sandwich Beams Subjected to Impact Loading
+[label] 148.
+[person-group] Choudhry N.K. Bankar S.R. Panda B. Singh H.
+[article-title] Experimental and Numerical Analysis of the Bending Behavior of 3D Printed Modified Auxetic Sandwich Structures
+[label] 149.
+[person-group] Zhang J. Lu G. You Z.
+[article-title] Large Deformation and Energy Absorption of Additively Manufactured Auxetic Materials and Structures: A Review
+[label] 150.
+[person-group] Singh P. Sheikh J. Behera B.K.
+[article-title] Metal-Faced Sandwich Composite Panels: A Review
+[label] 151.
+[person-group] Smardzewski J. Wojciechowski K.W.
+[article-title] Response of Wood-Based Sandwich Beams with Three-Dimensional Lattice Core
+[label] 152.
+[person-group] Amendola A. Fraternali F.
+[article-title] Incremental Auxetic Response of Composite Lattices under Isotropic Prestress
+[label] 153.
+[person-group] Yang D.U. Lee S. Huang F.Y.
+[article-title] Geometric Effects on Micropolar Elastic Honeycomb Structure with Negative Poisson’s Ratio Using the Finite Element Method
+[label] 154.
+[person-group] Zhang B. Lian Y. Li M.J. Wang C. Gao R.
+[article-title] Mechanical Characterization of Lattice Structures Fabricated by Selective Laser Melting via an Image-Based Finite Cell Method with a Damage Model
+[label] 155.
+[person-group] Rojas-Ulloa C. Tuninetti V. Sepúlveda H. Betaieb E. Pincheira G. Gilles G. Duchêne L. Habraken A.M.
+[article-title] Accurate Numerical Prediction of Ductile Fracture and Micromechanical Damage Evolution for Ti6Al4V Alloy
+[label] 156.
+[person-group] Oñate Á. Torres E. Olave D. Ramírez J. Medina C. Sanhueza J.P. Melendrez M. Tuninetti V. Rojas D.
+[article-title] Exploring the Impact of Cooling Rate on Microstructural Features, Mechanical Properties, and Corrosion Resistance of a Novel Nb-Stabilized Super Duplex Stainless Steel in Shielded Metal Arc Welding
+[label] 157.
+[person-group] Li Y. Li J. Jiang S. Zhong C. Zhao C. Jiao Y. Shen J. Chen H. Ye M. Zhou J.
+[article-title] The Design of Strut/TPMS-Based Pore Geometries in Bioceramic Scaffolds Guiding Osteogenesis and Angiogenesis in Bone Regeneration
+[label] 158.
+[person-group] Albertini F. Dirrenberger J. Sollogoub C. Maconachie T. Leary M. Molotnikov A.
+[article-title] Experimental and Computational Analysis of the Mechanical Properties of Composite Auxetic Lattice Structures
+[label] 159.
+[person-group] Utzeri M. Sasso M. Deshpande V.S. Kumar S.
+[article-title] Multiscale Experiments and Predictive Modeling for Failure Mitigation in Additive Manufacturing of Lattices
+[label] 160.
+[person-group] Bai J. Li M. Shen J.
+[article-title] Prediction of Mechanical Properties of Lattice Structures: An Application of Artificial Neural Networks Algorithms
+[label] 161.
+[person-group] Boursier Niutta C. Ciardiello R. Berto F. Paolino D.S. Tridello A.
+[article-title] On the Influence of Additive Manufacturing Defects on the Energy Absorption Capability of a Lattice Structure
+[label] 162.
+[person-group] Gallo C. Duchêne L. Quy Duc Pham T. Jardin R. Tuninetti V. Habraken A.-M.
+[article-title] Impact of Boundary Parameters Accuracy on Modeling of Directed Energy Deposition Thermal Field
+[label] 163.
+[person-group] Jardin R.T. Tuninetti V. Tchuindjang J.T. Hashemi N. Carrus R. Mertens A. Duchêne L. Tran H.S. Habraken A.M.
+[article-title] Sensitivity Analysis in the Modelling of a High Speed Steel Thin-Wall Produced by Directed Energy Deposition
+[label] 164.
+[person-group] Niinomi M.
+[article-title] Recent Research and Development in Titanium Alloys for Biomedical Applications and Healthcare Goods
+[label] 165.
+[person-group] Parga Montemayor R.D. Reyes Osorio L.A. Lopez-Pavon L. Garcia-Salazar O. Moreno-Cortez I.E. Kim H.Y.
+[article-title] Modeling of Superelastic Auxetic Structures of Ti–Zr Base Alloy
+[label] 166.
+[person-group] Valle R. Pincheira G. Tuninetti V.
+[article-title] Design of an Auxetic Cellular Structure with Different Elastic Properties in Its Three Orthogonal Directions
+[label] 167.
+[person-group] He L. Wang P. Yang J. Fan K. Zhang H. Zhang L. Jiang M. Chen X. Chen Z. Chen M.
+[article-title] Smart Lattice Structures with Self-Sensing Functionalities via Hybrid Additive Manufacturing Technology
+[label] 168.
+[person-group] Vasconcelos A.R.C. de Matos R.A. Silveira M.V. Mesquita E.
+[article-title] Applications of Smart and Self-Sensing Materials for Structural Health Monitoring in Civil Engineering: A Systematic Review
+[label] 169.
+[person-group] Piacquadio S. Soika J. Schirp M. Schröder K.U. Filippeschi S.
+[article-title] On the Effective Thermophysical Properties of Phase Change Materials Embedded in Metallic Lattice Structures with Generic Topological Parameters
+[label] 170.
+[person-group] Ahmed Qureshi Z. Addin Burhan Al-Omari S. Elnajjar E. Al-Ketan O. Abu Al-Rub R.
+[article-title] Architected Lattices Embedded with Phase Change Materials for Thermal Management of High-Power Electronics: A Numerical Study
+[label] 171.
+[person-group] Shen S.
+[article-title] Numerical Simulation and ANN Prediction of Phase Change Material Embedded within 3D Printing Lattice Structures
+[label] 172.
+[person-group] Qureshi Z.A. Al Omari S.A.B. Elnajjar E. Mahmoud F. Al-Ketan O. Al-Rub R.A.
+[article-title] Thermal Characterization of 3D-Printed Lattices Based on Triply Periodic Minimal Surfaces Embedded with Organic Phase Change Material
+[floats-group] Figure 1 Naturally occurring lattice structures: ( a ) spider web [ 8 ], ( b ) cellulose structure, ( c ) honeycomb structure, and ( d ) human bone. Figure 2 Spinal implants fabricated via electron beam melting: ( a ) single-layer build of a Ti6Al4V structure; ( b ) stochastic, trabecular, and engineered lattice structures. Figure 3 Applications of lattice structures in engineering: ( a ) One-piece rocket engine manufactured by CellCore GmbH and Nikon SLM Solutions using laser powder bed fusion with lattice structures within the engine walls to reduce weight and maximize surface area for efficient heat exchange. ( b ) A 3D-printed titanium spider bracket developed by Materialise, Altair, and Renishaw with a bio-inspired hybrid lattice structure for light weight and the strong connection of architectural glass panels. Figure 4 Applications of lattice structures. Figure 5 Shapes for strut-based unit cells: Vertically reinforced body centered cubic [ 39 ], Body centered cubic [ 40 ], Octat truss [ 41 ], Hexagonal [ 42 ], Simple cubic [ 43 ], Kelvin [ 43 ], Diamond [ 44 ], Rhombic [ 45 ], Octahedral [ 46 ], Cuboctahedron [ 47 ], Truncated octahedron [ 48 ], and Voronoi [ 49 ]. Figure 6 Shapes for surface-based bio-inspired unit cells: Curvature defined gyroid [ 44 ], Characteristic Lidinoid [ 66 ], Schwarz [ 67 ], and Schwarz diamond [ 68 ]. Figure 7 Geometry of modified TPMS lattices structures with precise control: BCC+I-WP [ 70 ], 2nd Order Gyroid [ 69 ], and Small opening diameter P-lattice [ 71 ]. Figure 8 Main defects in lattice structures manufactured additively using LPBF: ( a ) Porosity due to incomplete powder fusion. ( b ) Surface protrusions and nodal distortion. ( c ) X-ray-reconstructed lattice cell showing several surface defects, and more a irregular shape for horizontal struts than vertical (build direction)-oriented struts (Adapted from Echeta et al. [ 79 ]). Figure 9 ( a ) Applied fillets in the lattice model to reduce stress concentration. ( b ) Compressed lattice structure showing plastic strain occurring locally at node intersections of struts [ 111 ]. Figure 10 Increasing trend of relative properties of lattices with increasing relative density. Figure 11 Compressive impact load response of different optimized lattice structures. ( a ) Developed and tested lattice structures. ( b ) Deformation energy and ( c ) compression force evolutions with deformation [ 119 ]. Figure 12 Density-based and level-set optimization approaches of lattice structures. ( a ) Optimized variable lattice thickness in helmet. ( b ) Iterative infill density (cell volume fraction) optimization [ 31 ]. ( c ) Iterative level-set optimization of two different lattices [ 139 ]. ( d ) Double-stage optimization of lattice structures using hybrid level-set-based predefined lattice cell and weight optimization at cell nodes [ 140 ]. Note that multiscale optimization can be reached by combining methods ( b ) with ( c ) or ( d ). biomimetics-10-00458-t001_Table 1 Table 1 Manufacturing methods for lattice structures. Manufacturing Method Description Advantages Disadvantages Conventional/subtractive Material removal processes such as machining, drilling, and etching are used to create lattice structures from a solid block [ 3 , 72 ]. Suitable for specific lattice types, high precision achievable, and established processes. Limited complexity, material waste, challenging for intricate internal features, and scalability issues. Additive manufacturing Layer-by-layer deposition of material to build 3D structures. Includes techniques such as SLM, EBM, FDM, and SLA [ 46 ]. Complex geometries achievable, minimal material waste, design flexibility, and rapid prototyping. Limited material selection compared to conventional methods, potential for manufacturing defects (porosity, anisotropy), and post-processing may be required. Hybrid additive manufacturing Combines additive manufacturing with conventional techniques. For example, a lattice structure may be 3D printed and then machined for enhanced surface finish or precision. Combines advantages of both methods, enables complex designs with enhanced functionalities, improved surface finish and precision. More complex process, requires integration of different manufacturing systems, and higher cost compared to individual methods. Alternative methods Additive manufacturing-assisted investment casting: a fused filament fabricated pattern is infiltrated with plaster to create a mold [ 73 ]. Intricate geometries, design flexibility, wider material selection for patterns, reduced lead times and tooling costs, and improved accuracy and surface finish. Potential issues include porosity and structural heterogeneity, size limits based on casting capabilities, and combined AM/casting costs. Direct foaming: Gas bubbles are introduced into a molten metal (or other material) to create a foamed structure. This can be achieved through various methods, including gas injection or the addition of blowing agents that decompose and release gas [ 74 ]. Complex shapes and open-cell structures, relatively low cost compared to some other lattice fabrication methods, and can be applied to a variety of materials. Difficult pore control (size, distribution, heterogeneity), limited architectural control (vs. 3D printing), viscosity hindering bubble rise/creating defects, and potential casting defects (porosity). Wire-woven methods: metallic wires are woven into a lattice structure [ 75 ]. Complex geometries, good pore control, and potentially high-strength/stiffness (depending on material and weave). Lower production efficiency (especially for complex 3D shapes), limited scalability, and difficulties with complex 3D architectures and material integration. Interlocking assembly: fibers or elements are interlocked to form a lattice [ 32 ]. Can be relatively simple and low-cost, depending on the materials and interlocking mechanism used. Suitable for large-scale structures. Fine structures are unavailable; limited to simpler geometries. Powder metallurgy: metallic powder is mixed with binders, compacted, then sintered at high temperatures [ 76 ]. Complex shape creation, good porosity control, material flexibility, and reduced waste through near-net-shape manufacturing. Expensive for large production runs; limited in size due to equipment constraints; some materials are difficult to process; and post-processing may be required for tolerances and surface finish. biomimetics-10-00458-t002_Table 2 Table 2 Performance of lattice structures with shape, strength, and energy absorption. Study Focus Area Key Findings Lattice Shape Relative Density (ρ/ρs)* Relative Strength (σ/σs)* Corrected Relative Energy Absorption (E/Es)* Relative Stiffness (E/Es)* [ 96 ] Deformation modes in lattice structures Identified quasi-static, transition, and dynamic deformation modes Hierarchical honeycomb 0.15 0.058 0.027 0.023 [ 97 ] Hierarchical honeycomb for improved SEA SEA and equivalent stress higher than traditional honeycomb Pomelo peel-inspired honeycomb 0.20 0.089 0.032 0.040 [ 98 ] Hierarchical chiral structures’ energy absorption Anti-tetrachiral structure superior to hexachiral Hierarchical chiral structure 0.18 0.076 0.030 0.032 [ 99 ] Polymeric lattice structures for energy absorption Crushing response and energy absorption characteristics analyzed Polymeric lattice 0.22 0.103 0.034 0.048 [ 100 ] Bio-inspired hierarchical honeycombs Crashworthiness enhanced via hierarchical structure Triangular hierarchical honeycomb 0.17 0.070 0.029 0.029 [ 101 ] Compressive properties of pyramidal lattice Preparation method affected stress fluctuations Pyramidal lattice 0.19 0.083 0.031 0.036 [ 102 ] ML predictions of SEA and MCF in lattice structures SEA and MCF successfully predicted using ML Polycrystalline-like lattice 0.21 0.096 0.033 0.044 [ 103 ] Functionally graded lattice structures’ energy absorption Elastic–plastic modeling and stiffness evaluation Functionally graded soft-hard lattice 0.16 0.064 0.028 0.026 [ 104 ] High-performance AM lattice structures AM enhanced mechanical properties of lattice structures Octet-truss lattice 0.23 0.110 0.035 0.053 [ 106 ] Surface and stress analysis of NiTi lattice struts Strut diameters and inclination angles influenced stress concentrations NiTi lattice struts 0.14 0.052 0.026 0.020 [ 107 ] Simulation-driven design of metal lattice structures Simulation-driven unit cell optimization improved performance Metal lattice with unit cell optimization 0.20 0.089 0.032 0.040 [ 108 ] Equal-strength BCC lattice mechanical performance Failure location shifted from nodes to strut center, improving performance ES-BCC 0.18 0.076 0.030 0.032 [ 115 ] Gradient hollow-strut octet lattice properties Geometrical parameters optimized via FEA Gradient hollow-strut octet lattice 0.19 0.083 0.031 0.036 [ 113 ] Residual stress in AM lattice geometries Lattice geometry significantly affects residual stress distribution Plate and cube-shaped lattice 0.15 0.058 0.027 0.023 [ 114 ] Ductility failure analysis in AM lattice structures AM lattices showed good dynamic behavior and high frequency resonance Octet lattice structure 0.22 0.103 0.034 0.048 [ 116 ] Shear behavior of 316L AM lattice structures Stiffness under shear loading did not follow Maxwell’s equations BCC lattice under shear loading 0.16 0.064 0.028 0.026 [ 95 ] Curved-elliptical lattice structures for stability Curved-elliptical structures exhibited strong mechanical performance Curved-elliptical lattice 0.21 0.096 0.033 0.044 [ 117 ] Arc-shaped strut lattice deformation analysis TPU arc-strut lattices optimized for energy absorption Arc-shaped strut lattice 0.19 0.083 0.031 0.036
+[label] Figure 1
+[caption] Naturally occurring lattice structures: ( a ) spider web [ 8 ], ( b ) cellulose structure, ( c ) honeycomb structure, and ( d ) human bone.
+[p] Naturally occurring lattice structures: ( a ) spider web [ 8 ], ( b ) cellulose structure, ( c ) honeycomb structure, and ( d ) human bone.
+[label] Figure 2
+[caption] Spinal implants fabricated via electron beam melting: ( a ) single-layer build of a Ti6Al4V structure; ( b ) stochastic, trabecular, and engineered lattice structures.
+[p] Spinal implants fabricated via electron beam melting: ( a ) single-layer build of a Ti6Al4V structure; ( b ) stochastic, trabecular, and engineered lattice structures.
+[label] Figure 3
+[caption] Applications of lattice structures in engineering: ( a ) One-piece rocket engine manufactured by CellCore GmbH and Nikon SLM Solutions using laser powder bed fusion with lattice structures within the engine walls to reduce weight and maximize surface area for efficient heat exchange. ( b ) A 3D-printed titanium spider bracket developed by Materialise, Altair, and Renishaw with a bio-inspired hybrid lattice structure for light weight and the strong connection of architectural glass panels.
+[p] Applications of lattice structures in engineering: ( a ) One-piece rocket engine manufactured by CellCore GmbH and Nikon SLM Solutions using laser powder bed fusion with lattice structures within the engine walls to reduce weight and maximize surface area for efficient heat exchange. ( b ) A 3D-printed titanium spider bracket developed by Materialise, Altair, and Renishaw with a bio-inspired hybrid lattice structure for light weight and the strong connection of architectural glass panels.
+[label] Figure 4
+[caption] Applications of lattice structures.
+[p] Applications of lattice structures.
+[label] Figure 5
+[caption] Shapes for strut-based unit cells: Vertically reinforced body centered cubic [ 39 ], Body centered cubic [ 40 ], Octat truss [ 41 ], Hexagonal [ 42 ], Simple cubic [ 43 ], Kelvin [ 43 ], Diamond [ 44 ], Rhombic [ 45 ], Octahedral [ 46 ], Cuboctahedron [ 47 ], Truncated octahedron [ 48 ], and Voronoi [ 49 ].
+[p] Shapes for strut-based unit cells: Vertically reinforced body centered cubic [ 39 ], Body centered cubic [ 40 ], Octat truss [ 41 ], Hexagonal [ 42 ], Simple cubic [ 43 ], Kelvin [ 43 ], Diamond [ 44 ], Rhombic [ 45 ], Octahedral [ 46 ], Cuboctahedron [ 47 ], Truncated octahedron [ 48 ], and Voronoi [ 49 ].
+[label] Figure 6
+[caption] Shapes for surface-based bio-inspired unit cells: Curvature defined gyroid [ 44 ], Characteristic Lidinoid [ 66 ], Schwarz [ 67 ], and Schwarz diamond [ 68 ].
+[p] Shapes for surface-based bio-inspired unit cells: Curvature defined gyroid [ 44 ], Characteristic Lidinoid [ 66 ], Schwarz [ 67 ], and Schwarz diamond [ 68 ].
+[label] Figure 7
+[caption] Geometry of modified TPMS lattices structures with precise control: BCC+I-WP [ 70 ], 2nd Order Gyroid [ 69 ], and Small opening diameter P-lattice [ 71 ].
+[p] Geometry of modified TPMS lattices structures with precise control: BCC+I-WP [ 70 ], 2nd Order Gyroid [ 69 ], and Small opening diameter P-lattice [ 71 ].
+[label] Figure 8
+[caption] Main defects in lattice structures manufactured additively using LPBF: ( a ) Porosity due to incomplete powder fusion. ( b ) Surface protrusions and nodal distortion. ( c ) X-ray-reconstructed lattice cell showing several surface defects, and more a irregular shape for horizontal struts than vertical (build direction)-oriented struts (Adapted from Echeta et al. [ 79 ]).
+[p] Main defects in lattice structures manufactured additively using LPBF: ( a ) Porosity due to incomplete powder fusion. ( b ) Surface protrusions and nodal distortion. ( c ) X-ray-reconstructed lattice cell showing several surface defects, and more a irregular shape for horizontal struts than vertical (build direction)-oriented struts (Adapted from Echeta et al. [ 79 ]).
+[label] Figure 9
+[caption] ( a ) Applied fillets in the lattice model to reduce stress concentration. ( b ) Compressed lattice structure showing plastic strain occurring locally at node intersections of struts [ 111 ].
+[p] ( a ) Applied fillets in the lattice model to reduce stress concentration. ( b ) Compressed lattice structure showing plastic strain occurring locally at node intersections of struts [ 111 ].
+[label] Figure 10
+[caption] Increasing trend of relative properties of lattices with increasing relative density.
+[p] Increasing trend of relative properties of lattices with increasing relative density.
+[label] Figure 11
+[caption] Compressive impact load response of different optimized lattice structures. ( a ) Developed and tested lattice structures. ( b ) Deformation energy and ( c ) compression force evolutions with deformation [ 119 ].
+[p] Compressive impact load response of different optimized lattice structures. ( a ) Developed and tested lattice structures. ( b ) Deformation energy and ( c ) compression force evolutions with deformation [ 119 ].
+[label] Figure 12
+[caption] Density-based and level-set optimization approaches of lattice structures. ( a ) Optimized variable lattice thickness in helmet. ( b ) Iterative infill density (cell volume fraction) optimization [ 31 ]. ( c ) Iterative level-set optimization of two different lattices [ 139 ]. ( d ) Double-stage optimization of lattice structures using hybrid level-set-based predefined lattice cell and weight optimization at cell nodes [ 140 ]. Note that multiscale optimization can be reached by combining methods ( b ) with ( c ) or ( d ).
+[p] Density-based and level-set optimization approaches of lattice structures. ( a ) Optimized variable lattice thickness in helmet. ( b ) Iterative infill density (cell volume fraction) optimization [ 31 ]. ( c ) Iterative level-set optimization of two different lattices [ 139 ]. ( d ) Double-stage optimization of lattice structures using hybrid level-set-based predefined lattice cell and weight optimization at cell nodes [ 140 ]. Note that multiscale optimization can be reached by combining methods ( b ) with ( c ) or ( d ).
+[table-wrap] biomimetics-10-00458-t001_Table 1 Table 1 Manufacturing methods for lattice structures. Manufacturing Method Description Advantages Disadvantages Conventional/subtractive Material removal processes such as machining, drilling, and etching are used to create lattice structures from a solid block [ 3 , 72 ]. Suitable for specific lattice types, high precision achievable, and established processes. Limited complexity, material waste, challenging for intricate internal features, and scalability issues. Additive manufacturing Layer-by-layer deposition of material to build 3D structures. Includes techniques such as SLM, EBM, FDM, and SLA [ 46 ]. Complex geometries achievable, minimal material waste, design flexibility, and rapid prototyping. Limited material selection compared to conventional methods, potential for manufacturing defects (porosity, anisotropy), and post-processing may be required. Hybrid additive manufacturing Combines additive manufacturing with conventional techniques. For example, a lattice structure may be 3D printed and then machined for enhanced surface finish or precision. Combines advantages of both methods, enables complex designs with enhanced functionalities, improved surface finish and precision. More complex process, requires integration of different manufacturing systems, and higher cost compared to individual methods. Alternative methods Additive manufacturing-assisted investment casting: a fused filament fabricated pattern is infiltrated with plaster to create a mold [ 73 ]. Intricate geometries, design flexibility, wider material selection for patterns, reduced lead times and tooling costs, and improved accuracy and surface finish. Potential issues include porosity and structural heterogeneity, size limits based on casting capabilities, and combined AM/casting costs. Direct foaming: Gas bubbles are introduced into a molten metal (or other material) to create a foamed structure. This can be achieved through various methods, including gas injection or the addition of blowing agents that decompose and release gas [ 74 ]. Complex shapes and open-cell structures, relatively low cost compared to some other lattice fabrication methods, and can be applied to a variety of materials. Difficult pore control (size, distribution, heterogeneity), limited architectural control (vs. 3D printing), viscosity hindering bubble rise/creating defects, and potential casting defects (porosity). Wire-woven methods: metallic wires are woven into a lattice structure [ 75 ]. Complex geometries, good pore control, and potentially high-strength/stiffness (depending on material and weave). Lower production efficiency (especially for complex 3D shapes), limited scalability, and difficulties with complex 3D architectures and material integration. Interlocking assembly: fibers or elements are interlocked to form a lattice [ 32 ]. Can be relatively simple and low-cost, depending on the materials and interlocking mechanism used. Suitable for large-scale structures. Fine structures are unavailable; limited to simpler geometries. Powder metallurgy: metallic powder is mixed with binders, compacted, then sintered at high temperatures [ 76 ]. Complex shape creation, good porosity control, material flexibility, and reduced waste through near-net-shape manufacturing. Expensive for large production runs; limited in size due to equipment constraints; some materials are difficult to process; and post-processing may be required for tolerances and surface finish.
+[label] Table 1
+[caption] Manufacturing methods for lattice structures.
+[p] Manufacturing methods for lattice structures.
+[th] Manufacturing Method
+[th] Description
+[th] Advantages
+[th] Disadvantages
+[td] Conventional/subtractive
+[td] Material removal processes such as machining, drilling, and etching are used to create lattice structures from a solid block [ 3 , 72 ].
+[td] Suitable for specific lattice types, high precision achievable, and established processes.
+[td] Limited complexity, material waste, challenging for intricate internal features, and scalability issues.
+[td] Additive manufacturing
+[td] Layer-by-layer deposition of material to build 3D structures. Includes techniques such as SLM, EBM, FDM, and SLA [ 46 ].
+[td] Complex geometries achievable, minimal material waste, design flexibility, and rapid prototyping.
+[td] Limited material selection compared to conventional methods, potential for manufacturing defects (porosity, anisotropy), and post-processing may be required.
+[td] Hybrid additive manufacturing
+[td] Combines additive manufacturing with conventional techniques. For example, a lattice structure may be 3D printed and then machined for enhanced surface finish or precision.
+[td] Combines advantages of both methods, enables complex designs with enhanced functionalities, improved surface finish and precision.
+[td] More complex process, requires integration of different manufacturing systems, and higher cost compared to individual methods.
+[td] Alternative methods
+[td] Additive manufacturing-assisted investment casting: a fused filament fabricated pattern is infiltrated with plaster to create a mold [ 73 ].
+[td] Intricate geometries, design flexibility, wider material selection for patterns, reduced lead times and tooling costs, and improved accuracy and surface finish.
+[td] Potential issues include porosity and structural heterogeneity, size limits based on casting capabilities, and combined AM/casting costs.
+[td] Direct foaming: Gas bubbles are introduced into a molten metal (or other material) to create a foamed structure. This can be achieved through various methods, including gas injection or the addition of blowing agents that decompose and release gas [ 74 ].
+[td] Complex shapes and open-cell structures, relatively low cost compared to some other lattice fabrication methods, and can be applied to a variety of materials.
+[td] Difficult pore control (size, distribution, heterogeneity), limited architectural control (vs. 3D printing), viscosity hindering bubble rise/creating defects, and potential casting defects (porosity).
+[td] Wire-woven methods: metallic wires are woven into a lattice structure [ 75 ].
+[td] Complex geometries, good pore control, and potentially high-strength/stiffness (depending on material and weave).
+[td] Lower production efficiency (especially for complex 3D shapes), limited scalability, and difficulties with complex 3D architectures and material integration.
+[td] Interlocking assembly: fibers or elements are interlocked to form a lattice [ 32 ].
+[td] Can be relatively simple and low-cost, depending on the materials and interlocking mechanism used. Suitable for large-scale structures.
+[td] Fine structures are unavailable; limited to simpler geometries.
+[td] Powder metallurgy: metallic powder is mixed with binders, compacted, then sintered at high temperatures [ 76 ].
+[td] Complex shape creation, good porosity control, material flexibility, and reduced waste through near-net-shape manufacturing.
+[td] Expensive for large production runs; limited in size due to equipment constraints; some materials are difficult to process; and post-processing may be required for tolerances and surface finish.
+[table-wrap] biomimetics-10-00458-t002_Table 2 Table 2 Performance of lattice structures with shape, strength, and energy absorption. Study Focus Area Key Findings Lattice Shape Relative Density (ρ/ρs)* Relative Strength (σ/σs)* Corrected Relative Energy Absorption (E/Es)* Relative Stiffness (E/Es)* [ 96 ] Deformation modes in lattice structures Identified quasi-static, transition, and dynamic deformation modes Hierarchical honeycomb 0.15 0.058 0.027 0.023 [ 97 ] Hierarchical honeycomb for improved SEA SEA and equivalent stress higher than traditional honeycomb Pomelo peel-inspired honeycomb 0.20 0.089 0.032 0.040 [ 98 ] Hierarchical chiral structures’ energy absorption Anti-tetrachiral structure superior to hexachiral Hierarchical chiral structure 0.18 0.076 0.030 0.032 [ 99 ] Polymeric lattice structures for energy absorption Crushing response and energy absorption characteristics analyzed Polymeric lattice 0.22 0.103 0.034 0.048 [ 100 ] Bio-inspired hierarchical honeycombs Crashworthiness enhanced via hierarchical structure Triangular hierarchical honeycomb 0.17 0.070 0.029 0.029 [ 101 ] Compressive properties of pyramidal lattice Preparation method affected stress fluctuations Pyramidal lattice 0.19 0.083 0.031 0.036 [ 102 ] ML predictions of SEA and MCF in lattice structures SEA and MCF successfully predicted using ML Polycrystalline-like lattice 0.21 0.096 0.033 0.044 [ 103 ] Functionally graded lattice structures’ energy absorption Elastic–plastic modeling and stiffness evaluation Functionally graded soft-hard lattice 0.16 0.064 0.028 0.026 [ 104 ] High-performance AM lattice structures AM enhanced mechanical properties of lattice structures Octet-truss lattice 0.23 0.110 0.035 0.053 [ 106 ] Surface and stress analysis of NiTi lattice struts Strut diameters and inclination angles influenced stress concentrations NiTi lattice struts 0.14 0.052 0.026 0.020 [ 107 ] Simulation-driven design of metal lattice structures Simulation-driven unit cell optimization improved performance Metal lattice with unit cell optimization 0.20 0.089 0.032 0.040 [ 108 ] Equal-strength BCC lattice mechanical performance Failure location shifted from nodes to strut center, improving performance ES-BCC 0.18 0.076 0.030 0.032 [ 115 ] Gradient hollow-strut octet lattice properties Geometrical parameters optimized via FEA Gradient hollow-strut octet lattice 0.19 0.083 0.031 0.036 [ 113 ] Residual stress in AM lattice geometries Lattice geometry significantly affects residual stress distribution Plate and cube-shaped lattice 0.15 0.058 0.027 0.023 [ 114 ] Ductility failure analysis in AM lattice structures AM lattices showed good dynamic behavior and high frequency resonance Octet lattice structure 0.22 0.103 0.034 0.048 [ 116 ] Shear behavior of 316L AM lattice structures Stiffness under shear loading did not follow Maxwell’s equations BCC lattice under shear loading 0.16 0.064 0.028 0.026 [ 95 ] Curved-elliptical lattice structures for stability Curved-elliptical structures exhibited strong mechanical performance Curved-elliptical lattice 0.21 0.096 0.033 0.044 [ 117 ] Arc-shaped strut lattice deformation analysis TPU arc-strut lattices optimized for energy absorption Arc-shaped strut lattice 0.19 0.083 0.031 0.036
+[label] Table 2
+[caption] Performance of lattice structures with shape, strength, and energy absorption.
+[p] Performance of lattice structures with shape, strength, and energy absorption.
+[th] Study
+[th] Focus Area
+[th] Key Findings
+[th] Lattice Shape
+[th] Relative Density (ρ/ρs)*
+[th] Relative Strength (σ/σs)*
+[th] Corrected Relative Energy Absorption (E/Es)*
+[th] Relative Stiffness (E/Es)*
+[td] [ 96 ]
+[td] Deformation modes in lattice structures
+[td] Identified quasi-static, transition, and dynamic deformation modes
+[td] Hierarchical honeycomb
+[td] 0.15
+[td] 0.058
+[td] 0.027
+[td] 0.023
+[td] [ 97 ]
+[td] Hierarchical honeycomb for improved SEA
+[td] SEA and equivalent stress higher than traditional honeycomb
+[td] Pomelo peel-inspired honeycomb
+[td] 0.20
+[td] 0.089
+[td] 0.032
+[td] 0.040
+[td] [ 98 ]
+[td] Hierarchical chiral structures’ energy absorption
+[td] Anti-tetrachiral structure superior to hexachiral
+[td] Hierarchical chiral structure
+[td] 0.18
+[td] 0.076
+[td] 0.030
+[td] 0.032
+[td] [ 99 ]
+[td] Polymeric lattice structures for energy absorption
+[td] Crushing response and energy absorption characteristics analyzed
+[td] Polymeric lattice
+[td] 0.22
+[td] 0.103
+[td] 0.034
+[td] 0.048
+[td] [ 100 ]
+[td] Bio-inspired hierarchical honeycombs
+[td] Crashworthiness enhanced via hierarchical structure
+[td] Triangular hierarchical honeycomb
+[td] 0.17
+[td] 0.070
+[td] 0.029
+[td] 0.029
+[td] [ 101 ]
+[td] Compressive properties of pyramidal lattice
+[td] Preparation method affected stress fluctuations
+[td] Pyramidal lattice
+[td] 0.19
+[td] 0.083
+[td] 0.031
+[td] 0.036
+[td] [ 102 ]
+[td] ML predictions of SEA and MCF in lattice structures
+[td] SEA and MCF successfully predicted using ML
+[td] Polycrystalline-like lattice
+[td] 0.21
+[td] 0.096
+[td] 0.033
+[td] 0.044
+[td] [ 103 ]
+[td] Functionally graded lattice structures’ energy absorption
+[td] Elastic–plastic modeling and stiffness evaluation
+[td] Functionally graded soft-hard lattice
+[td] 0.16
+[td] 0.064
+[td] 0.028
+[td] 0.026
+[td] [ 104 ]
+[td] High-performance AM lattice structures
+[td] AM enhanced mechanical properties of lattice structures
+[td] Octet-truss lattice
+[td] 0.23
+[td] 0.110
+[td] 0.035
+[td] 0.053
+[td] [ 106 ]
+[td] Surface and stress analysis of NiTi lattice struts
+[td] Strut diameters and inclination angles influenced stress concentrations
+[td] NiTi lattice struts
+[td] 0.14
+[td] 0.052
+[td] 0.026
+[td] 0.020
+[td] [ 107 ]
+[td] Simulation-driven design of metal lattice structures
+[td] Simulation-driven unit cell optimization improved performance
+[td] Metal lattice with unit cell optimization
+[td] 0.20
+[td] 0.089
+[td] 0.032
+[td] 0.040
+[td] [ 108 ]
+[td] Equal-strength BCC lattice mechanical performance
+[td] Failure location shifted from nodes to strut center, improving performance
+[td] ES-BCC
+[td] 0.18
+[td] 0.076
+[td] 0.030
+[td] 0.032
+[td] [ 115 ]
+[td] Gradient hollow-strut octet lattice properties
+[td] Geometrical parameters optimized via FEA
+[td] Gradient hollow-strut octet lattice
+[td] 0.19
+[td] 0.083
+[td] 0.031
+[td] 0.036
+[td] [ 113 ]
+[td] Residual stress in AM lattice geometries
+[td] Lattice geometry significantly affects residual stress distribution
+[td] Plate and cube-shaped lattice
+[td] 0.15
+[td] 0.058
+[td] 0.027
+[td] 0.023
+[td] [ 114 ]
+[td] Ductility failure analysis in AM lattice structures
+[td] AM lattices showed good dynamic behavior and high frequency resonance
+[td] Octet lattice structure
+[td] 0.22
+[td] 0.103
+[td] 0.034
+[td] 0.048
+[td] [ 116 ]
+[td] Shear behavior of 316L AM lattice structures
+[td] Stiffness under shear loading did not follow Maxwell’s equations
+[td] BCC lattice under shear loading
+[td] 0.16
+[td] 0.064
+[td] 0.028
+[td] 0.026
+[td] [ 95 ]
+[td] Curved-elliptical lattice structures for stability
+[td] Curved-elliptical structures exhibited strong mechanical performance
+[td] Curved-elliptical lattice
+[td] 0.21
+[td] 0.096
+[td] 0.033
+[td] 0.044
+[td] [ 117 ]
+[td] Arc-shaped strut lattice deformation analysis
+[td] TPU arc-strut lattices optimized for energy absorption
+[td] Arc-shaped strut lattice
+[td] 0.19
+[td] 0.083
+[td] 0.031
+[td] 0.036

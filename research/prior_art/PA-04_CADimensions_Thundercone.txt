@@ -1,0 +1,245 @@
+Engineer Vs. Engineer: Egg Drop Challenge (Full Video)
+CADLIFE
+Cadlife
+About
+Services
+Design
+Additive Manufacturing
+Consulting
+IT Services
+Products
+Hardware
+Software
+Education
+Buy 3DEXPERIENCE SOLIDWORKS
+Buy SOLIDWORKS Desktop
+EDU
+Training
+Contact
+Resources
+Free Guides And Resources
+Blog
+Free Events
+Help
+Knowledge Base
+Start a Support Ticket
+CADLIFE
+Cadlife
+About
+Services
+Design
+Additive Manufacturing
+Consulting
+IT Services
+Products
+Hardware
+Software
+Education
+Buy 3DEXPERIENCE SOLIDWORKS
+Buy SOLIDWORKS Desktop
+EDU
+Training
+Contact
+Resources
+Free Guides And Resources
+Blog
+Free Events
+Help
+Knowledge Base
+Start a Support Ticket
+Order 3D Printed Parts
+Engineer Vs. Engineer: Egg Drop Challenge (Full Video)
+3DEXPERIENCE
+3D Printing
+3D CAD Design
+3D Printing Materials
+Simulation
+Engineer Vs. Engineer: Egg Drop Challenge (Full Video)
+by
+CADimensions
+| Published Jan 21, 2025, 1:43:48 PM
+|
+3DEXPERIENCE
+,
+3D Printing
+,
+3D CAD Design
+,
+3D Printing Materials
+,
+Simulation
+Egg-cellent Engineering: Find Out Who Did Not Crack Under Pressure
+A
+high-stakes engineering showdown is underway: two innovative designs face off with a single mission—protect a fragile egg from the crushing force of a falling brick. This challenge
+isn’t
+just about clever
+designs;
+it’s
+a test of creativity, precision, and resilience under pressure. Enter the contenders:
+Team 1: The Thundercone
+- featured a conical structure with a hanging basket at the center to hold the egg
+.
+This shape was intended to deflect the falling object and distribute the impact force.
+Team 2: The Humpty Dumpty Defender
+- This design consisted of three main parts: a sliding faceplate, a protective cage, and a cradle for the egg. The faceplate was meant to absorb the brunt of the impact, while the cage and cradle ensured the egg remained stable.
+Which design will triumph in this ultimate test of engineering ingenuity? Let’s dive into the challenge details, the design teams, and the stakes that make this battle one for the books.
+Set-Up of the Challenge
+The challenge was simple yet unforgiving: the egg must endure the impact of a brick dropped from heights of 2-4 feet (if the competition heats up, we might take the stakes even higher—literally). Designs were judged on their creativity, functionality, and resilience, pushing participants to think beyond the ordinary.
+Both models were printed on our Stratasys F370
+. The material of choice? Nylon CF10, a carbon fiber filament made of nylon with 10% chopped carbon by weight. This composite is much stronger than nylon alone, making it ideal for lightweight, durable 3D prints.
+Curious about the F370 CR's capabilities and how it can benefit your organization?
+Check out this customer use case for inspiration.
+Due to weather conditions, we decided to move our competition to our additive manufacturing lab. Don’t worry—no machines were harmed in the process! Before the official showdown, we held a trial session, dropping bricks on old 3D prints gathering dust around the office. It was the perfect warm-up for the ultimate test of engineering grit.
+Introducing the Teams and Their Perspectives
+The faces behind Thundercone – Fred Compton, Cam Murray, Jim Foy and Raistlin Skelley.
+“The purpose behind the Thundercone design is that we wanted it to survive the brick with the outer shell which is almost like a sacrificial piece to say in a certain way where we're expecting it to break. We also added a little basket on the inside which is hanging and the whole point of it is to try to reduce extra vibration from the initial shock to allow it to rotate and kind of swing if it needs to. We also added a little ‘hit me’ on the top as a bit of humor, but we ended up finding out that this works slightly as a crumple zone in the simulations that we performed.”
+– Fred Compton
+The faces behind the
+Humpty
+D
+umpty Defender – Dave Murray, Autumn
+Dekay
+, Chris
+Card
+and Jeff Parker.
+“The team got started by having everyone come up with their own designs and load them onto the 3DEXPERIENCE platform where they did design reviews. The team ultimately picked the Humpty Dumpty Defender – a design that would allow for the brick to hit a sliding plate, hoping the plate will slide off after impact and underneath we have our egg protector that should hold the egg perfectly in place.”
+– Tom DiLaura
+Stephen
+Zalys
+, our Simulation Product Manager,
+brought his expertise to the forefront during the Egg Drop Challenge by running advanced simulations using Structural Mechanics Engineer on the
+3DEXPERIENCE platform
+. Collaborating with our technical support engineers, Stephen analyzed the protective models, pushing the limits of their designs under real-world conditions. One of the most intriguing moments came when the Thundercone design made the brick bounce back into the air upon impact which happen during our live test as well.
+Stephen Zalys
+Let’s not just talk about your projects; let’s make them real with our top-notch Services.
+Matt Corcoran, our Senior Additive Manufacturing Application Engineer, also played a pivotal role in ensuring the success of the Egg Drop Challenge. With his expertise in the field, Matt helped the teams navigate complex questions about transforming their designs into reality. He also utilized GrabCAD to run weight calculations, providing critical insights into the feasibility of their models.
+Let the Competition Begin (Watch the full video below)
+Make sure to watch as things take an unexpected turn!
+The Results Are In
+And that’s a wrap! Thundercone totally dominated. Congratulations on the outstanding win, team!
+Key Takeaways and What to Expect Next!
+This competition provided invaluable lessons in engineering principles, design challenges, and ingenuity. We put our engineering teams' designs to the ultimate test and highlighted the incredible talent within CADimensions. Ready to take your projects to the next level? We challenge YOU to test the limits of your business through our capabilities and team collaboration. Also, keep an eye out for future CADimensions competitions and projects as we continue to redefine what’s possible.
+Ready to push the strength of your designs to the limit?
+Check out the F370CR 3D printer. The ultimate tool for precise, durable, and efficient 3d printing. \
+Tweet
+Engineering Drones with 3D Printing: Design, Materials, and Manufacturing
+Engineers design and manufacture drones with 3D printing by combining CAD-driven design, advanced...
+Read More
+Why The Structural Mechanics Engineer Role Breaks Bottlenecks
+In today’s ever-changing digital climate, it seems like almost every product has a cloud-based...
+Read More
+7 Questions Engineers Ask Before Moving to 3DEXPERIENCE
+7 Questions Engineers Ask Before Moving to 3DEXPERIENCE Short answer. Most teams move to...
+Read More
+3 Simple Ways to Guide your Kids into Engineering
+Your KIDS Are the FUTURE of Engineering The other day I happened to be watching a video on my cell...
+Read More
+←
+Previous Article
+Next Article
+→
+Social Sharing
+Facebook
+Twitter
+LinkedIn
+TRENDING POST
+Revolutionize Your Product Development with CADimensions’ Virtual Prototyping Services
+FREE TOOLS AND GUIDES
+View All Our Free Events and Webinars
+Find The Right 3D Printing Technology For Your Business
+Explore The Evolution Of Design For Additive Manufacturing With CADimensions!
+The Complete Guide To Tooling
+The Complete Guide To Prototyping
+Discover the Innovator's Path. Unlock the Secrets of the Patent Process!
+Unlock the World of 3D Printing
+Your Comprehensive Guide To Additive Manufacturing For Production
+Supercharge Your Team's Productivity with Our FREE Guide!
+OUR CATEGORIES
+This is a search field with an auto-suggest feature attached.
+There are no suggestions because the search field is empty.
+Blog Categories
+3D CAD Design
+(48)
+3D Printing
+(118)
+3D Printing Materials
+(22)
+3D Printing Service
+(10)
+3D Scanning
+(6)
+3DEXPERIENCE
+(62)
+Aerospace
+(12)
+AI
+(5)
+Automotive
+(7)
+CADimensions Services
+(19)
+CADLIFE
+(13)
+CAM
+(1)
+Cloud
+(9)
+CNC
+(2)
+Company News
+(23)
+Consumer Goods
+(2)
+Customer Success Stories
+(8)
+Data Management
+(8)
+Delmia
+(3)
+Education
+(20)
+Functional Delivery (FD)
+(1)
+Guide
+(1)
+IT Services
+(13)
+Knowledge Base
+(1)
+Logistics
+(1)
+Manufacturing
+(7)
+Medical
+(9)
+MOST
+(2)
+PDM
+(5)
+Simulation
+(6)
+SOLIDWORKS
+(10)
+training
+(2)
+Trotec
+(1)
+Update
+(2)
+Latest Knowledge Base Posts
+Need In-Depth How-To Articles? Click Here To Visit Our Knowledge Base
+about us
+our team
+careers
+blog
+cadlife
+support
+free events
+6310 Fly Road
+East Syracuse, NY 13057
+(877)223-4255
+©
+CADimensions |
+Terms & Conditions
+|
+Privacy Policy

@@ -1,0 +1,907 @@
+Energy Absorption and Mechanical Performance of Functionally Graded Soft–Hard Lattice Structures - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Materials (Basel)
+. 2021 Mar 11;14(6):1366. doi:
+10.3390/ma14061366
+Energy Absorption and Mechanical Performance of Functionally Graded Soft–Hard Lattice Structures
+Hafizur Rahman
+Hafizur Rahman
+1
+Department of Engineering, School of Science and Technology, Nottingham Trent University, Nottingham NG11 8NS, UK; mohammed.rahman2018@my.ntu.ac.uk (H.R.); ahmad.serjouei@ntu.ac.uk (A.S.)
+Find articles by
+Hafizur Rahman
+1
+,
+Ebrahim Yarali
+Ebrahim Yarali
+2
+School of Mechanical Engineering, College of Engineering, University of Tehran, Tehran 11155-4563, Iran; ebrahim.me20@gmail.com
+Find articles by
+Ebrahim Yarali
+2
+,
+Ali Zolfagharian
+Ali Zolfagharian
+3
+School of Engineering, Deakin University, Geelong, VIC 3216, Australia; a.zolfagharian@deakin.edu.au
+Find articles by
+Ali Zolfagharian
+3
+,
+Ahmad Serjouei
+Ahmad Serjouei
+1
+Department of Engineering, School of Science and Technology, Nottingham Trent University, Nottingham NG11 8NS, UK; mohammed.rahman2018@my.ntu.ac.uk (H.R.); ahmad.serjouei@ntu.ac.uk (A.S.)
+Find articles by
+Ahmad Serjouei
+1
+,
+Mahdi Bodaghi
+Mahdi Bodaghi
+1
+Department of Engineering, School of Science and Technology, Nottingham Trent University, Nottingham NG11 8NS, UK; mohammed.rahman2018@my.ntu.ac.uk (H.R.); ahmad.serjouei@ntu.ac.uk (A.S.)
+Find articles by
+Mahdi Bodaghi
+1,
+*
+Editor:
+Michele Bacciocchi
+Author information
+Article notes
+Copyright and License information
+1
+Department of Engineering, School of Science and Technology, Nottingham Trent University, Nottingham NG11 8NS, UK; mohammed.rahman2018@my.ntu.ac.uk (H.R.); ahmad.serjouei@ntu.ac.uk (A.S.)
+2
+School of Mechanical Engineering, College of Engineering, University of Tehran, Tehran 11155-4563, Iran; ebrahim.me20@gmail.com
+3
+School of Engineering, Deakin University, Geelong, VIC 3216, Australia; a.zolfagharian@deakin.edu.au
+*
+Correspondence:
+mahdi.bodaghi@ntu.ac.uk
+; Tel.: +44-115-84-83470
+Roles
+Michele Bacciocchi
+:
+Academic Editor
+Received 2021 Jan 26; Accepted 2021 Mar 5; Collection date 2021 Mar.
+© 2021 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (
+http://creativecommons.org/licenses/by/4.0/
+).
+PMC Copyright notice
+PMCID: PMC8000776  PMID:
+33799821
+Abstract
+Today, the rational combination of materials and design has enabled the development of bio-inspired lattice structures with unprecedented properties to mimic biological features. The present study aims to investigate the mechanical performance and energy absorption capacity of such sophisticated hybrid soft–hard structures with gradient lattices. The structures are designed based on the diversity of materials and graded size of the unit cells. By changing the unit cell size and arrangement, five different graded lattice structures with various relative densities made of soft and hard materials are numerically investigated. The simulations are implemented using ANSYS finite element modeling (FEM) (2020 R1, 2020, ANSYS Inc., Canonsburg, PA, USA) considering elastic-plastic and the hardening behavior of the materials and geometrical non-linearity. The numerical results are validated against experimental data on three-dimensional (3D)-printed lattices revealing the high accuracy of the FEM. Then, by combination of the dissimilar soft and hard polymeric materials in a homogenous hexagonal lattice structure, two dual-material mechanical lattice statures are designed, and their mechanical performance and energy absorption are studied. The results reveal that not only gradual changes in the unit cell size provide more energy absorption and improve mechanical performance, but also the rational combination of soft and hard materials make the lattice structure with the maximum energy absorption and stiffness, in comparison to those structures with a single material, interesting for multi-functional applications.
+Keywords:
+energy absorption, bio-inspiration, graded cellular structures, finite element modeling, soft-hard composites, large deformations
+1. Introduction
+Mechanical meta-materials demonstrate unprecedented mechanical properties that directly originate in their geometrical designs at different scales, in particular, small scales that are engineered to achieve unusual properties at the bulk (or macroscale) [
+1
+,
+2
+,
+3
+]. Some of these unique dimensionless properties are multi-stability [
+4
+,
+5
+], zero shear modulus [
+6
+], variable softening/hardening [
+7
+], snapping deformations [
+8
+] and a negative Poisson’s ratio (auxetics) [
+5
+,
+9
+]. It has been recently shown that the elastic stiffness and Poisson’s ratio of mechanical meta-materials can independently be tailored by rational design of not only the microarchitecture but also introducing bi-materials (i.e., hard and soft) [
+1
+]. Therefore, material properties of the solid constituent of meta-materials can also add a new level of design freedom in the design process of meta-materials. The most common approach for modeling meta-materials is properly considering the unit cell as a continuous solid medium with representative mechanical properties throughout the entire domain which comprises the overall bulk properties of the meta-materials [
+10
+,
+11
+].
+Architected mechanical (multi) meta-materials, possessing a combination of several properties such as light weight, toughness, stiffness, damage tolerance and energy absorption have recently received the most attention for multifunctional applications in biomedicine, aerospace, automotive and civil engineering [
+12
+]. Mechanical energy absorption and structural integrity, similar to other phenomena, are coming by taking inspiration from nature. For instance, bone, antlers, woods, teeth, tusks and hooves are exemplars of energy absorption structure [
+13
+,
+14
+]. In general, conventional structures such as honeycomb, foam and sandwich panels, although good at energy absorption, are not optimally designed for that purpose. To address this issue and to enhance the energy absorption capacity of structures, we could take inspiration form nature and biological samples (e.g., plants and animals) [
+14
+]. Recently, architected mechanical (multi) meta-materials and bio-inspired cellular structures have been shown as good alternatives with high energy absorption for multi-functional applications [
+15
+]. In such architected structures, large strain at almost constant stress with high energy absorption can be tolerated without inducing high stress. Energy absorption principles in such advanced structures may be defined as the capacity to convert kinetic energy into other types of energy by means of elastic/plastic deformation, mechanical instabilities and failure [
+16
+].
+Today, to produce advanced mechanical meta-materials, additive manufacturing (AM) technology (or three-dimensional (3D) printing) opens a new window in the production of such sophisticated structures. The most popular AM methods for fabricating lattice structures with geometrical complexity are powder-based (e.g., powder bed laser fusion (PBLF)) and filament-based (e.g., fused deposition modeling (FDM)) [
+17
+]. Moreover, many structures in the nature such as bone have distinctive properties. Therefore, lattice structures with graded changes in the size, properties and volume fraction, named functionally graded (FG) lattice structures, are exceptional alternatives [
+17
+,
+18
+,
+19
+]. Therefore, mechanical performance and energy absorption of two-dimensional (2D) and 3D lattice structures can be tuned by integrating graded size, multiple material (volume fraction of materials, soft-hard interactions and configurations) through rational design and triply periodic minimal surfaces (TPMS) or topology optimization [
+20
+,
+21
+,
+22
+,
+23
+,
+24
+,
+25
+,
+26
+,
+27
+].
+From the design point of view, there are various architectures with different cell topology such as auxetic and honeycomb, which already are being used in the literature [
+1
+,
+15
+,
+28
+,
+29
+,
+30
+,
+31
+,
+32
+,
+33
+]. Among them, honeycomb cells are the most common topology used to study the quasi-static and dynamic behavior of such structures [
+34
+,
+35
+,
+36
+]. Corrugated and (meta-) sandwich structures are one of the common applications of lattice structures for the application of impact, bending resistance and energy absorbing systems [
+31
+,
+37
+,
+38
+,
+39
+,
+40
+]. The improvement of energy absorption of 2D lattice structures was experimentally and numerically investigated by gradual changes in the size of the unit cells [
+18
+,
+34
+]. Moreover, 3D mechanical lattice structures (made of TPMS) have been investigated recently for the application of energy absorbers [
+12
+,
+17
+,
+21
+,
+41
+,
+42
+]. For example, as a parametric study, the effect of unit cell size on the energy absorption capacity of Schwartz diamond graded porous structures made by TPMS was examined numerically and experimentally [
+21
+]. Sometimes, by taking inspiration from the shape memory effect of smart materials, a reversible energy absorption in meta-materials can be achieved by 4D printing technology [
+15
+].
+Considering the open literature, there are a lot of studies on the investigation of mechanical performance and energy absorption of single material lattice structures and even with FG properties. However, multi-material mechanical lattice structures recently have increasingly gained attention as they provide more design freedom for tuning structural behavior. Therefore, the combination of different materials (soft and hard) and graded size could make promising light-weight structures with tunable and distinctive mechanical properties. In the present study, the mechanical performance (e.g., the quasi-static compression test) and energy absorption capacity of five types of graded cellular structures with soft and hard materials and two types of dual-material lattice structures are investigated. Mechanical lattice structures are made of thermoplastic co-polymer (TPC) as a soft material and polyamide (PA12) as a hard material with diversified mechanical properties. Five types of graded structures are rationally designed based on the gradual changes in the unit cells size and arrangement. Then, the mechanical performance and energy absorption capacity of each topologically designed structures are investigated by FEM for each material and verified by the experimental data on 3D printed lattice structures.
+2. Materials and Methods
+2.1. Structural Design
+To design the structures in the present paper, hexagonal cells with different unit cell length sizes and the same overall dimensions of
+31.00
+×
+34.40
+mm
+2
+are considered. Five types of graded size hexagonal lattice structures are designed with the same cuboid-like geometries and the same overall dimensions and thickness as shown in
+Figure 1
+. They are made of either soft (TPC) or hard (PA12) materials. Indeed, changing the unit cell size gradually means alerting the relative density of the structures. In sample 2 (
+Figure 1
+b), the unit cell length is gradually/linearly decreased from the top and bottom towards the center. In sample 3 (
+Figure 1
+c), the direction of changes is opposite of the sample 2. It means that the unit cell length is gradually/linearly increased from the perimeter of the structure to center. In sample 4 (
+Figure 1
+d), there is a discrete and unidirectional unit cell size in the structures. Finally, in sample 5 (
+Figure 1
+e), bidirectional unit cell size changes are introduced. For more details on experimental set-up and geometrical parameters of the samples, one may refer to [
+34
+].
+Figure 1.
+Open in a new tab
+Geometrical drawing of the samples 1 to 5 (
+a
+–
+e
+).
+Furthermore, two dual-material lattices structures are designed by changing the distribution of materials (i.e., TPC and PV12) which are shown in
+Figure 2
+. In fact, by considering the regular honeycomb structure (sample 1), we design samples 6 and 7 with dual-material structures. As it can be seen in sample 6, half of the honeycomb unit cell (and the whole structure) is made of PA12 and the other side is made of TPC (
+Figure 2
+a). In sample 7, the opposite distribution of the materials is presented (
+Figure 2
+b).
+Figure 2.
+Open in a new tab
+A schematic drawing of two types of dual-material architectured structures based on (
+a
+) polyamide–thermoplastic co-polymer (PA12–TPC) (sample 6) and (
+b
+) TPC-PA12 (sample 7). Red and grey colors indicate PA12 and TPC, respectively.
+2.2. Finite Element Modeling
+3D finite element analysis is carried out using ANSYS Explicit Dynamics (2020 R1, 2020, ANSYS Inc., Canonsburg Pennsylvania, PA, USA). The explicit dynamics module used in the numerical software method controls the environment to ensure the simulations remain quasi-static, and the physics of the problem do not change. The criterion is through time scaling to speed-up the explicit solver; there is an energy summary which was checked. The kinetic energy is only a small portion of the internal energy suggesting that the inertia forces are small, and the simulation does in fact maintain a quasi-static scenario with the given explicit speed. One major advantage of this tool over static structural is the penetration mechanics of a higher structural penetration detection. In explicit dynamics, it is easier and more efficient to detect self-contact interaction within the energy absorbing lattice structure. Originally the static structural tool on ANSYS was used to carry out the quasi-static compression of all five samples. The simulations roughly required three hours each; however, one major problem that occurred was the inability of the solver to apply self-contacts on large deformations of the lattice, and this led to self-penetration of the structure being compressed eventually distorting the mesh greatly reducing accuracy and causing other solver errors. The improvement of shifting to the explicit dynamics tool resolves the mesh distortion and self-penetration problem where the lattice was able to be compressed and experience large deformations.
+To setup the quasi-static simulation, first the material data are imported using uniaxial test data of the both types of materials (i.e., TPC and PA12). To model TPC, a hyperelastic constitutive model, Mooney–Rivlin with two terms (
+C
+10
+and
+C
+01
+), was used. The numerical software allows for curve fitting using experimental hyperelastic uniaxial test data to extract the Mooney–Rivlin material constants,
+C
+10
+and
+C
+01
+as 1.726 × 10
+5
+Pa and 5.223 × 10
+6
+Pa, respectively. The incompressibility parameter
+D
+1
+was automatically set to 0 (i.e., fully incompressible). For PA12, multi-linear isotropic hardening was used where the stress strain curve was implemented. J2 plasticity was also assumed. The numerical software has the capability to follow the assumed data for larger strain values when the curve was inputted. By having some experimental data to begin with, it can predict the continuous strain for a higher range. The true stress–strain behaviors of TPC and PA12 by Platek et al. [
+34
+] are presented in
+Figure 3
+. They used the MTS Criterion C45 universal strength machine to perform uniaxial tensile tests of 3D printed dumbbell samples based on TPC and PA12 [
+34
+]. For more details on experimental set-up, one may refer to [
+34
+]. TPC behaves like a hyperelastic material with high flexibility due to the elongation at break of 530%, while PA12 displays a more multilinear hardening material behavior with the elongation at break of 14%. From
+Figure 3
+, it can be concluded that the stiffness and elongation of TPC are much greater than those of PA12, with TPC enduring 530% elongation and PA12 enduring only 14%. Moreover, the density of TPC and PA12 were set to 1014 and 1010
+kg
+/
+m
+3
+, respectively. The indenter that compresses the energy absorbing lattices should be set to have a rigid behavior in ANSYS in order to ensure the compressor does not experience deformation itself. Therefore, it is set to structural steel to ensure there is smooth compression with no deformation occurring at the indenter side. Noted that the die velocity (or strain rate) of the loading and coefficients of friction between the sample and top and bottom die plates were considered 1, 0.1 and 0.2 mm/s, respectively.
+Figure 3.
+Open in a new tab
+Uniaxial tensile test true stress—strain curve for performing numerical simulations for (
+a
+) TPC, (
+b
+) PA12 and (
+c
+) a sample of the meshed lattice structures (sample 1) and indenter.
+Symmetry was applied along the longitudinal direction (X direction) to achieve a faster solving time by reducing the number of elements within the mesh. However, an additional displacement condition was applied across the X direction to account for the central part moving along both the X and Y directions, which ensures the sample nodes are not restricted in the X-position and are free to move in Y. It was noted that there is no difference in using either a full model or a half model as they both result in the same deformation. To obtain the total force, further post processing in doubling the final force displacement graph to achieve the simulation of the lattice compression for the full model is required. The advantage this provided is a major reduction in the quantity of nodes and elements used which reduces the solver time to half the amount required to complete the 50% model. In addition, having the number of elements reduced allowing for improvement in the mesh quality and using a denser mesh such as one having 3–4 elements across the thickness of the wall. This ensures more accurate data are obtained across each element, and deformations are easier to detect at distinct points around the nodal locations of the lattice structure. Another possible idea that is considered during the simulation is using the mid-surface feature. Since there are quite a few thin solid beams on the lattice structure, the mid-surface allows conversion from solid to shell elements hence greatly reducing solver time and providing an improvement in detecting deflection across the lattice energy absorber. It should be mentioned that regarding the mesh type used in the present study, mesh type QUAD 4, solid linear elements with a medium span angle center and smoothing set to high were used (see
+Figure 3
+c, meshed hexagonal lattice structure, sample 1) and the indenter). Additionally, our simulations were verified against experimental data from Platek et al. [
+34
+]. In this respect, a convergence study was conducted to achieve the converged results accurately to two significant digits. The optimal mesh setup was used.
+Additionally, a part transform function is applied in the model configurations. The benefit of applying a transform is that the indenter model is ensured to be in contact with the lattice structure pre-compression stage enabling a smoother transition to begin the quasi-static simulation by closing the initial contact gap. Therefore, the force-displacement results are obtained immediately. The body interaction function is the main advantage over static structural. This feature provides a higher self-penetration detection, ensuring that there is sliding contact within the lattice layers that compresses rather than distorting the lattice. In addition, to decrease the solving time of the simulations, mass scaling techniques by increasing density and stress wave density relationship are applied to the simulations. In fact, the mass scaling function reduces computational costs using the Courant–Friedrichs–Lewy (CFL) condition where the stability of a time step for explicit dynamics analysis is
+Δ
+t
+=
+s
+c
+a
+l
+i
+n
+g
+f
+a
+c
+t
+o
+r
+×
+E
+m
+i
+n
+/
+c
+, where,
+E
+m
+i
+n
+is the size of the smallest mesh element, c is the speed of the stress wave and scaling factor is the numerical value for providing stability. From this, it is evident that the smallest mesh element on the lattice structure has the largest impact on reducing the solver run time. Enabling automatic mass scaling increases the mass of approximately 1% of the elements to increase the smallest time step and in turn reduces the number of total solver time steps. The mass scaling only occurs at 1% of the total mass for this case in order to ensure the original simulation conditions remain constant and in turn obtain more efficient results. Mass scaling should not occur at more than 5% of the elements as there may be unrealistic inertial effects. The option of stress wave density relationship is used to quickly solve pre-test simulations to ensure that the lattice is compressed correctly. Once it is verified that there are no compression problems, the density of the materials is changed back to normal to ensure the original problem is being simulated with the increased solver time.
+3. Result and Discussion
+In this section, all the results of mechanical compression test and energy absorption capacity of the five graded size lattice structures for single material (TPC and PA12) and dual-material mechanical lattice structures are presented. Since TPC and PA12 are very different from a material point of view, we aimed first to investigate the mechanical performance of the rational designed structures made by each material. Additionally, it is worthwhile to add both materials together in a dual-material structure for which the corresponding results are presented in
+Section 3.2
+. Notably, in the present simulations, an elasto-plastic model without considering the failure criteria was used, and the effects of shearing and cracking were ignored. Moreover, the finite element simulation took almost 6 h on an Intel(R) Core(TM) i5-7200U CPU @ 2.50 GHz (HP, Palo Alto, CA, USA) with 8 GB RAM. As mentioned in
+Section 2.2
+, based on the present problem, to reduce the simulations time, the symmetric boundary condition was considered. To make sure that there is no remarkable difference between full model and half model, uniaxial force-displacement response and their deformation mapping at the end of loading for sample 1 based on TPC and PA12 are presented in
+Figure 4
+. As shown in
+Figure 4
+, there is no significant difference between the results of full model and symmetric model. Therefore, all the simulations presented in the present paper were performed by considering the symmetric condition.
+Figure 4.
+Open in a new tab
+Numerical uniaxial force-displacement response for sample 1 based on (
+a
+) TPC and (
+b
+) PA12 in using both the full model and half model (symmetric). The deformed shape of the full model of (
+c
+) TPC and (
+d
+) PA12 at the end of loading.
+3.1. Graded Lattice Structures
+Here, the mechanical tensile test and energy absorption of the five types of graded size lattice structures for TPC and PA12 are separately presented. The numerical results including mechanical uniaxial force-displacement and energy absorption and their comparison with the experimental data of the TPC-based structures are shown in
+Figure 5
+. In addition, the deformation mapping of all five samples made of TPC over the increasing strain (from 0.0033 m to 0.02 m with displacement increment of 0.00334 m) is reported in
+Figure 6
+. Although experimental results in [
+34
+] did not include sample configurations, following other research works, we wanted to replicate the collapse from the top layers. Therefore, we considered different coefficients of friction between the sample and top and bottom die plates. As shown in
+Figure 5
+and
+Figure 7
+, there is a good agreement between numerical results and experiments in terms of force-displacement graphs. At the end of the loading of TPC-based samples 1, 2, 3, and 5, we have the maximum agreement (with 3.5%, 3.2%, 2.1% and 3.2% errors, respectively) between experimental and numerical data for force-displacement. Additionally, for PA12-based samples 1, 2 and 3, we have the maximum agreement (with 4.0%, 3.1% and 2.6% errors, respectively) between experiments and numerical data for energy absorption at the end of loading. In such tests (compression), by increasing the strain up to a special value, the force increases sharply which means that the densification phenomenon occurred (see
+Figure 6
+and
+Figure 8
+(stages IV, V and VI), specially samples 2, 4 and 5). In other words, some coupling effects such as geometrical non-linearity, densification and plastic deformation induce an overall hardening during the loading. Additionally, one interesting result is that the energy absorption of graded size structures, especially sample 5 with bidirectional graded size unit cells, is higher than regular honeycomb structures without graded size, sample 1. Moreover, it is observed that in sample 5, due to the higher value of stiffness, the highest force and energy absorption are observed (see
+Figure 5
+e). In general, by comparing numerical results with the corresponding experimental results by Platek et al. [
+34
+], there is a good agreement between the present FEM results and experimental data under such a large deformation. Regarding the deformed configurations of samples (
+Figure 6
+and
+Figure 8
+), deformations usually start from the top of the sample that is close to the indenter, and this observation was reported in most of experimental studies [
+15
+,
+17
+,
+18
+,
+21
+,
+43
+]. It should be mentioned that the difference between the experimental data of 3D printed structures and numerical simulations could be due to geometrical imperfection in the 3D printed samples and simplifications of the model used in the present study.
+Figure 5.
+Open in a new tab
+Experimental and numerical uniaxial force-displacement response (I) and deformation energy absorption (II) of the five samples (
+a
+–
+e
+) made of TPC under a quasi-static compression test.
+Figure 6.
+Open in a new tab
+The deformation mapping of the samples 1 to 5 (
+a
+–
+e
+) made of TPC (each configuration from I to VI represents the current configuration at different displacements from 0.0033 to 0.02 m, with a displacement increment of 0.00334 m).
+Figure 7.
+Open in a new tab
+Experimental and numerical uniaxial force-displacement response (I) and deformation energy absorption (II) of the five samples (
+a
+–
+e
+) made of PA12 under a quasi-static compression test.
+Figure 8.
+Open in a new tab
+The deformation mapping of the samples 1 to 5 (
+a
+–
+e
+) made of PA12 (each configuration from I to VI represents the current configuration at different displacements from 0.0033 to 0.02 m, with displacement increment of 0.00334 m).
+In the force-displacement plots (see
+Figure 5
+), there are some fluctuations which are caused by the initiation of the specimen collapse process (i.e., a local hardening behavior or local densification). In fact, due to geometrical non-linearity, the failure/break of the cell ligaments and the stiffness of the material under compression test (similar to buckling and bending loading), some collapses occur which suddenly result in softening behavior. Such softening–hardening behavior can be associated with the overall mechanical snap-though-like instability buckling of the structures. This phenomenon (i.e., collapse or local densification) can also be seen in
+Figure 6
+and
+Figure 8
+. For example, in
+Figure 6
+a, we can see an irregular pattern transformation during the loading where collapse is initiated in the center of the sample. In sample 5, bidirectional functionally gradient, a regular collapse appeared simultaneously in both directions due to the dual-functionally gradient and eventually resulted in a smoother trend in the force-displacement plot (
+Figure 5
+e). In samples 2 and 3 due to the gradual decrease in the cell size of the samples from the margin to center and center to margin, respectively, the collapses started from center and margin, respectively. Additionally, from
+Figure 5
+d such collapse initiated from the unit cells with smaller size. Generally, it can be seen that when the ligaments are compressed and contact each other, the structures tend to harden at the end of the loading. In other words, the coupled effects of geometrical non-linearity, densification and plastic deformation cause overall hardening up to end of the loading. As a summary, it is concluded that collapse in TPC-based functionally graded structures initiated from cells with smaller sizes.
+The numerical results comparison with the experimental data and their configuration during the loading of the PA12-based structures are shown in
+Figure 7
+and
+Figure 8
+, respectively. Similar to TPC, it can be seen that the mechanical performance and energy absorption of the structures with graded size are enhanced in comparison to the sample with regular honeycomb cells (sample 1). Regarding
+Figure 5
+and
+Figure 7
+, the value of the force (i.e., stiffness) of the TPC-based samples 2 and 3 and PA12–based samples 2–5 at the end of loading are almost similar. However, they behave differently during the loading. As mentioned before, applying bidirectional graded size in the unit cells, induces an increase in the geometrical stiffness of sample 5 and eventually results in higher value of force and mechanical energy absorption. In addition, in such complex non-linearity (both geometrical non-linear large deformation and material non-linearity), the FEM is successfully able to simulate the structures with an acceptable agreement in comparison with experimental data. In this respect, it is seen that most of the experimental features are predicted by the FEM. The trends of the pattern transformation of the PA12-based structures are similar to those structures based on TPC, except sample 1 (i.e.,
+Figure 8
+a). The collapse initiation from center in
+Figure 8
+a (i.e., PA12-based hexagonal structure) is more linear than that in
+Figure 6
+a (i.e., the TPC-based hexagonal structure). Overall, from the force-displacement plots perspective we see more fluctuation in PA12-based structures in comparison to those structures based on TPC. This is due to the higher stiffness of the PA12. From the pattern transformation perspective, however, a similar pattern is almost seen.
+3.2. Dual-Material Lattice Structures
+In this part, the mechanical compression test and energy absorption of the two types of dual-material mechanical lattice structures based on the combination of TPC and PA12 are presented (samples 6 and 7 in
+Figure 2
+). The force-displacement and energy absorption of sample 6 and 7 and the configuration of them during the loading are shown in
+Figure 9
+and
+Figure 10
+, respectively. The experimental data for pure TPC and PA-12 (sample 1 in
+Figure 1
+) are also added for reference. From the pattern transformation point of view (
+Figure 10
+), it can be concluded that unlike single material hexagonal lattice structure (
+Figure 6
+a and
+Figure 8
+a), the dual-material hexagonal structure has a linear pattern (shape) transformation during the loading. This is due to the distribution of hard and soft materials with high and low stiffness in dual-material hexagonal structure. Meanwhile, two samples 6 and 7 have almost the same configuration during the loading (see
+Figure 10
+a,b), and extensive rotations and bending of ligaments around the connecting nodes occur throughout the deformation. It can be seen from
+Figure 9
+a that for both samples 6 and 7, initial linear elastic deformation occurs up to very small displacement of around 0.0005 m, after which plasticity starts through steady ductile-like plateau collapse region with load oscillations. The oscillations in the plateau region of experimental data are attributed to the collapse of layers or ligaments which have porosity and defects due to manufacturing process. At the end of the force plateau after the successive contact of all the ligaments, densification, where a sharp increase in force occurs, starts at 0.0022 and 0.00175 m for samples 6 and 7, respectively. It is worth mentioning that although the stiffness of PA12 is much larger than TPC, the force-displacements graphs presented in
+Figure 9
+show a contradictory trend in the plateau and densification regimes. At small displacement regimes up to 0.0025 m, the PA12 shows larger force (see
+Figure 9
+a) and as displacement increases, the average and maximum force for the pure PA12 remains lower than pure TPC. It seems that pure PA12 goes to plastic regime earlier that TPC and therefore its load bearing and energy absorbing capacity is less than that of the pure TPC sample. As mentioned previously, deformations usually start from the top of the sample that is close to the indenter, and this observation was reported in most of experimental studies [
+15
+,
+17
+,
+18
+,
+21
+,
+43
+]. Although we do not have any experimental results on multi-material samples, we wanted to have the collapse from the top layers. Therefore, we considered different coefficients of friction between the sample and top and bottom die plates. Therefore, force-displacement response for samples 6 and 7 are slightly different due to asymmetric conditions in the top and bottom surfaces. Moreover, based on the Von–Mises stress contour plotted in
+Figure 9
+c,d, despite their deformed shapes, there are also differences between stress flow and the magnitude of the von Mises stress in the ligaments of the sample 6 and 7.
+Figure 9.
+Open in a new tab
+Numerical uniaxial force-displacement response (
+a
+), deformation energy absorption (
+b
+) and von Mises stress contour (in MPa) at state III (
+c
+,
+d
+) of the PA12-TPC (sample 6) and TPC-PA12 (sample 7), respectively, in comparison with the experimental results of pure TPC and PA12 under quasi-static compression test (see
+Figure 2
+for the difference between the two samples).
+Figure 10.
+Open in a new tab
+The current configuration of the dual-material mechanical lattice structures during loading (I to VI) for (
+a
+) PA12-TPC (sample 6) and (
+b
+) TPC-PA12 (sample 7) (see
+Figure 2
+for the difference between the two samples). Note that applied displacement in I to VI are increased from 0.0033 to 0.02 m, with a displacement increment of 0.00334 m.
+The numerical results presented in
+Figure 9
+generally show that by rational combination of materials (with extremely different properties) and architectural design we are able to achieve the best structures suitable for energy absorption applications. By comparing the energy absorption and force-displacement of the dual-material honeycomb structure with those pure TPC or PA12 structures, the values of such parameters are four times higher than the corresponding parameters in single materials. As a result, both motifs functionally graded and multi-material can raise the mechanical performance and energy absorption capability of lattice structures.
+4. Conclusions
+In the present paper, the mechanical performance and deformation energy absorption of homogeneous and graded size lattice structures made of single and dual-materials TPC and PA12 were studied. Five different graded size hexagonal lattice structures made from TPC and PA12 were designed, and their mechanical compressive force-displacement and energy absorption were investigated. Then, by combination of the two materials TPC and PA12, two different hexagonal structures were designed and compared for their energy absorption. The presented numerical simulations were performed using FEM implemented in ANSYS by considering elastic/plastic and hardening material behaviors. It was found that the structures with gradual change in their topologies have a higher energy absorption and mechanical performance in comparison with the corresponding regular hexagonal lattice structure. In addition, dual-material mechanical lattice structures (i.e., samples 6 and 7) have higher energy absorption compared to their corresponding single material. Meanwhile, the present numerical results for such complex structures and non-linearity have a good agreement with the corresponding experimental data. Moreover, the coupled phenomena including geometrical non-linearity, densification and plastic deformation cause overall hardening up to the end of the loading. In conclusion, although (functionally) graded size lattice structures have a higher mechanical performance in comparison with regular lattice structures, functionally graded soft-hard lattice structures give the highest potential for energy absorption applications.
+Author Contributions
+Conceptualization, M.B. and A.S.; methodology, M.B. and A.S.; software, H.R.; validation, H.R.; formal analysis, H.R., E.Y., A.Z., A.S. and M.B.; investigation, H.R., E.Y., A.Z., A.S. and M.B.; resources, M.B. and A.S.; data curation, H.R. and E.Y.; writing—original draft preparation, E.Y. and M.B.; writing—review and editing, H.R., E.Y., A.Z., A.S. and M.B.; supervision, A.Z., A.S. and M.B.; project administration, M.B.; funding acquisition, M.B. All authors have read and agreed to the published version of the manuscript.
+Funding
+This research received no external funding.
+Institutional Review Board Statement
+Not applicable.
+Informed Consent Statement
+Not applicable.
+Data Availability Statement
+Data sharing is not applicable to this article.
+Conflicts of Interest
+The authors declare no conflict of interest.
+Footnotes
+Publisher’s Note:
+MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+References
+1.
+Mirzaali M.J., Pahlavani H., Yarali E., Zadpoor A.A. Non-affinity in multi-material mechanical metamaterials. Sci. Rep. 2020;10:11488. doi: 10.1038/s41598-020-67984-6.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+2.
+Zadpoor A.A. Meta-biomaterials. Biomater. Sci. 2020;8:18–38. doi: 10.1039/C9BM01247H.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+3.
+Bodaghi M., Damanpack A.R., Liao W.H. Adaptive metamaterials by functionally graded 4D printing. Mater. Des. 2017;135:26–36. doi: 10.1016/j.matdes.2017.08.069.
+[
+DOI
+] [
+Google Scholar
+]
+4.
+Haghpanah B., Salari-Sharif L., Pourrajab P., Hopkins J., Valdevit L. Multistable shape—Reconfigurable architected materials. Adv. Mater. 2016;28:7915–7920. doi: 10.1002/adma.201601650.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Bodaghi M., Liao W.H. 4D printed tunable mechanical metamaterials with shape memory operations. Smart Mater. Struct. 2019;28:045019. doi: 10.1088/1361-665X/ab0b6b.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Kadic M., Bückmann T., Stenger N., Thiel M., Wegener M. On the practicability of pentamode mechanical metamaterials. Appl. Phys. Lett. 2012;100:191901. doi: 10.1063/1.4709436.
+[
+DOI
+] [
+Google Scholar
+]
+7.
+Chen Y., Li T., Scarpa F., Wang L. Lattice metamaterials with mechanically tunable Poisson’s ratio for vibration control. Phys. Rev. Appl. 2017;7:024012. doi: 10.1103/PhysRevApplied.7.024012.
+[
+DOI
+] [
+Google Scholar
+]
+8.
+Rafsanjani A., Akbarzadeh A., Pasini D. Snapping mechanical metamaterials under tension. Adv. Mater. 2015;27:5931–5935. doi: 10.1002/adma.201502809.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Ghavidelnia N., Bodaghi M., Hedayati R.J.M. Femur auxetic meta-implants with tuned micromotion distribution. Materials. 2021;14:114.  doi: 10.3390/ma14010114.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Meza L.R., Phlipot G.P., Portela C.M., Maggi A., Montemayor L.C., Comella A., Kochmann D.M., Greer J.R. Reexamining the mechanical property space of three-dimensional lattice architectures. Acta Mater. 2017;140:424–432. doi: 10.1016/j.actamat.2017.08.052.
+[
+DOI
+] [
+Google Scholar
+]
+11.
+Mukhopadhyay T., Adhikari S., Alu A. Probing the frequency-dependent elastic moduli of lattice materials. Acta Mater. 2019;165:654–665. doi: 10.1016/j.actamat.2018.11.012.
+[
+DOI
+] [
+Google Scholar
+]
+12.
+Jiang H., Barbenchon L.L., Bednarcyk B.A., Scarpa F., Chen Y. Bioinspired multilayered cellular composites with enhanced energy absorption and shape recovery. Addit. Manuf. 2020;36:101430. doi: 10.1016/j.addma.2020.101430.
+[
+DOI
+] [
+Google Scholar
+]
+13.
+McKittrick J., Chen P.-Y., Tombolato L., Novitskaya E., Trim M., Hirata G., Olevsky E., Horstemeyer M., Meyers M. Energy absorbent natural materials and bioinspired design strategies: A review. Mater. Sci. Eng. C. 2010;30:331–342. doi: 10.1016/j.msec.2010.01.011.
+[
+DOI
+] [
+Google Scholar
+]
+14.
+Ha N.S., Lu G. A review of recent research on bio-inspired structures and materials for energy absorption applications. Compos. Part B Eng. 2020;181:107496. doi: 10.1016/j.compositesb.2019.107496.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Bodaghi M., Serjouei A., Zolfagharian A., Fotouhi M., Rahman H., Durand D. Reversible energy absorbing meta-sandwiches by FDM 4D printing. Int. J. Mech. Sci. 2020;173:105451. doi: 10.1016/j.ijmecsci.2020.105451.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Tan X., Chen S., Zhu S., Wang B., Xu P., Yao K., Sun Y. Reusable metamaterial via inelastic instability for energy absorption. Int. J. Mech. Sci. 2019;155:509–517. doi: 10.1016/j.ijmecsci.2019.02.011.
+[
+DOI
+] [
+Google Scholar
+]
+17.
+Zhao M., Zhang D.Z., Liu F., Li Z., Ma Z., Ren Z. Mechanical and energy absorption characteristics of additively manufactured functionally graded sheet lattice structures with minimal surfaces. Int. J. Mech. Sci. 2020;167:105262. doi: 10.1016/j.ijmecsci.2019.105262.
+[
+DOI
+] [
+Google Scholar
+]
+18.
+Płatek P., Rajkowski K., Cieplak K., Sarzyński M., Małachowski J., Woźniak R., Janiszewski J. Deformation Process of 3D Printed Structures Made from Flexible Material with Different Values of Relative Density. Polymers. 2020;12:2120.  doi: 10.3390/polym12092120.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Bai L., Yi C., Chen X., Sun Y., Zhang J.J.M. Effective design of the graded strut of BCC lattice structure for improving mechanical properties. Materials. 2019;12:2192.  doi: 10.3390/ma12132192.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Zhang X.-Y., Yan X.-C., Fang G., Liu M. Biomechanical influence of structural variation strategies on functionally graded scaffolds constructed with triply periodic minimal surface. Addit. Manuf. 2020;32:101015. doi: 10.1016/j.addma.2019.101015.
+[
+DOI
+] [
+Google Scholar
+]
+21.
+Yang L., Han C., Wu H., Hao L., Wei Q., Yan C., Shi Y. Insights into unit cell size effect on mechanical responses and energy absorption capability of titanium graded porous structures manufactured by laser powder bed fusion. J. Mech. Behav. Biomed. Mater. 2020;109:103843. doi: 10.1016/j.jmbbm.2020.103843.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Zolfagharian A., Denk M., Bodaghi M., Kouzani A.Z., Kaynak A. Topology-optimized 4D printing of a soft actuator. Acta Mech. Solida Sin. 2019;33:1–13. doi: 10.1007/s10338-019-00137-z.
+[
+DOI
+] [
+Google Scholar
+]
+23.
+Zolfagharian A., Denk M., Kouzani A.Z., Bodaghi M., Nahavandi S., Kaynak A. Effects of Topology Optimization in Multimaterial 3D Bioprinting of Soft Actuators. Int. J. Bioprint. 2020;6:260. doi: 10.18063/ijb.v6i2.260.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+Jafari Chashmi M., Fathi A., Shirzad M., Jafari-Talookolaei R.-A., Bodaghi M., Rabiee S.M. Design and Analysis of Porous Functionally Graded Femoral Prostheses with Improved Stress Shielding. Designs. 2020;4:12.  doi: 10.3390/designs4020012.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Soe S., Adams R., Hossain M., Theobald P. Investigating the dynamic compression response of elastomeric, additively manufactured fluid-filled structures via experimental and finite element analyses. Addit. Manuf. 2021;39:101885.
+[
+Google Scholar
+]
+26.
+Łosiewicz B., Maszybrocka J., Kubisztal J., Skrabalak G., Stwora A.J.M. Corrosion Resistance of the CpTi G2 Cellular Lattice with TPMS Architecture for Gas Diffusion Electrodes. Materials. 2021;14:81.  doi: 10.3390/ma14010081.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+27.
+Mirzaali M., de la Nava A.H., Gunashekar D., Nouri-Goushki M., Veeger R.P.E., Grossman Q., Angeloni L., Ghatkesar M.K., Fratila-Apachitei L.E., Ruffoni D., et al.  Mechanics of bioinspired functionally graded soft-hard composites made by multi-material 3D printing. Compos. Struct. 2020;237:111867. doi: 10.1016/j.compstruct.2020.111867.
+[
+DOI
+] [
+Google Scholar
+]
+28.
+Roudbarian N., Baniasadi M., Ansari M., Baghani M. An experimental investigation on structural design of shape memory polymers. Smart Mater. Struct. 2019;28:095017. doi: 10.1088/1361-665X/ab3246.
+[
+DOI
+] [
+Google Scholar
+]
+29.
+Gao X., Zhang M., Huang Y., Sang L., Hou W. Experimental and numerical investigation of thermoplastic honeycomb sandwich structures under bending loading. Thin-Walled Struct. 2020;155:106961. doi: 10.1016/j.tws.2020.106961.
+[
+DOI
+] [
+Google Scholar
+]
+30.
+Maskery I., Ashcroft I.A. The deformation and elastic anisotropy of a new gyroid-based honeycomb made by laser sintering. Addit. Manuf. 2020;36:101548. doi: 10.1016/j.addma.2020.101548.
+[
+DOI
+] [
+Google Scholar
+]
+31.
+Özen İ., Çava K., Gedikli H., Alver Ü., Aslan M. Low-energy impact response of composite sandwich panels with thermoplastic honeycomb and reentrant cores. Thin-Walled Struct. 2020;156:106989. doi: 10.1016/j.tws.2020.106989.
+[
+DOI
+] [
+Google Scholar
+]
+32.
+Zaharia S.M., Enescu L.A., Pop M.A. Mechanical Performances of Lightweight Sandwich Structures Produced by Material Extrusion-Based Additive Manufacturing. Polymers. 2020;12:1740.  doi: 10.3390/polym12081740.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+33.
+Zhai J., Liu Y., Geng X., Zheng W., Zhao Z., Cui C., Li M. Energy absorption of pre-folded honeycomb under in-plane dynamic loading. Thin-Walled Struct. 2019;145:106356. doi: 10.1016/j.tws.2019.106356.
+[
+DOI
+] [
+Google Scholar
+]
+34.
+Płatek P., Baranowski P., Cieplak K., Sarzyński M., Sienkiewicz J., Janiszewski J., Małachowski J.  AIP Conference Proceedings. AIP Publishing LLC; Melville, NY, USA: 2019. In Investigation on deformation process of cellular structures with gradient topology manufactured additively; p. 020108.
+[
+Google Scholar
+]
+35.
+Kucewicz M., Baranowski P., Małachowski J., Popławski A., Płatek P. Modelling, and characterization of 3D printed cellular structures. Mater. Design. 2018;142:177–189. doi: 10.1016/j.matdes.2018.01.028.
+[
+DOI
+] [
+Google Scholar
+]
+36.
+Kumar S., Ubaid J., Abishera R., Schiffer A., Deshpande V.S. Tunable Energy Absorption Characteristics of Architected Honeycombs Enabled via Additive Manufacturing. ACS Appl. Mater. Interfaces. 2019;11:42549–42560. doi: 10.1021/acsami.9b12880.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+37.
+Li Z., Chen W., Hao H., Yang Q., Fang R. Energy absorption of kirigami modified corrugated structure. Thin-Walled Struct. 2020;154:106829. doi: 10.1016/j.tws.2020.106829.
+[
+DOI
+] [
+Google Scholar
+]
+38.
+Peng C., Tran P. Bioinspired functionally graded gyroid sandwich panel subjected to impulsive loadings. Compos. Part B Eng. 2020;188:107773. doi: 10.1016/j.compositesb.2020.107773.
+[
+DOI
+] [
+Google Scholar
+]
+39.
+Chen G., Cheng Y., Zhang P., Liu J., Chen C., Cai S. Design and modelling of auxetic double arrowhead honeycomb core sandwich panels for performance improvement under air blast loading. J. Sandw. Struct. Mater. 2020 doi: 10.1177/1099636220935563.
+[
+DOI
+] [
+Google Scholar
+]
+40.
+Sarvestani H.Y., Akbarzadeh A., Mirbolghasemi A., Hermenean K. 3D printed meta-sandwich structures: Failure mechanism, energy absorption and multi-hit capability. Mater. Design. 2018;160:179–193. doi: 10.1016/j.matdes.2018.08.061.
+[
+DOI
+] [
+Google Scholar
+]
+41.
+Osman M.M., Shazly M., El-Danaf E.A., Jamshidi P., Attallah M.M. Compressive behavior of stretched and composite microlattice metamaterial for energy absorption applications. Compos. Part B Eng. 2020;184:107715. doi: 10.1016/j.compositesb.2019.107715.
+[
+DOI
+] [
+Google Scholar
+]
+42.
+Li Y., Jahr H., Pavanram P., Bobbert F., Puggi U., Zhang X.-Y., Pouran B., Leeflang M., Weinans H., Zhou J., et al.  Additively manufactured functionally graded biodegradable porous iron. Acta Biomater. 2019;96:646–661. doi: 10.1016/j.actbio.2019.07.013.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+43.
+Zhou H., Zhao M., Ma Z., Zhang D.Z., Fu G. Sheet and network based functionally graded lattice structures manufactured by selective laser melting: Design, mechanical properties, and simulation. Int. J. Mech. Sci. 2020;175:105480. doi: 10.1016/j.ijmecsci.2020.105480.
+[
+DOI
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+Data sharing is not applicable to this article.
+ACTIONS
+View on publisher site
+PDF (7.4 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

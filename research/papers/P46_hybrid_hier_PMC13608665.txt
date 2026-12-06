@@ -1,0 +1,1870 @@
+Topology-Driven Compression and Energy Absorption of PLA-Lattice-Reinforced Mortar - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Materials (Basel)
+. 2026 Sep 16;19(18):3932. doi:
+10.3390/ma19183932
+Topology-Driven Compression and Energy Absorption of PLA-Lattice-Reinforced Mortar
+Miguel Loyola
+Miguel Loyola
+1
+Construction Multidisciplinary Research Group, Facultad de Arquitectura, Construcción y Medio Ambiente, Universidad Autónoma de Chile, Talca 3460000, Chile; miguel.loyola@cloud.uautonoma.cl
+Software, Validation, Investigation, Data curation, Visualization
+Find articles by
+Miguel Loyola
+1
+,
+César Garrido
+César Garrido
+2
+Department of Mechanical Engineering, Universidad del Bío-Bío, Concepción 4081112, Chile; cgarrido@ubiobio.cl
+Conceptualization, Formal analysis, Data curation, Writing – original draft, Writing – review & editing, Visualization
+Find articles by
+César Garrido
+2
+,
+Marian Valenzuela
+Marian Valenzuela
+3
+Doctoral Program in Sciences of Natural Resources, Universidad de La Frontera, Casilla 54-D, Temuco 4780000, Chile; m.valenzuela16@ufromail.cl
+4
+Sustainable Building Design Lab, Department UEE, Faculty of Applied Sciences, University of Liège, 4000 Liege, Belgium
+Formal analysis, Resources, Writing – review & editing, Writing – original draft
+Find articles by
+Marian Valenzuela
+3,
+4
+,
+Víctor Tuninetti
+Víctor Tuninetti
+5
+Department of Mechanical Engineering, Universidad de La Frontera, Temuco 4811230, Chile
+Methodology, Formal analysis, Writing – review & editing, Investigation, Writing – original draft, Project administration, Funding acquisition
+Find articles by
+Víctor Tuninetti
+5,
+*
+,
+Rodrigo Valle
+Rodrigo Valle
+1
+Construction Multidisciplinary Research Group, Facultad de Arquitectura, Construcción y Medio Ambiente, Universidad Autónoma de Chile, Talca 3460000, Chile; miguel.loyola@cloud.uautonoma.cl
+Conceptualization, Methodology, Validation, Formal analysis, Investigation, Writing – original draft, Writing – review & editing, Supervision, Project administration
+Find articles by
+Rodrigo Valle
+1,
+*
+Editor:
+Yuri Ribakov
+Author information
+Article notes
+Copyright and License information
+1
+Construction Multidisciplinary Research Group, Facultad de Arquitectura, Construcción y Medio Ambiente, Universidad Autónoma de Chile, Talca 3460000, Chile; miguel.loyola@cloud.uautonoma.cl
+2
+Department of Mechanical Engineering, Universidad del Bío-Bío, Concepción 4081112, Chile; cgarrido@ubiobio.cl
+3
+Doctoral Program in Sciences of Natural Resources, Universidad de La Frontera, Casilla 54-D, Temuco 4780000, Chile; m.valenzuela16@ufromail.cl
+4
+Sustainable Building Design Lab, Department UEE, Faculty of Applied Sciences, University of Liège, 4000 Liege, Belgium
+5
+Department of Mechanical Engineering, Universidad de La Frontera, Temuco 4811230, Chile
+*
+Correspondence:
+victor.tuninetti@ufrontera.cl
+(V.T.);
+rodrigo.valle@uautonoma.cl
+(R.V.)
+Roles
+Miguel Loyola
+:
+Software, Validation, Investigation, Data curation, Visualization
+César Garrido
+:
+Conceptualization, Formal analysis, Data curation, Writing – original draft, Writing – review & editing, Visualization
+Marian Valenzuela
+:
+Formal analysis, Resources, Writing – review & editing, Writing – original draft
+Víctor Tuninetti
+:
+Methodology, Formal analysis, Writing – review & editing, Investigation, Writing – original draft, Project administration, Funding acquisition
+Rodrigo Valle
+:
+Conceptualization, Methodology, Validation, Formal analysis, Investigation, Writing – original draft, Writing – review & editing, Supervision, Project administration
+Yuri Ribakov
+:
+Academic Editor
+Received 2026 Jul 25; Revised 2026 Aug 31; Accepted 2026 Sep 14; Collection date 2026 Sep.
+© 2026 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the
+Creative Commons Attribution (CC BY) license
+.
+PMC Copyright notice
+PMCID: PMC13608665  PMID:
+42795151
+Abstract
+The design of cellular architectures based on topology offers a promising strategy for tailoring the mechanical performance of cementitious composites without altering the matrix composition. However, the influence of the topological transition from re-entrant auxetic structures to conventional honeycomb structures on the compressive response of mortar is not yet fully understood. In this study, a family of polylactic acid (PLA) cellular architectures was systematically designed using fused deposition modeling (FDM), varying the strut angle from
+−
+70
+∘
+to
++
+70
+∘
+and thereby generating a transition from auxetic to honeycomb topologies, with the cubic configuration serving as the intermediate topology. Quasi-static compression tests were conducted on standalone lattices, lattice-reinforced mortar composites, and unreinforced mortar specimens. The response was characterized in terms of apparent compressive modulus, apparent yield stress, energy absorption density, and specific energy absorption. Embedding the PLA lattices in mortar changed the macroscopic post-yield response, with the reinforced specimens sustaining deformation over a larger strain interval than the corresponding isolated lattices. This behavior is consistent with a constraint effect imposed by the surrounding matrix; however, the post-test PLA–mortar interface condition, possible debonding or delamination, and internal crack distribution were not directly characterized. Accordingly, the compressive response of these structured composites is governed by the combined effects of cellular topology and matrix–lattice interaction, while the specific microscale mechanisms underlying this interaction require direct experimental validation. These findings establish topological transition as a design strategy for developing cementitious composites with tailored quasi-static mechanical performance.
+Keywords:
+architected cementitious composite, auxetic structures, mortar reinforcement, energy absorption, matrix confinement
+1. Introduction
+Cementitious materials are widely used in structural and nonstructural applications because of their availability, manufacturing versatility, and high compressive load-carrying capacity [
+1
+,
+2
+]. Their mechanical response is nevertheless governed by the nucleation, interaction, and localization of distributed microcracks, resulting in limited tensile deformability and an unstable transition toward macroscopic fracture [
+3
+]. This almost brittle behavior limits its applicability in situations that require controlled deformation, progressive load redistribution, impact resistance, or efficient dissipation of mechanical energy [
+4
+,
+5
+].
+Conventional strategies for modifying the mechanical response of cementitious materials generally rely on changes in matrix composition, including supplementary cementitious materials, chemical admixtures, modified aggregates, dispersed fibers, or continuous reinforcement [
+6
+,
+7
+]. While these approaches have successfully improved specific mechanical properties, they require modifications to the cementitious material formulation [
+8
+]. Furthermore, their performance can be influenced by factors such as the dispersion and orientation of the reinforcement, interfacial adhesion, and manufacturing quality [
+9
+,
+10
+]. An alternative strategy involves preserving the original composition of the matrix while tailoring the mechanical response through the precise design of the material’s internal architecture [
+11
+,
+12
+].
+Recent advances in additive manufacturing have enabled the production of cellular materials with defined architectures, whose overall mechanical behavior is governed primarily by geometry rather than by the properties of their components [
+13
+]. Unlike conventional solid materials, cellular architectures derive their apparent stiffness [
+14
+], instability modes [
+15
+], and energy absorption [
+16
+] characteristics from parameters such as topology, strut orientation, nodal connectivity, and relative density [
+17
+,
+18
+,
+19
+]. This design freedom has established structured materials as an attractive tool for developing new structures with programmable mechanical behavior [
+20
+]. Depending on the selected topology, the load-transfer mechanism may be dominated by axial tension, bending, rotation, or progressive buckling, resulting in substantially different combinations of stiffness, strength, and energy dissipation [
+21
+,
+22
+,
+23
+]. Recent studies have shown that cellular structures produced using additive manufacturing can also serve as effective internal reinforcements in composite materials [
+24
+,
+25
+,
+26
+]. Their incorporation has been explored in polymer matrices, such as thermosetting resins, where the integrated cellular network improves stiffness, damage tolerance, and failure mechanisms [
+27
+,
+28
+]. Similarly, cellular architectures have been integrated into polyurethane foams and polyurea-based composites to improve impact resistance and energy absorption through the controlled deformation of the structured reinforcement [
+29
+,
+30
+]. More recently, this design concept has been extended to cementitious materials, where embedded polymeric cellular architectures have demonstrated their potential to modify compressive behavior while maintaining the mortar’s original composition [
+31
+,
+32
+,
+33
+]. Collectively, these studies demonstrate that cellular architectures can actively contribute to the overall mechanical response of composite systems, highlighting topology as an additional design variable beyond the intrinsic properties of the constituent materials.
+Despite these advances, existing studies have focused primarily on evaluating individual cellular configurations. Consequently, relatively little attention has been paid to understanding how a systematic topological transition influences the mechanical response of cementitious composites. In particular, the effect of progressively varying the angle of the struts—from re-entrant auxetic architectures to conventional honeycomb architectures—has not been experimentally investigated under identical material and manufacturing conditions. Since the strut angle directly governs load paths, deformation mechanisms, and structural anisotropy, understanding its influence is essential for establishing topology-based design guidelines for structured cementitious composites. Re-entrant lattices are commonly associated with auxetic kinematics because their internal members can rotate or bend in a manner that produces a negative effective Poisson’s ratio [
+34
+,
+35
+]. Such configurations have been investigated because of their indentation resistance, shear response, deformation control, and energy-absorption potential [
+36
+,
+37
+]. In contrast, conventional honeycomb structures generally have a positive Poisson’s ratio and exhibit comparatively more direct compressive load paths as the struts progressively align with the load direction [
+38
+,
+39
+]. Although auxetic and honeycomb lattice structures are usually studied as distinct structural concepts, they can also be interpreted as two limiting configurations within a continuous topological space [
+40
+,
+41
+]. The systematic variation of the strut angle provides a simple yet powerful geometric design parameter that allows for a continuous transition from re-entrant auxetic architectures to conventional honeycomb architectures, while preserving the same underlying cellular concept [
+42
+,
+43
+]. This topological transition progressively modifies the internal load paths, deformation mechanisms, and structural anisotropy without altering either the constituent material or the manufacturing process [
+44
+,
+45
+]. Consequently, it provides a rational framework for topology-based mechanical design, in which the influence of architecture can be isolated from changes in material composition. Despite this potential, relatively few studies have investigated the topological transition as a design strategy for cementitious composites reinforced with embedded cellular structures.
+To address this knowledge gap, this study systematically investigates the influence of a topological transition from re-entrant auxetic architectures to conventional honeycomb structures on the quasi-static compressive behavior of mortar composites. A family of polylactic acid (PLA) cellular architectures was generated using fused deposition modeling (FDM), by varying only the strut angle, which produced a continuous transition from auxetic (
+−
+70
+∘
+and
+−
+50
+∘
+) through a cubic configuration (
+90
+∘
+) to conventional honeycomb geometries (
++
+50
+∘
+and
++
+70
+∘
+). This topology-based design framework allows for isolating the effect of the cellular architecture while keeping the constituent materials and fabrication conditions identical. Independent lattices, lattice-reinforced mortar composites, and unreinforced mortar specimens were experimentally evaluated to determine how topology influences the apparent compressive modulus, apparent yield stress, energy absorption density, and specific energy absorption, while also providing insight into the macroscopic mechanical interaction between the embedded cellular architectures and the surrounding cementitious matrix.
+This article is organized as follows.
+Section 2
+describes the topological design of the cellular architectures, the fabrication of the PLA lattices and the mortar composite specimens, as well as the experimental procedures adopted for the quasi-static compression tests.
+Section 3
+presents and analyzes the experimental results, examining how the transition from re-entrant auxetic architectures to conventional honeycomb architectures influences the mechanical response of both the standalone lattices and the mortar-reinforced composites. Finally,
+Section 4
+summarizes the main findings of the study and highlights their implications for the topological design of structured cementitious composites.
+2. Materials and Methods
+This study investigates the influence of cellular structure on the compressive behavior of cementitious composites reinforced with printed three-dimensional (3D) polymeric structures. The proposed reinforcement strategy consists of incorporating periodic cellular structures into a mortar matrix to modify load transfer, post-yield deformation, and energy dissipation without changing the mortar formulation. To isolate the effect of cellular topology, a parametric design approach was adopted in which the strut angle (
+θ
+), which defines the geometry of the unit cell, was systematically varied. Five cellular configurations were considered, comprising two auxetic architectures (
+θ
+=
+−
+70
+∘
+and
+−
+50
+∘
+), one conventional cubic architecture (
+θ
+=
+90
+∘
+), and two honeycomb architectures (
+θ
+=
++
+70
+∘
+and
++
+50
+∘
+), as shown in
+Figure 1
+a. This geometric parameterization allowed for a direct evaluation of how the transition from re-entrant (Auxetic) topologies to conventional Honeycomb topologies influences the mechanical response of both the independent cellular structures and the corresponding mortar-cellular composites under uniaxial compression. Thus, the overall dimensions of the reinforcement such as length (
+L
+) and width (
+W
+) remained constant, while height (
+H
+) varied depending on the angle
+θ
+of the struts, as shown in
+Figure 1
+b.
+Figure 1.
+Open in a new tab
+Geometric parameterization of the cellular reinforcements. (
+a
+) Unit-cell architectures obtained by systematically varying the strut angle (
+θ
+) from auxetic (
+θ
+=
+−
+70
+∘
+and
+−
+50
+∘
+), through a conventional cubic configuration (
+θ
+=
+90
+∘
+), to honeycomb geometries (
+θ
+=
++
+70
+∘
+and
++
+50
+∘
+). (
+b
+) Global dimensions of the investigated cellular structures. All dimensions are expressed in millimeters (mm).
+The geometric parameters used in this study are illustrated in
+Figure 1
+. The total length (
+L
+=
+56 mm) and width (
+W
+=
+56 mm) of all cellular reinforcements were kept constant to ensure an identical contact area within the mortar specimens. Likewise, the dimensions of the unit cell, the strut thickness, the number of cells, and the casting material remained unchanged throughout the experimental program. Therefore, the angle of the struts (
+θ
+) was the primary geometric design variable used to generate the transition between the cellular architectures studied. However, variations in
+θ
+inherently produced coupled changes in the height of the lattice, the specimen volume, the bulk density, the mortar volume, and the volumetric fraction of the reinforcement. Consequently, these parameters cannot be considered entirely independent variables, and the mechanical differences observed among the configurations studied are interpreted as the result of the combined influence of the cellular geometry and its associated dimensional and density characteristics, rather than solely of the topology.
+The angles of the selected struts were chosen based on previous research on structured cellular materials, which demonstrated that the mechanical response is strongly determined by the cellular topology and the deformation mechanism [
+34
+,
+46
+]. Recessed geometries with negative strut angles exhibit auxetic behavior, characterized by lateral expansion under compressive loading due to a deformation mechanism dominated by rotation [
+47
+]. This behavior promotes the progressive collapse of the cells, improves load redistribution, and increases energy absorption. Furthermore, previous studies have shown that auxetic lattices with
+θ
+=
+−
+70
+∘
+and relatively low strut length-to-thickness ratios exhibit high structural stiffness while maintaining stable progressive deformation [
+28
+], resulting in significantly improved energy absorption when embedded in cementitious matrices [
+31
+]. In contrast, positive strut angles generate conventional honeycomb-type architectures, whose mechanical response is primarily determined by the bending of the inclined struts and localized buckling [
+48
+]. Although these structures generally have lower initial stiffness than re-entrant trusses, they offer a stable crushing response and are widely recognized as lightweight and efficient cellular architectures due to their excellent stiffness-to-weight ratio and effective load distribution [
+49
+,
+50
+]. Consequently, honeycomb structures constitute a suitable reference topology for comparison with auxetic reinforcements. The conventional cubic architecture (
+θ
+=
+90
+∘
+) was included as an intermediate reference configuration that bridges the re-entrant and honeycomb topologies.
+This experimental design allowed for a comparative evaluation of the mechanical response associated with the geometric transition between the cellular architectures under investigation, while keeping the constituent material, the dimensions of the unit cell, the thickness of the struts, the number of cells, and the planar dimensions constant. However, since variations in the angle of the struts also produced coupled changes in the specimen height and density-related characteristics, the observed response reflects the combined influence of the cellular architecture and these associated variations. This approach allows for a direct evaluation of how the deformation mechanisms associated with auxetic, cubic, and honeycomb architectures affect load transfer, stiffness, post-yield response, and energy dissipation when cellular structures are integrated into the mortar matrix.
+2.1. Fabrication of the Cellular Reinforcements
+The cellular structures were fabricated using fused deposition modeling (FDM) with a Creality Ender 3 S1 Pro 3D printer (Shenzhen Creality 3D Technology Co., Ltd., Shenzhen, China) and commercial Creality polylactic acid (PLA) filament. To ensure manufacturing uniformity and minimize process-induced variability, all samples were fabricated under identical printing conditions. Printing parameters included a nozzle temperature of 210 °C, a build plate heated to 50 °C, a constant print speed of 70 mm/s, and a layer height of 0.20 mm. Furthermore, all cellular structures were printed directly onto the build plate with their longitudinal axis
+z
+aligned parallel to the
+x
+y
+plane, as illustrated in
+Figure 2
+, ensuring identical build orientation and interlayer deposition for each configuration. Consequently, the print orientation and the associated FDM-induced anisotropy were maintained as controlled and identical manufacturing conditions for all cellular configurations. Therefore, the potential effects associated with interlayer bonding were common to all the topologies investigated and were not considered independent variables in this comparative study.
+Figure 2.
+Open in a new tab
+Representative FDM-printed PLA cellular reinforcements corresponding to the five investigated topologies. The specimens were manufactured under identical processing conditions, while the strut angle (
+θ
+) was systematically varied to obtain auxetic, cubic, and honeycomb architectures.
+Figure 2
+shows the five fabricated topologies. The configurations investigated include two auxetic architectures with strut angles of
+θ
+=
+−
+70
+∘
+and
+θ
+=
+−
+50
+∘
+, a conventional cubic architecture (
+θ
+=
+90
+∘
+), and two honeycomb architectures with
+θ
+=
++
+70
+∘
+and
+θ
+=
++
+50
+∘
+. The fabricated samples accurately reproduced the designed cellular geometries, maintaining the geometric characteristics defined in the CAD models. However, to improve the accuracy of the results, they were measured with a digital caliper, using the actual fabrication dimensions to calculate the stresses.
+For the experimental campaign, six cellular structures were fabricated for each topology, resulting in a total of thirty specimens. Three specimens from each configuration were tested individually under uniaxial compression to characterize the intrinsic mechanical behavior of the individual cellular structures. The remaining three specimens were embedded in the mortar matrix and subsequently tested as internal reinforcement to evaluate the influence of the cellular topology on the mechanical performance of the resulting composite material. Consequently, all experimental conditions were evaluated using three independent replicates, which allowed the mechanical properties to be reported as average values and ensured the statistical reliability of the experimental results.
+2.2. Fabrication of Mortar Composite Specimens
+The mortar was prepared using ordinary Portland cement, natural fine siliceous aggregate, and potable water. A water-cement-sand ratio of 0.75:1:3 by mass was used, following standard laboratory procedures for hydraulic cement mortars in accordance with ASTM C305 [
+51
+]. The constituent materials were mechanically mixed until a homogeneous and workable mortar was obtained.
+Immediately after mixing, the 3D-printed cellular reinforcements were placed inside custom-designed molds with constant planar dimensions of 100 × 100 mm, adjusting the mold height according to the height of each cellular reinforcement. Each reinforcement was carefully centered within the mold to provide uniform mortar coverage of 22 mm on each lateral face, as illustrated in
+Figure 3
+. Maintaining constant lateral mortar coverage provided comparable matrix coverage and geometric boundary conditions for all specimens, thereby reducing variability unrelated to cellular topology. Since the total height of the cellular reinforcements varied with the strut angle, no mortar coating was applied to either the top or bottom surfaces, as illustrated in
+Figure 4
+. This configuration allowed the applied compressive load to be transferred simultaneously through the mortar matrix and the cellular reinforcement, thereby replicating the expected load-sharing mechanism of the composite under compression, while maintaining identical loading conditions for all the topologies investigated.
+Figure 3.
+Open in a new tab
+(
+a
+) fused-deposition-modeling system used to manufacture the PLA lattices; (
+b
+) representative printed lattice; (
+c
+) positioning and alignment of the lattice within the mold; (
+d
+) mortar placement and compaction around the lattice; and (
+e
+) representative completed mortar-lattice specimen after curing.
+Figure 4.
+Open in a new tab
+Geometrical configuration of the mortar specimens reinforced with embedded PLA cellular architectures: (
+a
+) re-entrant
+−
+50
+∘
+, (
+b
+) re-entrant
+−
+70
+∘
+, (
+c
+) cubic
+90
+∘
+, (
+d
+) honeycomb
++
+70
+∘
+, and (
+e
+) honeycomb
++
+50
+∘
+. Isometric and orthographic views illustrating the embedded lattice arrangement, specimen dimensions, and mortar cover. All dimensions are expressed in millimeters (mm).
+All composite specimens were cast in a single batch using the same mortar mix to ensure material homogeneity throughout the experimental campaign. The fresh mortar was poured around the cellular reinforcement and compacted using a vibrating table to ensure complete filling of the cellular cavities and minimize the presence of trapped air. After casting, the specimens remained in their molds for 48 h under laboratory conditions before being demolded. Subsequently, all specimens were immersed in a water curing tank for 24 days under controlled laboratory conditions. After 26 days, the specimens were removed from the curing tank and allowed to dry at laboratory ambient temperature. Finally, all composite specimens were subjected to uniaxial compression tests at 28 days.
+In addition to the reinforced specimens, three unreinforced mortar specimens were fabricated as reference material. These control specimens had the same dimensions (100 × 100 mm) as the reinforced composites, while their height was set at 92.6 mm, corresponding to the height of the cubic cellular configuration (
+θ
+=
+90
+∘
+). This geometry was selected because it represents an intermediate height among the five topologies investigated, providing a single representative reference sample and avoiding the introduction of an additional experimental variable associated with sample height. Consequently, the comparison between the reinforced and unreinforced samples primarily reflects the effect of the integrated cellular architecture, rather than differences in sample geometry.
+Prior to the mechanical tests, the actual dimensions of all samples were determined using a digital caliper, and their mass was measured using a precision digital scale. These measurements were used to calculate the bulk density of each sample, which allowed for the accurate characterization of their geometric and physical properties prior to testing. The measured dimensions, mass, and calculated density of the unreinforced mortar samples, the standalone cellular structures, and the composite samples consisting of mortar and a cellular structure are summarized in
+Table 1
+.
+Table 1.
+Geometrical dimensions, mass, and bulk density of the mortar specimens, cellular structures, and mortar–structure composite specimens evaluated in this study.
+Configuration
+Sample
+Length
+Width
+Height
+Weight
+Density
+[mm]
+[mm]
+[mm]
+[g]
+[g/cm
+3
+]
+Pure Mortar
+1
+99.86
+99.16
+92.10
+1973.25
+2.16
+Pure Mortar
+2
+99.71
+99.24
+92.86
+1970.17
+2.14
+Pure Mortar
+3
+99.76
+99.27
+92.14
+1965.17
+2.15
+Structure
+θ
+=
+−
+50
+∘
+1
+55.14
+55.19
+73.85
+69.15
+0.31
+Structure
+θ
+=
+−
+50
+∘
+2
+55.13
+55.20
+73.84
+65.03
+0.29
+Structure
+θ
+=
+−
+50
+∘
+3
+55.10
+55.13
+73.80
+64.09
+0.29
+Structure
+θ
+=
+−
+70
+∘
+1
+55.19
+55.20
+80.85
+58.98
+0.24
+Structure
+θ
+=
+−
+70
+∘
+2
+55.19
+55.28
+80.80
+54.13
+0.22
+Structure
+θ
+=
+−
+70
+∘
+3
+55.19
+55.29
+80.90
+53.14
+0.22
+Structure
+θ
+=
+90
+∘
+1
+55.19
+55.21
+92.83
+58.91
+0.21
+Structure
+θ
+=
+90
+∘
+2
+55.10
+55.23
+92.86
+55.26
+0.20
+Structure
+θ
+=
+90
+∘
+3
+55.23
+55.18
+92.82
+57.07
+0.20
+Structure
+θ
+=
++
+70
+∘
+1
+55.21
+55.15
+107.74
+58.97
+0.18
+Structure
+θ
+=
++
+70
+∘
+2
+55.19
+55.21
+107.83
+53.56
+0.16
+Structure
+θ
+=
++
+70
+∘
+3
+55.17
+55.18
+107.73
+54.32
+0.17
+Structure
+θ
+=
++
+50
+∘
+1
+55.27
+55.26
+128.83
+67.39
+0.17
+Structure
+θ
+=
++
+50
+∘
+2
+55.22
+55.28
+128.87
+61.02
+0.16
+Structure
+θ
+=
++
+50
+∘
+3
+55.27
+55.15
+128.76
+62.01
+0.16
+Mortar + Structure
+θ
+=
+−
+50
+∘
+1
+99.78
+101.85
+75.70
+1490.15
+1.94
+Mortar + Structure
+θ
+=
+−
+50
+∘
+2
+99.87
+100.87
+75.14
+1537.19
+2.03
+Mortar + Structure
+θ
+=
+−
+50
+∘
+3
+98.73
+99.82
+74.27
+1520.19
+2.08
+Mortar + Structure
+θ
+=
+−
+70
+∘
+1
+99.88
+99.89
+84.88
+1802.28
+2.13
+Mortar + Structure
+θ
+=
+−
+70
+∘
+2
+98.86
+99.15
+82.28
+1680.13
+2.08
+Mortar + Structure
+θ
+=
+−
+70
+∘
+3
+97.86
+98.14
+83.10
+1756.28
+2.20
+Mortar + Structure
+θ
+=
+90
+∘
+1
+99.85
+99.82
+94.82
+1978.19
+2.09
+Mortar + Structure
+θ
+=
+90
+∘
+2
+99.80
+100.73
+94.73
+1995.14
+2.10
+Mortar + Structure
+θ
+=
+90
+∘
+3
+99.70
+100.83
+94.87
+1991.17
+2.09
+Mortar + Structure
+θ
+=
++
+70
+∘
+1
+99.82
+99.71
+109.80
+2255.26
+2.06
+Mortar + Structure
+θ
+=
++
+70
+∘
+2
+99.72
+99.79
+109.75
+2247.20
+2.06
+Mortar + Structure
+θ
+=
++
+70
+∘
+3
+98.29
+99.82
+108.77
+2207.29
+2.07
+Mortar + Structure
+θ
+=
++
+50
+∘
+1
+100.15
+100.82
+132.27
+2741.10
+2.05
+Mortar + Structure
+θ
+=
++
+50
+∘
+2
+99.90
+99.86
+131.25
+2747.15
+2.10
+Mortar + Structure
+θ
+=
++
+50
+∘
+3
+99.85
+99.71
+131.78
+2764.29
+2.11
+Open in a new tab
+2.3. Mechanical Characterization Under Compression
+The compressive behavior of the standalone cellular structures, the pure mortar specimens, and the composite specimens consisting of mortar and a cellular structure was evaluated using a Laryee UE3410 universal testing machine (Laryee Technology Co., Ltd., Beijing, China) equipped with a 100 kN load cell. The three test configurations investigated in this study are illustrated in
+Figure 5
+.
+Figure 5.
+Open in a new tab
+Quasi-static axial compression-test configurations: (
+a
+) standalone PLA lattice; (
+b
+) mortar specimen containing an embedded PLA lattice; and (
+c
+) unreinforced mortar control. The loading direction and platen arrangement are indicated.
+All tests were conducted under displacement-controlled loading at a constant crosshead speed of 5 mm/min. Although the height of the specimens varied among the cellular topologies investigated, the same crosshead speed was used for all tests to ensure identical experimental conditions throughout the testing program. Since the reinforced specimens incorporated cellular structures with different geometries and heights, the objective of the experimental campaign was to comparatively evaluate the influence of the integrated cellular architecture on the composite material’s compressive behavior, rather than to determine the standardized compressive strength of the mortar. Therefore, all specimens were tested under identical loading conditions, which made it possible to isolate and directly compare the effect of the cellular topology.
+During each test, the testing machine continuously recorded the applied compressive load and the displacement of the load head. Subsequently, the engineering stress and strain were calculated from the measured force, the initial cross-sectional area under load, the recorded displacement, and the initial height of the specimen. The resulting stress–strain curves were used to determine the apparent compressive modulus, apparent yield stress, energy absorption density (
+EA
+), and specific energy absorption (
+SEA
+) of each specimen.
+Young’s modulus was determined from the initial linear portion of the stress-strain curve. The yield stress was identified using the conventional 0.2% offset method for specimens exhibiting a well-defined post-elastic response. In this procedure, a line parallel to the initial linear elastic region was shifted by a strain offset of 0.2%, and the intersection between this offset line and the experimental stress-strain curve was taken as the yield stress. This criterion was applied to the standalone PLA cellular structures and to the mortar-cellular composite specimens whenever a distinct yield behavior was observed. Conversely, for specimens that exhibit brittle failure without a discernible yield point—such as unreinforced mortar specimens—the maximum compressive stress was adopted as the apparent yield stress for comparative purposes.
+Energy absorption density (
+EA
+) was determined as the area under the experimental engineering stress–strain curve between the onset of yielding and the terminal strain used for the analysis. It therefore represents the mechanical energy dissipated per unit initial specimen volume during post-yield deformation and progressive structural damage:
+E
+A
+=
+∫
+ε
+y
+ε
+u
+σ
+(
+ε
+)
+d
+ε
+(1)
+where
+σ
+(
+ε
+)
+is the engineering compressive stress,
+ε
+y
+is the strain corresponding to the apparent yield point, and
+ε
+u
+is the terminal strain used as the upper integration limit. For specimens exhibiting brittle behavior,
+ε
+u
+corresponded to the strain at maximum stress; for specimens exhibiting progressive post-yield deformation,
+ε
+u
+corresponded to the last recorded point prior to complete structural collapse. Because strain is dimensionless, the integral has units of energy per unit volume and is reported as MJ/m
+3
+; numerically, 1 MPa is equivalent to 1 MJ/m
+3
+.
+Because energy absorption density does not account for differences in specimen mass, it was additionally normalized by the specimen bulk density to obtain the specific energy absorption (
+SEA
+):
+S
+E
+A
+=
+E
+A
+ρ
+(2)
+where
+ρ
+is the specimen bulk density. With
+EA
+expressed in MJ/m
+3
+and
+ρ
+in g/cm
+3
+,
+SEA
+is obtained in J/g. Each test configuration was evaluated using three independent specimens, and the reported mechanical properties correspond to mean values with their respective standard deviations. In total, 33 compression tests were conducted, comprising five standalone cellular configurations, five mortar–cellular composite configurations, and one unreinforced mortar control.
+2.4. Statistical Analysis
+All mechanical properties are reported as mean ± standard deviation from three independent specimens (
+n
+=
+3
+) for each configuration. The effect of cellular topology on each mechanical response of the reinforced composites was evaluated using one-way analysis of variance (ANOVA) with a significance level of
+α
+=
+0.05
+. When the omnibus ANOVA indicated a statistically significant topology effect, Tukey’s honestly significant difference (HSD) procedure was used for post hoc pairwise comparisons. For direct comparisons involving the unreinforced mortar reference, the mortar group was included as an additional comparison group. Statistical significance is reported explicitly using
+p
+-values; elsewhere, descriptive terms such as “higher”, “lower”, or “substantial” are used without implying inferential significance.
+3. Results and Discussion
+The experimental results are presented step by step to facilitate the interpretation of the role played by the integrated 3D-printed cellular architectures in the compressive behavior of the developed composite specimens. First, the compressive response of unreinforced mortar is presented as a reference for the cementitious matrix. Next, the mechanical behavior of the standalone cellular structures is analyzed to determine the influence of different lattice topologies independently of the surrounding mortar. Subsequently, the response of the composite mortar-cellular specimens is analyzed to evaluate the interaction between the printed reinforcement and the cementitious matrix under compressive loading. Finally, the influence of cellular topology on overall mechanical performance is evaluated comparatively using the measured apparent compressive modulus, apparent yield stress, energy absorption density (
+EA
+), and specific energy absorption (
+SEA
+), providing a comprehensive assessment of the effectiveness of each reinforcement architecture.
+3.1. Compressive Response of the Reference Mortar
+Figure 6
+shows the stress-strain curves obtained from the three unreinforced mortar specimens subjected to uniaxial compression. The experimental results showed excellent agreement throughout the entire loading process, with stress-strain curves that were virtually superimposed and minimal variation in the measured mechanical properties. Young’s modulus and the ultimate stress reached 389.66 ± 3.48 MPa and 10.41 ± 0.01 MPa, respectively, corresponding to coefficients of variation of less than 1% for both parameters. This low experimental variability demonstrates the robustness of the sample preparation procedure, the curing conditions, and the testing protocol, thereby providing a highly reliable mechanical reference for the subsequent evaluation of the reinforced samples.
+Figure 6.
+Open in a new tab
+Experimental stress–strain response of the mortar control samples under compressive loading.
+Rather than providing an isolated characterization of the material, the mechanical response of plain mortar establishes the experimental basis needed to quantify the contribution of the integrated cellular architectures. Because cementitious materials exhibit variability associated with their heterogeneous microstructure, obtaining a highly reproducible control mechanical response is essential to ensure that any subsequent changes in mechanical behavior can be attributed to the reinforcement topology and not to experimental variation in the mortar matrix. Therefore, the excellent repeatability observed in the reference samples enhances the reliability of the comparisons made throughout this study. As expected, the plain mortar exhibited linear elastic behavior, followed by a sudden loss of load-bearing capacity after reaching maximum stress, indicating zero deformation beyond the elastic limit. Although this failure mode is well documented in cementitious materials, its characterization in this study is particularly relevant, as it establishes the deformation regime that the incorporated cellular reinforcements are intended to improve. Therefore, the objective of incorporating 3D-printed cellular structures is not only to alter the composite’s initial stiffness or load-bearing capacity but also to promote progressive deformation after yield and, consequently, to increase the mechanical energy dissipated before complete structural collapse.
+Thus,
+Figure 6
+establishes the control mechanical response against which the influence of the different cellular topologies is evaluated in the following sections. This reference allows not only for a quantitative comparison of stiffness and strength but also for an evaluation of each reinforcement architecture’s ability to improve the brittle response of plain mortar in a composite material with greater damage tolerance.
+3.2. Mechanical Response of the Standalone Cellular Structures
+Figure 7
+shows the stress–strain curves obtained from the 3D-printed cellular structures subjected to uniaxial compression. For each topology, the three experimental replicates showed excellent agreement throughout the loading history, demonstrating the high repeatability of both the manufacturing process and the compression tests. The low dispersion observed in the stress-strain responses confirms that the measured differences among the investigated architectures stem primarily from the cellular topology and not from manufacturing variability.
+Figure 7.
+Open in a new tab
+Compressive stress–strain behavior of the 3D-printed cellular structures with different strut angles. The investigated geometries comprise auxetic (
+θ
+=
+−
+70
+∘
+and
+−
+50
+∘
+), cubic (
+θ
+=
+90
+∘
+), and honeycomb (
+θ
+=
++
+70
+∘
+and
++
+50
+∘
+) architectures. Three experimental replicates are shown for each configuration.
+ε
+y
+denotes the strain corresponding to the apparent yield point determined using the 0.2% offset criterion, whereas
+ε
+u
+denotes the terminal strain used as the upper limit for calculation of the post-yield energy absorption density. The shaded region between
+ε
+y
+and
+ε
+u
+represents the energy absorption density calculated from the stress–strain response. The quantities labeled “Area” within the original plot panels correspond to this
+EA
+value.
+The overall mechanical response differed considerably among the five architectures studied. Young’s modulus increased from 45.17 MPa for the auxetic structure (
+−
+50
+∘
+) to 71.06 MPa for the honeycomb configuration (
++
+50
+∘
+), while the apparent yield stress ranged from 1.06 MPa to 1.65 MPa. Despite these differences in stiffness and strength, all standalone structures exhibited relatively limited post-yield deformation and low energy absorption density. In particular, the auxetic (
+−
+50
+∘
+) and honeycomb (
++
+50
+∘
+) specimens showed abrupt stress drops with little or no post-peak plateau. The remaining architectures exhibited a somewhat more progressive response; nevertheless, the highest mean
+EA
+among the standalone lattices was only 0.023 ± 0.004 MJ/m
+3
+.
+It can be observed that this mechanical behavior appears to contradict the extensive literature reporting superior energy-absorption capabilities for auxetic and honeycomb cellular structures. Numerous experimental and numerical studies have demonstrated that these architectures are capable of dissipating significant amounts of mechanical energy through progressive collapse mechanisms involving strut bending, nodal rotation, and sequential buckling of the cells [
+52
+,
+53
+]. However, most of these studies also emphasize that the effectiveness of these deformation mechanisms depends largely on the manufacturing process and, in particular, on the integrity of the printed struts [
+29
+,
+54
+].
+In this study, all cellular structures were fabricated using fused deposition modeling (FDM), with the specimens printed on the
+x
+y
+build platform. FDM fabrication is known to introduce direction-dependent mechanical properties because bonding between successive deposited layers is generally weaker than the continuous filament material [
+55
+,
+56
+,
+57
+]. Given the printing orientation adopted here, these interfaces may therefore contribute to the abrupt stress drops observed in some standalone lattices. The experimental stress–strain curves are consistent with premature local failure interrupting the progressive bending, rotation, and buckling mechanisms normally associated with cellular architectures. However, because the fracture surfaces were not characterized microscopically after testing, the specific contribution of interlayer delamination to the present response cannot be established directly.
+Accordingly, the relatively low energy absorption density of the isolated lattices should not be interpreted as an intrinsic limitation of the investigated topologies. Rather, it reflects the combined effects of architecture and FDM-induced anisotropy under the unconstrained boundary conditions of the standalone tests.
+More importantly, the standalone and embedded lattices experience different mechanical boundary conditions. The isolated structures permit comparatively unconstrained lateral deformation, whereas the surrounding mortar provides distributed mechanical support and participates in load transfer. Incorporation into mortar therefore changes the stress paths and deformation modes of the cellular network. The mechanical properties of an isolated FDM lattice should consequently not be directly extrapolated to the corresponding mortar–lattice composite.
+3.3. Mechanical Performance of Mortar–Cellular Composite Specimens
+Figure 8
+shows the stress-strain response of the mortar specimens reinforced with the five 3D-printed cellular architectures investigated. Similar to the reference mortar and the independent lattice structures, the three experimental replicates corresponding to each reinforcement topology showed good agreement among the three tested replicates. The low experimental dispersion confirms the high repeatability of the sample fabrication procedure and indicates that the observed differences are primarily associated with the geometry of the integrated cellular reinforcement, rather than with variability in the mortar matrix.
+Figure 8.
+Open in a new tab
+Compressive stress–strain response of mortar specimens reinforced with different 3D-printed cellular architectures: (
+a
+) auxetic
+θ
+=
+−
+50
+∘
+, (
+b
+) auxetic
+θ
+=
+−
+70
+∘
+, (
+c
+) cubic
+θ
+=
+90
+∘
+, (
+d
+) honeycomb
+θ
+=
++
+70
+∘
+, and (
+e
+) honeycomb
+θ
+=
++
+50
+∘
+.
+ε
+y
+denotes the strain corresponding to the apparent yield point determined using the 0.2% offset criterion, whereas
+ε
+u
+denotes the terminal strain used as the upper integration limit for the post-yield energy absorption density. The shaded region between
+ε
+y
+and
+ε
+u
+represents the corresponding energy absorption density. The quantities labeled “Area” within the original plot panels correspond to this
+EA
+value.
+Compared with the standalone cellular structures, the reinforced specimens exhibited a more gradual post-peak response and retained load-bearing capacity over a larger strain interval. At the macroscopic level, this behavior is consistent with a passive-confinement effect imposed by the surrounding mortar. In this context, passive confinement refers to mechanical restraint provided by the matrix without externally applied prestress: the mortar can restrict lateral motion of inclined members, provide distributed bearing around struts and nodes, and establish additional load-sharing paths between the cellular reinforcement and the cementitious phase. These effects would be expected to reduce highly localized deformation and allow compressive loads to be redistributed over a larger portion of the embedded network, thereby extending bending, nodal rotation, and progressive cellular collapse over a larger strain interval.
+Nevertheless, the present experiments provide macroscopic mechanical evidence only. No post-test optical or scanning electron microscopy, full-field strain measurements, or internal crack mapping was performed. Consequently, the experiments do not directly establish whether FDM interlayer cracking was delayed, whether PLA–mortar debonding or delamination occurred, or how cracking developed within the surrounding mortar. Passive confinement is therefore proposed as a mechanistic interpretation consistent with the measured stress–strain response, rather than as a directly observed microscale failure mechanism. The reinforced response should accordingly be interpreted as arising from matrix–lattice interaction rather than as a simple superposition of the properties of the two constituents.
+The following section provides a quantitative comparison of the influence of each cellular topology on apparent stiffness, apparent yield stress, energy absorption density, and specific energy absorption.
+3.4. Effect of Cellular Topology on the Mechanical Performance
+Figure 9
+compares the mechanical behavior of standalone cellular structures, composite specimens consisting of mortar and cellular structures, and unreinforced mortar in terms of apparent compressive modulus, apparent yield stress, energy absorption density (
+EA
+), and specific energy absorption (
+SEA
+). Unlike the stress-strain curves analyzed in the previous sections, these results allow for a direct quantitative assessment of the influence of cellular topology on the overall mechanical behavior of the composite system. The comparison demonstrates that the mechanical response is determined not only by the geometry of the printed cellular structure but also by its interaction with the surrounding mortar matrix.
+Figure 9.
+Open in a new tab
+Comparison of the mechanical properties of the standalone 3D-printed cellular structures, mortar–cellular structure composites, and unreinforced mortar: (
+a
+) apparent compressive modulus, (
+b
+) apparent yield stress, (
+c
+) energy absorption density (
+EA
+), and (
+d
+) specific energy absorption (
+SEA
+). Values are reported as mean ± standard deviation (
+n
+=
+3
+).
+In addition, a statistical analysis was performed using one-way analysis of variance (ANOVA) to evaluate the effect of the cellular configuration on the measured mechanical properties, as shown in
+Table 2
+. Separate analyses were conducted for the mortar-reinforced samples and the standalone PLA cellular structures. The configurations investigated were considered independent groups, with three samples analyzed for each configuration (
+n
+=
+3
+). When statistically significant differences were identified, Tukey’s post-hoc Honest Significant Difference (HSD) test was used for pairwise comparisons. Statistical significance was assessed at a significance level of
+p
+<
+0.05
+. In addition to
+p
+-values, effect size was quantified using eta-squared (
+η
+2
+).
+Table 2.
+Results of one-way ANOVA for the investigated mechanical properties.
+Specimen Group
+Mechanical Property
+F(4,10)
+p
+-Value
+η
+2
+Mortar + Structures
+Young modulus
+81.99
+<0.0001
+0.970
+Yield stress
+106.3
+<0.0001
+0.977
+Energy absorption
+41.08
+<0.0001
+0.943
+SEA
+87.00
+<0.0001
+0.972
+Structures
+Young’s modulus
+35.5
+<0.0001
+0.934
+Yield stress
+14.66
+0.00035
+0.854
+Energy absorption
+33.07
+<0.0001
+0.930
+SEA
+43.27
+<0.0001
+0.945
+Open in a new tab
+The influence of cellular topology on the apparent compressive modulus is shown in
+Figure 9
+a. One-way ANOVA confirmed a significant effect of cellular configuration among the reinforced composites (
+F
+(
+4
+,
+10
+)
+=
+81.99
+,
+p
+<
+0.0001
+). The cubic configuration (
+90
+∘
+) exhibited the highest mean apparent compressive modulus (420.86 ± 20.42 MPa), which was 8.0% higher than the mean value of plain mortar (389.66 ± 3.48 MPa). However, in the comparison including the mortar control, this pairwise difference was not statistically significant (Tukey HSD,
+p
+=
+0.411
+); the 8.0% difference is therefore interpreted descriptively rather than as a statistically demonstrated stiffness increase. The comparatively high modulus of the cubic architecture is consistent with its more direct compressive load paths and greater contribution of axial deformation. In contrast, the auxetic configuration (
+−
+70
+∘
+) maintained a mean modulus of 290.27 MPa, whereas the honeycomb configuration (
++
+50
+∘
+) exhibited the lowest mean stiffness (149.82 MPa). These results show that strut orientation markedly changes the efficiency of initial load transfer within the composite system.
+Figure 9
+b shows that apparent yield stress followed a different trend from apparent compressive modulus. The effect of cellular configuration among the reinforced composites was statistically significant (
+F
+(
+4
+,
+10
+)
+=
+106.30
+,
+p
+<
+0.0001
+). Although none of the reinforced configurations exceeded the mean apparent yield stress of plain mortar (10.41 MPa), the auxetic configuration (
+−
+50
+∘
+) achieved the highest mean value among the reinforced composites (8.77 MPa), corresponding to approximately 84% of the mortar reference. The honeycomb configuration (
++
+50
+∘
+) exhibited the lowest mean apparent yield stress (2.67 MPa). These results indicate that the configuration maximizing initial stiffness is not necessarily the configuration providing the highest load-bearing capacity before the onset of post-yield deformation.
+The differences among the investigated configurations may be interpreted in terms of the deformation modes promoted by strut orientation. Re-entrant architectures may provide greater geometric freedom for strut rotation and bending, potentially enabling progressive deformation over a larger strain interval. By contrast, the cubic architecture provides more direct load paths in the compression direction, increasing the contribution of axial deformation and consequently contributing to its higher initial stiffness. This interpretation is consistent with the observation that the cubic configuration exhibited the highest mean apparent compressive modulus without simultaneously maximizing energy absorption. Energy dissipation depends on the extent and stability of the post-yield deformation response rather than exclusively on initial stiffness; accordingly, the
+−
+70
+∘
+auxetic configuration exhibited the highest energy absorption density. Thus, the strut angle appears to influence a trade-off between efficient initial load transfer and post-yield deformation capacity.
+The differences between the architectures become more evident when evaluating the response following the load peak. As shown in
+Figure 9
+c, cellular configuration significantly affected energy absorption density among the reinforced composites (
+F
+(
+4
+,
+10
+)
+=
+41.08
+,
+p
+<
+0.0001
+). The unreinforced mortar exhibited essentially zero post-yield energy absorption under the adopted definition, whereas all reinforced configurations dissipated measurable mechanical energy before collapse. The
+−
+70
+∘
+auxetic configuration exhibited the highest mean energy absorption density (0.225 ± 0.018 MJ/m
+3
+), followed by the cubic configuration (0.196 ± 0.013 MJ/m
+3
+) and the
+−
+50
+∘
+auxetic configuration (0.163 ± 0.034 MJ/m
+3
+). The honeycomb architectures exhibited lower mean values, particularly the
++
+50
+∘
+configuration.
+A comparison of specific energy absorption (
+Figure 9
+d) further demonstrates the influence of cellular configuration on the energy dissipation efficiency. The effect of cellular configuration among the reinforced composites was statistically significant (
+F
+(
+4
+,
+10
+)
+=
+87.00
+,
+p
+<
+0.0001
+). For the standalone lattices, the honeycomb architecture (
++
+70
+∘
+) exhibited the highest mean specific energy absorption (0.137 ± 0.015 J/g), whereas, after incorporation into mortar, the auxetic configuration (
+−
+70
+∘
+) became the most efficient reinforced configuration (0.105 ± 0.007 J/g). This reversal in the ranking of the investigated configurations indicates that the mechanical response of an isolated FDM-fabricated lattice cannot be directly extrapolated to its corresponding mortar-integrated system. The surrounding mortar modifies the interaction between the cellular reinforcement and the composite system, thereby altering the overall load-transfer and energy-dissipation response.
+No single cellular architecture maximized apparent stiffness, apparent yield stress, and energy absorption simultaneously because these responses are governed by different deformation requirements. Initial stiffness benefits from efficient and relatively direct load transfer with limited geometric deformation, whereas energy absorption requires sustained post-yield deformation and progressive structural rearrangement. The onset of yielding is additionally controlled by local stress concentrations and the initiation of geometric instability. Accordingly, topology selection should be application-specific. Under the quasi-static loading conditions investigated here, the cubic architecture is preferred when initial stiffness is prioritized, the
+−
+50
+∘
+auxetic topology provides the highest apparent yield stress among the reinforced composites, and the
+−
+70
+∘
+auxetic topology provides the highest energy absorption density and specific energy absorption. These results therefore define a property-dependent design space rather than a single universally optimal architecture.
+The ranking of the isolated networks also changed substantially after incorporation into the mortar matrix. For example, the
++
+50
+∘
+honeycomb lattice exhibited the highest apparent compressive modulus among the standalone structures (71.06 MPa) but produced the least stiff composite (149.82 MPa). Conversely, the
+−
+70
+∘
+auxetic lattice exhibited one of the lowest standalone stiffness values (46.99 MPa) but became one of the higher-stiffness reinforced configurations. This ranking reversal provides direct macroscopic evidence that topology must be evaluated within the composite system for which it is intended.
+The change in topology ranking between the isolated lattices and the corresponding composites demonstrates that the surrounding mortar modifies the effective mechanical boundary conditions of the cellular reinforcement. Distributed support and load sharing by the matrix are consistent with the more gradual post-yield responses observed experimentally. However, because the PLA–mortar interface and internal fracture processes were not directly characterized, the respective contributions of matrix cracking, interface debonding, FDM-layer separation, and geometric lattice instability cannot be distinguished from the present measurements. Passive confinement should therefore be regarded as a mechanically consistent interpretation rather than a microscopically proven mechanism. The proposed cellular reinforcement differs from conventional approaches—such as steel, polypropylene, and basalt fibers, which primarily improve crack control by forming distributed bridges—and from textile reinforcements or polymer meshes, which provide continuous directional reinforcement. In contrast, the present approach introduces a three-dimensional reinforcement with a defined structure, whose response can be modified through its cellular configuration.
+From an application perspective, the proposed mortar-lattice reinforcement system should currently be considered a proof of concept for the development of cementitious components with controlled deformation and enhanced energy dissipation under quasi-static compressive loading. Although these architectures may have potential for impact-related applications, such performance cannot be established from the present results and must be evaluated through dedicated dynamic and high-strain-rate tests.
+PLA was selected due to its excellent printability and dimensional accuracy using conventional fused deposition modeling, which enables the reliable fabrication of complex cellular architectures. Furthermore, according to [
+31
+], PLA cellular reinforcements exhibited the highest stiffness and energy absorption capacity among the polymeric materials evaluated for mortar-reinforced cellular composites. However, the long-term durability of PLA in cementitious environments—including its behavior under alkaline exposure, humidity, sustained loading, and thermal variations—was not evaluated in this study and should be addressed in future research. While the incorporation of cellular reinforcement into the cementitious matrix can reduce its direct exposure to external environmental conditions and temperature fluctuations, it does not completely eliminate the potential for degradation associated with the alkaline environment within the pores or with long-term polymer aging. Therefore, the present results should be interpreted primarily as evidence of the short-term mechanical behavior of PLA cellular reinforcements with controlled topology, while specific durability studies will be required before considering long-term structural applications.
+Thus, this study was limited to quasi-static compression, which was selected as a proof-of-concept test method to evaluate the influence of the cellular configuration on the mechanical response and energy dissipation of the mortar-truss composite. However, compression alone does not allow for determining the overall effectiveness of the proposed system’s reinforcement, especially since the mortar is strongly affected by tensile and flexural cracking. Therefore, future studies should evaluate the behavior under tension, bending, fracture, and impact.
+4. Conclusions
+This study experimentally investigated the influence of 3D-printed PLA cellular architectures on the quasi-static compressive behavior of mortar composites. Five lattice topologies—including auxetic, cubic, and honeycomb configurations—were evaluated to determine how internal architecture influences apparent stiffness, apparent yield stress, energy absorption density, and specific energy absorption. Based on the experimental results, the following conclusions can be drawn:
+Cellular topology exerted a statistically significant overall effect on the quasi-static mechanical response of the reinforced mortar composites, including apparent compressive modulus, apparent yield stress, energy absorption density, and specific energy absorption (all
+p
+<
+0.0001
+). The results confirm that internal architecture can be used to tailor mechanical response while maintaining an unchanged mortar formulation.
+The mechanical response of the standalone FDM-printed lattices differed substantially from that of the corresponding mortar–lattice composites. The isolated structures generally exhibited abrupt post-peak load losses, whereas the embedded lattices sustained load over larger post-yield strain intervals. The behavior of an isolated lattice therefore cannot be directly extrapolated to that of the corresponding composite.
+The more gradual post-yield response of the embedded structures is consistent with a passive-confinement effect associated with matrix restraint and load sharing. However, the present study did not include post-test microscopy, interface characterization, or full-field/internal damage measurements; therefore, interlayer cracking, PLA–mortar debonding or delamination, and internal crack trajectories were not directly resolved. The proposed confinement mechanism should consequently be regarded as a mechanically consistent interpretation requiring direct experimental validation.
+No single topology simultaneously maximized all mechanical responses. The cubic configuration exhibited the highest mean apparent compressive modulus, although its approximately 8% increase relative to plain mortar was not statistically significant (Tukey HSD,
+p
+=
+0.411
+); the
+−
+50
+∘
+auxetic configuration exhibited the highest apparent yield stress among the reinforced composites; and the
+−
+70
+∘
+auxetic configuration exhibited the highest energy absorption density and specific energy absorption. Topology selection should therefore depend on whether stiffness, load-bearing capacity, or quasi-static energy dissipation is the principal design criterion.
+These results demonstrate that the quasi-static compressive response of cementitious composites can be tailored through internal cellular architecture without modifying the mortar formulation. Nevertheless, the conclusions are restricted to the geometries, relative densities, materials, manufacturing conditions, and quasi-static loading rate investigated here. Because all experiments were conducted at a crosshead speed of 5 mm/min, the present results should not be extrapolated directly to impact or other high-strain-rate conditions. Future work should combine post-test optical and scanning electron microscopy of the PLA–mortar interface, full-field strain measurements, internal damage characterization, numerical modeling, and dynamic testing to distinguish matrix cracking, interface debonding, interlayer failure, and lattice deformation mechanisms and to determine whether the observed quasi-static energy-dissipation advantages persist under high-rate loading.
+Acknowledgments
+This research was funded by the Universidad Autónoma de Chile, internal research project DIUA 335-2025.
+Author Contributions
+Conceptualization, R.V. and C.G.; methodology, R.V. and V.T.; software, M.L.; validation, M.L. and R.V.; formal analysis, R.V., C.G., M.V. and V.T.; investigation, M.L., R.V. and V.T.; resources, M.V. and V.T.; data curation, M.L. and C.G.; writing—original draft preparation, R.V., C.G., M.V. and V.T.; writing—review and editing, R.V., C.G., M.V. and V.T.; visualization, M.L. and C.G.; supervision, R.V.; project administration, R.V. and V.T.; funding acquisition, V.T. All authors have read and agreed to the published version of the manuscript.
+Data Availability Statement
+The original contributions presented in this study are included in the article. Further inquiries can be directed to the corresponding authors.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Funding Statement
+This research received no external funding.
+Footnotes
+Disclaimer/Publisher’s Note:
+The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+References
+1.
+Ali B., Hawreen A., Ben Kahla N., Talha Amir M., Azab M., Raza A. A critical review on the utilization of coir (coconut fiber) in cementitious materials. Constr. Build. Mater. 2022;351:128957. doi: 10.1016/j.conbuildmat.2022.128957.
+[
+DOI
+] [
+Google Scholar
+]
+2.
+Shanmugasundaram N., Praveenkumar S. Influence of supplementary cementitious materials, curing conditions and mixing ratios on fresh and mechanical properties of engineered cementitious composites—A review. Constr. Build. Mater. 2021;309:125038. doi: 10.1016/j.conbuildmat.2021.125038.
+[
+DOI
+] [
+Google Scholar
+]
+3.
+Liu Z., Song Y., Wang Z., Peng P., Deng D., Hu S., Zhang W., Zhang Z. From material to structure: A comparative review of material properties and structural engineering applications of ECC and UHPC. Structures. 2026;91:112660. doi: 10.1016/j.istruc.2026.112660.
+[
+DOI
+] [
+Google Scholar
+]
+4.
+He S., Chen Y., Liang M., Yang E.H., Schlangen E. Distribution of porosity surrounding a microfiber in cement paste. Cem. Concr. Compos. 2023;142:105188. doi: 10.1016/j.cemconcomp.2023.105188.
+[
+DOI
+] [
+Google Scholar
+]
+5.
+Xie J., He S., Xu Y., Meng Z., Zhou W., Schlangen E., Šavija B. Enhanced elastomer-like auxetic cementitious materials through strain-hardening cementitious composites (SHCC) with extended softening properties. Cem. Concr. Compos. 2025;161:106069. doi: 10.1016/j.cemconcomp.2025.106069.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Zhai Y., Zhu Z., Cai Q., Chen Y., Guo J., Wang Z., Xu L., Wu K. Mechanical enhancement of C–S–H by cellulose nanocrystals via structure-directing and energy dissipation. Chem. Eng. J. 2026;537:176321. doi: 10.1016/j.cej.2026.176321.
+[
+DOI
+] [
+Google Scholar
+]
+7.
+Wang R., Chen F., Feng Y., Zhu J., Wang W., Yu R. A scaffold–bridging design strategy for cement-based electrolytes: Constructing long-range ion-transport pathways. Cem. Concr. Compos. 2026;173:106702. doi: 10.1016/j.cemconcomp.2026.106702.
+[
+DOI
+] [
+Google Scholar
+]
+8.
+Dinç-Şengönül B., Boylu S., Yüzer N. Use of waste animal blood as a bio-based air-entraining additive in the production of sustainable hydraulic lime-based grouts. Process Saf. Environ. Prot. 2026;207:108435. doi: 10.1016/j.psep.2026.108435.
+[
+DOI
+] [
+Google Scholar
+]
+9.
+Hu S., Hu F., Jiao D. The role of magneto-induced fiber distribution and orientation in the rheological behavior of steel fiber-reinforced cement mortars. Constr. Build. Mater. 2026;506:144929. doi: 10.1016/j.conbuildmat.2025.144929.
+[
+DOI
+] [
+Google Scholar
+]
+10.
+Yang J., Zhang Z., Leng J., Wang X., Zou Y., Zhang Z., Teng L., Du J., Zhou J. Dual-fiber reinforcement in ultra-high-performance concrete (UHPC): Role of surfactant-modified pe fibers in enhancing toughness. Constr. Build. Mater. 2026;537:147181. doi: 10.1016/j.conbuildmat.2026.147181.
+[
+DOI
+] [
+Google Scholar
+]
+11.
+Nguyen-Van V., Sankeeth S., Das N., Li Z., Lao J., Qian S. Low-carbon cementitious composite beams incorporating plastic TPMS-Primitive reinforcement and sludge-derived biochar: Mechanical performance, durability, and sustainability. J. Build. Eng. 2026;128:116630. doi: 10.1016/j.jobe.2026.116630.
+[
+DOI
+] [
+Google Scholar
+]
+12.
+Choudhry N.K., Nguyen T.K., Nguyen-Van V., Panda B., Tran P. Auxetic lattice reinforcement for tailored mechanical properties in cementitious composite: Experiments and modelling. Constr. Build. Mater. 2024;438:137252. doi: 10.1016/j.conbuildmat.2024.137252.
+[
+DOI
+] [
+Google Scholar
+]
+13.
+Wang R., Shi H., Gu J., He X., Zhang P., Yu Z., Yan H., Lu Q. Additive manufacturing of metal lattice structures: A comprehensive review of technologies, mechanical properties, applications, and future trends. Mater. Today Phys. 2025;59:101933. doi: 10.1016/j.mtphys.2025.101933.
+[
+DOI
+] [
+Google Scholar
+]
+14.
+Motgi R., Jatti V.S., Tamboli S., Saurabh K., Meti V.K.V. Energy absorption and structural efficiency of strut based lattice structure for crashworthy applications. Next Mater. 2026;11:101908. doi: 10.1016/j.nxmate.2026.101908.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Dastani K., Movahhedy M.R., Yu H., Khodaygan S., Zhang L., Wang M.Y. Effect of geometric deviations on the strength of additively manufactured ultralight periodic shell-based lattices. Eng. Fail. Anal. 2023;150:107328. doi: 10.1016/j.engfailanal.2023.107328.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Zhang Y., Li N. Data-driven design for additive manufacturing of energy absorption lattice structures with variable density. Mater. Des. 2025;259:114761. doi: 10.1016/j.matdes.2025.114761.
+[
+DOI
+] [
+Google Scholar
+]
+17.
+Alhembar A., Sheikh-Ahmad J., Jarrar F., Bojanampati S. Optimizing the specific mechanical properties of lattice structures fabricated by material extrusion additive manufacturing. J. Mater. Res. Technol. 2023;22:1821–1838. doi: 10.1016/j.jmrt.2022.12.024.
+[
+DOI
+] [
+Google Scholar
+]
+18.
+Khan N., Riccio A. A systematic review of design for additive manufacturing of aerospace lattice structures: Current trends and future directions. Prog. Aerosp. Sci. 2024;149:101021. doi: 10.1016/j.paerosci.2024.101021.
+[
+DOI
+] [
+Google Scholar
+]
+19.
+Malek S., Gibson L.J. Effective Elastic Properties of Periodic Hexagonal Honeycombs. Mech. Mater. 2015;91:226–240. doi: 10.1016/j.mechmat.2015.07.008.
+[
+DOI
+] [
+Google Scholar
+]
+20.
+Zhang B., Meng Z., Wang Y. 3D auxetic metamaterials with tunable multistable mechanical properties. Mech. Mater. 2025;201:105217. doi: 10.1016/j.mechmat.2024.105217.
+[
+DOI
+] [
+Google Scholar
+]
+21.
+Chen L.Y., Liang S.X., Liu Y., Zhang L.C. Additive manufacturing of metallic lattice structures: Unconstrained design, accurate fabrication, fascinated performances, and challenges. Mater. Sci. Eng. R Rep. 2021;146:100648. doi: 10.1016/j.mser.2021.100648.
+[
+DOI
+] [
+Google Scholar
+]
+22.
+Sun Z., Guo Y., Shim V. Deformation and energy absorption characteristics of additively-manufactured polymeric lattice structures — Effects of cell topology and material anisotropy. Thin-Walled Struct. 2021;169:108420. doi: 10.1016/j.tws.2021.108420.
+[
+DOI
+] [
+Google Scholar
+]
+23.
+Zhang S., Ma Y., Deng Z. Analytical solution and experimental verification for the buckling failure of additively manufactured octagonal honeycombs. Compos. Struct. 2023;303:116306. doi: 10.1016/j.compstruct.2022.116306.
+[
+DOI
+] [
+Google Scholar
+]
+24.
+Gairola S., Jayaganthan R. Lattice infill strategies for topology optimisation towards achieving lightweight designs for additive manufacturing: Structural integrity, and manufacturing consideration. J. Manuf. Process. 2025;139:224–238. doi: 10.1016/j.jmapro.2025.01.047.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Meena K., Singamneni S. Novel hybrid auxetic structures for improved in- plane mechanical properties via additive manufacturing. Mech. Mater. 2021;158:103890. doi: 10.1016/j.mechmat.2021.103890.
+[
+DOI
+] [
+Google Scholar
+]
+26.
+Agus Choiron M., Irawan Y.S., Febritasari R., Dika J.W. Auxetic structure optimization for double-walled hull crashworthiness using response surface methodology. Results Eng. 2025;26:105373. doi: 10.1016/j.rineng.2025.105373.
+[
+DOI
+] [
+Google Scholar
+]
+27.
+Garrido C., Fernández J., Tuninetti V., Pincheira G., Ríos I., Valle R. Resin-Reinforced Auxetic Structures with Re-Entrant Struts for Improved Energy Absorption. Polymers. 2025;17:3176.  doi: 10.3390/polym17233176.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Garrido C., Pincheira G., Valle R., Fernández J., Tuninetti V. Plastic deformation behavior and energy absorption performance of a composite metamaterial based on asymmetric auxetic lattices. Compos. Struct. 2024;346:118410. doi: 10.1016/j.compstruct.2024.118410.
+[
+DOI
+] [
+Google Scholar
+]
+29.
+Garrido C., Tuninetti V., Valle R. Triple-hybridization strategy for crashworthiness in polyurea-reinforced carbon-fiber/polyamide lattice structures. Thin-Walled Struct. 2026;226:114880. doi: 10.1016/j.tws.2026.114880.
+[
+DOI
+] [
+Google Scholar
+]
+30.
+Valle R., Garrido C., Tuninetti V. Programming Failure Mode Transitions in Polyurea-Reinforced 3D-Printed ABS and PA-GF Cellular Metamaterial Composites. Polymers. 2026;18:1466.  doi: 10.3390/polym18121466.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+31.
+Fernández J., Garrido C., Muñoz L., Nuñez F., Valle R., Tuninetti V. Metamortar Composites Reinforced with Re-Entrant Auxetic Cells: Mechanical Performance and Enhanced Energy Absorption. Polymers. 2025;17:3153.  doi: 10.3390/polym17233153.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+32.
+Xu Y., Zhang H., Gan Y., Šavija B. Cementitious composites reinforced with 3D printed functionally graded polymeric lattice structures: Experiments and modelling. Addit. Manuf. 2021;39:101887. doi: 10.1016/j.addma.2021.101887.
+[
+DOI
+] [
+Google Scholar
+]
+33.
+Bol R.J., Zhou W., Meng Z., Schlangen E., Šavija B. Tailored Poisson’s Ratio-reinforced Cementitious Composites for flexural applications. Cem. Concr. Compos. 2026;168:106485. doi: 10.1016/j.cemconcomp.2026.106485.
+[
+DOI
+] [
+Google Scholar
+]
+34.
+Valle R., Pincheira G., Tuninetti V., Fernandez E., Uribe-Lam E. Design and Characterization of Asymmetric Cell Structure of Auxetic Material for Predictable Directional Mechanical Response. Materials. 2022;15:1841.  doi: 10.3390/ma15051841.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+35.
+Etemadi E., Hosseinabadi M., Scarpa F., Hu H. Design, FDM printing, FE and theoretical analysis of auxetic structures consisting of arc-shaped and Dumbell-shaped struts under quasi-static loading. Compos. Struct. 2023;326:117602. doi: 10.1016/j.compstruct.2023.117602.
+[
+DOI
+] [
+Google Scholar
+]
+36.
+Varas D., Pernas-Sánchez J., Fjeldberg N., Martín-Montal J. Experimental analysis at different loading rates of 3D printed polymeric auxetic structure based on cylindrical elements. Polym. Test. 2023;119:107930. doi: 10.1016/j.polymertesting.2023.107930.
+[
+DOI
+] [
+Google Scholar
+]
+37.
+Kemiklioğlu U., Demir S., Yüksel C. Mechanical behavior investigation of fused deposition modeling joints by using different bonding geometry with variable adhesive thickness. Rapid Prototyp. J. 2024;30:547–554. doi: 10.1108/RPJ-10-2023-0358.
+[
+DOI
+] [
+Google Scholar
+]
+38.
+Shahmorad A., Rajabi M., Hashemi R. Design and experimental evaluation of a topology-optimized metamaterial cell fabricated via 3D printing for enhanced energy absorption. Results Eng. 2026;30:110912. doi: 10.1016/j.rineng.2026.110912.
+[
+DOI
+] [
+Google Scholar
+]
+39.
+Qi W., Zhang Y., Zhang Y., Yan H., Liu Y., Zhang Z. Advanced honeycomb structures for aerospace: Multiscale mechanics, bio-inspired hierarchical design, and multi-physics coupling responses. Thin-Walled Struct. 2026;218:114132. doi: 10.1016/j.tws.2025.114132.
+[
+DOI
+] [
+Google Scholar
+]
+40.
+Hosseini M., Mazaheri H. Mechanical behavior of graded combined auxetic-honeycomb structures. Int. J. Mech. Sci. 2024;276:109223. doi: 10.1016/j.ijmecsci.2024.109223.
+[
+DOI
+] [
+Google Scholar
+]
+41.
+Shao Q., Ding C., Ji X., Mu J., Wang X., Xue Y. Fabrication, microstructure and mechanical properties of a 3D re-entrant anti-trichiral honeycomb structure with excellent auxeticity and mechanical performance. J. Mater. Res. Technol. 2024;32:841–859. doi: 10.1016/j.jmrt.2024.07.098.
+[
+DOI
+] [
+Google Scholar
+]
+42.
+Cui C., Chen T., Qiao Y., Kuang X., Hua L., Cui X., Yan H. Deformation response and enhanced energy absorption capacity of a novel re-entrant honeycomb with hybrid structures and bi-material under in-plane compression. Compos. Struct. 2025;367:119268. doi: 10.1016/j.compstruct.2025.119268.
+[
+DOI
+] [
+Google Scholar
+]
+43.
+Yang H., Wang B., Ma L. Designing hierarchical metamaterials by topology analysis with tailored Poisson’s ratio and Young’s modulus. Compos. Struct. 2019;214:359–378. doi: 10.1016/j.compstruct.2019.01.076.
+[
+DOI
+] [
+Google Scholar
+]
+44.
+Johnston R., Kazancı Z. Analysis of additively manufactured (3D printed) dual-material auxetic structures under compression. Addit. Manuf. 2021;38:101783. doi: 10.1016/j.addma.2020.101783.
+[
+DOI
+] [
+Google Scholar
+]
+45.
+Saeimi Sadigh M.A., Safi Valilu H., Sajed M., Adibeig M.R. Synergistic energy absorption in hybrid auxetic sandwich panels: A parametric study of combined positive–negative poisson’s ratio cores fabricated via fused deposition modeling. Materialia. 2026;48:102833. doi: 10.1016/j.mtla.2026.102833.
+[
+DOI
+] [
+Google Scholar
+]
+46.
+Valle R., Pincheira G., Tuninetti V. Design of an auxetic cellular structure with different elastic properties in its three orthogonal directions. Proc. Inst. Mech. Eng. Part L J. Mater. Des. Appl. 2021;235:1341–1350. doi: 10.1177/14644207211010209.
+[
+DOI
+] [
+Google Scholar
+]
+47.
+Valle R., Pincheira G., Tuninetti V., Garrido C., Treviño C., Morales J. Evaluation of the Orthotropic Behavior in an Auxetic Structure Based on a Novel Design Parameter of a Square Cell with Re-Entrant Struts. Polymers. 2022;14:4325.  doi: 10.3390/polym14204325.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+48.
+Rajput A., Chavhan H. Effect of honeycomb shape and parameters on specific energy absorption of aluminium honeycomb sandwich composites. Mar. Struct. 2026;107:104005. doi: 10.1016/j.marstruc.2025.104005.
+[
+DOI
+] [
+Google Scholar
+]
+49.
+Ajdari A., Nayeb-Hashemi H., Vaziri A. Dynamic crushing and energy absorption of regular, irregular and functionally graded cellular structures. Int. J. Solids Struct. 2011;48:506–516. doi: 10.1016/j.ijsolstr.2010.10.018.
+[
+DOI
+] [
+Google Scholar
+]
+50.
+Jianhao W., Yifeng Z., Yuxin T., Hien P.L. Enhanced crashworthiness of concentric re-entrant honeycomb metamaterials via vertex connections. Thin-Walled Struct. 2026;230:115299. doi: 10.1016/j.tws.2026.115299.
+[
+DOI
+] [
+Google Scholar
+]
+51.
+Standard Practice for Mechanical Mixing of Hydraulic Cement Pastes and Mortars of Plastic Consistency. ASTM International; West Conshohocken, PA, USA: 2020.
+[
+DOI
+] [
+Google Scholar
+]
+52.
+Baroutaji A., Nikkhah H., Arjunan A., Pirmohammad S., Robinson J. In-Plane Compressive Responses of Non-Homogenous Re-Entrant Honeycombs Fabricated by Fused Deposition Modelling. Micromachines. 2024;15:694.  doi: 10.3390/mi15060694.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+53.
+Kaya A.C., Korucu A., Boğoçlu M. Influence of Additional Strut Elements in 3D Re-Entrant Auxetic Unit Cells on the Damage and Energy Absorption Properties. Exp. Mech. 2024;64:639–653. doi: 10.1007/s11340-024-01055-z.
+[
+DOI
+] [
+Google Scholar
+]
+54.
+Ercument D.B., Elmoghazy Y.H., Al Mahmoud Z., Safaei B., Sahmani S., Petrů J. Mechanical behaviour and energy absorption performance of modified anti-tri chiral novel auxetic structures through experimental and numerical analysis subjected to surrogate metamodeling. Results Eng. 2026;29:108967. doi: 10.1016/j.rineng.2026.108967.
+[
+DOI
+] [
+Google Scholar
+]
+55.
+Caminero M., Chacón J., García-Moreno I., Reverte J. Interlaminar bonding performance of 3D printed continuous fibre reinforced thermoplastic composites using fused deposition modelling. Polym. Test. 2018;68:415–423. doi: 10.1016/j.polymertesting.2018.04.038.
+[
+DOI
+] [
+Google Scholar
+]
+56.
+Hao Y., George M., Selvaraj R., Meshram K., Al-Mohaimeed A.M., Capangpangan R.Y., Alguno A.C., Al-Bahrani M. Buckling, bending and dynamic analyses of laminated three-phase polymer/graphene/carbon fiber composite rectangular plates. Structures. 2023;57:105129. doi: 10.1016/j.istruc.2023.105129.
+[
+DOI
+] [
+Google Scholar
+]
+57.
+Ermurat M., Dag M.S. Effects of Build Orientation and Loading Direction on the Compressive Behavior of Additively Manufactured Re-Entrant Auxetic Materials. Polymers. 2025;17:3123.  doi: 10.3390/polym17233123.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+The original contributions presented in this study are included in the article. Further inquiries can be directed to the corresponding authors.
+ACTIONS
+View on publisher site
+PDF (27.6 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

@@ -1,0 +1,1449 @@
+Impact Performance of 3D Printed Spatially Varying Elastomeric Lattices - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Polymers (Basel)
+. 2023 Feb 26;15(5):1178. doi:
+10.3390/polym15051178
+Impact Performance of 3D Printed Spatially Varying Elastomeric Lattices
+Charles M Dwyer
+Charles M Dwyer
+1
+Advanced Manufacturing Research Center, Youngstown State University, Youngstown, OH 44555, USA
+Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Writing – original draft
+Find articles by
+Charles M Dwyer
+1
+,
+Jose G Carrillo
+Jose G Carrillo
+2
+Materials Department, Centro de Investigación Científica de Yucatán, Merida 97205, Mexico
+Conceptualization, Methodology, Software, Investigation
+Find articles by
+Jose G Carrillo
+2
+,
+Jose Angel Diosdado De la Peña
+Jose Angel Diosdado De la Peña
+3
+Material Science and Engineering, Youngstown State University, Youngstown, OH 44555, USA
+Find articles by
+Jose Angel Diosdado De la Peña
+3
+,
+Carolyn Carradero Santiago
+Carolyn Carradero Santiago
+1
+Advanced Manufacturing Research Center, Youngstown State University, Youngstown, OH 44555, USA
+Software, Investigation, Data curation
+Find articles by
+Carolyn Carradero Santiago
+1
+,
+Eric MacDonald
+Eric MacDonald
+4
+Aerospace and Mechanical Engineering, University of Texas at El Paso, El Paso, TX 79968, USA
+Conceptualization, Methodology, Software, Writing – review & editing, Project administration
+Find articles by
+Eric MacDonald
+4
+,
+Jerry Rhinehart
+Jerry Rhinehart
+5
+Aptiv, 4551 Reseach Pkwy, Warren, OH 44483, USA
+Conceptualization, Software
+Find articles by
+Jerry Rhinehart
+5
+,
+Reed M Williams
+Reed M Williams
+6
+Siemens Corporation Corporate Technology, Princeton, NJ 08540, USA
+Find articles by
+Reed M Williams
+6
+,
+Mark Burhop
+Mark Burhop
+6
+Siemens Corporation Corporate Technology, Princeton, NJ 08540, USA
+Conceptualization, Software
+Find articles by
+Mark Burhop
+6
+,
+Bharat Yelamanchi
+Bharat Yelamanchi
+1
+Advanced Manufacturing Research Center, Youngstown State University, Youngstown, OH 44555, USA
+Conceptualization, Software, Writing – review & editing
+Find articles by
+Bharat Yelamanchi
+1,
+*
+,
+Pedro Cortes
+Pedro Cortes
+1
+Advanced Manufacturing Research Center, Youngstown State University, Youngstown, OH 44555, USA
+Conceptualization, Methodology, Validation, Writing – review & editing, Supervision, Project administration, Funding acquisition
+Find articles by
+Pedro Cortes
+1
+Editors:
+Annalisa Chiappone
+,
+Stefania Porcu
+Author information
+Article notes
+Copyright and License information
+1
+Advanced Manufacturing Research Center, Youngstown State University, Youngstown, OH 44555, USA
+2
+Materials Department, Centro de Investigación Científica de Yucatán, Merida 97205, Mexico
+3
+Material Science and Engineering, Youngstown State University, Youngstown, OH 44555, USA
+4
+Aerospace and Mechanical Engineering, University of Texas at El Paso, El Paso, TX 79968, USA
+5
+Aptiv, 4551 Reseach Pkwy, Warren, OH 44483, USA
+6
+Siemens Corporation Corporate Technology, Princeton, NJ 08540, USA
+*
+Correspondence:
+byelamanchi@ysu.edu
+Roles
+Charles M Dwyer
+:
+Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Writing – original draft
+Jose G Carrillo
+:
+Conceptualization, Methodology, Software, Investigation
+Carolyn Carradero Santiago
+:
+Software, Investigation, Data curation
+Eric MacDonald
+:
+Conceptualization, Methodology, Software, Writing – review & editing, Project administration
+Jerry Rhinehart
+:
+Conceptualization, Software
+Mark Burhop
+:
+Conceptualization, Software
+Bharat Yelamanchi
+:
+Conceptualization, Software, Writing – review & editing
+Pedro Cortes
+:
+Conceptualization, Methodology, Validation, Writing – review & editing, Supervision, Project administration, Funding acquisition
+Annalisa Chiappone
+:
+Academic Editor
+Stefania Porcu
+:
+Academic Editor
+Received 2022 Dec 27; Revised 2023 Feb 15; Accepted 2023 Feb 23; Collection date 2023 Mar.
+© 2023 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (
+https://creativecommons.org/licenses/by/4.0/
+).
+PMC Copyright notice
+PMCID: PMC10007455  PMID:
+36904418
+Abstract
+Additive manufacturing is catalyzing a new class of volumetrically varying lattice structures in which the dynamic mechanical response can be tailored for a specific application. Simultaneously, a diversity of materials is now available as feedstock including elastomers, which provide high viscoelasticity and increased durability. The combined benefits of complex lattices coupled with elastomers is particularly appealing for anatomy-specific wearable applications such as in athletic or safety equipment. In this study, Siemens’ DARPA TRADES-funded design and geometry-generation software, Mithril, was leveraged to design vertically-graded and uniform lattices, the configurations of which offer varying degrees of stiffness. The designed lattices were fabricated in two elastomers using different additive manufacturing processes: (a) vat photopolymerization (with compliant SIL30 elastomer from Carbon) and (b) thermoplastic material extrusion (with Ultimaker™ TPU filament providing increased stiffness). Both materials provided unique benefits with the SIL30 material offering compliance suitable for lower energy impacts and the Ultimaker™ TPU offering improved protection against higher impact energies. Moreover, a hybrid lattice combination of both materials was evaluated and demonstrated the simultaneous benefits of each, with good performance across a wider range of impact energies. This study explores the design, material, and process space for manufacturing a new class of comfortable, energy-absorbing protective equipment to protect athletes, consumers, soldiers, first responders, and packaged goods.
+Keywords:
+additive manufacturing, lattices, functionally graded, volumetrically varying, elastomers, impact energy management
+1. Introduction
+The complex geometric configurations enabled by additive manufacturing include both regular periodic lattices and irregular stochastic foams. By controlling the distribution of mass throughout a 3D volume, the mechanical properties can be tailored. This includes changes to a customized and intentional anisotropic modulus and strength as well as to energy absorption [
+1
+,
+2
+,
+3
+,
+4
+,
+5
+]. Furthermore, the density can be either gracefully or abruptly modulated to vary mechanical response from one side to the other within the structure [
+6
+,
+7
+,
+8
+,
+9
+,
+10
+], in which smooth variation of density is particularly important for avoiding stress concentrations between dissimilar lattice regions. This tunability, along with an increased amount of airflow and cooling, allow lattices to exhibit superior properties to traditional expanded polypropylene helmet foams [
+11
+,
+12
+]. With the current advances in materials, commercially-available elastomers can now be printed with a diversity of additive manufacturing processes [
+13
+,
+14
+,
+15
+,
+16
+,
+17
+] Additively manufactured elastomers enable a new class of geometrically complex wearable safety applications, in which soft and durable features enhance both comfort and energy absorption properties.
+Parts of common safety padding can be replaced with additively manufactured lattices. For this padding, force-time and displacement-time information is important for analysis and safety improvement verifications. Since one of the main possible use scenarios for lattice protection is in helmets, this data is crucial to examine what may happen to a wearer’s head upon impact. Acceleration applied to the head over a specific period of time is a primary factor in numerous head injury severity measures, such as the Gadd Severity Index [
+18
+], Versace Severity Index [
+19
+], and NHTSA’s Head Injury Criterion [
+20
+]. Research has shown that the risk of traumatic brain injury (TBI) can be decreased with the use of functionally graded lattice structure padding [
+21
+,
+22
+,
+23
+]. This is due to the increased energy absorption capabilities of functionally graded structures, shown to be more efficient in the energy absorbing process due to the differing forces necessary to compress different parts of the structure. Regions of the lattice are specifically designed for low-energy impacts, and others for high-energy impacts. In conjunction with the design, materials such as elastomers have also been demonstrated to provide repeatable energy absorption. Ge et al. wrote that after 100 cycles of compression to a NinjaFlex Kelvin cell lattice, deformation of only 1 mm was observed within seconds of the conclusion of the testing [
+24
+]. The sample had risen to full height within 30 min of the testing as well. The rapid return to the original shape is a requirement for wearable padding in contact sports, and consequently, renders additively manufactured elastomeric lattices well suited for the application.
+Elastomers have been successfully printed with four of the seven processes defined in the ISO/ASTM taxonomy including [
+25
+]: material jetting [
+26
+]; vat photopolymerization [
+27
+,
+28
+]; material extrusion [
+24
+,
+29
+,
+30
+]; and powder bed fusion [
+31
+]. These processes have all enabled continuous improvement of the elastomers, and feedstock now includes reliable materials providing high coefficients of restitution and durability as required for commercially available 3D printed athletic equipment (e.g., running shoes, pads). Indeed, lattices have attracted significant attention in the digital context of additive manufacturing, which can create these complex structures more easily than traditional manufacturing. Varying the density of the structures by gradually adjusting the thickness of struts or beams throughout the lattice has been explored for a range of unit cells—each optimized for stiffness or compression performance while reducing the weight of the structure [
+8
+,
+32
+,
+33
+,
+34
+,
+35
+,
+36
+,
+37
+].
+Lattice structures can be stochastic, where the algorithm generates a random structural conformation, or non-stochastic where the structural unit cell is created by tessellation with defined configuration [
+38
+]. Similarly, the lattices structures can be divided based on their porosity as open or closed [
+37
+]. The performance of lattices is governed by their relative density (ratio between the density of the lattice structure and its solid bulk counterpart), Young’s Modulus, as well as their yield and strength [
+39
+]. Lattices can be stretch-dominated which typically provides an initial high strength and stiffness with a failure divided as buckling or stretching, or bending-dominated which show superior strain, a stress plateau with a bending and buckling failure modes [
+40
+]. The study of negative Poisson’s ratio unit cells has resulted in the production of lattices with tailored mechanical properties displaying either stretching or bending profile [
+41
+]. A recent study on lattices has shown that sheet-triply periodic minimal surface (TPMS) structures exhibit a near stretching-dominated deformation profile while skeletal-TPMS exhibit a bending-dominated behavior [
+42
+]. In fact, it was also reported that sheet TPMS structures displayed a superior mechanical performance across ten different unit cell lattice configurations investigated such as Gibson-Ashbey, sheet primitive, and skeletal IWP [
+42
+]. Miralbes et al. [
+43
+] showed that among six different types of TPMS structures, the Neovious, diamond, and Lidinoid structures were most suitable for safety helmets where high specific energy absorption capabilities are required.
+Indeed, a wide range of truss-based unit cell configurations such as cubic, diamond, triangular centered cubic, octahedral, pyramidal, and surface-based (such as spherical shell and gyroid) among many others have been explored in order to evaluate the mechanical performance of the lattices [
+6
+,
+37
+,
+44
+,
+45
+,
+46
+,
+47
+,
+48
+,
+49
+,
+50
+,
+51
+,
+52
+,
+53
+,
+54
+,
+55
+,
+56
+,
+57
+,
+58
+,
+59
+,
+60
+,
+61
+,
+62
+,
+63
+]. It has been reported that the behavior of lattices is governed by the unit cell configuration, relative density, and properties of the parent material [
+64
+,
+65
+,
+66
+]. For instance, interpenetrating lattices, which combine the configuration of two different unit cells could result in a system with superior impact performance than their individual counterparts [
+67
+].
+Besides the studies on different configurations, the effect of the printing technology on the resolution and performance of the lattice structures has also been investigated. For instance, Graziosi et al. [
+49
+] evaluated the mechanical properties of lattices based on kelvin and BCC configurations using FFF and SLS technologies and found that using an extrusion could result in a higher probability of induced defects with detriments on the mechanical performance, whereas the powder-based process resulted in parts with superior resolution.
+Multi-material as well as functionally graded lattices have also been studied to modulate the density in order to optimize both the mechanical, thermal and electromagnetic behavior [
+34
+,
+37
+,
+49
+,
+54
+,
+56
+,
+61
+,
+68
+,
+69
+,
+70
+,
+71
+,
+72
+]. Brauer and Aukes [
+72
+] investigated different methodologies to induce a spatially graded transition on 3D printed materials showing that the best performance can be achieved by a transition process that can provide an equilibrium between the gradual change in material properties and the mechanical bond.
+For instance, lattices have been 3D printed for deformable performance of Defense Advanced Research Projects Agency (DARPA) [
+73
+,
+74
+,
+75
+,
+76
+,
+77
+,
+78
+], through their TRAnsformative DESign program, funding research into the representation of ultra-scale structures with many times the level of complexity that can be currently represented in modern CAD software. Siemens, as part of their performance on the TRADES program, have developed a software called Mithril for the programmatic design, analysis, and manufacturing of extreme complexity structures (up to 1012 elements or more). Mithil allows a lattice designer to program a lattice in Python with access to all the usual Python libraries and programming idioms, such as for loops and open-source NumPy libraries. The lattice is stored as this program code (many orders of magnitude more compact than typical CAD representations) and a C/C++ based backend permits the visualization and rapid analysis of that lattice. Programming lattices in this way permits great flexibility in design, enabling easy grading of the size of lattice elements throughout a volume, the manner in which the lattice elements repeat in any direction, and the manner in which the elements are connected.
+The Siemens DARPA TRADES team has also developed novel methods for the analysis, optimization, and manufacturability of these highly complex designs. Empirical results obtained in the physical testing at Youngstown State University provided the necessary data for validation of digital models for Siemens DARPA research. As lattices are represented entirely by text-based program code, every part of the representation is effectively a parameter. Optimizing such designs is a simple matter of exposing software parameters of interest to a multi-variable design of experiments and optimization software, such as HEEDS. In this way, designed lattices can be quickly and predictably tuned to provide improved performance for different load cases or use cases [
+79
+]. Generative design techniques can also be used to define the material properties under different loads or locations and to produce an equivalent manufacturable lattice [
+80
+].
+A single Kelvin cell lattice design (a bitruncated cubic honeycomb rod-and-ball lattice) [
+81
+] was created with two separate single material systems and one combination of both in order to replace and improve the protection of internal pads within American football helmets [
+24
+]. This specific Kelvin cell lattice design has been classified as a bending-dominated structure and shows a robust energy absorption performance when compared to many different unit cell configurations [
+42
+]. According to Hawreliak et al. Kelvin cell lattices are approximately isotropic, and their strength is strongly dependent on the thicknesses of their struts [
+82
+]. Research performed by Khosroshahi et al. shows that bending dominated structures, like Kelvin cells, are more effective at absorbing impact energies than stretching dominated structures [
+21
+]. Kelvin cell lattices are dependent on certain scaling relationships to determine their properties. As relative density increases, the stiffness and strength of a Kelvin cell lattice do not increase as rapidly as that of an Octet-truss structure (scaling constants of 1.60 and 1.63 to 1.77 and 1.88, respectively) [
+83
+]. These fundamental properties allow performance predictions for different lattices before testing is done.
+In this study, two spatial variations of the Kelvin cell lattice were tested (vertically-graded and non-graded). Two different elastomeric materials were also used to compare their performance at different impact energies. A hybrid sample was also tested, consisting of one of each material lattice layered together. The two materials—Carbon SIL30 elastomer and Ultimaker™ TPU 95A—reside on opposite ends of the stiffness spectrum (Young’s Modulus). This work focuses on the use of elastomer lattices with combinations of non-grading, vertical-grading, and multiple materials in order to investigate structures for absorbing energy under impact conditions. While both materials offered benefits at specific sub-ranges of energy, the multi-material, vertically-graded hybrid lattice provided improved performance in the context of integrating both materials simultaneously under a widened range of impact conditions. Additive manufacturing limits on strut size and material limits at significant infill can be mitigated by combining materials together.
+2. Materials and Methods
+This research effort was focused on creating a benchmark structure to evaluate two different additive manufacturing processes that can fabricate complex, high-resolution lattices with elastomer feedstock. The processes included vat photopolymerization and thermoplastic material extrusion; the fabricated structures were evaluated using repeated low-velocity impact tests to emphasize the relevance in wearable applications in athletics [
+24
+].
+2.1. Geometry Generation of Functionally Graded Lattices
+In this study, Siemens’ Mithril software framework was leveraged to design a functionally graded lattice, a configuration which offers spatially stiffness variation depending on the location of the loading. Programming lattice structures rather than designing their geometry directly, as in classic Computer-Aided Design (CAD), offers several advantages. Programming provides a familiar mental model for dealing with the complex (but mathematically well-defined) phenomena that arise from relatively simple rules. A graded Kelvin cell lattice was programmed in Python with the custom Mithril Library. This lattice was chosen for approximately isotropic behavior, especially along the principal axes—making it useful for mitigating impacts that may not be perfectly aligned. It is both geometrically more complex than traditional grid lattices and yet is still based on a classical 3D tessellated structure. Thus, the Kelvin cell lattice design is capable of showcasing the complexity achievable with additive manufacturing. The programmed grading results in 50% thinner struts at the bottom of the vertically-graded lattice. The size of the lattice samples was 50 mm × 50 mm × 25 mm with a lattice cell repetition of 7.07 (5 ×
+2
+) in x, y, and z, resulting in a bulk sample made up of 7 mm × 7 mm × 7 mm lattice cells (see
+Figure 1
+). It is worth mentioning that the vertically-graded parts showed a slightly uneven strut thickness in the horizontal direction due to variability of the actual printing process.
+Figure 1.
+Open in a new tab
+Rendering and photos of the lattice structures investigated in this work based on the Kelvin unit cell (designed in Siemens Mithril software); (
+a
+) vertically-graded SIL30, and (
+b
+) non-graded SIL30.
+2.2. Additive Manufacturing Processes of Elastomeric Structures
+Two materials were investigated separately and in combination with lattice designs including both uniform (NG) and vertically-graded (VG) configurations.
+Table 1
+shows the material properties and variations that were selected to explore the effect of modulating both the material and spatial variation within a lattice. As expected, the uniform (non-graded) arrangements have stiffer compression properties in comparison to those with vertical grading. Conversely, the vertical grading provides a transition from thinner struts to gradually thicker struts from top to bottom in the z direction (build direction).
+Table 1.
+Metamaterial quasi-static characteristics.
+Label
+Printer Process
+Spatial Variation
+Structural Density *
+kg/m
+3
+Material Density kg/m
+3
+Volume Fraction
+%
+Structural Stiffness
+MPa
+Material Stiffness ** MPa
+(Hardness S)
+SIL30 Non-Graded
+Vat Photo Polymerization
+Uniform
+367
+1070
+34.3
+0.14
+1.54
+(35 Shore A)
+SIL30 Vert.-Graded
+Vat Photo Polymerization
+Vertical
+310
+1070
+28.9
+0.07
+1.54
+(35 Shore A)
+ULTI Non-Graded
+Material Extrusion
+Uniform
+284
+1220
+23.2
+2.17
+39.1
+(95 Shore A)
+ULTI Vert.-Graded
+Material Extrusion
+Vertical
+248
+1220
+20.4
+1.00
+39.1
+(95 Shore A)
+Hybrid Vert.-Graded
+Both
+Vertical
+277
+N/A
+24.6
+0.13
+N/A
+Open in a new tab
+* Density of the lattice including voids, ** [
+84
+,
+85
+].
+2.3. Thermoplastic Material Extrusion of Ultimaker™ TPU
+Lattices made from Ultimaker™ TPU (thermoplastic polyurethane) filament were printed at Siemens in Princeton, New Jersey on an Ultimaker™ 3 Extended (UM3x) material extrusion printer (Utrecht, Netherlands), the printer properties and operation parameters of which are as in
+Table 2
+. A 0.4 mm (Type AA) nozzle was used. Prints required between six and eight hours at 100% infill density for struts and beams. The UM3x is a Bowden-tube-type printer, so printing soft filaments poses some challenges; however, with some tuning of print speed, no retraction, bridging and coasting settings on, and reducing the fan speed, good results were possible.
+Table 2.
+Ultimaker™ 3 printer properties and operation parameters [
+86
+].
+Properties/Parameters
+Value
+Layer resolution
+200–20 µm
+XYZ resolution
+6.9, 6.9, 2.5 µm
+Build speed
+<24 mm
+3
+/s
+Nozzle temperature
+180–280 ℃
+Build plate temperature
+20–140 ℃
+Open in a new tab
+2.4. Vat Photopolymerization of Carbon™ SIL30 Elastomer
+Similar lattices were created using the Carbon™ SIL30 polyurethane elastomer—a soft, comfortable material that is generally highly-compliant and well suited for human contact. The Carbon M2 system is a vat photopolymerization process that projects UV energy from beneath the build to cure the exposed resin. The print speed and light intensity are controlled by a proprietary software from Carbon3D (Redwood City, CA). The printer properties are as shown in
+Table 3
+.
+Table 3.
+Carbon M2 printer properties [
+87
+].
+Properties/Parameters
+Value
+Pixel size (XY resolution)
+75 µm
+Slice thickness
+100 µm
+Wall thickness
+2.5 mm
+Unsupported angle
+40°
+Overhangs
+1 mm
+Open in a new tab
+2.5. Dynamic Impact with High-Speed Video Evaluation
+Low velocity impact tests were performed on 3D printed elastomeric lattice structures to understand the impact performance for the elastomeric materials. A home-made impact tower with a free-falling flat impactor measuring three inches in diameter was instrumented with a dynamic load cell to collect the force-time relationship of the impact. The impact tests lasted up to 50 milliseconds and were sampled at 200 kHz (for a total of 10,000 data points). The impacts were also recorded with a high-speed Olympus i-Speed 3 camera at 10,000 fps. The recorded videos were analyzed with Tracker software to produce the respective displacement-time plots. The data from the load cell and the high-speed video camera were then combined to generate force-displacement graphs (see
+Figure 2
+). The testing consisted of impacting the samples at different heights using a 4.8 kg impactor mass as shown in
+Figure 2
+until the maximum densification of the lattice was observed.
+Figure 2.
+Open in a new tab
+Representation of the impact testing and data analysis. The area enveloped by the force vs. displacement curve is the energy absorbed by the lattice and is shaded above.
+The impact heights were increased in 5 cm increments up to 20 cm, and then every 10 cm, as displayed in
+Table 4
+. The impact energy was initially estimated by using Equation (1) and the theoretical impact velocity is calculated using Equation (2).
+E
+=
+m
+∗
+a
+∗
+h
+(1)
+E
+=
+2
+∗
+a
+∗
+h
+(2)
+where
+E
+is the impact energy (J), m is the mass (kg) of the impactor, a is the acceleration (m/s
+2
+) of the impactor,
+h
+is the drop height (m) of the impactor.
+Table 4.
+Height, energy, and velocity of the experimental impact events.
+Height (cm)
+Impact Energy (J)
+Velocity (m/s)
+5
+2.6
+1.04
+10
+4.9
+1.43
+15
+7.2
+1.74
+20
+9.6
+2.00
+30
+14.3
+2.44
+40
+18.9
+2.81
+50
+23.6
+3.14
+60
+28.3
+3.44
+Open in a new tab
+Velocity and acceleration curves from the video footage displacement were calculated [
+6
+]. The specific impact energy, or SIE, was used to compare the performance of the lattices by normalizing impact energy with their masses [
+88
+].
+2.6. Finite Element Simulation
+The geometry of the non-grade lattice was built in Solidworks
+®
+2020 and imported into ANSYS
+®
+Mechanical.
+Figure 3
+shows the full representation of the mesh considered for the non-graded geometry, which includes a bottom plate, the lattice itself, and an impactor. The bottom plate was fully restricted, and the impactor moved only in the y-direction; both were modeled as rigid bodies with structural steel material properties (E = 210 GPa, ρ = 7850 kg/m
+3
+, υ = 0.3). Lattice material was modeled with Ogden 3rd-order material model, the parameters were fitted using HYPERFIT
+®
+2.181, details of this process can be found in [
+89
+]. Frictional contacts were defined between the plates and the lattice with static and dynamic friction coefficients of 0.2 and 0.05, respectively; a similar contact was considered between the lattice struts with coefficients of 1.5 and 1.0 for the static and dynamic coefficients, as described in [
+89
+]. A mass point was added to the impactor to match the 4.66 kg of the actual impactor, and standard earth gravity was considered. Initial velocity of 1.1 m/s was assigned to the impactor, which was assumed as the impact velocity from a 50 mm drop height.
+Figure 3.
+Open in a new tab
+None-graded lattice full mesh with bottom plate and impactor.
+3. Results and Discussion
+Both non-graded (NG) and vertically-graded (VG) configurations of the silicon urethane (SIL30) and the silicon Ultimaker™ (ULTI) were tested under different impact energies. These impact energies were calculated by recording the impact velocity using high-speed video, and subsequently incorporating the kinetic energy equation [
+88
+].
+3.1. Non- and Spatially Graded Lattice Structures
+SIL30-NG and SIL30-VG lattices were tested at many different impact energies; however, past the impact value of 7.2 J, a sudden force increase is observed as the system reaches the padding threshold capacity. This is a mechanism associated with the high level of densification observed on these relatively soft samples. Therefore, these samples were specifically analyzed for the following impact energies: 2.6, 4.9 and 7.2 Joules (
+Figure 4
+a,b). The densification was recorded by a high-speed video camera for further analysis. From
+Figure 4
+, the impact events extend to 50 ms, reaching a maximum impact force between 15–25 ms. Increasing the impact energy above 7.2 J resulted in a much higher force due to increased transmission of energy from the impactor through the densified lattice structures, which acts as a solid, and consequently, further energies were not continued.
+Figure 4
+b shows that the SIL30-VG showed a superior force profile in comparison to the SIL30-NG. This initial densification is associated with the thin strut regions in the vertically-graded configuration.
+Figure 4
+c,d depict the impact response of the ULTI-NG and ULTI-VG supporting higher impact energies than those absorbed by the SIL30 system. However,
+Figure 4
+c,d also show that the maximum impact force was reached between 5–13 ms, a shorter-range time than the observed on the SIL30 (15–24 ms). The response of this stiffer material suggests that although the material can be subjected to higher impact forces, the energy absorption performance is limited under low-energy impact events.
+Figure 4.
+Open in a new tab
+Force versus time of SIL30 and ULTI at different impact energies; (
+a
+) SIL30-NG (non-graded), (
+b
+) SIL30-VG (vertically-graded), (
+c
+) ULTI-NG, and (
+d
+) ULTI-VG with peak force values labeled for comparison.
+Figure 5
+shows the force-displacement response of the SIL30 and ULTI materials based on the uniform- and vertically-graded configurations. The SIL30 displayed an inherently compliant elastomeric profile with a relatively low stiffness, providing improved comfort for wearables (i.e., football helmets) but rendering the material not well suited for high energy impacts due to immediate densification. By comparing the energies imparted to the lattices, it can be observed that the NG system displays a lower displacement than the vertically-graded lattices. For instance, the SIL30-NG non-graded structure was subjected to 2.6 joules and deformed by approximately 10 mm, while the vertically-graded counterpart reached 15 mm. Similarly, the ULTI-VG vertically-graded system shows a larger displacement than the non-graded counterpart. This mechanism seems to be associated with the initial deformation of the thin region struts in the VG configuration. Indeed, the VG structures start with 50% thinner lattice struts at the bottom and thicker struts at the top, resulting in a tailored property and providing increasing stiffness with progressive deformation, in which the initially softer profile of the VG systems promotes earlier densification at lower impact forces.
+Figure 5.
+Open in a new tab
+Force versus displacement of SIL30 and ULTI at different impact energies; (
+a
+) SIL30-NG, (
+b
+) SIL30-VG, (
+c
+) ULTI-NG, (
+d
+) ULTI-VG. Densification points are labeled; however, ULTI-NG does not show densification in these graphs due to its stiffness.
+The integration of the area under the curve of the force-displacement plots represents the absorbed energy of the material during the impact event. This integration was performed at the densification point since the analysis at this region allows an equitable comparison across the different configurations. This point refers to the maximum amount of displacement where the lattice system is still capable of effectively absorbing impact energy [
+42
+]. After this point, the impact force is fully transmitted throughout the lattice structure, since it is not capable of absorbing any further significant amount of energy, which can result in damage to a protected component.
+Figure 6
+shows the maximum absorbed energy, which corresponds to the densification point, for the four different arrangements investigated, divided by their masses. The energy absorption at the densification points of the vertically-graded configurations is lower than its counterpart on both systems (SIL30-NG and ULTI-NG). The stiffer properties of the ULTI material resulted in specific densification energies 2.9 and 1.7 times higher than the SIL30 for the corresponding lattices. These stiffness values are shown on the right dashed axis by the dashed circles. Young’s modulus is a direct measure of overall elastomeric structure stiffness, and it is shown that the SIL30 material is much more compliant than the ULTI material. Therefore, SIL30 may be better suited for comfort applications and ULTI may be used in a higher energy impact mitigation scenario.
+Figure 6.
+Open in a new tab
+Absorbed energy at the densification point of impact force for the SIL30 and ULTI materials based on the vertically-graded and non-graded configurations, normalized by mass (bars). Elastic Young’s Modulus is shown by the dashed circles and dashed axis on the right side to compare material stiffness as well.
+The impact efficiencies of the SIL30 NG, SIL30 VG, ULTI NG, and ULTI VG are at 51.7%, 29.4%, 37.2%, and 33.6%, respectively. It must be noted that while the configurations SIL30 NG, SIL30 VG, and ULTI VG reached the densification point, ULTI NG did not. This indicates that the impact efficiency can go higher. In a work conducted by Ramirez and Gupta [
+90
+] on the energy absorption and low velocity behavior of thermoplastic polyurethane foams with densities of 220 kg/m
+3
+and 170 kg/m
+3
+, it was reported that their impact efficiency was 30.49%, and 31.25% at 5 J impact energy and 34.65%, and 30.70% at 7 J impact energy, respectively. The impact efficiency of SIL30 and ULTIM with both NG and VG configurations also seem to be well within the range of the impact efficiency (30%–50%) of the lattices made from multi hit compatible impact attenuator materials such as polyurethane and vinyl nitrile, as studied by Clough et al. [
+22
+].
+3.2. Hybrid Lattice Configuration (Vertically-Graded)
+A hybrid lattice approach was investigated by stacking the ULTI-VG on top of the SIL30-VG in order to study the dynamic performance of a hybrid structure with two materials based on different impact responses. The vertically-graded configuration was selected since this arrangement allows the analysis of spatially varying stiffness on multi-material arrangements. The stacked samples were subjected to impact energies ranging from 2.6 to 28.3 J as at higher impact energies, the impactor reached the bottom plate through the highly densified sample, and the test was no longer considered valid.
+Figure 7
+shows the deformation of the hybrid lattice subjected to an impact energy of 7.2 J as recorded by the high-speed video camera. This figure provides the amount of deformation and velocity of different sections of the non-uniform lattice. Thinner sections (bottom region of the gray lattice) on the soft SIL30 material densified earlier in the impact event. At around 20 ms, the hybrid system reaches its maximum deformation. The SIL30 layer yielded 19.2 mm of deformation, which was the majority contributor to approximately 68.3% total structure displacement. It was observed that this combined displacement of mixed materials falls between the individual SIL30 and ULTI at 96% and 42%, respectively. After reaching its maximum deflection, the impactor rebounds allowing the sample to recover to the original position.
+Figure 7.
+Open in a new tab
+Deformation versus time for intermediate layers of the hybrid approach at a 14.3 J impact. Note that the bottom metal plate thickness is included here and is 10 mm.
+Low and high impact energies were chosen to evaluate a relatively large range of double-stacked vertically-graded samples’ performances (2.6 J and 9.6 J), as shown in
+Figure 8
+. The SIL30-VG deforms more than the ULTI-VG material when tested under low impact conditions. The SIL30-VG displays the maximum force at about 45 ms, a time more than four times larger than that of the ULTI-VG sample. This response is associated with the improved damping nature of the material. The soft profile of the SIL30-VG induces a lower peak force on the load cell when compared with the ULTI-VG. The hybrid lattice shows a response that lies between the SIL30-VG and the ULTI-VG regarding the response time and impact force. A different response is observed under higher impact conditions (9.6 J). The SIL30-VG sample displays a pronounced impact force due to the system reaching the densification threshold. At higher impact energies, the impact forces resulted in higher values when testing the SIL30-VG, since the impactor started striking the bottom plate supporting the samples. These results suggest that the hybrid system offers a blended compromise of both materials. During the impact event, SIL30-VG absorbs most of the initial impact energy, followed by the ULTI-VG when the former has exhausted the energy absorption capabilities. These characteristics suggest that the dynamic performance of lattices can be systematically tailored for targeting specific applications; increasing comfort by reducing stiffness and strut size and increasing high energy absorption capability by increasing stiffness and strut size are examples of this tailor ability.
+Figure 8.
+Open in a new tab
+Force response of double stacked vertically-graded configurations; (
+a
+) 2.6 J, (
+b
+) 9.6 J.
+Figure 9
+a shows the maximum absorbed energy reached on all three cases of stacked vertically-graded configurations (SIL30-VG, ULTI-VG and hybrid) at the densification point. It can be observed that the SIL30-VG displays a longer response time due to the softer material and lower overall force profile; however, the soft material lattice has limited energy absorbing capabilities. The densification energy is 3.5 times lower than the ULTI-VG material. In contrast, the hybrid lattice displays a densification time between the SIL30-VG and the ULTI-VG, but with a densification energy considerably higher than that of SIL30-VG. Included in
+Figure 9
+b is the normalized comparison of the specific impact energy at the densification point. It is observed that the ULTI-VG lacks such soft impact response but can be capable of achieving impact energies significantly higher than the SIL30-VG. The lattice could be continued to be varied to provide a softer response, but this may require strut dimensions lower than the minimum features sizes possible by the printer and would thus be not printable. On the other hand, the hybrid configuration falls between the ULTI-VG and the SIL30-VG, suggesting that the system can be tailored for shock absorption conditions over a wide range of impact energies.
+Figure 9.
+Open in a new tab
+Impact energy response at the densification point for the double stacked vertically-graded systems; (
+a
+) densification energy, (
+b
+) densification specific impact energy. The compromise resulting from combining materials is evident here.
+Figure 10
+shows the maximum impact response for all the vertically-graded groups tested in this study. As it was observed on the impact response at the densification point, the SIL30-VG is the system that sustained the longest response time on every impact event (up to 9.6 J) and thus reduced the maximum deceleration. The system shows an impact time of more than twice the ULTI-VG time when impacted at 2.6 J. In contrast, the stiffer ULTI-VG material showed a maximum higher energy absorption performance almost three times higher than the SIL30-VG. As a compromise between the two systems, the energy and time response of the hybrid stacking falls between that which was recorded on its constituents. This hybrid combination is therefore well suited to be used as impact protection in equipment like helmets. In this scenario, the ULTI-VG acts as the shock absorbing phase to mitigate the high energy from the impact, and the SIL30-VG as the damping component to increase the softness of the response around the head.
+Figure 10.
+Open in a new tab
+Peak energy absorption from double stacking vertically-graded systems at different impact energies.
+An acceleration analysis on the hybrid vertically-graded lattice and the constituent counterparts were performed under low (2.6 J) and high (9.6 J) impact energies (see
+Figure 11
+). Under both impact energies, the hybrid lattice was able to reduce the velocity change more safely throughout the impact as explained by the following reasoning. Under the impact energy of 2.6 J, the hybrid system lengthened the impact time to more than three times longer than that of ULTI-VG. Also, under the impact energy of 9.6 J, the hybrid configuration displayed a significantly lower peak acceleration than the SIL30-VG, and a slightly longer impact time than the ULTI-VG. Therefore, the hybrid lattice exhibited a more ideal acceleration profile, consisting of both a longer impact time and a lower peak acceleration value than what was observed on either ULTI-VG or SIL30-VG. This combination of materials leads to property compromises that yield good results in many aspects, rather than mechanical outcomes in only one aspect.
+Figure 11.
+Open in a new tab
+Acceleration response of all three double-stacked vertically-graded configurations; (
+a
+) 2.6 J, (
+b
+) 9.6 J.
+The incorporation of geometric- and material-grading within lattices can provide users with an increased level of tunability of the dynamic performance compared to what can be achieved on a single material and uniform system. This strategy may enable designs that provide a comfortable level of impact reduction for lower-energy impacts while absorbing high-energy impacts and reducing the risk of injury (i.e., helmet for head protection). This result shows promise for the future of additive manufacturing of protective equipment. Future work will investigate the possibility to more comprehensively understand the design space including: (a) polymer welding of the two material structures to create a single combined system with embedded sensors and microelectronics, (b) different grading strategies between the two materials for further optimization (including side-grading for possible lateral energy deflection), (c) finite element analysis of the samples to understand performance in ideal scenarios, and (d) a wider range of material choices including Rebound resin from Form Labs (available commercially in the New Balance 3D printed shoe), NinjaTek’s NinjaFlex, and EOS TPE 300.
+The effect of impact on the lattices was performed using a VHX7000 optical/SEM microscope.
+Figure 12
+a shows the low magnification micrograph of the SIL30 sample as printed (before impact). The figure displays a high-resolution build quality of all the struts.
+Figure 12
+b shows the micrograph of the same sample post impact at 7.2 J, where no visible damage to the sample was observed. To corroborate this finding, a higher magnification analysis was carried out on the struts as seen in
+Figure 12
+c, where no fracture or deterioration was observed. Similar results were observed in all the other test samples as well.
+Figure 12.
+Open in a new tab
+Micrographs of the SIL30 sample (
+a
+) before impact, (
+b
+) after impact and (
+c
+) high magnification view post impact.
+3.3. Finite Element Analysis Results
+Figure 13
+a shows the modeled and experimental force–displacement relationships up to the maximum compression reached by the non-graded lattice with simple impact. The maximum compression is displayed in
+Figure 13
+b, which contains both experimental and modeling results. By integrating
+Figure 12
+a, the absorbed energy of the non-graded lattice differed only by 2% at 0.267 mm/mm between the experimental and numerical results. Also, the maximum displacement was 7.07 mm and 7.35 mm for the experimental and numerical results, respectively, while the maximum experimental force was 534.85 N and the numerical force was 558.84 N.
+Figure 13.
+Open in a new tab
+Non-graded lattice numerical results: (
+a
+) impact force–displacement curve comparison and (
+b
+) maximum compression under simple impact.
+4. Conclusions
+Two elastomeric lattice materials (ULTI and SIL30) based on two configurational arrangements (non-graded, NG, and vertically-graded, VG) were studied under a range of impact conditions. Further dynamic evaluations were performed on a hybrid system composed of a combined ULTI-VG/SIL30-VG lattice arrangement. All of the systems investigated were based on a single lattice design to normalize the comparison of materials and functional grading a Kelvin cell lattice configuration, which was created in the Mithril software developed by Siemens and DARPA. The hybrid configuration seems to represent an attractive configuration to be used as an impact material for personal protective equipment like helmets. Here, the ULTI material component of the hybrid structure acts as the shock absorbing phase, and the SIL30 as the damping component. Material and density variations in lattices can yield structures with tailored impact performance for specific applications. This customizability strategy allows the creation of combinations that can deliver high energy impact absorbing capabilities, while also providing sufficient comfort for wearable structures that have dynamic damping properties. The high degree of tailor ability of graded lattices should continue to yield interesting results into the future. The following points summarize the technical aspects of the current study.
+The vertical-graded system displayed larger displacement than its non-graded counterpart during the impact events, a direct result of the 50% thinner struts at the bottom of the VG samples. This softer profile on the vertically-graded configuration resulted in an earlier densification. It was also shown that the ULTI material displayed a significantly stiffer impact response when compared to the SIL30 material. Therefore, the densification energy of the ULTI was about two times higher than the SIL30, suggesting applications in more extreme impact conditions.
+Impact analysis on stacked vertically-graded lattices showed that although the SIL30-VG was not capable of supporting impact energies higher than 9.6 J, it had a more lengthy response than the ULTI-VG material under low energy impacts. In contrast, the ULTI-VG was able to withstand impact energies as high as 28.3 J but absorbed the energy over a much shorter period of time resulting in higher forces.
+The incorporation of a hybrid lattice resulted in a structure that displayed benefits of both materials. Observed were a densification time (10 ms) falling between that of the SIL30-VG (15 ms) and the ULTI-VG (~7 ms), and a densification energy considerably larger than that of SIL30-VG. In cases, in which the minimum feature size is reached for a given printer, including a second soft material can provide a wider range of impact energy management.
+Acceleration analysis on the impacted materials showed that the hybrid lattice was able to effectively manage impacts of varying energies by limiting the force measured on the impactor and by lengthening the total impact time. During the 2.6 J impact, the hybrid and SIL30-VG samples recorded impact times in excess of 60 ms, while the ULTI-VG lattice impact lasted less than 36 ms. Meanwhile, during the 9.6 J impact, the load cell experienced up to 17 g of acceleration with the hybrid and ULTI-VG samples, while the SIL30-VG material allowed the impactor to reach over 31 g. Therefore, unlike the hybrid system, the individual samples were not able to employ both strategies at once for both high energy impacts and low energy impacts.
+The non-graded lattice FEA results resembled the experimental data, the displacement and force showed good agreement. A similar modeling procedure can be used to numerically evaluate additional spatially graded lattice configurations.
+Acknowledgments
+We would like to thank the Friedman Endowment for Manufacturing Endowment at Youngstown State University and the Murchison Chair at the University of Texas at El Paso for supporting this project. Development of Siemens Corporation’s Mithril software was supported by DARPA through the Transformative Design program.
+Author Contributions
+Conceptualization, C.M.D., J.G.C., J.A.D.D.l.P., E.M., J.R., R.M.W., M.B., B.Y. and P.C.; methodology, C.M.D., J.G.C., E.M. and P.C.; software, C.M.D., J.A.D.D.l.P., E.M., J.G.C., P.C., J.R., R.M.W., M.B., B.Y. and C.C.S.; validation, J.G.C., P.C. and E.M.; formal analysis, C.M.D. and J.A.D.D.l.P.; investigation, C.M.D., J.G.C. and C.C.S.; resources, P.C., J.R., R.M.W., M.B. and E.M.; data curation, C.M.D.; writing—original draft preparation, C.M.D. and P.C.; writing—review and editing, E.M., P.C. and B.Y.; visualization, C.M.D. and P.C.; supervision, P.C.; project administration, P.C. and E.M.; funding acquisition, P.C. All authors have read and agreed to the published version of the manuscript.
+Institutional Review Board Statement
+Not applicable.
+Data Availability Statement
+The data presented in this study are available on request from the corresponding author.
+Conflicts of Interest
+The authors declare no conflict of interest. The funders had no role in the design of the study; in the collection, analyses, or interpretation of data; in the writing of the manuscript; or in the decision to publish the results.
+Funding Statement
+This research received no external funding.
+Footnotes
+Disclaimer/Publisher’s Note:
+The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+References
+1.
+Munford M., Hossain U., Ghouse S., Jeffers J.R.T. Prediction of Anisotropic Mechanical Properties for Lattice Structures. Addit. Manuf. 2020;32:101041. doi: 10.1016/j.addma.2020.101041.
+[
+DOI
+] [
+Google Scholar
+]
+2.
+Dong G., Tang Y., Li D., Zhao Y.F. Design and Optimization of Solid Lattice Hybrid Structures Fabricated by Additive Manufacturing. Addit. Manuf. 2020;33:101116. doi: 10.1016/j.addma.2020.101116.
+[
+DOI
+] [
+Google Scholar
+]
+3.
+Carneiro V.H., Rawson S.D., Puga H., Meireles J., Withers P.J. Additive Manufacturing Assisted Investment Casting: A Low-Cost Method to Fabricate Periodic Metallic Cellular Lattices. Addit. Manuf. 2020;33:101085. doi: 10.1016/j.addma.2020.101085.
+[
+DOI
+] [
+Google Scholar
+]
+4.
+Flores I., Kretzschmar N., Azman A.H., Chekurov S., Pedersen D.B., Chaudhuri A. Implications of Lattice Structures on Economics and Productivity of Metal Powder Bed Fusion. Addit. Manuf. 2020;31:100947. doi: 10.1016/j.addma.2019.100947.
+[
+DOI
+] [
+Google Scholar
+]
+5.
+McGregor D.J., Tawfick S., King W.P. Mechanical Properties of Hexagonal Lattice Structures Fabricated Using Continuous Liquid Interface Production Additive Manufacturing. Addit. Manuf. 2019;25:10–18. doi: 10.1016/j.addma.2018.11.002.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Habib F.N., Iovenitti P., Masood S.H., Nikzad M. Fabrication of Polymeric Lattice Structures for Optimum Energy Absorption Using Multi Jet Fusion Technology. Mater. Des. 2018;155:86–98. doi: 10.1016/j.matdes.2018.05.059.
+[
+DOI
+] [
+Google Scholar
+]
+7.
+Mazur M., Leary M., McMillan M., Sun S., Shidid D., Brandt M.  Laser Additive Manufacturing. Woodhead Publishing; Cambridge, UK: 2017. Mechanical Properties of Ti6Al4V and AlSi12Mg Lattice Structures Manufactured by Selective Laser Melting (SLM) pp. 119–161.
+[
+Google Scholar
+]
+8.
+Park S.-I., Rosen D.W., Choi S.-K., Duty C.E. Effective Mechanical Properties of Lattice Material Fabricated by Material Extrusion Additive Manufacturing. Addit. Manuf. 2014;1–4:12–23. doi: 10.1016/j.addma.2014.07.002.
+[
+DOI
+] [
+Google Scholar
+]
+9.
+Panesar A., Abdi M., Hickman D., Ashcroft I. Strategies for Functionally Graded Lattice Structures Derived Using Topology Optimisation for Additive Manufacturing. Addit. Manuf. 2018;19:81–94. doi: 10.1016/j.addma.2017.11.008.
+[
+DOI
+] [
+Google Scholar
+]
+10.
+Gorny B., Niendorf T., Lackmann J., Thoene M., Troester T., Maier H.J. In Situ Characterization of the Deformation and Failure Behavior of Non-Stochastic Porous Structures Processed by Selective Laser Melting. Mater. Sci. Eng. A. 2011;528:7962–7967. doi: 10.1016/j.msea.2011.07.026.
+[
+DOI
+] [
+Google Scholar
+]
+11.
+Rethinking Foam with the Carbon Lattice Innovation.  [(accessed on 26 December 2022)].  Available online:
+https://www.carbon3d.com/resources/whitepaper/rethinking-foam-carbons-lattice-innovation/
+12.
+Maheo L., Viot P. Impact on Multi-Layered Polypropylene Foams. Int. J. Impact Eng. 2013;53:84–93. doi: 10.1016/j.ijimpeng.2012.03.011.
+[
+DOI
+] [
+Google Scholar
+]
+13.
+Robinson M., Soe S., Johnston R., Adams R., Hanna B., Burek R., McShane G., Celeghini R., Alves M., Theobald P. Mechanical Characterisation of Additively Manufactured Elastomeric Structures for Variable Strain Rate Applications. Addit. Manuf. 2019;27:398–407. doi: 10.1016/j.addma.2019.03.022.
+[
+DOI
+] [
+Google Scholar
+]
+14.
+Balderrama-Armendariz C.O., MacDonald E., Roberson D.A., Ruiz-Huerta L., Maldonado-Macias A., Valadez-Gutierrez E., Caballero-Ruiz A., Espalin D. Folding Behavior of Thermoplastic Hinges Fabricated with Polymer Extrusion Additive Manufacturing. Int. J. Adv. Manuf. Technol. 2019;105:233–245. doi: 10.1007/s00170-019-04196-x.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Rossiter J., Walters P., Stoimenov B.  Printing 3D Dielectric Elastomer Actuators for Soft Robotics. SPIE; San Diego, CA, USA: 2009.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Ziegelmeier S., Wöllecke F., Tuck C.J., Goodridge R.D., Hague R.J.M. Aging Behavior of Thermoplastic Elastomers in the Laser Sintering Process. J. Mater. Res. 2014;29:1841–1851. doi: 10.1557/jmr.2014.172.
+[
+DOI
+] [
+Google Scholar
+]
+17.
+Muth J.T., Vogt D.M., Truby R.L., Mengüç Y., Kolesky D.B., Wood R.J., Lewis J.A. 3D Printing: Embedded 3D Printing of Strain Sensors within Highly Stretchable Elastomers (Adv. Mater. 36/2014) Adv. Mater. 2014;26:6202. doi: 10.1002/adma.201470245.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Johnson W., Skorecki J., Reid S.R.  International Research Council on the Biomechanics of Injury (IRCOBI); Birmingham, UK: 1975. The Gadd Severity Index and Measurements of Acceleration When Heading an Association Football.
+[
+Google Scholar
+]
+19.
+Versace J. A Review of the Severity Index; Proceedings of the 15th Stapp Car Crash Conference (1971); Warrendale, PA, USA. 17–19 November 1971;  SAE Technical Paper.
+[
+Google Scholar
+]
+20.
+Antona-Makoshi J., Davidsson J., Ejima S., Ono K. Development of a Comprehensive Injury Criterion for Moderate and Mild Traumatic Brain Injuries. Int. J. Automot. Eng. 2016;7:69–75. doi: 10.20485/jsaeijae.7.2_69.
+[
+DOI
+] [
+Google Scholar
+]
+21.
+Khosroshahi S.F., Duckworth H., Galvanetto U., Ghajari M. The Effects of Topology and Relative Density of Lattice Liners on Traumatic Brain Injury Mitigation. J. Biomech. 2019;97:109376. doi: 10.1016/j.jbiomech.2019.109376.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Clough E.C., Plaisted T.A., Eckel Z.C., Cante K., Hundley J.M., Schaedler T.A. Elastomeric Microlattice Impact Attenuators. Matter. 2019;1:1519–1531. doi: 10.1016/j.matt.2019.10.004.
+[
+DOI
+] [
+Google Scholar
+]
+23.
+Alizadeh H.V., Fanton M.G., Domel A.G., Grant G., Camarillo D.B. A Computational Study of Liquid Shock Absorption for Prevention of Traumatic Brain Injury. J. Biomech. Eng. 2021;143:041008. doi: 10.1115/1.4049155.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+Ge C., Priyadarshini L., Cormier D., Pan L., Tuber J. A Preliminary Study of Cushion Properties of a 3D Printed Thermoplastic Polyurethane Kelvin Foam. Packag. Technol. Sci. 2018;31:361–368. doi: 10.1002/pts.2330.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Iso/astm 52900:2021.  [(accessed on 26 December 2022)].  Available online:
+https://www.iso.org/standard/74514.html
+.
+26.
+Moore J.P., Williams C.B. Fatigue Characterization of 3D Printed Elastomer Material; Proceedings of the 23rd Annual International Solid Freeform Fabrication Symposium—An Additive Manufacturing Conference, SFF 2012; Austin, TX, USA. 6–8 August 2012; University of Texas at Austin (freeform); 2012. pp. 641–655.
+[
+Google Scholar
+]
+27.
+Janusziewicz R., Tumbleston J.R., Quintanilla A.L., Mecham S.J., DeSimone J.M. Layerless Fabrication with Continuous Liquid Interface Production. Proc. Natl. Acad. Sci. USA. 2016;113:11703–11708. doi: 10.1073/pnas.1605271113.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Tumbleston J.R., Shirvanyants D., Ermoshkin N., Janusziewicz R., Johnson A.R., Kelly D., Chen K., Pinschmidt R., Rolland J.P., Ermoshkin A., et al.  Additive Manufacturing. Continuous Liquid Interface Production of 3D Objects. Science. 2015;347:1349–1352. doi: 10.1126/science.aaa2397.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+29.
+Herzberger J., Sirrine J.M., Williams C.B., Long T.E. Polymer Design for 3D Printing Elastomers: Recent Advances in Structure, Properties, and Printing. Prog. Polym. Sci. 2019;97:101144. doi: 10.1016/j.progpolymsci.2019.101144.
+[
+DOI
+] [
+Google Scholar
+]
+30.
+El-Helou C., Harne R.L. Exploiting Functionally Graded Elastomeric Materials to Program Collapse and Mechanical Properties. Adv. Eng. Mater. 2019;21:1900807. doi: 10.1002/adem.201900807.
+[
+DOI
+] [
+Google Scholar
+]
+31.
+Digital Foam—3D Printing with Foams.  [(accessed on 26 December 2022)].  Available online:
+https://www.eos.info/press/digital-foam
+.
+32.
+Hussein A., Hao L., Yan C., Everson R., Young P. Advanced Lattice Support Structures for Metal Additive Manufacturing. J. Mater. Process. Technol. 2013;213:1019–1026. doi: 10.1016/j.jmatprotec.2013.01.020.
+[
+DOI
+] [
+Google Scholar
+]
+33.
+Chu C., Graf G., Rosen D.W. Design for Additive Manufacturing of Cellular Structures. Comput. Aided Des. Appl. 2008;5:686–696. doi: 10.3722/cadaps.2008.686-696.
+[
+DOI
+] [
+Google Scholar
+]
+34.
+du Plessis A., Yadroitsava I., Yadroitsev I., le Roux S.G., Blaine D.C. Numerical Comparison of Lattice Unit Cell Designs for Medical Implants by Additive Manufacturing. Virtual Phys. Prototyp. 2018;13:266–281. doi: 10.1080/17452759.2018.1491713.
+[
+DOI
+] [
+Google Scholar
+]
+35.
+Alabort E., Barba D., Reed R.C. Design of Metallic Bone by Additive Manufacturing. Scr. Mater. 2019;164:110–114. doi: 10.1016/j.scriptamat.2019.01.022.
+[
+DOI
+] [
+Google Scholar
+]
+36.
+Hao L., Raymont D., Yan C., Hussein A., Young P. Design and Additive Manufacturing of Cellular Lattice Structures; Proceedings of the International Conference on Advanced Research in Virtual and Rapid Prototyping (VRAP); Leiria, Portugal. 28 September–1 October 2011; Didcot, UK: Taylor & Francis Group; 2011. pp. 249–254.
+[
+Google Scholar
+]
+37.
+Mahmoud D., Elbestawi M.A. Lattice Structures and Functionally Graded Materials Applications in Additive Manufacturing of Orthopedic Implants: A Review. J. Manuf. Mater. Process. 2017;1:13.  doi: 10.3390/jmmp1020013.
+[
+DOI
+] [
+Google Scholar
+]
+38.
+Bhate D., Penick C.A., Ferry L.A., Lee C. Classification and Selection of Cellular Materials in Mechanical Design: Engineering and Biomimetic Approaches. Designs. 2019;3:19.  doi: 10.3390/designs3010019.
+[
+DOI
+] [
+Google Scholar
+]
+39.
+Syrlybayev D., Perveen A., Talamona D. Experimental Investigation of Mechanical Properties and Energy Absorption Capabilities of Hybrid Lattice Structures Manufactured Using Fused Filament Fabrication. Int. J. Adv. Manuf. Technol. 2023 doi: 10.1007/s00170-023-10922-3.
+[
+DOI
+] [
+Google Scholar
+]
+40.
+Rayneau-Kirkhope D. Stiff Auxetics: Hierarchy as a Route to Stiff, Strong Lattice Based Auxetic Meta-Materials. Sci. Rep. 2018;8:12437. doi: 10.1038/s41598-018-30822-x.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+41.
+Chen Y., Li T., Scarpa F., Wang L. Lattice Metamaterials with Mechanically Tunable Poisson’s Ratio for Vibration Control. Phys. Rev. Appl. 2017;7:024012. doi: 10.1103/PhysRevApplied.7.024012.
+[
+DOI
+] [
+Google Scholar
+]
+42.
+Al-Ketan O., Rowshan R., Abu Al-Rub R.K. Topology-Mechanical Property Relationship of 3D Printed Strut, Skeletal, and Sheet Based Periodic Metallic Cellular Materials. Addit. Manuf. 2018;19:167–183. doi: 10.1016/j.addma.2017.12.006.
+[
+DOI
+] [
+Google Scholar
+]
+43.
+Miralbes R., Ranz D., Pascual F.J., Zouzias D., Maza M. Characterization of Additively Manufactured Triply Periodic Minimal Surface Structures under Compressive Loading. Mech. Adv. Mater. Struct. 2022;29:1841–1855. doi: 10.1080/15376494.2020.1842948.
+[
+DOI
+] [
+Google Scholar
+]
+44.
+Helou M., Kara S. Design, Analysis and Manufacturing of Lattice Structures: An Overview. Int. J. Comput. Integr. Manuf. 2018;31:243–261. doi: 10.1080/0951192X.2017.1407456.
+[
+DOI
+] [
+Google Scholar
+]
+45.
+Fadeel A., Abdulhadi H., Newaz G., Srinivasan R., Mian A. Computational Investigation of the Post-Yielding Behavior of 3D-Printed Polymer Lattice Structures. Finite Elem. Anal. Des. 2022;9:263–277. doi: 10.1093/jcde/qwac001.
+[
+DOI
+] [
+Google Scholar
+]
+46.
+Eren O., Sezer H.K., Yalçın N. Effect of Lattice Design on Mechanical Response of PolyJet Additively Manufactured Cellular Structures. J. Manuf. Process. 2022;75:1175–1188. doi: 10.1016/j.jmapro.2022.01.063.
+[
+DOI
+] [
+Google Scholar
+]
+47.
+Verma S., Yang C.-K., Lin C.-H., Jeng J.Y. Additive Manufacturing of Lattice Structures for High Strength Mechanical Interlocking of Metal and Resin during Injection Molding. Addit. Manuf. 2022;49:102463. doi: 10.1016/j.addma.2021.102463.
+[
+DOI
+] [
+Google Scholar
+]
+48.
+Dar U.A., Mian H.H., Abid M., Nutkani M.B., Jamil A., Sheikh M.Z. Quasi-Static Compression and Deformation Behavior of Additively Manufactured Flexible Polymeric Lattice Structure. J. Mater. Eng. Perform. 2022;31:3107–3119. doi: 10.1007/s11665-021-06419-3.
+[
+DOI
+] [
+Google Scholar
+]
+49.
+Graziosi S., Maria B.F., Libonati F., Senna S. 3D Printing of Bending-Dominated Soft Lattices: Numerical and Experimental Assessment. Rapid Prototyp. J. 2022;28:51–64. doi: 10.1108/RPJ-03-2022-0095.
+[
+DOI
+] [
+Google Scholar
+]
+50.
+Fadeel A., Abdulhadi H., Srinivasan R., Mian A. A Computational Approach in Understanding the Low-Velocity Impact Behavior and Damage of 3D-Printed Polymer Lattice Structures. J. Mater. Eng. Perform. 2021;30:6511–6521. doi: 10.1007/s11665-021-05873-3.
+[
+DOI
+] [
+Google Scholar
+]
+51.
+León-Becerra J., González-Estrada O.A., Quiroga J. Effect of Relative Density in In-Plane Mechanical Properties of Common 3D-Printed Polylactic Acid Lattice Structures. ACS Omega. 2021;6:29830–29838. doi: 10.1021/acsomega.1c04295.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+52.
+Li W., Fan H., Bian Y., Yang F. Plastic Deformation and Energy Absorption of Polycrystalline-like Lattice Structures. Mater. Des. 2021;198:109321. doi: 10.1016/j.matdes.2020.109321.
+[
+DOI
+] [
+Google Scholar
+]
+53.
+Kankanamge U.M.H.U., Mohamed O.A., Xu W. Superelastic Behavior of Additively Manufactured Nylon-12 Lattice Structures. J. Mater. Eng. Perform. 2021;30:9352–9358. doi: 10.1007/s11665-021-06086-4.
+[
+DOI
+] [
+Google Scholar
+]
+54.
+Montgomery S.M., Hilborn H., Hamel C.M., Kuang X., Long K.N., Qi H.J. The 3D Printing and Modeling of Functionally Graded Kelvin Foams for Controlling Crushing Performance. Extrem. Mech. Lett. 2021;46:101323. doi: 10.1016/j.eml.2021.101323.
+[
+DOI
+] [
+Google Scholar
+]
+55.
+Jhou S.-Y., Hsu C.-C., Yeh J.-C. The Dynamic Impact Response of 3D-Printed Polymeric Sandwich Structures with Lattice Cores: Numerical and Experimental Investigation. Polymers. 2021;13:4032.  doi: 10.3390/polym13224032.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+56.
+Wang S., Wang J., Xu Y., Zhang W., Zhu J. Compressive Behavior and Energy Absorption of Polymeric Lattice Structures Made by Additive Manufacturing. Front. Mech. Eng. Chin. 2020;15:319–327. doi: 10.1007/s11465-019-0549-7.
+[
+DOI
+] [
+Google Scholar
+]
+57.
+Kummert C., Schmid H.-J., Risse L., Kullmer G. Mechanical Characterization and Numerical Modeling of Laser-Sintered TPE Lattice Structures. J. Mater. Res. 2021;36:3182–3193. doi: 10.1557/s43578-021-00321-3.
+[
+DOI
+] [
+Google Scholar
+]
+58.
+Zhang P., To A.C. Transversely Isotropic Hyperelastic-Viscoplastic Model for Glassy Polymers with Application to Additive Manufactured Photopolymers. Int. J. Plast. 2016;80:56–74. doi: 10.1016/j.ijplas.2015.12.012.
+[
+DOI
+] [
+Google Scholar
+]
+59.
+Sun B., Kulinsky L. Fabrication of Regular Polystyrene Foam Structures with Selective Laser Sintering. Mater. Today Commun. 2017;13:346–353. doi: 10.1016/j.mtcomm.2017.10.016.
+[
+DOI
+] [
+Google Scholar
+]
+60.
+Maskery I., Sturm L., Aremu A.O., Panesar A., Williams C.B., Tuck C.J., Wildman R.D., Ashcroft I.A., Hague R.J.M. Insights into the Mechanical Properties of Several Triply Periodic Minimal Surface Lattice Structures Made by Polymer Additive Manufacturing. Polymer. 2018;152:62–71. doi: 10.1016/j.polymer.2017.11.049.
+[
+DOI
+] [
+Google Scholar
+]
+61.
+Maskery I., Aremu A.O., Parry L., Wildman R.D., Tuck C.J., Ashcroft I.A. Effective Design and Simulation of Surface-Based Lattice Structures Featuring Volume Fraction and Cell Type Grading. Mater. Des. 2018;155:220–232. doi: 10.1016/j.matdes.2018.05.058.
+[
+DOI
+] [
+Google Scholar
+]
+62.
+Habib F., Iovenitti P., Masood S., Nikzad M., Ruan D. Design and Evaluation of 3D Printed Polymeric Cellular Materials for Dynamic Energy Absorption. Int. J. Adv. Manuf. Technol. 2019;103:2347–2361. doi: 10.1007/s00170-019-03541-4.
+[
+DOI
+] [
+Google Scholar
+]
+63.
+Li Z.-H., Nie Y.-F., Liu B., Kuai Z.-Z., Zhao M., Liu F. Mechanical Properties of AlSi10Mg Lattice Structures Fabricated by Selective Laser Melting. Mater. Des. 2020;192:108709. doi: 10.1016/j.matdes.2020.108709.
+[
+DOI
+] [
+Google Scholar
+]
+64.
+Pan C., Han Y., Lu J. Design and Optimization of Lattice Structures: A Review. NATO Adv. Sci. Inst. Ser. E Appl. Sci. 2020;10:6374.  doi: 10.3390/app10186374.
+[
+DOI
+] [
+Google Scholar
+]
+65.
+Ashby M.F. The Properties of Foams and Lattices. Philos. Trans. A Math. Phys. Eng. Sci. 2006;364:15–30. doi: 10.1098/rsta.2005.1678.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+66.
+Yan C., Hao L., Hussein A., Young P. Ti–6Al–4V Triply Periodic Minimal Surface Structures for Bone Implants Fabricated via Selective Laser Melting. J. Mech. Behav. Biomed. Mater. 2015;51:61–73. doi: 10.1016/j.jmbbm.2015.06.024.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+67.
+White B.C., Garland A., Alberdi R., Boyce B.L. Interpenetrating Lattices with Enhanced Mechanical Functionality. Addit. Manuf. 2021;38:101741. doi: 10.1016/j.addma.2020.101741.
+[
+DOI
+] [
+Google Scholar
+]
+68.
+Liang M., Xin H. 3D Printed Microwave and THz Components; Proceedings of the 2015 Asia-Pacific Microwave Conference (APMC); Nanjing, China. 6–9 December 2015; pp. 1–3.
+[
+Google Scholar
+]
+69.
+Larimore Z., Jensen S., Good A., Lu A., Suarez J., Mirotznik M. Additive Manufacturing of Luneburg Lens Antennas Using Space-Filling Curves and Fused Filament Fabrication. IEEE Trans. Antennas Propag. 2018;66:2818–2827. doi: 10.1109/TAP.2018.2823819.
+[
+DOI
+] [
+Google Scholar
+]
+70.
+Liang M., Ng W.-R., Chang K., Gbele K., Gehm M.E., Xin H. A 3-D Luneburg Lens Antenna Fabricated by Polymer Jetting Rapid Prototyping. IEEE Trans. Antennas Propag. 2014;62:1799–1807. doi: 10.1109/TAP.2013.2297165.
+[
+DOI
+] [
+Google Scholar
+]
+71.
+Gorguluarslan R.M., Gungor O.U., Yıldız S., Erem E. Energy Absorption Behavior of Stiffness Optimized Graded Lattice Structures Fabricated by Material Extrusion. Meccanica. 2021;56:2825–2841. doi: 10.1007/s11012-021-01404-5.
+[
+DOI
+] [
+Google Scholar
+]
+72.
+Brauer C., Aukes D. Applying Graded Material Transitions with Low-Cost Additive Manufacturing. Rapid Prototyp. J. 2022;29:378–392. doi: 10.1108/RPJ-04-2022-0114.
+[
+DOI
+] [
+Google Scholar
+]
+73.
+Patel D.K., Sakhaei A.H., Layani M., Zhang B., Ge Q., Magdassi S. Highly Stretchable and UV Curable Elastomers for Digital Light Processing Based 3D Printing. Adv. Mater. 2017;29:1606000. doi: 10.1002/adma.201606000.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+74.
+Yang H., Li C., Yang M., Pan Y., Yin Q., Tang J., Qi H.J., Suo Z. Printing Hydrogels and Elastomers in Arbitrary Sequence with Strong Adhesion. Adv. Funct. Mater. 2019;29:1901721. doi: 10.1002/adfm.201901721.
+[
+DOI
+] [
+Google Scholar
+]
+75.
+Traugutt N.A., Mistry D., Luo C., Yu K., Ge Q., Yakacki C.M. Liquid-Crystal-Elastomer-Based Dissipative Structures by Digital Light Processing 3D Printing. Adv. Mater. 2020;32:e2000797. doi: 10.1002/adma.202000797.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+76.
+Ji Z., Zhang X., Yan C., Jia X., Xia Y., Wang X., Zhou F. 3D Printing of Photocuring Elastomers with Excellent Mechanical Strength and Resilience. Macromol. Rapid Commun. 2019;40:e1800873. doi: 10.1002/marc.201800873.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+77.
+Jiang Y., Wang Q. Highly-Stretchable 3D-Architected Mechanical Metamaterials. Sci. Rep. 2016;6:34147. doi: 10.1038/srep34147.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+78.
+Meza L.R., Zelhofer A.J., Clarke N., Mateos A.J., Kochmann D.M., Greer J.R. Resilient 3D Hierarchical Architected Metamaterials. Proc. Natl. Acad. Sci. USA. 2015;112:11502–11507. doi: 10.1073/pnas.1509120112.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+79.
+Simcenter HEEDS.  [(accessed on 26 December 2022)].  Available online:
+https://www.plm.automation.siemens.com/global/en/products/simcenter/simcenter-heeds.html
+.
+80.
+Gupta A., Kurzeja K., Rossignac J., Allen G., Kumar P.S., Musuvathy S. Programmed-Lattice Editor and Accelerated Processing of Parametric Program-Representations of Steady Lattices. Comput. Aided Des. Appl. 2019;113:35–47. doi: 10.1016/j.cad.2019.04.001.
+[
+DOI
+] [
+Google Scholar
+]
+81.
+Weeks J.S., Ravichandran G. High Strain-Rate Compression Behavior of Polymeric Rod and Plate Kelvin Lattice Structures. Mech. Mater. 2022;166:104216. doi: 10.1016/j.mechmat.2022.104216.
+[
+DOI
+] [
+Google Scholar
+]
+82.
+Hawreliak J.A., Lind J., Maddox B., Barham M., Messner M., Barton N., Jensen B.J., Kumar M. Dynamic Behavior of Engineered Lattice Materials. Sci. Rep. 2016;6:28094. doi: 10.1038/srep28094.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+83.
+Meza L.R., Phlipot G.P., Portela C.M., Maggi A., Montemayor L.C., Comella A., Kochmann D.M., Greer J.R. Reexamining the Mechanical Property Space of Three-Dimensional Lattice Architectures. Acta Mater. 2017;140:424–432. doi: 10.1016/j.actamat.2017.08.052.
+[
+DOI
+] [
+Google Scholar
+]
+84.
+Ultimaker TPU 95A.  [(accessed on 26 December 2022)].  Available online:
+https://ultimaker.com/materials/tpu-95a
+.
+85.
+SIL 30.  [(accessed on 26 December 2022)].  Available online:
+https://www.carbon3d.com/materials/sil-30/
+86.
+Ultimaker S3.  [(accessed on 26 December 2022)].  Available online:
+https://ultimaker.com/3d-printers/ultimaker-s3
+.
+87.
+DLS Design Guidelines.  [(accessed on 26 December 2022)].  Available online:
+https://www.carbon3d.com/wp-content/uploads/Carbon-DLS-Design-Guide.pdf
+.
+88.
+Ling C., Cernicchi A., Gilchrist M.D., Cardiff P. Mechanical Behaviour of Additively-Manufactured Polymeric Octet-Truss Lattice Structures under Quasi-Static and Dynamic Compressive Loading. Mater. Des. 2019;162:106–118. doi: 10.1016/j.matdes.2018.11.035.
+[
+DOI
+] [
+Google Scholar
+]
+89.
+Diosdado-De la Peña J.A., Dwyer C.M., Krzeminski D., MacDonald E., Saldaña-Robles A., Cortes P., Choo K. Low Impact Velocity Modeling of 3D Printed Spatially Graded Elastomeric Lattices. Polymers. 2022;14:4780.  doi: 10.3390/polym14214780.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+90.
+Ramirez B.J., Gupta V. Energy Absorption and Low Velocity Impact Response of Open-Cell Polyurea Foams. J. Dyn. Behav. Mater. 2019;5:132–142. doi: 10.1007/s40870-019-00192-0.
+[
+DOI
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+The data presented in this study are available on request from the corresponding author.
+ACTIONS
+View on publisher site
+PDF (5.3 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

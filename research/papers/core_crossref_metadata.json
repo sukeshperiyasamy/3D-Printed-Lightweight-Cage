@@ -1,0 +1,161 @@
+{
+  "P01": {
+    "doi": "10.1016/S0022-5096(01)00010-2",
+    "title": "Effective properties of the octet-truss lattice material",
+    "authors": [
+      "Deshpande, V.S.",
+      "Fleck, N.A.",
+      "Ashby, M.F."
+    ],
+    "author_count": 3,
+    "year": 2001,
+    "journal": "Journal of the Mechanics and Physics of Solids",
+    "volume": "49",
+    "issue": "8",
+    "page": "1747-1769",
+    "abstract": ""
+  },
+  "P02": {
+    "doi": "10.1021/acsmaterialsau.1c00017",
+    "title": "Structure\u2013Processing\u2013Property Relationships of 3D Printed Porous Polymeric Materials",
+    "authors": [
+      "Cipriani, Ciera E.",
+      "Ha, Taekwang",
+      "Martinez Defill\u00f3, Oliver B.",
+      "Myneni, Manoj",
+      "Wang, Yifei",
+      "Benjamin, Chandler C.",
+      "Wang, Jyhwen",
+      "Pentzer, Emily B."
+    ],
+    "author_count": 9,
+    "year": 2021,
+    "journal": "ACS Materials Au",
+    "volume": "1",
+    "issue": "1",
+    "page": "69-80",
+    "abstract": ""
+  },
+  "P04": {
+    "doi": "10.3390/ma19091823",
+    "title": "Energy Absorption Mechanisms in Minimal Surface Versus Truss-like Lattice Structures: Experimental and Numerical Insights",
+    "authors": [
+      "Huang, Zhou",
+      "Liu, Yong",
+      "Liu, Junwei",
+      "Mu, Dong"
+    ],
+    "author_count": 4,
+    "year": 2026,
+    "journal": "Materials",
+    "volume": "19",
+    "issue": "9",
+    "page": "1823",
+    "abstract": "Truss-like and minimal surface-based cells are among the promising candidates for novel impact-resistant structural designs. However, the influence of cell configurations on impact resistance performance remains unclear. In this paper, the energy absorption characteristics of three truss-like cells (BCC, Fluorite, and Diamond) and three minimal surface cells (Gyroid, Primitive, Diamond) are systematically compared using quasi-static compression experiments and refined numerical models. Experimental results indicate that minimal surface cells possess clearly superior specific energy absorption performance. Specifically, the Gyroid (G-surface) exhibits a specific energy absorption (25 kJ/kg) approximately 2.3 times greater than the highest value among truss-like cells (11 kJ/kg), accompanied by an extended plateau strain by about 20%. Additionally, due to stress concentration at joints, truss-like cells show notably lower plateau forces compared to minimal surface cells. However, truss-like cells demonstrate better manufacturing precision and quality control, as evidenced by a relatively small average weight deviation (about 1.2%). Furthermore, numerical simulations were conducted to explore differences in deformation mechanisms between two representative cells. Results reveal that the BCC structure absorbs energy through localized shear band formation induced by point plastic hinges, whereas the Primitive (P-surface) minimal surface structure achieves more uniform plastic deformation via distributed line plastic hinges. Finally, impact simulations of protective structures show that the maximum stress in the P-surface-filled structure is reduced by 4.6% compared to the BCC-filled structure, and stress distribution uniformity is improved by 37%. The findings from this study provide valuable references and data support for future anti-impact structural designs."
+  },
+  "P07": {
+    "doi": "10.1016/j.tws.2025.113490",
+    "title": "Current research status on advanced lattice structures for impact and energy absorption applications: A systematic review",
+    "authors": [
+      "Yu, Zhao",
+      "Savinov, Roman",
+      "Matura, Max",
+      "Zhang, Peize",
+      "Shi, Jing"
+    ],
+    "author_count": 5,
+    "year": 2025,
+    "journal": "Thin-Walled Structures",
+    "volume": "215",
+    "issue": null,
+    "page": "113490",
+    "abstract": ""
+  },
+  "P11": {
+    "doi": "10.1177/20414196241284296",
+    "title": "3D-auxetic elastomeric cellular structures for impact protection",
+    "authors": [
+      "Blake, Peter",
+      "El Hawary, Omar",
+      "Myronidis, Konstantinos",
+      "Pinto, Fulvio",
+      "Fallon, Chanel"
+    ],
+    "author_count": 5,
+    "year": 2025,
+    "journal": "International Journal of Protective Structures",
+    "volume": "16",
+    "issue": "4",
+    "page": "878-901",
+    "abstract": "Lightweight protective armour solutions have potential applications ranging from infrastructure cladding and damage tolerant aerospace composites to sports helmets and body armour. Elastomeric cellular structures are a promising candidate solution and with advances in 3D-printing technology, ever more complex geometries can be explored in the pursuit of enhanced performance. Auxetic structures, which exhibit negative Poisson\u2019s ratio behaviour and reported improved mechanical properties are of interest. Recently, 3D-auxetic structures have demonstrated the potential to outperform their 2D counterparts. This work investigates the performance of four candidate elastomeric cellular structures, 3D-printed in thermoplastic polyurethane (TPU): one non-auxetic, two 2D-auxetic and one 3D-auxetic. The structures are subjected to quasi-static compression, cyclic compression and low-velocity impact tests. Energy absorption diagrams, based on quasi-static compression data, are produced which demonstrate that the choice of most efficient energy absorbing structure depends on the specific energy of the threat. It is found that the 3D-auxetic re-entrant honeycomb structure outperforms all others for specific energies greater than 13.3 mJ/cm 3 . Cyclic compression tests demonstrate excellent recoverability, and thus reusability of all structures. Hysteresis is observed for all specimens, increasing with increasing maximum strain. Generally, the 3D-auxetic structure provides the greatest energy dissipation. The behaviour observed in the low-velocity impact tests appear consistent with the trends identified in the quasi-static tests. The 3D-auxetic structure is the best choice for absorbing high impact energies since it results in a lower stress being transferred when subject to an impact energy which causes densification. This work demonstrates the potential for 3D-auxetic elastomeric cellular structures to provide superior protective performance."
+  },
+  "P12": {
+    "doi": "10.3390/polym13223862",
+    "title": "Preparation and Stabilization of High Molecular Weight Poly (acrylonitrile-co-2-methylenesuccinamic acid) for Carbon Fiber Precursor",
+    "authors": [
+      "Zhang, Shuxian",
+      "Dang, Yanjin",
+      "Ni, Xuepeng",
+      "Yuan, Chunshun",
+      "Chen, Huifang",
+      "Ju, Anqi"
+    ],
+    "author_count": 6,
+    "year": 2021,
+    "journal": "Polymers",
+    "volume": "13",
+    "issue": "22",
+    "page": "3862",
+    "abstract": "Bifunctional comonomer 2-methylenesuccinamic acid (MLA) was designed and synthesized to prepare acrylonitrile copolymer P (AN-co-MLA) using mixed solvent polymerization as a carbon fiber precursor. The effect of monomer feed ratios on the structure and stabilization were characterized by elemental analysis (EA), Fourier transform infrared spectroscopy (FTIR), gel permeation chromatography (GPC), X-ray diffraction (XRD), proton nuclear magnetic (1H NMR), and differential scanning calorimetry (DSC) for the P (AN-co-MLA) copolymers. The results indicated that both the conversion and molecular weight of polymerization reduce gradually when the MLA content is increased in the feed and that bifunctional comonomer MLA possesses a larger reactivity ratio than acrylonitrile (AN). P (AN-co-MLA) shows improved stabilization compared to the PAN homopolymer and poly (acrylonitrile-acrylic acid-methacrylic acid) [P (AN-AA-MA)], showing features such as lower initiation temperature, smaller cyclic activation energy, wider exothermic peak, and a larger stabilization degree, which are due to the ionic cyclization reaction initiated by MLA, confirming that the as-prepared P (AN-co-MLA) is the potential precursor for high-performance carbon fiber."
+  },
+  "P13": {
+    "doi": "10.3390/polym16081063",
+    "title": "Biopolymeric Nanocomposites for CO2 Capture",
+    "authors": [
+      "Cigala, Rosalia Maria",
+      "De Luca, Giovanna",
+      "Ielo, Ileana",
+      "Crea, Francesco"
+    ],
+    "author_count": 4,
+    "year": 2024,
+    "journal": "Polymers",
+    "volume": "16",
+    "issue": "8",
+    "page": "1063",
+    "abstract": "Carbon dioxide (CO2) impacts the greenhouse effect significantly and results in global warming, prompting urgent attention to climate change concerns. In response, CO2 capture has emerged as a crucial process to capture carbon produced in industrial and power processes before its release into the atmosphere. The main aim of CO2 capture is to mitigate the emissions of greenhouse gas and reduce the anthropogenic impact on climate change. Biopolymer nanocomposites offer a promising avenue for CO2 capture due to their renewable nature. These composites consist of biopolymers derived from biological sources and nanofillers like nanoparticles and nanotubes, enhancing the properties of the composite. Various biopolymers like chitosan, cellulose, carrageenan, and others, possessing unique functional groups, can interact with CO2 molecules. Nanofillers are incorporated to improve mechanical, thermal, and sorption properties, with materials such as graphene, carbon nanotubes, and metallic nanoparticles enhancing surface area and porosity. The CO2 capture mechanism within biopolymer nanocomposites involves physical absorption, chemisorption, and physisorption, driven by functional groups like amino and hydroxyl groups in the biopolymer matrix. The integration of nanofillers further boosts CO2 adsorption capacity by increasing surface area and porosity. Numerous advanced materials, including biopolymeric derivatives like cellulose, alginate, and chitosan, are developed for CO2 capture technology, offering accessibility and cost-effectiveness. This semi-systematic literature review focuses on recent studies involving biopolymer-based materials for CO2 capture, providing an overview of composite materials enriched with nanomaterials, specifically based on cellulose, alginate, chitosan, and carrageenan; the choice of these biopolymers is dictated by the lack of a literature perspective focused on a currently relevant topic such as these biorenewable resources in the framework of carbon capture. The production and efficacy of biopolymer-based adsorbents and membranes are examined, shedding light on potential trends in global CO2 capture technology enhancement."
+  },
+  "P17": {
+    "doi": "10.3390/ma19091823",
+    "title": "Energy Absorption Mechanisms in Minimal Surface Versus Truss-like Lattice Structures: Experimental and Numerical Insights",
+    "authors": [
+      "Huang, Zhou",
+      "Liu, Yong",
+      "Liu, Junwei",
+      "Mu, Dong"
+    ],
+    "author_count": 4,
+    "year": 2026,
+    "journal": "Materials",
+    "volume": "19",
+    "issue": "9",
+    "page": "1823",
+    "abstract": "Truss-like and minimal surface-based cells are among the promising candidates for novel impact-resistant structural designs. However, the influence of cell configurations on impact resistance performance remains unclear. In this paper, the energy absorption characteristics of three truss-like cells (BCC, Fluorite, and Diamond) and three minimal surface cells (Gyroid, Primitive, Diamond) are systematically compared using quasi-static compression experiments and refined numerical models. Experimental results indicate that minimal surface cells possess clearly superior specific energy absorption performance. Specifically, the Gyroid (G-surface) exhibits a specific energy absorption (25 kJ/kg) approximately 2.3 times greater than the highest value among truss-like cells (11 kJ/kg), accompanied by an extended plateau strain by about 20%. Additionally, due to stress concentration at joints, truss-like cells show notably lower plateau forces compared to minimal surface cells. However, truss-like cells demonstrate better manufacturing precision and quality control, as evidenced by a relatively small average weight deviation (about 1.2%). Furthermore, numerical simulations were conducted to explore differences in deformation mechanisms between two representative cells. Results reveal that the BCC structure absorbs energy through localized shear band formation induced by point plastic hinges, whereas the Primitive (P-surface) minimal surface structure achieves more uniform plastic deformation via distributed line plastic hinges. Finally, impact simulations of protective structures show that the maximum stress in the P-surface-filled structure is reduced by 4.6% compared to the BCC-filled structure, and stress distribution uniformity is improved by 37%. The findings from this study provide valuable references and data support for future anti-impact structural designs."
+  },
+  "P19": {
+    "doi": "10.1038/s41598-026-36003-5",
+    "title": "Design, simulation, and 3D-printing of new auxetic metamaterials considering sensitivity analysis under impact loadings",
+    "authors": [
+      "Shahmorad, Amir",
+      "Hashemi, Ramin",
+      "Rajabi, Majid"
+    ],
+    "author_count": 3,
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "page": "6644",
+    "abstract": ""
+  }
+}

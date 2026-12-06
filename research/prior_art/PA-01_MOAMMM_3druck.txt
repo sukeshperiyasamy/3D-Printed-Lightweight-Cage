@@ -1,0 +1,422 @@
+crashing instead of hiding - Easter egg rescue at cirp GmbH
+Skip to content
+About 3Druck.com
+Recommend contents
+Advertising & media data
+Newsletter
+Newsletter
+The Week's Top News Stories
+Subscribe for free →
+Magazine
+Industries
+Research & Education
+Industry
+Lifestyle & Art
+Medicine
+Practice & Maker
+Business
+Applications
+Market report
+Press releases
+Reviews
+Trends & visions
+Technology
+3D printer
+3D scanner
+3D printer
+3D scanner
+Materials
+Materials
+Software
+Experts
+Manufacturer
+Service provider
+Retailer
+Training provider
+Expert networks
+Solutions
+3D printer
+3D scanner
+Materials
+Software
+Knowledge
+Basic course
+AI 3D model generators
+3D CAD software
+3D model search engines
+Free 3D model platforms
+Interviews
+Reviews
+Events
+Jobs
+Magazine
+Industries
+Industry
+Medicine
+Research & Education
+Lifestyle & Art
+Practice & Maker
+Business
+Applications
+Market report
+Trends & visions
+Reviews
+Press releases
+Technology
+3D printer
+3D scanner
+Materials
+Software
+Experts
+Manufacturer
+Service provider
+Retailer
+Training provider
+Expert networks
+Solutions
+3D printer
+3D scanner
+Materials
+Software
+Knowledge
+Basic course
+AI 3D model generators
+3D CAD software
+3D model search engines
+Free 3D model platforms
+Interviews
+Reviews
+Events
+Jobs
+Search
+Home
+Pressemeldungen
+crashen statt verstecken – Ostereirettung bei der cirp GmbH
+Press releases
+crashing instead of hiding - Easter egg rescue at cirp GmbH
+from
+3Druck.com
+-
+Apr 14, 2022
+Facebook
+X
+WhatsApp
+Linkedin
+ReddIt
+email
+Figure 3: Egg drop test - winner
+In the project
+MOAMMM
+project, publicly funded by the EU, multi-scale simulation methods are being developed to optimize 3D-printed "lattice" structures. The gray theory was to be subjected to a reality check, followed by an internal project egg drop challenge. The aim was to design the most effective and additively manufactured meta-material structure possible to prevent an egg from breaking from a 2-meter free fall. The egg can be seen here as a placeholder for a head and the later development of a multi-scale optimized bicycle helmet. For this reason, the competition was set up in many ways analogous to a helmet drop test. The tests were analyzed and evaluated with the help of high-speed camera recordings. It is already clear that the practical tests have contributed significantly to a better understanding of the complex structures and represent an important decision-making aid on the way to optimized meta-material structures.
+The
+SLS
+-Due to its geometric freedom, the additive manufacturing process is being used more and more for functional components. Lattice structures are of particular interest here, as the design freedom of additive manufacturing is used to the maximum to produce mechanically optimized structures "easily" and without tools.
+Figure 1: Shock-absorbing microstructures
+The data provided by the
+cirp GmbH
+printed microstructures (see Figure 1) were mechanically examined by the project partners from Madrid. cirp GmbH owns eight
+EOS
+sintering systems. The materials PA2200 (PA12) and EOS TPU 1301 were used for the shock-absorbing lattice structures. In order to present the results in the best possible way, cirp developed and set up an egg drop test. The international project partners developed their own structures with the specified guidelines. These were built at the cirp GmbH facilities and taken to Madrid. The fresh eggs were installed on the respective structures and dropped from a height of 2 meters. If the egg survives, the structure wins.
+Figure 2: Egg drop test - negative example
+Figure 2, which was recorded with a high-speed camera, shows a negative example. The structure has low damping, which causes the forces to act on the egg. The egg breaks and the structure loses.
+3Druck.com
+Set as the preferred source on Google
+Add
+Figure 3: Egg drop test - winner
+Figure 3, on the other hand, shows a positive example. The structure suffers major damage. As a result, the forces caused by the fall are absorbed in the structure. The egg is spared and we have a winner! A great deal of work went into this shock-absorbing structure, which won the contest: various test specimens were examined and characterized. All project partners IMDEA Materials, University of Linz (JKU), Université de Liege (ULIEGE), Université catholique de Lou-vain (UCL) and cirp GmbH contributed to the additive manufacturing of this structure. This involved many hours of work on design, process control, characterization, simulation and the manufacturing process. The simplified representation using the egg drop test shows us that the use of additively manufactured lattice structures can bring about product revolutions, simplify manufacturing processes and be made accessible to the broad consumer market.
+Not only the typical user benefits from the expansion of this area of application, but also the Easter bunny if the eggs should make a crash landing.
+The MOAMMM project has received funding from the European Union's Horizon 2020 research and innovation program under grant agreement No 862015
+Note on translation
+ⓘ
+The translation of this article was automatically generated with the help of
+artificial intelligence. The original article was
+editorially reviewed.
+We welcome feedback from the community:
+Please report translation errors to us, technical additions,
+more examples or interesting content on the topic at
+[email protected]
+.
+Request a free ULTEM 9085 sample part from the HP 600 HT
+Request now →
+Follow us
+News and Updates
+LinkedIn
+X
+YouTube
+Instagram
+TikTok
+Newsletter
+FDM 3D printers for beginners – overview
+Model
+Price (approx.)
+Price
+Further information
+Learn more
+Anycubic Kobra X
+279 €
+Go to the article
+Learn more
+Bambu Lab A1
+239 €
+Go to the article
+Learn more
+Bambu Lab X2D
+549 €
+Go to the article
+Learn more
+Elegoo Centauri 2
+229 €
+Go to the article
+Learn more
+Creality SPARKX i7
+199 €
+Go to the article
+Learn more
+Flashforge Creator 5
+679 €
+Go to the article
+Learn more
+Prusa CORE One+
+€1,049
+Go to the article
+Learn more
+QIDI Q2
+499 €
+Go to the article
+Learn more
+Snapmaker U1
+699 €
+Go to the article
+Learn more
+Links to shops are affiliate links. There are no extra costs for you.
+3Druck.com
+Week in Review
+Weekly 3Druck.com newsletter
+Sign up for the free 3Druck.com newsletter — every Monday a concise recap of the most important week in additive manufacturing.
+E-mail address
+Website
+I would like to receive the 3Druck.com newsletter and have the
+Privacy policy
+read.
+Register for free
+Weekly Additive Manufacturing News
+Additive manufacturing news from around the globe
+3DPresso is a free weekly English-language newsletter offering a concise summary of the most significant developments in the additive manufacturing industry.
+Subscribe for free
+I would like to subscribe to the 3DPresso newsletter for free.
+You can unsubscribe at any time using the link provided in every
+newsletter.
+We are also at
+LinkedIn
+to find us. You can contact us
+follow here
+!
+Tags
+cirp
+Read also
+3D Printers as Christmas Gifts in 2026: Interactive Tool Finds the Right Model
+3Druck.com
+-
+Dec 1, 2026
+LONGER ePrint for Black Friday: UV printing for small workshops during the holiday season
+Sponsored
+-
+Nov 24, 2026
+SUNLU showcases new filaments at Formnext 2026 and launches Black Friday promotion
+Sponsored
+-
+Nov 23, 2026
+EINSTAR EZ GO: Shining 3D launches a mobile 3D scanner with AI tracking and cloud processing
+Sponsored
+-
+Nov 13, 2026
+3Druck.com
+Similar articles
+More from the author
+WAITKUS 360° expands material portfolio: ESD-capable PA12 for functional applications in industrial 3D printing
+Next Gen AM Podcast: Additive manufacturing in transition - profitability instead of hype
+iSQUARED supports Nexa3D users on a best-effort basis
+Prirevo expands its portfolio: Hexagon products complement the Austrian 3D printing pioneer's range
+3Dmensionals - PONTIALIS GmbH & Co. KG invites you to Innovation Day 2025 in Vienna
+A career start with 3D printing - state-subsidized training at Rapidobject
+Reset in the 3D printing market: between hype, reality and a return to honesty
+AM Material Marketplace will soon be offering iSQUARED refill materials for Markforged systems
+3Dmensionals at the Hannover Messe 2025: Presentation of the new Bambu Lab H2D
+Biocraftlab: Customized trophies from the 3D printer
+AM Mastermind launches: Management consultancy for future technologies and sustainable transformation
+Additive series production at Daimler Truck AG: Quality management workshop for successful integration into your company processes too
+Solution provider
+Hardware manufacturer
+Service provider
+Retailer
+Training provider
+Expert networks
+Solutions
+Additive manufacturing systems
+3D scanner
+Materials
+Software
+Interviews
+Interview with Moritz Kolter of qualloy: How the materials market can drive scaling...
+Dec 4, 2026
+Interview with Quady3D AI: How to Properly Check AI-Generated 3D Models
+Dec 2, 2026
+Interview with Boris Ivančič of Gekonn: Metal 3D Printing as an Opportunity for SMEs...
+Nov 30, 2026
+Interview with Thomas Meyer of Ecoparts: Metal 3D printing doesn’t end with the printed...
+Nov 27, 2026
+Interview with Matthias Schoiswohl-Szwajor: How Making Can Find a Meaningful Place in Everyday School Life
+Nov 25, 2026
+Popular articles
+New 3D printer from Bambu Lab: P2 SE appears at US agency...
+Dec 5, 2026
+Bambu Lab S1: Initial tests confirm the 3D scanner’s high accuracy
+Dec 5, 2026
+Can another competitor to Bambu Lab and ... still emerge in the US?
+Dec 5, 2026
+Open-Source CAD Software FreeCAD 26.3 Released: New Release Schedule and Defeaturing in Part Design
+Dec 3, 2026
+Design 3D-printed parts with a smartphone and AI: nurb launches iPhone app...
+Dec 6, 2026
+Solution provider
+Expert networks
+Events
+Upcoming Events
+17.12.2026
+Open Tour of the Transparent 3D Factory
+Germany
+27.01.–28.01.2027
+European Additive Manufacturing Summit 2027
+Spain
+23.02.–25.02.2027
+ADDITƐD 2027 – International Additive Manufacturing and 3D Printing Fair
+Spain
+23.02.–25.02.2027
+Additive Manufacturing Strategies 2027
+USA
+24.02.–26.02.2027
+6th International Conference on Electron Beam Additive Manufacturing (EBAM 2027)
+Germany
+02.03.2027
+11th AM Forum 2027
+Germany
+14.03.–18.03.2027
+AMUG Conference 2027
+USA
+View all events →
+About 3Druck.com
+The independent online magazine for additive manufacturing. News, practical knowledge, and in-depth coverage of 3D printing machines, materials, and applications.
+Learn more about us →
+Links
+About 3Druck.com
+Recommend contents
+Advertising & media data
+Newsletter
+Social media
+3Druck Newsletter
+The most important news delivered straight to your inbox.
+Subscribe to the newsletter →
+© 2026 3Druck.com. All rights reserved.
+Imprint
+Data protection
+We've detected you might be speaking a different language. Do you want to change to:
+Deutsch
+Deutsch
+Deutsch
+English
+简体中文
+Türkçe
+Svenska
+Suomi
+Magyar
+Polski
+Português
+Norsk bokmål
+Nederlands
+Italiano
+Français
+Español
+Bahasa Indonesia
+العربية
+हिन्दी
+日本語
+한국어
+עִבְרִית
+Русский
+Українська
+Dansk
+Ελληνικά
+Čeština
+Српски језик
+Română
+Slovenčina
+Slovenščina
+Shqip
+اردو
+বাংলা
+ਪੰਜਾਬੀ
+Tiếng Việt
+Kiswahili
+मराठी
+ไทย
+Change Language
+Close and do not switch language
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+×
+3Druck.com
+Week in Review
+Weekly 3Druck.com newsletter
+Sign up for the free 3Druck.com newsletter — every Monday a concise recap of the most important week in additive manufacturing.
+E-mail address
+Website
+I would like to receive the 3Druck.com newsletter and have the
+Privacy policy
+read.
+Register for free
+English
+Deutsch
+简体中文
+Türkçe
+Svenska
+Suomi
+Magyar
+Polski
+Português
+Norsk bokmål
+Nederlands
+Italiano
+Français
+Español
+Bahasa Indonesia
+العربية
+हिन्दी
+日本語
+한국어
+עִבְרִית
+Русский
+Українська
+Dansk
+Ελληνικά
+Čeština
+Српски језик
+Română
+Slovenčina
+Slovenščina
+Shqip
+اردو
+বাংলা
+ਪੰਜਾਬੀ
+Tiếng Việt
+Kiswahili
+मराठी
+ไทย
+EOS
+Electro Optical Systems GmbH (EOS) - Company Electro Optical Systems GmbH
+Read more
+SLS
+SLS is an acronym for Selective Laser Sintering. In this 3D printing process, the printing material is in powder form. The individual layers are sintered using a high-power laser (CO2 laser) under a
+Read more

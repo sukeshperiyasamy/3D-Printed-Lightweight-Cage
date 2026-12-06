@@ -1,0 +1,1045 @@
+Cellular Structures Analysis Under Compression Test - PMC
+Skip to main content
+An official website of the United States government
+Here's how you know
+Here's how you know
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search
+Log in
+Dashboard
+Publications
+Account settings
+Log out
+Search…
+Search NCBI
+Primary site navigation
+Search
+Logged in as:
+Dashboard
+Publications
+Account settings
+Log in
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Polymers (Basel)
+. 2025 May 26;17(11):1476. doi:
+10.3390/polym17111476
+Search in PMC
+Search in PubMed
+View in NLM Catalog
+Add to search
+Cellular Structures Analysis Under Compression Test
+Maria C Bedoya
+Maria C Bedoya
+1
+Ingeniería Mecánica, Universidad EIA, Envigado 055428, Colombia; maria.bedoya83@eia.edu.co (M.C.B.); jose.restrepo15@eia.edu.co (J.W.R.); luis.wilches@eia.edu.co (L.V.W.)
+Find articles by
+Maria C Bedoya
+1
+,
+J William Restrepo
+J William Restrepo
+1
+Ingeniería Mecánica, Universidad EIA, Envigado 055428, Colombia; maria.bedoya83@eia.edu.co (M.C.B.); jose.restrepo15@eia.edu.co (J.W.R.); luis.wilches@eia.edu.co (L.V.W.)
+Find articles by
+J William Restrepo
+1
+,
+Luis V Wilches
+Luis V Wilches
+1
+Ingeniería Mecánica, Universidad EIA, Envigado 055428, Colombia; maria.bedoya83@eia.edu.co (M.C.B.); jose.restrepo15@eia.edu.co (J.W.R.); luis.wilches@eia.edu.co (L.V.W.)
+Find articles by
+Luis V Wilches
+1
+,
+Johnnatan Rodriguez
+Johnnatan Rodriguez
+1
+Ingeniería Mecánica, Universidad EIA, Envigado 055428, Colombia; maria.bedoya83@eia.edu.co (M.C.B.); jose.restrepo15@eia.edu.co (J.W.R.); luis.wilches@eia.edu.co (L.V.W.)
+Find articles by
+Johnnatan Rodriguez
+1,
+*
+Editor:
+Yang Li
+1
+Author information
+Article notes
+Copyright and License information
+1
+Ingeniería Mecánica, Universidad EIA, Envigado 055428, Colombia; maria.bedoya83@eia.edu.co (M.C.B.); jose.restrepo15@eia.edu.co (J.W.R.); luis.wilches@eia.edu.co (L.V.W.)
+*
+Correspondence:
+johnnatan.rodriguez@eia.edu.co
+Roles
+Yang Li
+:
+Academic Editor
+Received 2025 Apr 23; Revised 2025 May 16; Accepted 2025 May 21; Collection date 2025 Jun.
+© 2025 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (
+https://creativecommons.org/licenses/by/4.0/
+).
+PMC Copyright notice
+PMCID: PMC12157007  PMID:
+40508719
+Abstract
+Cellular structures, formed by periodic two- or three-dimensional cells, offer weight reduction without compromising mechanical performance and are commonly fabricated via additive manufacturing. This study investigates the compressive behaviour of three polymer lattice structures—gyroid, diamond, and octet truss—fabricated by fused filament fabrication (FFF). A Box–Behnken experimental design was used to systematically evaluate the influence of three key parameters: cell size, strut/wall thickness, and layer thickness. A total of 225 samples were produced using PLA and subjected to compression testing in accordance with ASTM D1621. Linear regression and response surface methodology were employed to determine the statistical significance and impact of each factor. The results indicate that cell size has the strongest influence on both maximum force and displacement, followed by strut/wall thickness and layer thickness. Among the configurations, gyroid structures had the highest strength-to-density ratio, while diamond structures had the highest deformation capacity. These findings provide design insights for optimising lattice structures in lightweight applications and highlight the importance of carefully balancing geometric and printing parameters in FFF-based polymer components.
+Keywords:
+cellular structures, additive manufacturing, fuse filament fabrication
+1. Introduction
+Cellular structures (CS) broadly refer to engineered materials that consist of periodic or aperiodic arrangements of interconnected elements—such as struts, walls, or surfaces—designed to achieve tailored mechanical or functional properties. Among them, lattice structures (LS) represent a particularly important subclass, characterized by repeating cellular patterns formed by interconnected struts and nodes. These architectures aim to minimize material usage and overall weight while maintaining mechanical performance [
+1
+,
+2
+]. LS have traditionally been limited to simple shapes such as foams and honeycombs due to the limitations of conventional manufacturing processes. However, the advent of additive manufacturing (AM) allows the production of geometries previously considered unattainable by traditional methods [
+3
+,
+4
+,
+5
+,
+6
+]. This technology now allows the fabrication of complex cellular designs suitable for a wide range of engineering applications [
+7
+,
+8
+,
+9
+,
+10
+,
+11
+].
+LS exhibit desirable mechanical properties, including energy absorption capacity and high strength-to-weight ratio. These properties are highly valued in various fields of engineering. For instance, in biomedical applications, LS are suitable for implants that mimic bone porosity and improve osseointegration compared to solid prosthetics [
+7
+,
+11
+,
+12
+]. In aerospace, LS facilitate the design of structurally efficient, high-performance components [
+11
+,
+13
+,
+14
+]. In addition, LS have significant potential in thermal management systems, where their increased surface area contributes to improved heat transfer efficiency [
+8
+].
+The mechanical performance of CS strongly depends on the morphology, which is typically classified into three main categories: triply periodic minimal surfaces (TPMS), trusses, and planar structures [
+4
+,
+15
+]. Some of these morphologies are modelled after crystalline lattice configurations—based on scaffold-like frameworks, planar transformations, or minimal surface geometries—while others are inspired by natural or biological forms. In general, the geometry of CS is determined by three primary parameters: cell size and the thickness or diameter of the struts or walls. These variables largely determine the mechanical behaviour of the structures, depending on their morphological classification [
+5
+,
+16
+,
+17
+].
+Recent advances in additive manufacturing have enabled the exploration of increasingly complex polymer lattice structures for lightweight and energy-absorbing applications. However, the majority of research has focused either on metallic lattices or on isolated geometric variables, with limited integration of process parameters relevant to polymer-based systems. Studies have shown that the compressive behaviour of these structures is highly dependent on both geometry and fabrication conditions, but few works have systematically evaluated their interaction [
+18
+,
+19
+].
+Several additive manufacturing techniques have been shown to be suitable for producing lattice structures with varying degrees of complexity and material requirements. For metallic lattices, powder bed fusion (PBF) and electron beam melting (EBM) are among the most widely used methods, offering high resolution and structural integrity [
+5
+,
+6
+,
+10
+,
+17
+,
+18
+]. These processes enable the production of intricate geometries in metals such as titanium alloys and stainless steels, which are commonly used in biomedical and aerospace components [
+7
+,
+11
+,
+17
+]. For polymer lattices, resin photopolymerization and fused filament fabrication (FFF) are commonly used, providing design flexibility and accessibility for prototyping and low-load functional parts [
+1
+,
+2
+,
+3
+,
+16
+,
+20
+,
+21
+,
+22
+,
+23
+].
+FFF is widely used in industry for rapid prototyping, a process that enables the rapid fabrication of physical models or components directly from digital designs [
+16
+,
+21
+,
+22
+,
+23
+,
+24
+,
+25
+,
+26
+,
+27
+]. This approach is often used in the early stages of product development to evaluate form, fit, and function prior to full-scale production. However, the capabilities of FFF extend beyond prototyping, enabling the production of end-use components with increasing reliability. Key parameters that affect the FFF process include layer thickness, print temperature, print speed, infill pattern and infill density [
+21
+,
+27
+,
+28
+]. Additional settings such as retraction and de-retraction (which control the reversal and resumption of filament extrusion to minimize stringing and defects) can also be optimized during 3D printing. This technique, based on a layer-by-layer manufacturing approach, is widely used in rapid prototyping and other industrial and functional applications [
+21
+,
+22
+,
+23
+,
+24
+,
+25
+,
+26
+,
+27
+,
+28
+]. However, the influence of these secondary settings on the result remains comparatively small.
+Previous studies have investigated the relationship between printing parameters, cell geometry, and their combined influence on mechanical performance, but this relationship needs further investigation. Using commercial filaments, layer thickness has been identified as the most influential printing parameter, while other settings are generally less significant than geometric variables [
+27
+,
+28
+]. This study addresses the need for a structured experimental framework to evaluate the combined effects of geometry and process settings in FFF lattice structures. The present study focuses on three key factors, cell size, layer thickness, and strut or wall thickness (or diameter), and evaluates their individual and combined influence on the compressive behaviour of three lattice morphologies fabricated by FFF. A Box–Behnken design was implemented to apply response surface methodology (RSM), providing a structured experimental framework that maps the interaction between geometric and process-related parameters.
+2. Materials and Methods
+According to various characteristics previously identified in the literature review, three LS configurations were selected for analysis: gyroid, diamond, and octet truss (
+Figure 1
+).
+Figure 2
+shows the CAD designs, a representation of the software slicing for printing, and the analysis of the LS focused on three key factors: cell size, layer thickness, and strut or wall thickness (or diameter).
+Figure 1.
+Open in a new tab
+LS selected for the present study. (
+a
+) Gyroid, (
+b
+) octet truss, (
+c
+) diamond.
+Figure 2.
+Open in a new tab
+Key factors for LS analysis.
+The LS were modelled using nTopology software (5.0.4) [
+29
+] within a volume of 30 × 30 × 30 mm. Fabrication was performed by 3D printing using a Prusa MK4 printer (Prusa, Prague, Czech Republic) [
+30
+], without an enclosed chamber, at the Universidad EIA. Printing parameters were defined using PrusaSlicer software (2.8.0) [
+31
+]. The material used was a polylactic acid (PLA) filament, brand 4DLab (Dosquebradas, Colombia) [
+32
+]. A total of 225 LS samples were fabricated by combining three cell sizes (side lengths: 10 mm, 15 mm, and 20 mm), three strut/wall thicknesses (1 mm, 1.2 mm, and 1.4 mm), and three layer thicknesses (0.1 mm, 0.2 mm, and 0.3 mm). To evaluate the mechanical properties of the LS, compression tests were performed on an Instron 3345 machine (resolution +/− 0.5%, maximum load 5KN) at the Universidad EIA (Instron, Norwood, MA, USA). Compression tests were performed in accordance with ASTM D1621 [
+33
+], producing stress-strain curves and measurements of maximum force and displacement at failure.
+The resulting data were processed and analysed using response surface methodology. Each response was evaluated individually to characterize the mechanical behaviour of the LS. A second-order Box–Behnken design [
+34
+,
+35
+,
+36
+,
+37
+,
+38
+] was used to define the experimental matrix, with three factors at three levels: cell size, strut/wall thickness, and layer thickness. The experimental conditions are summarised in
+Table 1
+.
+Table 1.
+Box–Behnken design defined tests.
+Nomenclature
+Strut/Wall Thickness (mm)
+Cell Size (mm)
+Layer Thickness (mm)
+M1
+1.4
+20
+0.2
+M2
+1.4
+10
+0.2
+M3
+1.4
+15
+0.1
+M4
+1.4
+15
+0.3
+M5
+1
+20
+0.2
+M6
+1
+10
+0.2
+M7
+1
+15
+0.1
+M8
+1
+15
+0.3
+M9
+1.2
+20
+0.3
+M10
+1.2
+10
+0.3
+M11
+1.2
+20
+0.1
+M12
+1.2
+10
+0.1
+M13
+1.2
+15
+0.2
+M14
+1.2
+15
+0.2
+M15
+1.2
+15
+0.2
+Open in a new tab
+Note: The number indicates the experimental configuration. The nomenclature then includes an intermediate letter indicating the LS morphology—D for diamond (MD), G for gyroid (MG), and O for octet truss (MO).
+3. Results and Discussion
+Once the compression tests were completed under the parameters defined by the experimental design, a linear regression analysis was carried out to assess the influence of each factor on the maximum force. This statistical approach not only determines the significance of individual parameters such as cell size, strut diameter, and layer thickness but also allows their interactions to be assessed. The
+p
+-value is used as a criterion of statistical significance; values below 0.05 indicate that a parameter or interaction has a significant effect on the mechanical response.
+Table 2
+shows the
+p
+-values obtained for each parameter and their interactions, summing the results for each lattice structure. While
+Table 2
+shows which factors are statistically significant,
+Figure 3
+illustrates the relative influence of each factor, highlighting their contribution to the overall mechanical behaviour.
+Table 2.
+p
+-value for each force regression.
+Parameters
+p
+Values
+Gyroid
+Diamond
+Octet
+Diameter
+0.000
+0.000
+0.000
+Side
+0.000
+0.000
+0.000
+Thickness
+0.000
+0.033
+0.000
+Diameter × Diameter
+0.000
+0.435
+0.000
+Side × side
+0.000
+0.004
+0.000
+Thickness × thickness
+0.000
+0.577
+0.664
+Diameter × side
+0.000
+0.269
+0.000
+Diameter × thickness
+0.001
+0.946
+0.002
+Side × thickness
+0.000
+0.332
+0.000
+Open in a new tab
+Figure 3.
+Open in a new tab
+Regression and sensitivity analysis for maximum force in LS. (
+a
+) Diamond, (
+b
+) gyroid, (
+c
+) octet truss.
+Linear regression for the diamond LS, based on maximum force, yielded an R
+2
+of 95.91% and a predicted R
+2
+of 94.33%, indicating a good fit between the model and the experimental data. The Pareto chart identified cell size as the most influential factor. This was followed by the second order term for cell size, strut diameter, the interaction between diameter and cell size, and layer thickness. Regression coefficients supported these findings, as shown in
+Figure 3
+a. However,
+p
+-value analysis indicated that the interaction between diameter and cell size was not statistically significant, as its
+p
+-value exceeded 0.05. It also confirmed the lack of significance for the interactions between diameter and layer thickness and between cell size and layer thickness, both with
+p
+values greater than 0.05 (
+Table 2
+).
+For the gyroid LS, the regression results showed an R
+2
+of 99.31% and a predicted R
+2
+of 99.05%, suggesting a better fit than that observed for the diamond configuration. The Pareto chart highlighted cell size as the dominant factor, followed by strut/wall thickness, the second order term for cell size, and layer thickness. The
+p
+-values for all interactions remained below 0.05, confirming their significance and supporting the trends observed in the Pareto chart (
+Figure 3
+b and
+Table 2
+). On the other hand, the regression analysis for the octet truss LS produced an R
+2
+of 99.26% and a predicted R
+2
+of 98.99%, placing its accuracy between that of the diamond and gyroid models. On the other hand, the regression analysis for the octet truss LS produced an R
+2
+of 99.26% and a predicted R
+2
+of 98.99%, placing its accuracy between that of the diamond and gyroid models. Similarly, the Pareto chart identified cell size as the most influential factor, followed by strut diameter, the second-order term for cell size, and layer thickness. These results were consistent with both the regression coefficients and the
+p
+-value analysis. The only non-significant interaction was the second-order term for layer thickness, as indicated in both the Pareto chart and the statistical output (
+Figure 3
+c and
+Table 2
+).
+Overall, the results confirm that cell size had the greatest influence on maximum force for all three lattice structures. The four most significant factors for the gyroid LS and octet truss LS were consistent, suggesting similar mechanical behaviour. In contrast, the interaction between cell size and strut diameter only ranked in the top four in the diamond configuration. It ranked fifth in the octet truss LS and second to last in the gyroid LS. This suggests that the relevance of this interaction was less than originally expected.
+The main effects plots for the gyroid and octet truss LS showed similar trends in response to changes in strut diameter and cell size, as shown in
+Figure 4
+. In both cases, increasing strut diameter resulted in higher maximum forces, with values nearly doubling from 1 mm to 1.4 mm. The effect of cell size followed a quadratic pattern. A sharp decrease in maximum force was observed between 10 mm and 15 mm, while the difference between 15 mm and 20 mm was less pronounced. The effect of layer thickness differed between the two structures. In the gyroid LS, it followed a quadratic trend, while in the octet truss LS, it appeared linear. Despite this difference, thinner layers consistently resulted in higher maximum forces.
+Figure 4.
+Open in a new tab
+Main effects plots for maximum force. (
+a
+) Gyroid LS, (
+b
+) octet trust LS.
+For the diamond LS, the main effect plots were not available, which limited the direct comparison. However, response surface plots provided further insight into the combined effects of strut diameter and cell size. For all three structures, the configuration that produced the highest maximum force corresponded to a cell size of 10 mm and a strut diameter of 1.4 mm. Layer thickness also affected the response in the gyroid and octet truss LS, although its effect was more pronounced in the diamond configuration (
+Figure 5
+).
+Figure 5.
+Open in a new tab
+Main effects plots for maximum force for diamond structure. (
+a
+) With constant layer thickness of 0.1 mm, (
+b
+) 0.2 mm, (
+c
+) 0.3 mm.
+To evaluate the effect of the experimental design parameters on the maximum displacement of the lattice structures, a linear regression analysis was conducted. As in the case of maximum force, the goal was to verify the statistical significance of each factor and their interactions on the displacement response.
+Table 3
+illustrates the
+p
+-values obtained for each parameter and their interactions, summarizing the results for each lattice structure.
+Table 3.
+p
+-value for each displacement regression.
+Parameters
+p
+Values
+Gyroid
+Diamond
+Octet
+Diameter
+0.000
+0.451
+0.000
+Side
+0.000
+0.125
+0.000
+Thickness
+0.000
+0.302
+0.019
+Diameter × Diameter
+0.000
+0.172
+0.920
+Side × side
+0.000
+0.619
+0.000
+Thickness × thickness
+0.000
+0.188
+0.864
+Diameter × side
+0.008
+0.803
+0.713
+Diameter × thickness
+0.679
+0.610
+0.274
+Side × thickness
+0.000
+0.351
+0.751
+Open in a new tab
+The accuracy of the linear regression models for maximum displacement decreased significantly for all three structures, with the diamond configuration showing the weakest fit. It yielded an R
+2
+of 60.09% and a predicted R
+2
+of 44.7%, indicating poor agreement between the experimental data and the model. The Pareto chart identified cell size and layer thickness as the only relevant factors. However, none of the interactions showed statistical significance as confirmed by
+p
+-value analysis (
+Figure 6
+a,
+Table 3
+). Attempts to model only linear effects further reduced the R
+2
+, suggesting potential inconsistencies in the displacement data for the diamond LS. The gyroid LS achieved the best model fit with an R
+2
+of 94.69% and a predicted R
+2
+of 93.42%. The Pareto chart and corresponding
+p
+-values indicated that all interactions were significant except for the one between strut diameter and layer thickness (
+Figure 6
+b,
+Table 3
+). For the octet truss LS, the regression model yielded an R
+2
+of 91.44% and a predicted R
+2
+of 88.79%. The associated Pareto chart identified cell size as the most influential factor, followed by strut diameter, the second-order term for cell size, and layer thickness. The remaining interactions were not statistically significant, as confirmed by both the graph and the
+p
+-value analysis (
+Figure 6
+c,
+Table 3
+).
+Figure 6.
+Open in a new tab
+Linear regression results for the maximum displacement. (
+a
+) Diamond, (
+b
+) gyroid, (
+c
+) octet truss.
+Although the results for the diamond LS were considered unreliable due to its low R
+2
+value, the response surfaces indicated that maximum displacement occurred when the cell size reached 20 mm and the strut diameter was 1 mm. A thinner layer also appeared to increase displacement. In the gyroid LS, maximum displacement was observed with a cell size of 10 mm and a strut diameter of 1.2 mm. However, variations in strut thickness produced minimal differences. In contrast, layer thickness had a more pronounced effect, with larger values associated with increased displacement. The octet truss LS showed a similar trend to the gyroid in terms of displacement behaviour (
+Figure 7
+).
+Figure 7.
+Open in a new tab
+Main effects plots for maximum displacement at a layer thickness of 0.2 mm. (
+a
+) Diamond, (
+b
+) gyroid, (
+c
+) octet truss.
+From the regression analysis based on maximum force, cell size emerged as the most influential factor in all three structures, followed by strut/wall thickness (diameter) and layer thickness. The influence of layer thickness was more pronounced in the gyroid and octet truss configurations than in the diamond LS. This result is consistent with the idea that for a given total volume, smaller cell sizes provide a greater surface area for stress distribution [
+16
+,
+21
+,
+22
+,
+38
+,
+39
+]. Consequently, the structure exhibits greater resistance to compressive loading. Cell size therefore plays a central role in determining load capacity. In comparison, the influence of strut diameter is less significant in shaping the overall geometry. Film thickness affected the resolution and precision of the printed solids but had a more modest effect on mechanical strength. In terms of maximum displacement, cell size again emerged as the dominant factor. For the gyroid and octet truss LS, interactions involving strut diameter and layer thickness also contributed significantly to the response. This effect was not seen in the diamond LS. These results suggest that cell size was the primary parameter determining mechanical performance in terms of both maximum force and displacement.
+The performance of the three structures was further evaluated using Wilcoxon nonparametric tests. This method was chosen because the data did not follow a normal distribution, and the samples were paired according to the experimental design. Pairwise comparisons were performed in the following order: Gyroid vs. diamond, gyroid vs. octet truss, and octet truss vs. diamond. The results indicated that the gyroid LS achieved the highest maximum force, followed by the octet truss LS, and then the diamond LS. In terms of maximum displacement, the diamond LS had the largest values, followed by the gyroid and the octet truss configurations. These comparisons are summarised in
+Figure 8
+, which shows the average of five replicates per sample and highlights the differences between the configurations.
+Figure 8.
+Open in a new tab
+Comparison of maximum force and displacement across LS. The nomenclature indicates the LS morphology: MD stands for diamond (yellow circles), MG stands for gyroid (red circles), and MO stands for octet truss (green triangles).
+The parameter configuration that optimised the maximum supported force for all three structures corresponded to a cell size of 10 mm, a strut diameter of 1.4 mm, and a layer thickness of 0.1 mm (
+Figure 5
+and
+Figure 8
+; samples M2 and M12). The same combination also produced the greatest displacement in the gyroid and octet truss LS (
+Figure 7
+and
+Figure 8
+, samples M2, M10, and M12), although the trend was not consistent in the diamond configuration. Further investigation of the diamond LS samples, especially those with results that deviate from the average behaviour, may be necessary. The force data, on the other hand, showed high reliability.
+Diamond LS had greater displacements than the gyroid and octet truss configurations. On average, their values were nearly twice those of the octet truss LS and significantly higher than the gyroid LS. Samples with a 10 mm cell size showed less displacement than those with a 20 mm cell size, reflecting greater stiffness. Gyroid LS samples near the centre of the experimental design (
+Figure 8
+; MG13, MG14, MG15) recorded unexpectedly high displacements, suggesting that intermediate cell sizes may maintain elevated levels of deformation. In terms of maximum force, the gyroid LS outperformed both the octet truss and diamond configurations. Some octet truss LS samples matched the diamond LS at larger cell sizes, but as cell size decreased, their behaviour more closely matched that of the gyroid LS—demonstrating adaptable mechanical performance.
+The results support the selection of the gyroid LS for lightweight applications where high compressive strength and controlled displacement are required. The octet truss configurations may be better suited for structural components due to their rigidity. For biomedical applications that require ductile behaviour under low loads, diamond LS that retain their shape after failure remain promising. Following this analysis, stress values were estimated based on the average cross-sectional area along the height of each structure, taking into account geometric variation. The behaviour of the fifteen configurations is shown in
+Figure 9
+, which compares specific density with normalized stress.
+Figure 9.
+Open in a new tab
+Comparison of normalised strength as a function of relative density across LS. The nomenclature indicates the LS morphology: MD stands for diamond (black rectangles), MG stands for gyroid (red circles), and MO stands for octet truss (green triangles).
+All structures significantly reduced the effective density, with values below 25% of the original material. Despite the reduction in strength, the gyroid LS retained approximately 35% of its original strength at a relative density of 22%. This favourable result suggests that lower density gyroid LS designs could outperform the base material when normalized. Some octet truss LS samples exhibited a similar trend. In contrast, diamond LS maintained a nearly proportional relationship between strength and density, closely reflecting the behaviour of the bulk material. The gyroid LS thus combined low density with high strength. With the octet truss LS, performance varied more across configurations. Certain arrays achieved strength-to-density ratios comparable to or exceeding those of the gyroid LS. However, the mechanical response of the diamond was more variable. Their irregularity suggests that reducing cell size and increasing strut diameter may be necessary to improve both strength and stability.
+To better understand the structural behaviour, stress-strain curves were generated for each configuration.
+Figure 10
+shows the mechanical response of the three morphologies across their 15 configurations. The gyroid LS exhibit a relatively consistent modulus of elasticity (E), while the diamond and octet truss lattice structures exhibit greater variability depending on their geometric configuration and dimensional printing parameters. The Young’s modulus of the diamond LS is particularly sensitive to these parameters, regardless of printing defects such as local variations in solidification rate, which cause some variation in compressive strength values. Reducing the cell size (from 20 mm to 10 mm) significantly increases E in the diamond and octet truss lattice structures by factors of 5 to 7 and 1.3 to 2.3, respectively. However, in the gyroid LS, reducing the cell size results in a reduction of E by a factor of 0.61 to 0.99. Similarly, reducing the print layer thickness while keeping the cell size and strut diameter constant increases E by a factor of 1.2 to 1.3 for the diamond LS and by a factor of 1.2 to 1.4 for the octet truss configuration. In contrast, for the gyroid LS, a reduction in film thickness results in a decrease in E by a factor of 0.7 to 0.9.
+Figure 10.
+Open in a new tab
+Stress–strain curves for representative configurations. (
+a
+) Diamond LS, (
+b
+) gyroid LS, (
+c
+) octet truss LS.
+For all three structures, increasing the strut diameter (diamond and octet truss) or wall thickness (gyroid) results in an increase in E. Specifically, E increases by factors of 1.4 to 3.4 for the diamond LS, 1.2 to 1.93 for the octet truss LS, and 1.05 to 1.4 for the gyroid LS. The pronounced increase in stiffness for the diamond LS is likely due to its lower number of struts per node, which makes it more responsive to changes in strut diameter, layer thickness, and cell size. In this structure, the combination of increasing strut diameter and decreasing layer thickness improves energy dissipation by increasing the contact area between successive extruded layers. In the octet truss LS, the effects on E are less pronounced due to the higher number of struts, where symmetry distributes compressive loads more evenly. The gyroid LS, on the other hand, shows minimal sensitivity to pressure parameters due to its continuous and compact shape, where intersecting walls and curved surfaces efficiently absorb or dissipate compressive energy. Overall, the gyroid LS has the highest stiffness of the three configurations evaluated under compressive loads.
+An optical inspection revealed localised imperfections, as shown in
+Figure 11
+, which are randomly distributed across the printed lattice structures. These defects are highlighted by the arrows. Thin polymer filaments or “stringing” were observed in the diamond LS (
+Figure 11
+a), caused by residual viscoplastic flow of the polymer as the nozzle moves between deposition points. These superficial imperfections do not affect the mechanical performance of the structures and can usually be eliminated by adjusting the printing parameters.
+Figure 11.
+Open in a new tab
+LS defects observed after 3D printing conformation. (
+a
+) Filament remnants, (
+b
+) printing discontinuities the gyroid LS, (
+c
+) strut variations, (
+d
+) printing discontinuities in the octet truss LS. Defects are are highlighted by arrows.
+In contrast, the presence of voids between adjacent extrusion layers—observed in the gyroid LS (
+Figure 11
+b), diamond LS (
+Figure 11
+c), and octet truss (
+Figure 11
+d) LS—can affect the mechanical behaviour. The magnitude of this effect depends on both the extent of the voids along the polymer interface and the direction in which the compressive load is applied. In addition, the greater the density of these interfacial voids, the more likely they are to weaken the structure. These defects can be caused by abrupt changes in nozzle direction, causing local variations in polymer flow and cooling rate, resulting in incomplete bonding between layers. Although the print parameters were carefully optimised, localised overheating and nozzle contact occasionally caused struts to break during production. This problem was particularly severe in the diamond LS with 20 mm cell sizes and thinner struts, which had more surface irregularities than other morphologies. The presence of both interface discontinuities and defects in printed LS limits the ability to accurately model their mechanical behaviour, as these structures behave as morphologically and structurally discontinuous solids. Under compressive loads, these imperfections act as stress concentrators that induce fracture in the struts (diamond and octet truss) and walls (gyroid) of the printed components
+Beyond their role as stress concentrators, the low density of these imperfections suggests a minor influence on overall mechanical performance. Instead, the structural response is primarily determined by the energy dissipated along the interfaces between the polymer layers. As the interface area increases, so does the ability of the structure to redistribute internal stresses during compression. Gyroid LS consist of continuous curved walls, creating a larger total surface area compared to the struts in diamond and octet truss LS. As a result, gyroid LS exhibits greater toughness and gradual failure behaviour (
+Figure 12
+a,b), attributed to progressive energy dissipation from the load application surface (top) to the supporting surface (bottom).
+Figure 12.
+Open in a new tab
+Failure modes observed in different configurations. (
+a
+) Gyroid LS M6, (
+b
+) gyroid LS M3, (
+c
+) octet truss LS M1, (
+d
+) octet truss LS M12, (
+e
+) diamond LS M1, (
+f
+) diamond LS M12. The arrows indicate the main points of failure in the structures.
+In octet truss and diamond LS, the interface area is smaller, and energy distribution is likely to occur through the joint nodes between the struts. As the number of struts decreases, the ability to distribute the load decreases, resulting in a more abrupt failure. For the octet truss LS, a reduced number of internal nodes resulted in sudden failure (
+Figure 12
+c), whereas a higher node density promoted a more gradual failure mode (
+Figure 12
+d). For the diamond LS, the reduction in cell size increased node density, which improved strength and stiffness and allowed progressive deformation of the struts to failure (
+Figure 12
+e,f). It is worth noting that in the octet truss LS, each node connects 12 struts, whereas in the diamond LS, each node connects only four struts. As a result of this reduced connectivity, the diamond LS collapses under lower compressive loads and exhibits greater ductility compared to octet truss structures (
+Figure 10
+).
+4. Conclusions
+This study evaluated the influence of geometric and printing parameters on the mechanical performance of three different lattice structures under compression loading. The findings highlight key factors affecting strength, deformation, and structural efficiency, providing valuable insights for optimizing lightweight cellular designs.
+Cell size was the most influential factor for both maximum force and displacement in all three structures, as confirmed by the
+p
+-value analysis (
+p
+< 0.001 in all cases) and supported by the regression models. However, this dominance must be interpreted with caution, as the range of variation (10–20 mm) inherently produces greater differences in geometry and material distribution than the more subtle changes in strut diameter (1–1.4 mm) or layer thickness (0.1–0.3 mm).
+The gyroid LS exhibited the highest average compressive strength, with peak force values more than 5000 N in samples with 10 mm cell size and 1.4 mm wall thickness. This structure also showed the most consistent response across the design space, with an R
+2
+value of 99.31% and a predicted R
+2
+of 99.05% in the force model.
+The diamond LS, on the other hand, showed the largest displacements, averaging up to 6.5 mm under compression. However, it also had the lowest R
+2
+(60.09%) in the displacement model, suggesting higher experimental variability or sensitivity to small geometric changes.
+The octet truss LS showed intermediate mechanical behaviour, with good compressive strength and moderate displacement, making it a robust option where balanced performance is required.
+The most favourable configuration in all cases was a 10 mm cell size, 1.4 mm strut/wall thickness, and 0.1 mm layer thickness, which maximised compressive strength and provided adequate ductility in both the gyroid and octet truss lattice structures. While all lattice structures contributed to a significant reduction in relative density (below 25% of solid material), the gyroid LS achieved the best strength-to-density ratio, confirming its suitability for lightweight applications where both stiffness and energy absorption are required.
+These findings provide design guidance for optimising the mechanical performance of polymer lattice structures, highlighting the importance of carefully balancing geometric parameters and print resolution. Future work should include fatigue testing and validation under different loading modes to extend the applicability of the proposed configurations.
+Acknowledgments
+The authors would like to thank Universidad EIA for their support of the study.
+Author Contributions
+Conceptualization, M.C.B., J.W.R., L.V.W. and J.R.; methodology, M.C.B. and J.R.; validation and formal analysis, J.W.R., L.V.W. and J.R.; writing—original draft preparation, M.C.B. and J.R.; writing—review and editing J.W.R., L.V.W. and J.R.; supervision, J.R. All authors have read and agreed to the published version of the manuscript.
+Institutional Review Board Statement
+Not applicable.
+Data Availability Statement
+The original contributions presented in the study are included in the article, further inquiries can be directed to the corresponding author.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Funding Statement
+This work has been developed in the framework of the research project “Mechanical characterization of cellular structures fabricated by additive manufacturing” code INV-CO-046-2023.
+Footnotes
+Disclaimer/Publisher’s Note:
+The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+References
+1.
+Zhong H., Song T., Li C., Das R., Gu J., Qian M. The Gibson-Ashby model for additively manufactured metal lattice materials: Its theoretical basis, limitations and new insights from remedies. Solid State Mater. Sci. 2023;27:101081. doi: 10.1016/j.cossms.2023.101081.
+[
+DOI
+] [
+Google Scholar
+]
+2.
+Sokollu B., Gulcan O., Konukseven E.I. Mechanical properties comparison of strut-based and triply periodic minimal surface lattice structures produced by electron beam melting. Addit. Manuf. 2022;60:103199. doi: 10.1016/j.addma.2022.103199.
+[
+DOI
+] [
+Google Scholar
+]
+3.
+Peloquin J., Kirillova A., Rudin C., Brinson L.C., Gall K. Prediction of tensile performance for 3D printed photopolymer gyroid lattices using structural porosity, base material properties, and machine learning. Mater. Des. 2023;232:112126. doi: 10.1016/j.matdes.2023.112126.
+[
+DOI
+] [
+Google Scholar
+]
+4.
+Zhang J., An Q. Topology optimization of fibre reinforced polymer lattice structures for additive manufacturing. Compos. Sci. Technol. 2023;242:110144. doi: 10.1016/j.compscitech.2023.110144.
+[
+DOI
+] [
+Google Scholar
+]
+5.
+Bouteldja A., Louar M.A., Hemmouche L., Gilson L., Miranda-Vicario A., Rabet L. Experimental investigation of the quasi-static and dynamic compressive behavior of polymer-based 3D-printed lattice structures. Int. J. Impact Eng. 2023;180:104640. doi: 10.1016/j.ijimpeng.2023.104640.
+[
+DOI
+] [
+Google Scholar
+]
+6.
+Chen L.-Y., Liang S.-X., Liu Y., Zhang L.-C. Additive manufacturing of metallic lattice structures: Unconstrained design, accurate fabrication, fascinated performances, and challenges. Mater. Sci. Eng. R Rep. 2021;146:100648. doi: 10.1016/j.mser.2021.100648.
+[
+DOI
+] [
+Google Scholar
+]
+7.
+Zhang X.Z., Leary M., Tang H.P., Song T., Qian M. Selective electron beam manufactured Ti-6Al-4V lattice structures for orthopedic implant applications: Current status and outstanding challenges. Curr. Opin. Solid State Mater. Sci. 2018;22:75–99. doi: 10.1016/j.cossms.2018.05.002.
+[
+DOI
+] [
+Google Scholar
+]
+8.
+Sajjad U., Rehman T.-U., Ali M., Park C.W., Yan W.-M. Manufacturing and potential applications of lattice structures in thermal systems: A comprehensive review of recent advances. Int. J. Heat Mass Transf. 2022;198:123352. doi: 10.1016/j.ijheatmasstransfer.2022.123352.
+[
+DOI
+] [
+Google Scholar
+]
+9.
+Benedetti M., Plessis A.D., Ritchie R.O., Dallago M., Razavi N., Berto F. Architected cellular materials: A review on their mechanical properties towards fatigue-tolerant design and fabrication. Mater. Sci. Eng. R Rep. 2021;144:100606. doi: 10.1016/j.mser.2021.100606.
+[
+DOI
+] [
+Google Scholar
+]
+10.
+Korkmaz M.E., Gupta M.K., Robak G., Moj K., Krolczyk G.M., Kuntoğlu M. Development of lattice structure with selective laser melting process: A state of the art on properties, future trends and challenges. J. Manuf. Process. 2022;81:1040–1063. doi: 10.1016/j.jmapro.2022.07.051.
+[
+DOI
+] [
+Google Scholar
+]
+11.
+Yánez A., Herrera A., Martel O., Monopoli D., Afonso H. Compressive behaviour of gyroid lattice structures for human cancellous bone implant applications. Mater. Sci. Eng. C. 2016;68:445–448. doi: 10.1016/j.msec.2016.06.016.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+Guo L., Naghavi S.A., Wang Z., Varma S.N., Han Z., Yao Z., Wang L., Wang L., Liu C. On the design evolution of hip implants: A review. Mater. Des. 2022;216:110552. doi: 10.1016/j.matdes.2022.110552.
+[
+DOI
+] [
+Google Scholar
+]
+13.
+Ramos H., Santiago R., Soe S., Theobald P., Alves M. Response of gyroid lattice structures to impact loads. Int. J. Impact Eng. 2022;164:104202. doi: 10.1016/j.ijimpeng.2022.104202.
+[
+DOI
+] [
+Google Scholar
+]
+14.
+Ghidini T., Grasso M., Gumpinger J., Makaya A., Colosimo B.M. Additive manufacturing in the new space economy: Current achievements and future perspectives. Prog. Aerosp. Sci. 2023;142:100959. doi: 10.1016/j.paerosci.2023.100959.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Pan C., Han Y., Lu J. Design and optimization of lattice structures: A review. Appl. Sci. 2020;10:6374.  doi: 10.3390/app10186374.
+[
+DOI
+] [
+Google Scholar
+]
+16.
+Almesmari A., Sheikh-Ahmad J., Jarrar F., Bojanampati S. Optimizing the specific mechanical properties of lattice structures fabricated by material extrusion additive manufacturing. J. Mater. Res. Technol. 2023;22:1821–1838. doi: 10.1016/j.jmrt.2022.12.024.
+[
+DOI
+] [
+Google Scholar
+]
+17.
+Pelegatti M., Scalzo F., Sordetti F., Vaglio E., Magnan M., Totis G., Sortino M., Benasciutti D., Lanzutti A., De Bona F., et al.  Low cycle fatigue behaviour of cellular materials: Experimental comparative study of strut-based and gyroid structures made of additively manufactured 316L steel. Int. J. Fatigue. 2024;178:108024. doi: 10.1016/j.ijfatigue.2023.108024.
+[
+DOI
+] [
+Google Scholar
+]
+18.
+Zhang C., Zheng H., Yang L., Li Y., Jin J., Cao W., Yan C., Shi Y. Mechanical responses of sheet-based gyroid-type triply periodic minimal surface lattice structures fabricated using selective laser melting. Mater. Des. 2022;214:110407. doi: 10.1016/j.matdes.2022.110407.
+[
+DOI
+] [
+Google Scholar
+]
+19.
+Sharma D., Hiremath S.S. Experimental and FEM study on the in-plane and out-plane loaded reversible dual-material bio-inspired lattice structures with improved energy absorption performance. Compos. Struct. 2023;303:116353. doi: 10.1016/j.compstruct.2022.116353.
+[
+DOI
+] [
+Google Scholar
+]
+20.
+Khiavi S.G., Sadeghi B.M., Divandari M. Effect of topology on strength and energy absorption of PA12 non-auxetic strut-based lattice structures. J. Mater. Res. Technol. 2022;21:1595–1613. doi: 10.1016/j.jmrt.2022.09.116.
+[
+DOI
+] [
+Google Scholar
+]
+21.
+Palaniyappan S., Veeman D., Sivakumar N.K., Natrayan L. Development and optimization of lattice structure on the walnut shell reinforced PLA composite for the tensile strength and dimensional error properties. Structures. 2022;45:163–178. doi: 10.1016/j.istruc.2022.09.023.
+[
+DOI
+] [
+Google Scholar
+]
+22.
+Förster W., Pucklitzsch T., Dietrich D., Nickel D. Mechanical performance of hexagonal close-packed hollow sphere infill structures with shared walls under compression load. Addit. Manuf. 2022;59:103135. doi: 10.1016/j.addma.2022.103135.
+[
+DOI
+] [
+Google Scholar
+]
+23.
+Xu Z., Medori E., Sarasini F., Razavi N. Quasi-static behavior of 3D printed lattice structures of various scales. Procedia Struct. Integr. 2021;33:578–585. doi: 10.1016/j.prostr.2021.10.064.
+[
+DOI
+] [
+Google Scholar
+]
+24.
+Dong G., Zhao Y.F. Numerical and experimental investigation of the joint stiffness in lattice structures fabricated by additive manufacturing. Int. J. Mech. Sci. 2018;148:475–485. doi: 10.1016/j.ijmecsci.2018.09.014.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Tao Y., Li P., Zhang H., Shi S.Q., Zhang J., Yin Q. Compression and flexural properties of rigid polyurethane foam composites reinforced with 3D-printed polylactic acid lattice structures. Compos. Struct. 2022;279:114866. doi: 10.1016/j.compstruct.2021.114866.
+[
+DOI
+] [
+Google Scholar
+]
+26.
+Dwivedi K., Joshi S., Nair R., Sapre M.S., Jatti V. Optimizing 3D printed diamond lattice structure and investigating the influence of process parameters on their mechanical integrity using nature-inspired machine learning algorithms. Mater. Today Commun. 2024;38:108233. doi: 10.1016/j.mtcomm.2024.108233.
+[
+DOI
+] [
+Google Scholar
+]
+27.
+Mathiazhagan N., Palaniyappan S., Sivakumar N.K. Effect of fused filament fabrication parameters on crashworthiness studies of hydroxyapatite particle reinforced PLA composite thin-walled tubes. J. Mech. Behav. Biomed. Mater. 2023;138:105611.  doi: 10.1016/j.jmbbm.2022.105611.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+nTop  nTop|Computational Design Software.  [(accessed on 1 April 2025)].  Available online:
+https://www.ntop.com/
+29.
+Prusa Research  Original Prusa 3D Printers Sold Directly by Josef Prusa.  [(accessed on 1 April 2025)].  Available online:
+https://www.prusa3d.com/es/
+30.
+Prusa Research  PrusaSlicer.  [(accessed on 1 April 2025)].  Available online:
+https://www.prusa3d.com/page/prusaslicer_424/
+31.
+4D-Lab Colombia  Filamentos Para Impresora 3D con Envío Gratis!  [(accessed on 1 April 2025)].  Available online:
+https://4dlab.co/
+32.
+Standard Test Method for Compressive Properties of Rigid Cellular Plastics. ASTM International; West Conshohocken, PA, USA: 2023.
+[
+Google Scholar
+]
+33.
+Milleret A., Laitinen V., Ullakko K., Fenineche N., Attallah M.M. Laser powder bed fusion of (14 M) Ni-Mn-Ga magnetic shape memory alloy lattices. Addit. Manuf. 2022;60:103231. doi: 10.1016/j.addma.2022.103231.
+[
+DOI
+] [
+Google Scholar
+]
+34.
+Choudhry N.K., Panda B., Kumar S. In-plane energy absorption characteristics of a modified re-entrant auxetic structure fabricated via 3D printing. Compos. Part B Eng. 2022;228:109437. doi: 10.1016/j.compositesb.2021.109437.
+[
+DOI
+] [
+Google Scholar
+]
+35.
+Etemadi E., Zhang M., Li K., Bashtani M., Ho M.M.P., Tahir D., Hu H. Load-bearing characteristics of 3D auxetic structures made with carbon fiber reinforced polymer composite. Compos. Struct. 2023;319:117206. doi: 10.1016/j.compstruct.2023.117206.
+[
+DOI
+] [
+Google Scholar
+]
+36.
+Rehman M., Wang Y., Ishfaq K., Mushtaq R.T., Alkahtani M. A novel methodology for developing dense and porous implants on single generic optimized setting for excellent bio-mechanical characteristics. J. Mater. Res. Technol. 2024;33:2593–2611. doi: 10.1016/j.jmrt.2024.09.209.
+[
+DOI
+] [
+Google Scholar
+]
+37.
+Xiao Y., Wu Q.W., Liu Y., Wang Y.J., Long H., Hu H.L. Optimization design of crashworthiness of polyurethane foam filled Origami thin wall square tube based on an surrogate model. Structures. 2024;65:106713. doi: 10.1016/j.istruc.2024.106713.
+[
+DOI
+] [
+Google Scholar
+]
+38.
+Korshunova N., Alaimo G., Hosseini S.B., Carraturo M., Reali A., Niiranen J., Auricchio F., Rank E., Kollmannsberger S. Image-based numerical characterization and experimental validation of tensile behavior of octet-truss lattice structures. Addit. Manuf. 2021;41:101949. doi: 10.1016/j.addma.2021.101949.
+[
+DOI
+] [
+Google Scholar
+]
+39.
+Li P., Ma Y.E., Sun W., Qian X., Zhang W., Wang Z. Mechanical behaviors and failure modes of additive manufactured Ti6Al4V lattice structures under compressive load. Thin-Walled Struct. 2022;180:109778. doi: 10.1016/j.tws.2022.109778.
+[
+DOI
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+The original contributions presented in the study are included in the article, further inquiries can be directed to the corresponding author.
+Articles from Polymers are provided here courtesy of
+Multidisciplinary Digital Publishing Institute  (MDPI)
+ACTIONS
+View on publisher site
+PDF (2.4 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Follow NCBI
+NCBI on X (formerly known as Twitter)
+NCBI on Facebook
+NCBI on LinkedIn
+NCBI on GitHub
+NCBI RSS feed
+Connect with NLM
+NLM on X (formerly known as Twitter)
+NLM on Facebook
+NLM on YouTube
+National Library of Medicine
+8600 Rockville Pike
+Bethesda, MD 20894
+Web Policies
+FOIA
+HHS Vulnerability Disclosure
+Help
+Accessibility
+Careers
+NLM
+NIH
+HHS
+USA.gov
+Back to Top

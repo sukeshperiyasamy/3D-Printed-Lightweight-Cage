@@ -1,0 +1,1157 @@
+--- PAGE 1 ---
+Energy dissipation of 3D-printed TPMS lattices under cyclic loading
+Yuheng Wan a
+ , Na Qiu a,*, Mingwei Xiao a
+ , Yanan Xu b,c, Jianguang Fang b,*
+a School of Mechanical and Electrical Engineering, Hainan University, Haikou, 570228, China
+b School of Civil and Environmental Engineering, University of Technology Sydney, Sydney, NSW 2007, Australia
+c School of Aerospace, Mechanical and Mechatronic Engineering, The University of Sydney, Sydney, NSW 2006, Australia
+ARTICLE INFO
+Keywords:
+Triply periodic minimal surface
+Energy dissipation
+Deformation recoverability
+Cyclic loading
+Finite element method
+Fused deposition modeling
+ABSTRACT
+Triply periodic minimal surface (TPMS) lattice structures have been widely studied for their uniform stress 
+distribution and excellent energy absorption characteristics. However, limited studies have focused on the energy 
+dissipation of TPMS lattices under cyclic loading. In this study, the energy dissipation and deformation recov-
+erability of four TPMS lattices under cyclic loading were tested, e.g. the Primitive (P), Gyroid (G), Diamond (D), 
+and I-Wrapped Package (I-WP) lattices. These four TPMS lattices were fabricated using thermoplastic poly-
+urethanes (TPUs) by fused deposition modeling (FDM). The energy dissipation and deformation recoverability of 
+different compressive strains, resting time, architectures, and relative densities of four TPMS configurations were 
+also investigated. The results indicated that all four TPMS lattices can withstand >20 consecutive cycles of 
+loading, and their specific energy dissipation and deformation recovery ratio were demonstrated to remain at a 
+stable level (about 30 % and 90 % of the initial one, respectively), even under large compressive strains. When 
+considering the resting time for two cycles, with an increase in resting time, the specific energy dissipation of the 
+P lattice remained above 65 % of the initial one, and the deformation recovery became more pronounced. Among 
+the four TPMS configurations, the D lattice has the strongest energy dissipation capability due to its excellent 
+stress-carrying ability, while the I-WP lattice has the strongest deformation recoverability due to its uniform 
+strain distribution. And the deformation recoverability and energy dissipation capability of four TPMS lattices 
+are stronger than those of the solid material. More importantly, it was found that the TPMS lattices with a low 
+relative density exhibited a stronger deformation recoverability, while those with a high relative density gained a 
+stronger energy dissipation capability.
+1. Introduction
+Engineering structures may often be subjected to cyclic or recurring 
+loading [1,2]. For instance, as depicted in Fig. 1, helmets and insoles are 
+designed to afford repeated protection to the human body throughout 
+their operational lifespan. Similarly, landing gears in aerospace appli-
+cations must endure multiple impact events and effectively dissipate 
+energy across numerous missions [3]. Analogously, suction caissons for 
+wind turbines need to resist the enormous loads induced by wind and 
+wave forces to keep them firmly anchored to the seabed [4]. Conse-
+quently, mechanical response under cyclic loading has aroused sus-
+tained attention from researchers [5,6] and extensive studies have been 
+conducted on new materials and novel structures [7].
+Additive manufacturing (AM) has the advantages of material savings 
+[12], design freedom, and ease of repair [13], which allows the fabri-
+cation of complex structures such as triply periodic minimal surface 
+(TPMS) lattices [14,15]. Lal et al. [16] fabricated P, G, and D structures 
+of short glass fiber reinforced polyamide, and the microscopic images 
+showed that the samples were in excellent agreement with the model, 
+and no significant macroscopic defects were detected. Feng et al. [17] 
+prepared G and D structures with uniform and gradient properties. The 
+fabrication defects of the structures were reduced by exploring the 
+printing parameters. The above studies proved that AM can fabricate 
+complex TPMS structures with sufficient accuracy.
+Porous structures are considered to have a diversity of potential 
+applications in the field of energy absorption due to their light weight 
+and excellent energy absorption efficiency [18–21]. Among them, TPMS 
+structures have attracted great interest concerning their uniform stress 
+distribution and excellent energy absorption [22–24]. Wan et al. [25] 
+investigated the axial crushing behavior of square tubes filled with three 
+TPMS lattices (D, G, and P). The results showed that the energy ab-
+sorption of the TPMS-filled tubes with hybrid design of D and G had at 
+* Corresponding authors.
+E-mail addresses: nnaqiu@163.com (N. Qiu), Jianguang.Fang@uts.edu.au (J. Fang). 
+Contents lists available at ScienceDirect
+International Journal of Mechanical Sciences
+journal homepage: www.elsevier.com/locate/ijmecsci
+https://doi.org/10.1016/j.ijmecsci.2025.110245
+Received 24 April 2024; Received in revised form 16 February 2025; Accepted 7 April 2025  
+International Journal of Mechanical Sciences 294 (2025) 110245 
+Available online 8 April 2025 
+0020-7403/© 2025 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ). 
+--- PAGE 2 ---
+least 16.3 % higher compared with other hybrid designs. Song et al. [26] 
+investigated the mechanical properties of TPMS-based (P, G, and D) 
+interpenetrating phase composites (IPCs). The experimental results 
+showed that G-IPC exhibited the highest strength and D-IPC exhibited 
+the best energy absorption performance. Ma et al. [27] investigated the 
+effect of amplitude factor on the mechanical properties of G structure. 
+The results showed that the yield strength and plateau stress at an 
+amplitude of 1.6 were approximately 1.5 times and 1.33 times that of 
+0.4. Novak et al. [28] investigated the high strain rate mechanical 
+properties of TPMS structures (P, G, D, and I-WP) at higher strain rates 
+between 1250 to 35,000 s 1, which were not reached in the current 
+tests, using a validated computational model. It was found that the D and 
+I-WP structures exhibited the highest strain rate hardening factors of >5. 
+The vast majority of current research has focused on the performance of 
+TPMS structures under single quasi-static compression.
+However, energy dissipation of TPMS structures under cyclic loading 
+has been under-studied [29]. According to Higuera et al. [30], the me-
+chanical properties and energy absorption capabilities of G structure 
+were investigated in a quasi-static compression test. It was observed in 
+the experiments that G structure almost completely recovered its initial 
+shape after removal of the load. Keshavarzan et al. [31] found that P 
+exhibited higher cyclic compressive strength and can withstand a larger 
+number of cycles before failure than the G structure. Prajapati et al. [32] 
+studied the uniaxial cyclic compression performance of a foam-filled 
+closed-cell P lattice structure and found that a smaller cell size can 
+lead to better stiffness and energy dissipation properties. However, the 
+deformation recoverability and mechanical degradation of TPMS lat-
+tices under multiple cycles of loading have not been explored quanti-
+tatively in the existing studies. Moreover, the underlying mechanism of 
+energy dissipation for different TPMS configurations needs to be further 
+analyzed.
+While these abovementioned studies largely focused on the energy 
+absorption under quasi-static and dynamic (high strain rate) load, there 
+have been relatively few studies concerning the energy absorption of 
+TPMS structures under cyclic loading conditions. The current study fo-
+cuses on cyclic loading under large deformation; therefore, it is a new 
+topic and is worthy of investigation. In this study, the cyclic loading 
+performance of TPMS lattices was investigated in terms of compressive 
+strains, architectures, relative densities, and resting time. The energy 
+dissipation and recoverability mechanism of TPMS lattices under these 
+different loading scenarios were also explored. The remainder of this 
+paper is organized as follows. In Section 2, the design, fabrication, and 
+testing methods for TPMS lattices are presented and the FE (Finite 
+Element) method is described in detail. In Section 3, the energy dissi-
+pation mechanism and deformation recoverability of the TPMS lattice 
+are investigated. Finally, the conclusions drawn from this study are 
+given in Section 4.
+2. Design and experiments
+In this section, the design methodology of computer-aided design 
+(CAD) and FE model is given. In addition, the simulation and the 
+experimental procedures are described in detail.
+2.1. CAD modeling
+The use of functions created by level-set approximation techniques to 
+define TPMS is now a common practice [33]. The functions contain 
+several simple trigonometric functions that approximately express the 
+periodic minimal surface [34]. These parametrically controlled minimal 
+surfaces and divided the space into multiple intertwined volumes with a 
+high degree of user customization and complexity [35]. As commonly 
+used TPMS configurations, P, G, D, and I-WP surfaces were investigated 
+in this study, and their one cubic unit cell can be developed by utilizing 
+the following level-set equations [36]: 
+P : cos(X)+ cos(Y)+ cos(Z)= c, (1a) 
+G : sin(X)cos(Y)+ sin(Z)cos(X)+ sin(Y)cos(Z)= c, (1b) 
+D : cos(X)cos(Y)cos(Z) sin(X)sin(Y)sin(Z)= c, (1c) 
+I  WP : 2[cos(X)cos(Y)+ cos(Y)cos(Z)+ cos(Z)cos(X)]
+ [cos(2X)+ cos(2Y)+ cos(2Z)]= c, (1d) 
+where X = 2kπ l x, Y = 2kπ l y, Z = 2kπ l z with k representing the number of 
+unit cells in the x-, y- and z-directions and l denoting the dimensions of 
+the cube, while c controlling the offset of the surface within the cube.
+Two minimal surfaces can be obtained within the cube by controlling 
+the value of c, which forms a closed region, i.e., the solid of the TPMS 
+structure [37]. The concept of relative density is introduced to visually 
+characterize the volume of TPMS lattices. Relative density (ρ) is defined 
+by the following equation [38]: 
+ρ= VTPMS
+Vcube
+, (2) 
+where VTPMS is the volume of the TPMS lattice and Vcube is the volume of 
+the cube. Accordingly, relative density can be controlled by changing 
+the c value. Moreover, k affects the stress of the TPMS lattice due to the 
+boundary effects of the structure. According to Yet al [39], it was suf-
+ficient to study the mechanical properties when k ≥ 4. Considering the 
+manufacturing accuracy, the design parameters for this study are k = 5 
+and l = 30, which means that the designed samples have a dimension of 
+30 mm × 30 mm × 30 mm with 5 × 5 × 5 unit cells as depicted in Fig. 2
+(a). A relative density of 30 % was designed for the G, D, and I-WP 
+lattices, and three relative densities (20 %, 30 %, and 40 %) were 
+designed for the P lattice. The CAD models were generated by executing 
+MATLAB code and stored as stereolithography (STL) files, which are the 
+source files used to fabricate and generate FE models. The c values used 
+for the four TPMS lattices are listed in Table 1, and the CAD and FE 
+models are shown in Fig. 2(b) and 2(c).
+In addition, solid material is designed as a control group for the 
+TPMS lattice. The compression samples are cylindrical specimens (17.8 
+Fig. 1. Practical applications that may be subjected to cyclic loading, including 
+helmet and insole for human body protection [8,9], landing gear in aerospace 
+engineering [10,11], and caisson in construction engineering [4].
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+2 
+--- PAGE 3 ---
+mm in diameter; 25 mm in height) conforming to BS ISO 7743: 2017 
+Type B standard [40].
+2.2. Experimental procedure
+In this section, the materials and processes required for sample 
+preparation are described in detail and the experimental setup is given.
+2.2.1. Material and FDM procedure
+Thermoplastic polyurethanes (TPUs) are applied in a variety of 
+automotive, electronic, and architectural applications due to their high 
+Fig. 2. The design of the TPMS lattice: (a) The design dimension of the P lattice. (b) CAD models and fabricated samples of four TPMS lattices. The overall dimension 
+of the TPMS lattice is 30 mm × 30 mm × 30 mm with a 5 × 5 × 5 arrangement. The P lattice was designed with relative densities of 20 %, 30 %, and 40 %, and the 
+actual fabricated relative densities were 22.85 %, 33.02 %, and 41.21 %. The G, D, and I-WP lattices were designed with a relative density of 30 %, and the actual 
+fabricated relative densities were 34.66 %, 41.30 %, and 37.70 %, respectively. (c) FE models of four TPMS lattices.
+Table 1 
+c values used for four TPMS lattices at three relative densities.
+TPMS P G D I-WP
+ρ ( %) 20 30 40 30 30 30
+c 0.350 0.525 0.699 0.461 0.257 1.129
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+3 
+--- PAGE 4 ---
+toughness, durability, and flexibility [41]. TPUs are randomly 
+segmented copolymers composed of hard and soft chains segments [42]. 
+This segmentation property allows TPUs to be used in a wide variety of 
+property combinations by varying the molecular weight, ratio, and 
+chemical type of hard and soft chains segments [43]. The hard chain 
+segments provide high modulus, stiffness, and tear strength, while the 
+soft chain segments provide high flexibility at room temperature [44]. 
+Scetta et al. [45] conducted a study on the ability of TPUs to operate 
+under multiple cyclic loads, confirming their excellent toughness and 
+con cyclic fatigue.
+The CR-TPU (Creality, China) wire was selected, and the FDM 
+technique was executed to fabricate samples with the JG Maker A6 (JG 
+Aurora, China) printer. Creality Slicer (Creality, China) was applied to 
+establish print settings and slice the STL files for printing. Specifically, 
+the CAD model was sliced into multiple equal-thickness layers in the 
+software, and the print routine for each layer was planned. The printer 
+melted the TPUs by heating a heater block to a specified temperature 
+and extruded it according to the print routine, leaving the TPUs to cool 
+down to form the final sample. To avoid the influence of printing pa-
+rameters on the mechanical properties of the samples, all fabrication 
+processes were carried out at room temperature (26 ◦C) with the same 
+printing parameters, as shown in Table 2.
+2.2.2. Experiment condition
+The cyclic loading tests were performed using an Instron 3369 uni-
+versal testing machine (Instron, USA), as shown in Fig. 3. The experi-
+mental procedure was as follows. Step 1: a preload force of 3 N was 
+applied to the sample before the 1st loading. The position of the upper 
+plate at this moment was set as a zero displacement point by the ma-
+chine’s displacement transducer. Step 2: the upper plate was set to move 
+down to the specified position at a constant loading speed of 20 mm/ 
+min, and then immediately returned to the zero displacement point at 
+the same loading speed. The whole process was controlled by a program 
+supplied by Instron. Step 3: repeat Step 2 (note that there was no need to 
+apply a preload force to the sample or to re-record the zero displacement 
+point). The force-displacement data during loading-unloading were 
+recorded by the machine’s load and displacement transducers. It is 
+worth noting that TPUs are highly sensitive to both rate dependence 
+[46] and temperature dependence [47]. Therefore, all tests were per-
+formed at room temperature (26 ◦C) and a constant loading rate was 
+applied. The FDM-built samples are highly anisotropic [48], so the 
+compression direction for all tests was parallel to the building direction.
+2.3. Finite element method
+The FEM was used to simulate the mechanical behavior of TPMS 
+lattices and to obtain the stress-strain curves, which facilitated the 
+analysis of the energy absorption and deformation mechanisms [49]. To 
+balance the computational efficiency and accuracy, the voxel model was 
+used [50]. In this study, an 8-node hexahedral finite element (C3D8R) 
+with reduced integration was used to generate a voxel model, as shown 
+Table 2 
+Printing parameters for all the TPMS lattices with TPUs filament using FDM.
+Nozzle 
+diameter
+Print 
+speed
+Bed 
+temperature
+Extruder 
+temperature
+Layer 
+height
+0.4 mm 30 mm/s 50 ◦C 210 ◦C 0.2 mm
+Fig. 3. Experimental setup. The cyclic loading test was performed on an Instron 3369 universal testing machine, with a controlled upper plate moving at a constant 
+rate of 20mm/min.
+Table 3 
+Viscoelasticity Prony series [51].
+gi (MPa) τi (s)
+1 0.196 1.27E-03
+2 0.129 8.30E-02
+3 7.67E-02 0.894
+4 6.03E-02 6.51
+5 7.10E-02 54.6
+Fig. 4. Normalized uniaxial stress relaxation data, with Prony series curve fit.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+4 
+--- PAGE 5 ---
+in Fig. 2(c). This FE model was generated by executing the MATLAB 
+code. In addition, the FE analysis was performed using ABAQUS/Explicit 
+solver, and the general contact algorithm was defined, which included 
+all entities in the model. In addition to any other boundary con-
+ditions/interactions defined in the simulation, the normal and tangen-
+tial contact property was defined as “hard” contact and frictionless, 
+respectively.
+The time-dependent, softening, and viscous behavior of TPUs were 
+found to be the leading causes of hysteresis [44]. For this reason, the 
+generalized Maxwell model (Prony series) was chosen in this study to 
+describe the viscoelastic behavior of the tested materials. The Prony 
+series in Table 3 was derived from Robinson et al. [51], where gi is the 
+bulk modulus, ki is the shear modulus, and τi is a relaxation time. It 
+should be noted that ki = 0, (i = 1, …, 5). It can be observed that the 
+Prony series was calibrated closely to the stress relaxation experimental 
+data, as shown in Fig. 4. In addition, the Young’s modulus is 18.2 MPa 
+and Poisson’s ratio is 0.475, also cited from Robinson et al. [51].
+The FE model was constrained between two rigid plates with a 
+constant velocity of 0.5 mm/s for the upper rigid plate and fixed for the 
+lower rigid plate. During the simulation, the upper rigid plate was dis-
+placed downward by 18 mm (corresponding to 60 % of the samples’ 
+height) and then returned. Furthermore, a series of convergence studies 
+were conducted to minimize the effect of mesh size on the computa-
+tional results, as shown in Fig. 5. It should be noted that a small number 
+of meshes failed to capture the features of the model, resulting in the 
+structure being subjected to low loads, e.g., P and D lattices with a mesh 
+size of 0.3 mm. A mesh size of 0.25 mm (about 4300 elements per unit 
+cell) was found to be sufficient according to Afshar et al. [52] and 
+Kadkhodapour et al. [53]. However, due to the structural complexity of 
+the D lattice, additional elements were required. Meanwhile, for the 
+fairness of the comparison, a mesh size of 0.2 mm (8100 elements per 
+unit cell) was adopted for all four lattices.
+3. Experimental results and discussion
+In this section, the energy dissipation mechanism and deformation 
+recoverability of the TPMS lattice were investigated in terms of 
+compressive strains, architectures, resting times, and relative densities.
+3.1. Assessment of sample fabrication
+Replicate samples were prepared for each set of tests and their 
+Fig. 5. Nominal stress-strain curves for convergence analysis of (a) P, (b) G, (c) D, and (d) I-WP lattices. The mesh size was considered converged at 0.2 mm.
+Table 4 
+Height, nominal cross-sectional area, designed mass, and actual mass of the 
+TPMS lattices and solid material.
+TPMS Height 
+(mm)
+Nominal cross-section 
+area (mm2)
+Designed mass 
+(g)
+Actual mass 
+(g)
+P 30.08 
+(±0.14)
+889 (±8) 8.21 8.92 
+(±0.15)
+G 29.99 
+(±0.07)
+904 (±2) 8.21 9.52 
+(±0.31)
+D 30.05 
+(±0.15)
+898 (±7) 8.21 11.27 
+(±0.34)
+I-WP 30.00 
+(±0.12)
+893 (±3) 8.21 10.24 
+(±0.10)
+Solid 25.13 
+(±0.01)
+256 (±1) 7.66 7.89 (±
+0.04)
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+5 
+--- PAGE 6 ---
+height, nominal cross-sectional area, and mass were measured as shown 
+in Table 4. It was observed that the height and nominal cross-sectional 
+area of the samples closely matched the design dimensions. However, 
+the designed mass showed a comparatively large deviation. To explore 
+the reasons for the mass deviation, the surface and internal morphology 
+of the samples were captured using an electron microscope, as shown in 
+Fig. 6. It was observed that FDM could capture the morphological fea-
+tures of the CAD model, as shown in Fig. 6(a). Furthermore, filamentous 
+linkages were observed within the pores of the sample upon closer in-
+spection, as shown in Fig. 6(b). Due to the residual pressure in the 
+heating block and the high viscosity of the TPUs, the TPUs continue to 
+flow out of the head as the nozzle moves [54]. The same phenomenon 
+was observed in the studies of Ali et al. [54] and Shin et al. [55].
+To validate the repeatability of the test results, three replicate sam-
+ples were fabricated and tested under a single loading-unloading cycle at 
+a compressive strain of 0.6. The nominal stress-strain curves are shown 
+in Fig. 7. Here, the nominal stress was obtained by dividing the force by 
+the nominal cross-sectional area of the sample, and the nominal strain 
+was calculated by dividing the displacement by the initial height of the 
+sample [56]. Meanwhile, the samples were labeled with “structural 
+abbreviation + relative density”. For example, the D lattice with a 
+designed relative density of 30 % is denoted as D30. A high degree of 
+consistency was observed in nominal stress-strain curves for the three 
+repeating tests, which demonstrated that the additively manufactured 
+samples can obtain highly reproducible testing results.
+3.2. Performance indicators
+In this study, twenty cycles of loading were performed for each test, 
+and the nominal stress-strain curves obtained can be accessed in 
+Appendix A. A typical cyclic loading behavior is shown in Fig. 8. During 
+each cycle, the stress increased gradually during loading and decreased 
+sharply at the instant of unloading. The unloading path did not return 
+along the loading path, eventually leading to a residual strain. Residual 
+strain comprised permanent plastic strain and viscous strain (also known 
+as creep), in which viscous strain disappeared over time [57]. The 
+unloading path was inconsistent with the loading path due to the viscous 
+strain during unloading, resulting in hysteresis. According to previous 
+studies, the viscoelasticity of TPUs stemed from the inter-molecular 
+interaction between hard chain segments based on hydrogen bonding 
+[58]. According to Qi et al. [44], the hard and soft chain segments in 
+TPUs evolved with deformation and resulted in hysteresis and cyclic 
+softening. Furthermore, the stress decreased significantly from the 2nd 
+cyclic loading, and the hysteresis gradually weakened from the 2nd to 
+20th cycles before stabilizing. This phenomenon is known as softening 
+behavior, also known as the “Mullins effect” [59].
+It was observed that most of the external input energy was converted 
+into strain energy within the structure during the loading process. 
+Whereas, during the unloading process, the hysteresis resulted in the 
+strain energy not being fully released in a short period, and the unre-
+leased strain energy represented the dissipated energy [60]. At the end 
+of a cycle, the instantaneous elastic strain was immediately released, 
+while the viscous strain was gradually released. At the beginning of the 
+next cycle, the strain energy was stored again, providing the possibility 
+of repeated energy absorption.
+Previous studies showed that loading conditions [61] and structural 
+designs [62] had significant impacts on hysteresis. In this study, the 
+effects of compressive strains (CS), architectures, resting times (T), and 
+relative densities (RD) on hysteresis were investigated. It should be 
+noted that compressive strain refers to the maximum loaded strain in the 
+Fig. 6. (a) Surface morphology of P and G lattices. Images obtained using an electron microscope showed that the FDM captured the morphological features of the 
+CAD model. (b) Internal morphology of four TPMS lattices. The presence of filamentary linkages in the pores of the samples was most pronounced for the D lattice 
+and least affected for the P lattice.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+6 
+--- PAGE 7 ---
+test, e.g. CS = 0.6 means that the maximum loaded strain in the test is 
+0.6. Resting time refers to the interval between two successive cycles, e. 
+g. T = 10 min means that the next cycle starts 10 min after the end of the 
+current cycle. Similarly, RD = 30 % indicated that the sample was 
+designed with a relative density of 30 %.
+The evaluation indicators include the total energy (WT), dissipated 
+energy (WD), specific energy dissipation (SED), normalized SED, dissi-
+pated energy ratio (UD), residual strain (εr), and deformation recovery 
+ratio (R). The total energy can be obtained by calculating the area under 
+a nominal stress-strain curve during loading [63], and dissipated energy 
+is defined as the area contained within the stabilized hysteresis loop 
+[64], as shown in Fig. 5(c). Further, the specific energy dissipation is 
+defined as the dissipated energy per unit mass [65], which is obtained by 
+Eq. (3): 
+SED = WD⋅Vcube
+m , (3) 
+where m is the mass and Vcube is the volume of the cube. And the 
+normalized SED is obtained by Eq. (4): 
+Normalized SED = SEDi
+SED1
+× 100%, i = 1, 2, …, 20, (4) 
+where, SED1 is the SED value of the 1st cycle, i represents the number of 
+the cycle. The ratio of the dissipated energy to the total energy is 
+referred to as the dissipated energy ratio [66] and is obtained by Eq. (5): 
+UD = WD
+WT
+× 100%. (5) 
+The deformation recovery ratio is used to quantify the deformation 
+recoverability of the sample [67] and is obtained by Eq. (6): 
+R =(1  εr)× 100%. (6) 
+Fig. 7. Nominal stress-strain curves obtained from three repeat tests for (a) P, (b) G, (c) D, and (d) I-WP lattices at a relative density of 30 %. The three curves 
+matched very well. The data reflected the reproducible manufacturing of the samples and the reliability of the test data.
+Fig. 8. Nominal stress-strain curves under twenty cycles of loading. During 
+each cycle, the stress increased gradually during loading and decreased sharply 
+at the start of unloading. The unloading did not return along the loading path, 
+eventually leaving residual strain.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+7 
+--- PAGE 8 ---
+3.3. Effect of compressive strain
+To investigate the effect of compressive strain on hysteresis, twenty 
+cyclic loading tests were performed when CS varied from 0.1 to 0.6 with 
+T = 0 min and RD = 30 % for the D lattice. The nominal stress-strain 
+curves are shown in Appendix A.1. It was observed in Fig. 9 that 
+compressive strain had a significant effect on cyclic loading behavior. 
+Hysteresis and Mullins effects were reduced in the lattices at small 
+compressive strain (CS = 0.1) compared to large compressive strain (CS 
+= 0.6). The quantitative analysis is presented as follows.
+The deformation recovery ratio (R) of D30 at six compressive strains 
+was calculated, as shown in Fig. 10(a). It was observed that the 
+Fig. 9. Nominal stress-strain curves at compressive strains of (a) 0.1 and (b) 0.6 in cyclic loading tests. The hysteresis and Mullins effect occurring at small 
+compressive strain are attenuated in the lattices compared to large compressive strain.
+Fig. 10. (a) Deformation recovery ratio, (b) Specific energy dissipation, and (c) dissipated energy ratio of D30 at six compressive strains. The decreasing trend of the 
+deformation recovery ratio slowed down as the number of cycles increased. The dissipated energy decreased sharply during the 2nd cycle of loading and slowly during 
+the subsequent cycles.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+8 
+--- PAGE 9 ---
+decreasing trend of the deformation recovery ratio slowed down as the 
+number of cycles increased. The lattice exhibited small plastic and 
+viscous strains at small compressive strains, resulting in good defor-
+mation recovery. However, at large compressive strains, the deforma-
+tion recovery ratio of the lattice decreased. This indicated that the 
+degree of deformation of the sheet network within the lattice directly 
+affects its deformation recoverability. It was observed from Table B1 in 
+Appendix B that even under large compressive strain (CS = 0.6), the 
+deformation of D30 recovered to >88 % of the initial height, proving its 
+superior deformation recoverability.
+The specific energy dissipation (SED) of D30 at six compressive 
+strains was obtained, as shown in Fig. 10(b). The dissipated energy 
+decreased sharply during the 2nd cyclic loading and slowly during the 
+subsequent cyclic loading. It was observed that the Mullins effect was 
+evident at large compressive strains and their specific energy dissipation 
+after the Mullins effect was still higher than that of the low compressive 
+strain. Specifically, when compressive strain increased from 0.3 to 0.6, 
+the specific energy dissipation increased almost two times (57.9 J/kg to 
+170.6 J/kg), while the deformation recovery ratio only decreased by 
+5.82 % (94.65 % to 88.83 %), as shown in Tables B1 and B2. These 
+results indicated that the lattice could maintain a high level of defor-
+mation recovery ratio while also achieving a sharp increase in dissipated 
+energy at large compressive strains.
+As shown in Fig. 10(c), the dissipated energy ratio (UD) of D30 at six 
+compressive strains describes the energy dissipation capability of the 
+lattice. It was observed in Table B3 that when CS = 0.6, the dissipated 
+energy ratio of D30 decreased from 57.87 % to 32.60 % as the loading 
+cycles increased from 1 to 20. Similar to the specific energy dissipation, 
+the dissipated energy ratio was greater at large compressive strains. The 
+statement implied that the energy dissipation capability of the lattice 
+Fig. 11. Deformation process of TPMS lattices under cyclic loading, including the 1st and 20th loading-unloading. (a) P30, (b) G30, (c) D30, and (d) IWP30.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+9 
+--- PAGE 10 ---
+was more effectively utilized at large compressive strains.
+Overall, the compressive strain significantly affected the lattice. The 
+lattice maintained high deformation recoverability and energy dissipa-
+tion capability even under large compressive strain, and the Mullins 
+effect was pronounced under such conditions.
+3.4. Effect of architecture
+In this section, twenty cyclic loading tests were conducted on P, G, D, 
+and I-WP lattices at CS = 0.6, T = 0 min, and RD = 30 % to investigate 
+the cyclic loading behavior of various architectures. Meanwhile, the 
+cylindrical sample was tested under the same test conditions. The 
+nominal stress-strain curves are shown in Appendix A.1.
+The deformation process of the four lattices under cyclic loading was 
+recorded, as shown in Fig. 11. It can be observed that all four lattices 
+exhibited a homogeneous deformation mode, and no shear bands or 
+obvious fractures were found during the deformation process. In other 
+words, each layer of unit cells deformed simultaneously in the same way 
+as the neighboring layers. In addition, the deformation process of the 
+20th loading was highly consistent with the 1st loading, demonstrating 
+the ability of the TPMS lattices to withstand cyclic loading stably.
+The deformation recovery ratio (R) of four TPMS lattices under large 
+deformation is shown in Fig. 12(a). Obviously, IWP30 exhibited the 
+strongest deformation recoverability, recovering to 95.63 % and 91.12 
+% of the initial height after the 1st and 20th cyclic loading, respectively, 
+as shown in Table B4. This was followed by G30 and P30 and their 
+deformation recoverability were similar. D30 had the worst deformation 
+recoverability. On the other hand, the deformation recovery ratio of the 
+solid material was 6.76 % lower than that of D30 after the 1st cyclic 
+loading and 10.18 % lower after the 20th cyclic loading. It demonstrated 
+that while the solid material itself had good recoverability, the TPMS 
+lattices could promote deformation recovery and was more pronounced 
+as the number of cycles increased.
+As shown in Fig. 12(b) and Table B5, D30 (636.4 J/kg) exhibited 
+excellent specific energy dissipation (SED), almost twice as much as G30 
+(294.4 J/kg) and IWP30 (254.5 J/kg), and three times as much as P30 
+(165.2 J/kg). In addition, even in the case of continuous large defor-
+mation, the specific energy dissipation of P30 at the 20th cycle was 35.84 
+% of the 1st cycle, which was the highest, while D30 was 26.81 %, which 
+was the lowest.
+It was observed in Fig. 12(c) and Table B5 that D30 attained the 
+largest energy dissipation ratio (UD), varying from 57.87 % to 32.60 % 
+as the loading cycles increased from 1 to 20. At the 20th cycle of loading, 
+the energy dissipation ratios of D30, IWP30, and G30 were similar. On 
+the contrast, P30 exhibited the worst energy dissipation capability.
+In addition, we investigated the repetitive energy dissipation ca-
+pacity under cyclic loading, as depicted in Fig. 12(d) and detailed in 
+Table B6. It was observed that the normalized specific energy dissipation 
+for IWP30, P30, and G30 was closely aligned. Notably, IWP30 exhibited 
+a repeatable energy dissipation of 58 % during the 2nd cycle, with sub-
+sequent cycles stabilizing around 36 %. In contrast, D30 exhibited a 
+lower normalized specific energy dissipation compared to the other 
+three lattices, albeit marginally higher than that of solid material.
+To further investigate the effect of TPMS architecture on cyclic 
+Fig. 12. (a) Deformation recovery ratio, (b) Specific energy dissipation, (c) Dissipated energy ratio, and (d) Normalized specific energy dissipation of D30, G30, D30, 
+IWP30, and solid material. IWP30 exhibited the strongest recovery capability from axial deformation. D30 exhibited excellent specific energy dissipation, almost 
+twice as much as G30 and IWP30, and three times as much as P30.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+10 
+--- PAGE 11 ---
+loading behavior, the 1st loading-unloading process was simulated using 
+FEM. The numerical and experimental stress-strain curves are shown in 
+Fig. 13. The results showed that the initial elastic phase, plateau phase, 
+and residual strain of simulation and experiment were in good agree-
+ment. However, deviations arose in the densification phase. The 
+occurrence of this phenomenon was closely related to the filamentous 
+linkages inside the lattice. The filamentous linkages occurred within the 
+layers of each printed layer, perpendicular to the direction of 
+compression. Therefore, these linkages did not affect the initial me-
+chanical properties of the lattice. However, as the compressive strain 
+increased, the filamentous linkages caused premature closure of the 
+structural holes, resulting in relatively high stress in the densification 
+phase. As a result, the D lattice, which had the largest mass deviation, 
+was the most affected, while the P lattice was the least affected. Overall, 
+the simulation was generally able to predict the mechanical behavior of 
+the lattice, especially in the elastic and plateau phases.
+In addition, the 3D and 2D von Mises stress distributions of the four 
+lattices were obtained by the simulation, as shown in Fig. 14. Generally, 
+all four lattices exhibited a homogeneous deformation mode, i.e., each 
+layer of unit cells deformed simultaneously in the same way as the 
+neighboring layers, which was consistent with the experimental obser-
+vation, as shown in Fig. 11 and Fig. 14(a). Since the lattice is spatially 
+periodic, a vertical cross-section of the lattice was taken for analysis, as 
+shown in Fig. 14(b). The deformation process was slightly different. At a 
+loading strain of 0.4, P30 and IWP30 exhibited "X"-shaped double shear 
+bands with progressive deformation outward from the middle layer, 
+while localized collapse occurred in the upper and lower layers of G30 
+and D30 with progressive deformation toward the middle layer. 
+Furthermore, the von Mises stress distribution showed that the load- 
+carrying capacity of a lattice depended mainly on the axial supports 
+(in the loading direction) in the lattice. Obviously, D30 carried more 
+axial stress and therefore absorbed more energy. G30 and IWP30 
+exhibited a similar "S" shaped network and were able to store more 
+energy under large deformation. In contrast, P30 had larger pores and 
+did not provide an effective network for axial support, resulting in the 
+least amount of energy absorption.
+Based on the analysis in Section 3.2, the deformation recovery ratio 
+was directly affected by compressive strain. In other words, the strain 
+state of the sheet network in TPMS lattices could reflect both viscous and 
+permanent plastic strains to some extent. To this end, the logarithmic 
+strain (LE) distributions of the lattices is shown in Fig. 15. Obviously, 
+deformation recovery of D30 was more difficult due to the presence of 
+more localized large strains in the lattices, both during loading and 
+unloading, as shown in Fig. 15(a). From the 2D LE distributions (Fig. 15
+(b)), the strain of IWP30 was uniformly distributed on both sides of the 
+"S" shape for each unit cell, giving it the strongest deformation recov-
+erability. However, the deformation recoverability was worse for G30 
+and P30 due to the locally large strains presented. Similarly, deforma-
+tion recovery of D30 was more difficult due to the presence of more 
+localized large strains in the lattices.
+Overall, the I-WP lattice had the strongest deformation recover-
+ability due to the uniform strain distribution and D lattice can absorb 
+more energy due to its strongest capability for carrying more axial 
+stresses. Solid material offered commendable deformation recovery and 
+Fig. 13. Experimental and numerical nominal stress-strain curves of (a) P30, (b) G30, (c) D30, and (d) IWP30. The initial elastic phase and residual strain of 
+simulation and experiment were in good agreement. The deviation in the plateau and densification phases was closely related to the filamentous linkages inside the 
+lattice. Overall, the simulation can accurately predict the mechanical behavior of the lattice.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+11 
+--- PAGE 12 ---
+repetitive energy dissipation capabilities. Building upon these attri-
+butes, the mechanical performance of the configuration was further 
+enhanced through TPMS structural design, which was the expected 
+experimental outcome. In addition, considering the continuous damage 
+mechanism in the constitutive model can help to analyze the loading- 
+unloading process of TPMS lattices after the 2nd loading, which can be 
+a topic for future research [68].
+3.5. Effect of resting time
+To investigate the effect of the resting time (T) between successive 
+cycles on the cyclic loading behavior, twenty cyclic loading tests were 
+performed for the P lattice when the resting time varied from 0 to 60 min 
+at RD = 30 %, and CS = 0.6. The nominal stress-strain curves are shown 
+in Appendix A.2.
+The deformation recovery ratio (R) of P30 under large deformation 
+(CS = 0.6) is shown in Fig. 16(a). The results indicated that the defor-
+mation recovery ratio of P30 increased (from 95.23 % - 90.20 % to 98.00 
+% - 94.78 %) when the resting time increased from 0 to 1 min, as shown 
+in Table B7. However, when the resting time increased from 1 to 5, 10, 
+and 60 min, the deformation recovery ratio gradually increased to 98 % - 
+99 %. There was still residual deformation that could not be fully 
+recovered even with a long resting time between loading cycles. This 
+phenomenon coincided with material characteristics of viscous-elastic 
+material TPUs. As mentioned in Section 3.2, when TPMS lattices were 
+subjected to stress, they exhibited an instantaneous elastic strain and a 
+gradually increasing viscous strain. The instantaneous elastic strain 
+disappeared shortly after the stress was removed. As the resting time 
+increased, the viscous strain gradually disappeared. Despite a 60-minute 
+interval between two cyclic loading tests, the deformation of the lattice 
+was still not fully recovered. However, the deformation recovery ratio 
+exceeded 98 %. The permanent plastic deformation was the part that 
+could not be recovered.
+The specific energy dissipation (SED) of P30 under different resting 
+times are shown in Fig. 16(b). It was observed that the specific energy 
+dissipation of the lattice increased as resting time increased. Similarly, 
+the specific energy dissipation of P30 after the 20th cyclic loading 
+doubled from 59.2 J/kg to 118.1 J/kg when T = 10 min, as shown in 
+Fig. 14. (a) 3D von Mises stress distributions for the four lattices from FEM. All four lattices exhibited a homogeneous deformation mode. (b) 2D von Mises stress 
+distributions at the loading strain of 0.4. D30 carried more axial stress, and the “S” shaped network in G30 and IWP30 stored energy during large deformations.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+12 
+--- PAGE 13 ---
+Table B8. In other words, the specific energy dissipation of P30 at the 
+20th cycle was 64.82 % of the 1st cycle, which was much higher than that 
+of 35.84 % at T = 0. In contrast, there was no significant increase in the 
+specific energy dissipation between 10 and 60 min. This indicated that 
+the dissipation energy generated by the viscoelasticity of TPUs was 
+dissipated within 10 min.
+In conclusion, with adequate resting times, the deformation recov-
+erability and energy dissipation capability of the lattice could be 
+significantly improved. The deformation recovered quickly at T = 1 min 
+and almost entirely at T = 10 min. The energy dissipation capability was 
+also almost fully recovered at T = 10 min.
+3.6. Effect of relative density
+To study the effect of relative density on cyclic loading behavior, five 
+cyclic loading tests were carried out for P20, P30 and P40 at T = 0 min 
+and CS = 0.6. The nominal stress-strain curves are shown in Appendix 
+A.3. It should be noted that the One-Factor-at-a-Time (OFAT) experi-
+mental approach was employed to assess the impact of relative density 
+on the response variable. This involved varying relative density while 
+maintaining all other variables constant, including fixing the architec-
+ture at configuration P. The results of OFAT analyses are straightforward 
+to represent graphically, typically using simple plots that illustrate the 
+relationship between the single varying factor and the observed 
+response. This method allows researchers to isolate and observe the 
+specific effect of relative density within the controlled parameters. The 
+overall trend of relative density was similar, irrespective of architecture, 
+which had been confirmed in previous studies [39,69]. Therefore, only 
+the P lattice was analyzed to study the effect of relative density.
+The relationship between the deformation recovery ratio (R) and the 
+relative density of the P lattice is shown in Fig. 17(a) and Table B9. It 
+was observed that the deformation recovery ratio of the lattice 
+decreased by 2.19 % after five cycles when the relative density increased 
+from 20 % to 30 %. However, the deformation recovery ratio for P40 
+Fig. 15. (a) 3D logarithmic strain distributions for the four lattices from FEM. (b) 2D logarithmic strain distributions at the loading strain of 0.6. The strain of IWP30 
+was distributed equally on both sides of the “S” shape network of each unit cell. The presence of more localized large strains in D30 made deformation recov-
+ery difficult.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+13 
+--- PAGE 14 ---
+decreased by only 0.71 % compared to P30. This implied that the lattice 
+with a small relative density had a strong deformation recoverability.
+The relationship between the specific energy dissipation (SED) and 
+the relative density of the P lattice is shown in Fig. 17(b) and Table B9. 
+The results showed that an increase in relative density led to a higher 
+energy dissipation capability of the P lattice. At the same time, 
+compared P40 with P20, a deformation recovery ratio of 2.90 % was 
+exchanged for a nearly threefold increase over specific energy dissipa-
+tion, which demonstrated that the energy dissipation capability of TPMS 
+lattices could be fully utilized at large relative density.
+While lattices with low relative density can facilitate the deformation 
+recoverability, accurate fabrication can be difficult for some of these 
+lattices. To further analyze the effect of relative density on dissipated 
+energy, numerical studies were conducted on lattices that could not be 
+accurately fabricated. First, the accuracy of the numerical study was 
+examined. The numerical and experimental stress-strain curves for the P 
+lattice with different relative densities are shown in Fig. 18. The me-
+chanical response of the lattice was accurately predicted by numerical 
+studies. Then, five relative densities (20 %, 25 %, 30 %, 35 %, and 40 %) 
+of P, G, D, and I-WP lattices were numerically investigated and the 
+nominal stress-strain curves are shown in Appendix A.4.
+The specific energy dissipation (SED) at five relative densities was 
+calculated, as shown in Fig. 18(b). Meanwhile, the relationship between 
+specific energy dissipation and relative density was described by a linear 
+fit, and defined by Eq. (10): 
+SED = a × ρ+ b, (7) 
+where a is the slope and b is the intercept. It should be noted that ρ is 
+dimensionless, while SED, a, and b have a unit of J/kg. As shown in 
+Fig. 18(b), the D lattice had the largest slope and maintained the highest 
+specific energy dissipation in the studied range. On the one hand, the I- 
+WP lattice, at relative densities greater than 27 %, dissipated energy 
+better than the G lattice. On the other hand, the G lattice had a smaller 
+slope and exhibited advantages at low relative densities. The P lattice 
+had the lowest slope and was the least effective at energy dissipation. In 
+addition, the logarithmic strain (LE) distributions of the P lattices for 
+three relative densities are shown in Fig. 18(c), providing additional 
+analysis on the effect of the relative density (wall thickness) on the 
+deformation recovery. The results indicated that P20 had a better 
+deformation recoverability due to its uniform strain distribution. 
+Conversely, large localized strains of P40 led to more viscous and per-
+manent plastic strains, resulting in a decrease in the deformation 
+recoverability. In conclusion, TPMS lattices with a small relative density 
+(thin wall thickness) exhibited a strong deformation recoverability.
+Overall, TPMS lattices with low relative density had stronger 
+deformation recoverability. At the same time, the energy dissipation 
+capability of TPMS lattices could be fully utilized at large relative 
+Fig. 16. (a) Deformation recovery ratio and (b) specific energy dissipation of P30 at different resting times. The deformation recovery ratio of P30 increased from 90 
+% 95 % to 95 % 98 % in just 1 min. The specific energy dissipation of P30 after cyclic loading doubled from 60 J/kg to 120 J/kg when resting time is 10 min.
+Fig. 17. (a) Deformation recovery ratio and (b) specific energy dissipation of P lattice at relative densities of 20 %, 30 %, and 40. The lattice with a thin wall 
+thickness had a strong deformation recoverability. The increase in relative density increased the specific energy dissipation.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+14 
+--- PAGE 15 ---
+density, exchanging a small decrease in the deformation recovery ratio 
+for a large increase in the specific dissipation energy. In addition, among 
+the different TPMS architectures, the D lattice had the greatest energy 
+dissipation capacity in the studied range.
+4. Concluding remarks
+In the present study, the deformation recoverability and energy 
+dissipation of TPMS lattices under cyclic loading were investigated. 
+Based on experiments and FEM, the cyclic loading performance of TPMS 
+lattices was investigated concerning compressive strains, architectures, 
+relative densities, and resting times.
+During cyclic loading, it was found that the mechanical properties of 
+TPMS lattices significantly deteriorated after the 1st cycle due to the 
+Mullins effect of TPUs. However, it was reassuring that TPMS lattices 
+endured over 20 cyclic loadings while maintaining a stable energy 
+dissipation capacity—approximately 30 % of the initial specific energy 
+dissipation—outperforming the solid material. When considering the 
+resting time for two cycles, it was found that under continuous loading, 
+the deformation recovery ratio of the P lattice remained above 90 %. 
+With an increase in resting time, the specific energy dissipation of the P 
+lattice remained above 65 % of the initial one, and the deformation 
+recovery became more pronounced.
+Furthermore, the study on architecture found that the four TPMS 
+lattices had different deformation recoverability and energy dissipation 
+capability. From FE analysis, the I-WP lattice was found to have the best 
+deformation recoverability due to uniform strain distribution, while the 
+D lattice had the best energy dissipation capability due to its stress- 
+carrying ability. The study on relative density revealed that low rela-
+tive density promoted deformation recovery, whereas high relative 
+density favored energy dissipation. Moreover, within the relative den-
+sity range of 20 % to 40 %, the D lattice exhibited a clear advantage in 
+energy absorption, while the P lattice exhibited the least energy ab-
+sorption. The I-WP and G lattices were more capable of energy dissi-
+pation at relative densities greater and smaller than 27 %, respectively.
+The current work is only the first stage and there are many aspects 
+that can be improved. First, improving the strength of the material al-
+lows for a wider range of applications for the TPMS lattice [70–73]. 
+Second, an in-depth study of the mechanical damage model induced by 
+cyclic loading is more conducive to FE prediction of the mechanical 
+behavior of the TPMS lattice [74–76]. Third, more detailed material 
+testing [77,78] and updating of material parameters [79] after each 
+Fig. 18. (a) Experimental and numerical nominal stress-strain curves of the P lattice at relative densities of 20 %, 30 %, and 40 %. The experimental and numerical 
+curves were in good agreement. (b) A linear fit that described the relationship between specific energy dissipation and relative density. The D lattice had the largest 
+slope and maintained the highest specific energy dissipation over the studied range. (c) Logarithmic strain distributions of the P lattices for three relative densities.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+15 
+--- PAGE 16 ---
+loading-unloading cycle is needed to accurately predict the cyclic 
+loading behavior of the lattice. Fourth, the nozzle temperature and 
+raster angle can be adjusted to reduce the mobility of the TPUs. Mean-
+while, the printing path can be optimized to reduce the travel path and 
+extra extruded TPUs. These can minimize the printing errors of lattices 
+and extend the scope of the corresponding research [80,81].
+Data availability
+Data will be made available on request.
+CRediT authorship contribution statement
+Yuheng Wan: Writing – original draft, Methodology, Investigation, 
+Formal analysis, Data curation. Na Qiu: Writing – original draft, Su-
+pervision, Resources, Project administration, Funding acquisition, 
+Conceptualization. Mingwei Xiao: Project administration, Investiga-
+tion, Formal analysis. Yanan Xu: Writing – review & editing, 
+Investigation, Formal analysis. Jianguang Fang: Writing – review & 
+editing, Supervision, Methodology, Investigation, Formal analysis, 
+Conceptualization.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgment
+This work was supported by The National Natural Science Founda-
+tion of China (52165029 and 51805123). The last author is a recipient of 
+the ARC Discovery Early Career Research Award (DE210101676).
+Appendix A. Nominal stress-strain curves in cyclic loading tests
+Due to the large amount of test data, the raw data from all of the cyclic loading tests in this study are provided here for the reader’s reference.
+A1. Cyclic loading tests for the compressive strain
+In this study, multiple sets of cyclic loading tests were performed on P, G, D, and I-WP lattices. The nominal stress-strain curves are shown in 
+Fig. A.1.
+Fig. A.2
+Fig. A.1. Nominal stress-strain curves at six compressive strains for (a) P30, (b) G30, (c) D30, and (d) IWP30 in cyclic loading tests.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+16 
+--- PAGE 17 ---
+Fig. A.2. Nominal stress-strain curves for solid material in cyclic loading tests.
+A2. Cyclic loading tests for resting time
+The nominal stress-strain curves of four TPMS lattices in time dependence are shown in Fig. A.3. 
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+17 
+--- PAGE 18 ---
+Fig. A.3. Nominal stress-strain curves of the 2nd and 20th cyclic loading at different resting time for (a) P30, (b) D30, (c) G30, and (d) IWP30.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+18 
+--- PAGE 19 ---
+Appendix A3. Cyclic loading tests for relative density
+The nominal stress-strain curves of the P lattice in relative density are shown in Fig. A.4.
+Fig. A.4. Nominal stress-strain curves of the P lattice at relative densities of 20 %, 30 %, and 40 %.
+The nominal stress-strain curves of numerical studies are shown in Fig. A.5.
+Fig. A.5. Nominal stress-strain curves of numerical studies at relative densities of 20 %, 25 %, 30 %, 35 %, and 40 % for (a) P, (b) G, (c) D, and (d) I-WP lattices.
+Appendix B. Statistics of data in cyclic loading tests
+The data in Table B1 correspond to Fig. 10(a)
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+19 
+--- PAGE 20 ---
+Table B1 
+Deformation recovery ratio of D30 at six compressive strains.
+Cycles R ( %)
+CS 0.1 CS 0.2 CS 0.3 CS 0.4 CS 0.5 CS 0.6
+1 99.42 98.43 97.23 95.90 94.65 93.70
+2 99.25 98.03 96.70 95.20 93.76 92.60
+20 98.58 96.66 94.65 92.55 90.59 88.83
+The data in Table B2 correspond to Fig. 10(b).
+Table B2 
+Specific energy dissipation of D30 at six compressive strains.
+Cycles SED (J/kg)
+CS 0.1 CS 0.2 CS 0.3 CS 0.4 CS 0.5 CS 0.6
+1 10.9 54.8 140.4 271.5 431.0 636.4
+2 8.7 38.8 86.1 147.4 210.2 293.5
+20 6.8 28.2 57.9 93.6 127.8 170.6
+The data in Table B3 correspond to Fig. 10(c).
+Table B3 
+Dissipated energy ratio of D30 at six compressive strains.
+Cycles UD ( %)
+CS 0.1 CS 0.2 CS 0.3 CS 0.4 CS 0.5 CS 0.6
+1 24.63 31.36 38.97 46.63 52.94 57.87
+2 21.35 25.33 29.34 33.68 37.08 40.42
+20 19.34 22.22 25.01 28.21 30.42 32.60
+The data in Table B4 correspond to Fig. 12(a).
+Table B4 
+Deformation recovery ratio of four TPMS lattices and the solid material.
+Cycles R ( %)
+P30 G30 D30 IWP30 Solid
+1 95.23 95.18 93.73 95.63 86.97
+2 94.22 94.08 92.63 94.76 84.91
+20 90.20 90.48 88.87 91.12 78.69
+The data in Table B5 correspond to Fig. 12(b) and 12(c).
+Table B5 
+Specific energy dissipation and energy dissipation ratio of four TPMS lattices.
+Cycles SED (J/kg) UD ( %)
+P30 G30 D30 IWP30 P30 G30 D30 IWP30
+1 165.2 294.4 636.4 254.5 43.48 51.17 57.87 49.78
+2 92.7 156.4 293.5 147.6 31.52 37.29 40.42 37.90
+5 59.2 99.1 170.6 92.9 26.64 31.20 32.60 31.64
+The data in Table B6 correspond to Fig. 12(d).
+Table B6 
+Normalized specific energy dissipation of four TPMS lattices and the solid material.
+Cycles Normalized SED ( %)
+P30 G30 D30 IWP30 Solid
+2 56.11 53.14 46.11 57.99 43.92
+20 35.85 33.67 26.80 36.50 25.75
+The data in Table B7 correspond to Fig. 16(a).
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+20 
+--- PAGE 21 ---
+Table B7 
+Deformation recovery ratio of P30 at different resting time.
+Cycles R ( %)
+0 min 1 min 5 min 10 min 60 min
+1 95.23 98.00 98.78 99.11 99.33
+2 94.22 97.33 98.33 98.66 99.11
+20 90.20 94.78 96.33 97.22 98.11
+The data in Table B8 correspond to Fig. 16(b).
+Table B8 
+Specific energy dissipation of P30 at different resting time.
+Cycles SED (J/kg)
+0 min 1 min 5 min 10 min 60 min
+1 165.2 176.2 166.3 182.2 172.2
+2 92.7 112.9 118.9 139.1 147.8
+20 59.2 80.0 92.8 118.1 117.0
+The data in Table B9 correspond to Fig. 17(a) and 17(b).
+Table B9 
+Deformation recovery ratio and specific energy dissipation of the P lattice at three relative densities.
+Cycles R ( %) SED (J/kg)
+P20 P30 P40 P20 P30 P40
+1 96.92 95.23 94.83 81.8 165.2 256.7
+2 96.20 94.26 93.67 50.1 92.7 142.6
+5 94.95 92.76 92.05 41.9 74.0 114.4
+Data availability
+Data will be made available on request.
+References
+[1] Tao T, Han W, Zhao G. Efficient strategy for topology optimization of stochastic 
+viscoelastic damping structures. Int J Mech Sci 2024;278:109431.
+[2] You W, Li K, Guo X, Yi P, Liu J. Fatigue behavior of bucket foundation under 
+vertical cyclic loading. Appl Ocean Res 2024;149:104071.
+[3] Steyer TE. Shaping the future of ceramics for aerospace applications. Int J Appl 
+Ceram Technol 2013;10:389–94.
+[4] Shakeran M, Soroush A. Centrifuge testing on ordinary and hybrid suction caissons 
+subjected to cyclic lateral loading. Ocean Eng 2024;300:117471.
+[5] Saleh MN, El-Dessouky HM, Saeedifar M, De Freitas ST, Scaife RJ, Zarouchas D. 
+Compression after multiple low velocity impacts of NCF, 2D and 3D woven 
+composites. Compos Part A: Appl Sci Manuf 2019;125:105576.
+[6] Yao L, Sun G, He W, Meng X, Xie D. Investigation on impact behavior of FMLs 
+under multiple impacts with the same total energy: experimental characterization 
+and numerical simulation. Compos Struct 2019;226:111218.
+[7] Liu H, Chen L, Zhou Y, Pan X, Zhu S, Li W. Repeated energy absorption and 
+multiple compressive responses of thermoplastic composite hierarchical cylindrical 
+structures. Compos Sci Technol 2022;221:109306.
+[8] Nasim M, Hasan MJ, Galvanetto U. Impact behavior of energy absorbing helmet 
+liners with PA12 lattice structures: a computational study. Int J Mech Sci 2022; 
+233:107673.
+[9] Ha CS, Yao D, Xu Z, Liu C, Liu H, Elkins D, Kile M, Deshpande V, Kong Z, Bauchy M, 
+Zheng X. Rapid inverse design of metamaterials based on prescribed mechanical 
+behavior through machine learning. Nat Commun 2023;14:5765.
+[10] Ulamec S, Espinasse S, Feuerbacher B, Hilchenbach M, Moura D, Rosenbauer H, 
+Scheuerle H, Willnecker R. Rosetta Lander—Philae: implications of an alternative 
+mission. Acta Astronaut 2006;58:435–41.
+[11] Gao X, Zheng Y, Du X, Shan Z, Jia B, Lu X. Effect of clearance position of torque 
+link structure on nose landing gear shimmy. Int J Non Linear Mech 2024;159: 
+104616.
+[12] Aboulkhair NT, Simonelli M, Parry L, Ashcroft I, Tuck C, Hague R. 3D printing of 
+aluminium alloys: additive manufacturing of aluminium alloys using selective laser 
+melting. Prog Mater Sci 2019;106:100578.
+[13] Martin LP, Luccitti A, Walluk M. Repair of aluminum 6061 plate by additive 
+friction stir deposition. Int J Adv Manufact Technol 2022;118:759–73.
+[14] Ejeh CJ, Barsoum I, Abu Al-Rub RK. Flexural properties of functionally graded 
+additively manufactured AlSi10Mg TPMS latticed-beams. Int J Mech Sci 2022;223: 
+107293.
+[15] Bragin DM, Popov AI, Eremin AV. The thermal conductivity properties of porous 
+materials based on TPMS. Int J Heat Mass Transf 2024;231:125863.
+[16] Lal Lazar PJ, Subramanian J, Natarajan E, Markandan K, Ramesh S. Anisotropic 
+structure-property relations of FDM printed short glass fiber reinforced polyamide 
+TPMS structures under quasi-static compression. J Mater Res Technol 2023;24: 
+9562–79.
+[17] Feng G, Li S, Xiao L, Song W. Mechanical properties and deformation behavior of 
+functionally graded TPMS structures under static and dynamic loading. Int J 
+Impact Eng 2023;176:104554.
+[18] Zeng S, Liu G, He W, Wang J, Ye J, Sun C. Design and performance prediction of 
+selective laser melted porous structure for femoral stem. Mater Today Commun 
+2023;34:104987.
+[19] Xu X, Zhang Y, Wang X, Fang J, Chen J, Li J. Searching superior crashworthiness 
+performance by constructing variable thickness honeycombs with biomimetic cells. 
+Int J Mech Sci 2022;235:107718.
+[20] Qiu N, Yu Z, Wang D, Xiao M, Zhang Y, Kim NH, Fang J. Bayesian optimization of 
+origami multi-cell tubes for energy absorption considering mixed categorical- 
+continuous variables. Thin-Walled Struct 2024;199:111799.
+[21] Qiu N, Wang D, Li Y, Xiao M, Gao Q, Kim N. Influence of spherical triggers on axial 
+collapse of tapered tubes. Int J Crashworth 2023;29:1–13.
+[22] Qiu N, Zhang J, Yuan F, Jin Z, Zhang Y, Fang J. Mechanical performance of triply 
+periodic minimal surface structures with a novel hybrid gradient fabricated by 
+selective laser melting. Eng Struct 2022;263:114377.
+[23] Zhao M, Zhang DZ, Liu F, Li Z, Ma Z, Ren Z. Mechanical and energy absorption 
+characteristics of additively manufactured functionally graded sheet lattice 
+structures with minimal surfaces. Int J Mech Sci 2020;167:105262.
+[24] Ejeh CJ, Barsoum I. R.K. Abu Al-Rub, impact behavior of periodic, stochastic, and 
+anisotropic minimal surface-lattice sandwich structures. Int J Mech Sci 2024;276: 
+109359.
+[25] Wan M, Hu D, Zhang H, Zhang Z. Energy absorption characteristics of TPMS-filled 
+square tubes under quasi-static axial crushing. Thin-Walled Struct 2024;199: 
+111811.
+[26] Song W, Mu K, Feng G, Huang Z, Liu Y, Huang X, Xiao L. Mechanical properties of 
+3D printed interpenetrating phase composites with TPMS architectures. Thin- 
+Walled Struct 2023;193:111210.
+[27] Ma X, Guo C, Hu C, Zhang Z, Shen J. Study on the topological morphology and 
+mechanical properties of variable-amplitude TPMS structures. J Mater Res Technol 
+2023;27:3459–72.
+[28] Novak N, Tanaka S, Hokamoto K, Mauko A, Yilmaz YE, Al-Ketan O, Vesenjak M, 
+Ren Z. High strain rate mechanical behaviour of uniform and hybrid metallic TPMS 
+cellular structures. Thin-Walled Struct 2023;191:111109.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+21 
+--- PAGE 22 ---
+[29] Zhang D, Li M, Qiu N, Yang J, Wu C, Steven G, Li Q, Fang J. 4D-printed reusable 
+metamaterial via shape memory effect for energy dissipation. Int J Mech Sci 2024; 
+275:109309.
+[30] Higuera S, Miralbes R, Ranz D. Mechanical properties and energy–absorption 
+capabilities of thermoplastic sheet gyroid structures. Mech Adv Mater Struct 2022; 
+29:4110–24.
+[31] Keshavarzan M, Kadkhodaei M, Badrossamay M, Karamooz Ravari MR. 
+Investigation on the failure mechanism of triply periodic minimal surface cellular 
+structures fabricated by Vat photopolymerization additive manufacturing under 
+compressive loadings. Mech Mater 2020;140:103150.
+[32] Prajapati MJ, Kumar A, Lin S-C, Jeng J-Y. Multi-material additive manufacturing 
+with lightweight closed-cell foam-filled lattice structures for enhanced mechanical 
+and functional properties. Addit Manuf 2022;54:102766.
+[33] Al-Ketan O, Adel Assad M, Abu Al-Rub RK. Mechanical properties of periodic 
+interpenetrating phase composites with novel architected microstructures. Compos 
+Struct 2017;176:9–19.
+[34] Oh S-H, An C-H, Seo B, Kim J, Park CY, Park K. Functional morphology change of 
+TPMS structures for design and additive manufacturing of compact heat 
+exchangers. Addit Manuf 2023;76:103778.
+[35] Zeng C, Wang W, Hai K, Ma S. Lightweight airborne TPMS-filled reflective mirror 
+design for low thermal deformation. Compos Struct 2024;327:117665.
+[36] Yoo D-J. Computer-aided porous scaffold design for tissue engineering using triply 
+periodic minimal surfaces. Int J Precision Eng Manuf 2011;12:61–71.
+[37] Chen Z, Wu B, Chen X, Xie YM. Energy absorption and impact resistance of hybrid 
+triply periodic minimal surface (TPMS) sheet-based structures. Mater Today 
+Commun 2023;37:107352.
+[38] AlMahri S, Santiago R, Lee D-W, Ramos H, Alabdouli H, Alteneiji M, Guan Z, 
+Cantwell W, Alves M. Evaluation of the dynamic response of triply periodic 
+minimal surfaces subjected to high strain-rate compression. Addit Manuf 2021;46: 
+102220.
+[39] Yin H, Liu Z, Dai J, Wen G, Zhang C. Crushing behavior and optimization of sheet- 
+based 3D periodic cellular structures. Compos Part B: Eng 2020;182:107565.
+[40] BSI. BS ISO 7743: 2017 BSI Standards publication rubber, vulcanized or 
+thermoplastic — Determination of compression stress-strain properties. BSI 2017.
+[41] Feng F, Ye L. Morphologies and mechanical properties of polylactide/ 
+thermoplastic polyurethane elastomer blends. J Appl Polym Sci 2011;119: 
+2778–83.
+[42] Kultys A, Rogulska M, Głuchowska H. The effect of soft-segment structure on the 
+properties of novel thermoplastic polyurethane elastomers based on an 
+unconventional chain extender. Polym Int 2011;60:652–9.
+[43] Nofar M, Batı B, Küçük EB, Jalali A. Effect of soft segment molecular weight on the 
+microcellular foaming behavior of TPU using supercritical CO2. J Supercrit Fluids 
+2020;160:104816.
+[44] Qi HJ, Boyce MC. Stress–strain behavior of thermoplastic polyurethanes. Mech 
+Mater 2005;37:817–39.
+[45] Scetta G, Selles N, Heuillet P, Ciccotti M, Creton C. Cyclic fatigue failure of TPU 
+using a crack propagation approach. Polym Test 2021;97:107140.
+[46] Cho H, Mayer S, P¨oselt E, Susoff M, in ’t Veld PJ, Rutledge GC, Boyce MC. 
+Deformation mechanisms of thermoplastic elastomers: stress-strain behavior and 
+constitutive modeling. Polymer 2017;128:87–99.
+[47] Centelles X, Pelayo F, Lamela-Rey MJ, Fern´andez AI, Salgado-Pizarro R, Castro JR, 
+Cabeza LF. Viscoelastic characterization of seven laminated glass interlayer 
+materials from static tests. Constr Build Mater 2021;279:122503.
+[48] Li M, Xu Y, Fang J. Orthotropic mechanical properties of PLA materials fabricated 
+by fused deposition modeling. Thin-Walled Structures 2024;199:111800.
+[49] Zhang X, Yan S, Xie X, Li Y, Wang C, Wen P. Multi-dimensional hybridized TPMS 
+with high energy absorption capacity. Int J Mech Sci 2024;273:109244.
+[50] Qiu N, Wan Y, Shen Y, Fang J. Experimental and numerical studies on mechanical 
+properties of TPMS structures. Int J Mech Sci 2024;261:108657.
+[51] Robinson M, Soe S, Johnston R, Adams R, Hanna B, Burek R, McShane G, 
+Celeghini R, Alves M, Theobald P. Mechanical characterisation of additively 
+manufactured elastomeric structures for variable strain rate applications. Addit 
+Manuf 2019;27:398–407.
+[52] Afshar M, Anaraki AP, Montazerian H, Kadkhodapour J. Additive manufacturing 
+and mechanical characterization of graded porosity scaffolds designed based on 
+triply periodic minimal surface architectures. J Mech Behav Biomed Mater 2016; 
+62:481–94.
+[53] Kadkhodapour J, Montazerian H, Darabi AC, Zargarian A, Schmauder S. The 
+relationships between deformation mechanisms and mechanical properties of 
+additively manufactured porous biomaterials. J Mech Behav Biomed Mater 2017; 
+70:28–42.
+[54] Ali NBen, Khlif M, Hammami D, Bradai C. Mechanical and morphological 
+characterization of spherical cell porous structures manufactured using FDM 
+process. Eng Fract Mech 2019;216:106527.
+[55] Shin EJ, Song YJ, Jung YS, Jung I, Lee S. Manufacturing of filament for 4D printing 
+through polyether-type TPU/PLA blend. Adv Polymer Technol 2023;2023: 
+4875625.
+[56] Rezapourian M, Jasiuk I, Saarna M, Hussainova I. Selective laser melted Ti6Al4V 
+split-P TPMS lattices for bone tissue engineering. Int J Mech Sci 2023;251:108353.
+[57] Tsitova A, Bernachy-Barbe F, Bary B, Hild F. Experimental and numerical analyses 
+of the interaction of creep with mesoscale damage in cementitious materials. Mech 
+Mater 2023;184:104715.
+[58] Jaradat M, Soliman E, Taha MReda. 3D-printed bio-inspired mechanically 
+interlocked viscoelastic dampers for energy dissipation. Mater Des 2023;228: 
+111826.
+[59] Diani J, Fayolle B, Gilormini P. A review on the Mullins effect. Eur Polym J 2009; 
+45:601–12.
+[60] Chen S, Lian X, Zhu S, Li M, Wang B, Wu L. A re-usable negative stiffness 
+mechanical metamaterial composed of Bi-material systems for high energy 
+dissipation and shock isolation. Compos Struct 2023;322:117366.
+[61] Yuan S, Bai J, Chua C, Zhou K, Wei J. Characterization of creeping and shape 
+memory effect in laser sintered thermoplastic polyurethane. J Comput Inf Sci Eng 
+2016;16.
+[62] Keshavarzan M, Kadkhodaei M, Forooghi F. An investigation into compressive 
+responses of shape memory polymeric cellular lattice structures fabricated by vat 
+polymerization additive manufacturing. Polym Test 2020;91:106832.
+[63] Qiu N, Gao Y, Fang J, Sun G, Kim NH. Topological design of multi-cell hexagonal 
+tubes under axial and lateral loading cases using a modified particle swarm 
+algorithm. Appl Math Model 2018;53:567–83.
+[64] Smith KV. Application of the dissipated energy criterion to predict fatigue crack 
+growth of type 304 stainless steel following a tensile overload. Eng Fract Mech 
+2011;78:3183–95.
+[65] Felix LC, Woellner CF, Galvao DS. Mechanical and energy-absorption properties of 
+schwarzites. Carbon N Y 2020;157:670–80.
+[66] Aryeetey OJ, Frank M, Lorenz A, Pahr DH. Fracture toughness determination of 
+porcine muscle tissue based on AQLV model derived viscous dissipated energy. 
+J Mech Behav Biomed Mater 2022;135:105429.
+[67] Zhou X, Ma B, Wei K, Wang X. Deformation recovery properties of asphalt mixtures 
+with shape memory epoxy resin. Constr Build Mater 2021;268:121193.
+[68] Li C, Fang J, Qiu N, Wu C, Steven G, Li Q. On fracture mechanism of additively 
+manufactured triply periodic minimal surface structures using an explicit phase 
+field model. Addit Manuf 2024;86:104192.
+[69] Shi X, Liao W, Li P, Zhang C, Liu T, Wang C, Wu J. Comparison of compression 
+performance and energy absorption of lattice structures fabricated by selective 
+laser melting. Adv Eng Mater 2020;22:2000453.
+[70] Ma J, Zhang X, Kang Z. Directional damping design of viscoelastic composites via 
+topology optimization. Int J Mech Sci 2024;275:109300.
+[71] Bashir A, Maqbool M, Usman A, Lv R, Niu H, Kang L, Ashraf Z, Bai S. Enhancing 
+thermal conductivity and mechanical strength of TPU composites through 
+modulating o-PDA-BN/rGO heterointerface networks. Compos Part A: Appl Sci 
+Manufact 2023;173:107676.
+[72] Li J, Liu Z, Liu M, Kuang Y, Zhang Z, Chen X. Temperature-dependent creep 
+damage mechanism and prediction model of fiber-reinforced phenolic resin 
+composites. Int J Mech Sci 2024;278:109477.
+[73] Li M, Sang L, Liu Z, Duan S, Hou W. Crashworthiness optimization of variable 
+stiffness B-pillar with thermoplastic composites. Int J Mech Sci 2024;278:109457.
+[74] Doroszko M, Seweryn A. Cyclic behaviour modelling of additively manufactured 
+Ti-6Al-4V lattice structures. Int J Mech Sci 2024;273:109219.
+[75] Jin X, Li D, Fu H, Sun B, Yang Y, Guo N, Zhang J. Research on fatigue self-healing 
+of asphalts modified by thermoplastic polyurethane (TPU) with different soft 
+segments. Constr Build Mater 2024;420:135574.
+[76] Chen W, He X, Sun C, Meng L. A thermodynamically consistent creep constitutive 
+model considering damage mechanisms. Int J Mech Sci 2024;276:109373.
+[77] Li C, Fang J, Qiu N, Wu C, Steven G, Li Q. Phase field fracture in elasto-plastic 
+solids: considering complex loading history for crushing simulations. Int J Mech Sci 
+2024;268:108994.
+[78] Li C, Fang J, Wan Y, Qiu N, Steven G, Li Q. Phase field fracture model for additively 
+manufactured metallic materials. Int J Mech Sci 2023;251:108324.
+[79] Shah NH, Ali SF. A hyperelastic strain energy function for isotropic rubberlike 
+materials. Int J Mech Sci 2024;279:109472.
+[80] Yang L, Wang Y, Xiao Y, Zhang G, Pan B, Li S, Li J, Gao D, Wang Y. Fabrication of a 
+sensor based on the FDM-printed CNT/PA6 dielectric layer with Hilbert fractal 
+microstructure. Sensors Actuat A Phys 2024;369:115190.
+[81] Cheng H, Tang M, Zhang J, Wang H, Zhou J, Wang Q, Qian Z. Effects of rCF 
+attributes and FDM-3D printing parameters on the mechanical properties of rCFRP. 
+Compos Part B: Eng 2024;270:111122.
+Y. Wan et al.                                                                                                                                                                                                                                    International Journal of Mechanical Sciences 294 (2025) 110245 
+22 

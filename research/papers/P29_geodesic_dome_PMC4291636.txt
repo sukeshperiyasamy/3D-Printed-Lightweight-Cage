@@ -1,0 +1,2110 @@
+Wrinkling crystallography on spherical surfaces - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Proc Natl Acad Sci U S A
+. 2014 Dec 22;112(1):14–19. doi:
+10.1073/pnas.1411559112
+Wrinkling crystallography on spherical surfaces
+Miha Brojan
+Miha Brojan
+Departments of
+a
+Mechanical Engineering,
+Find articles by
+Miha Brojan
+a,
+1
+,
+Denis Terwagne
+Denis Terwagne
+b
+Civil and Environmental Engineering, and
+Find articles by
+Denis Terwagne
+b,
+2
+,
+Romain Lagrange
+Romain Lagrange
+c
+Mathematics, Massachusetts Institute of Technology, Cambridge, MA 02139
+Find articles by
+Romain Lagrange
+c
+,
+Pedro M Reis
+Pedro M Reis
+Departments of
+a
+Mechanical Engineering,
+b
+Civil and Environmental Engineering, and
+Find articles by
+Pedro M Reis
+a,
+b,
+3
+Author information
+Article notes
+Copyright and License information
+Departments of
+a
+Mechanical Engineering,
+b
+Civil and Environmental Engineering, and
+c
+Mathematics, Massachusetts Institute of Technology, Cambridge, MA 02139
+3
+To whom correspondence should be addressed. Email:
+preis@mit.edu
+.
+Edited by Howard A. Stone, Princeton University, Princeton, NJ, and approved November 24, 2014 (received for review June 19, 2014)
+Author contributions: M.B. and P.M.R. designed research; M.B., D.T., R.L., and P.M.R. performed research; M.B. and R.L. contributed new reagents/analytic tools; M.B., D.T., and P.M.R. analyzed data; and M.B. and P.M.R. wrote the paper.
+1
+Present address: Faculty of Mechanical Engineering, University of Ljubljana, SI-1000 Ljubljana, Slovenia.
+2
+Present address: Faculté des Sciences, Université Libre de Bruxelles (ULB), Bruxelles 1050, Belgium.
+Issue date 2015 Jan 6.
+PMC Copyright notice
+PMCID: PMC4291636  PMID:
+25535355
+Significance
+Curved crystals cannot comprise hexagons alone; additional defects are required by both topology and energetics that depend on the system size. These constraints are present in systems as diverse as virus capsules, soccer balls, and geodesic domes. In this paper, we study the structure of defects of the crystalline dimpled patterns that self-organize through curved wrinkling on a thin elastic shell bound to a compliant substrate. The dimples are treated as point-like packing units, even if the shell is a continuum. Our results provide quantitative evidence that our macroscopic wrinkling system can be mapped into and described within the framework of curved crystallography, albeit with some important differences attributed to the far-from-equilibrium nature of our patterns.
+Keywords:
+mechanical instabilities, curved surfaces, pattern formation, packing, defects
+Abstract
+We present the results of an experimental investigation on the crystallography of the dimpled patterns obtained through wrinkling of a curved elastic system. Our macroscopic samples comprise a thin hemispherical shell bound to an equally curved compliant substrate. Under compression, a crystalline pattern of dimples self-organizes on the surface of the shell. Stresses are relaxed by both out-of-surface buckling and the emergence of defects in the quasi-hexagonal pattern. Three-dimensional scanning is used to digitize the topography. Regarding the dimples as point-like packing units produces spherical Voronoi tessellations with cells that are polydisperse and distorted, away from their regular shapes. We analyze the structure of crystalline defects, as a function of system size. Disclinations are observed and, above a threshold value, dislocations proliferate rapidly with system size. Our samples exhibit striking similarities with other curved crystals of charged particles and colloids. Differences are also found and attributed to the far-from-equilibrium nature of our patterns due to the random and initially frozen material imperfections which act as nucleation points, the presence of a physical boundary which represents an additional source of stress, and the inability of dimples to rearrange during crystallization. Even if we do not have access to the exact form of the interdimple interaction, our experiments suggest a broader generality of previous results of curved crystallography and their robustness on the details of the interaction potential. Furthermore, our findings open the door to future studies on curved crystals far from equilibrium.
+The classic design of a soccer ball, with its 20 hexagonal (white) patches interspersed with 12 (black) pentagons, the buckminsterfullerene C
+60
+(
+1
+), virus capsules (
+2
+), colloidosomes (
+3
+), and geodesic architectural domes (
+4
+) are all examples of crystalline packings on spherical surfaces. In contrast with crystals on flat surfaces, these structures cannot be constructed from a tiling of hexagons alone. Instead, disclinations––nonhexagonal elements such as the 12 pentagons on a soccer ball––are required by topology (
+5
+,
+6
+), which constrains how the crystal order must comply with the geometry of the underlying surface. For example, seeding a hexagonal crystal with a pentagon (fivefold disclination) disrupts the perfect hexagonal symmetry and introduces a localized stress concentrator, which can be relaxed through out-of-plane deformation with positive Gaussian curvature (
+7
+,
+8
+). Likewise, a heptagon (sevenfold disclination) induces a disturbance with negative Gaussian curvature.
+An example of a physical realization of curved crystals is found in experiments on colloidal emulsions, where equally charged particles self-organize at the curved interface of two immiscible liquids (
+3
+,
+9
+–
+11
+). These experiments build upon a wealth of previous theoretical and numerical investigations, as reviewed by Bowick and Giomi (
+12
+). For small system sizes, similarly to the soccer ball above, the “simplest” spherical crystals have exactly 12, fivefold disclinations, located at the vertices of a regular icosahedron (
+13
+). When the number of particles is sufficiently large, additional defects known as dislocations (5–7 disclination dipoles, which are not required by topology) emerge and break the translational order and lower the energy of the crystal more efficiently than pentagons alone (
+14
+,
+15
+). In spherical packings with large number of particles, dislocations typically connect into linear chains to form scars (
+16
+) (strings of dislocations attached to a pentagonal disclination) and pleats (
+10
+) (strings of dislocations), which in contrast with flat space, start and terminate within the crystal (
+16
+). It is therefore organized collections of dislocations, rather than disclinations or isolated dislocations, that predominantly screen curvature in large systems. Disclinations, dislocations, and chains of dislocations interact not only with each other (e.g., through elasticity of the crystal), but also with the curvature of the substrate by a geometric potential that depends on the particular type of defect (
+17
+). Their total number and arrangement is primarily dictated by energetics, in addition to the topological constraints on the number of excess disclinations. The challenge in rationalizing these systems is enhanced by the fact that the number of metastable states grows exponentially with system size (
+18
+).
+Crystallography on curved surfaces has also been considered in the context of deformable elastic membranes with internal crystalline order (
+8
+,
+12
+). Elastic stresses in membranes, adhered to curved substrates (
+19
+–
+21
+), can be relaxed either by (
+i
+) out-of-surface buckling through wrinkling for compliant substrates, or (
+ii
+) the in-surface proliferation of topological defects for rigid substrates. For example, out-of-plane deformations in freestanding graphene sheets have been directly linked to energy minimization in the neighborhood of topological defects (
+22
+).
+Here, we study a macroscopic model system in which a curved crystal arises from the wrinkling of a hemispherical shell bound to an equally curved compliant substrate (schematic in
+Fig. 1
+A
+). The dimpled pattern (
+Fig. 1
+B
+) self-organizes from an originally smooth surface when the sample is compressed and eventually buckles to relax the stress induced by depressurizing an undersurface cavity. Profilometry through laser scanning provides access to the topography of the patterns (
+Fig. 1
+D
+). From the positions of dimple centers, we construct spherical Voronoi tessellations (
+Fig. 1
+E
+) and find a striking agreement between the Voronoi construction and the network of ridges of the experimental pattern. We therefore regard the dimples as (point-like) packing units that repel one another, due to storage of elastic strain energy, which themselves form a continuum elastic shell. As such, we study the nucleation process and quantify the defect structure of our wrinkling patterns (
+Fig. 1
+F
+). By drawing analogies with the packing of particles on curved surfaces, we find that our system relaxes stresses both by out-of-surface buckling through the formation of arrays of dimples, and by simultaneously developing topological defects in these patterns. Moreover, our macroscopic system is found to mimic many of the identifying features of other curved crystals (
+9
+,
+10
+) (a priori far from obvious, given the difference of the underlying physics), despite some important differences in the morphology of defects and their rapid growth with system size that we attribute to the far-from-equilibrium nature of our system.
+Fig. 1.
+Open in a new tab
+Wrinkling patterns on hemispherical samples. (
+A
+) Schematic diagram of the setup. (
+B
+) Experimental sample: PDMS shell (radius
+R
+=
+20.0
+mm, thickness
+h
+=
+0.53
+±
+0.05
+mm, Young modulus
+E
+f
+=
+2.10
+MPa, Poisson ration
+ν
+f
+≈
+0.5
+) adhered to a VPS substrate (
+E
+s
+=
+0.23
+MPa,
+ν
+s
+≈
+0.5
+, radius of cavity,
+r
+=
+9.5
+mm). Undeformed configuration (at
+Δ
+p
+=
+0
+) and wrinkled pattern (at
+Δ
+p
+=
+76.4
+kPa) with characteristic wavelength,
+λ
+=
+4.83
+±
+0.45
+mm (uncertainty is SD of all dimples). (
+C
+) Experimental apparatus: 3D scanner, pneumatic system, and pressure data acquisition system. (
+D
+) Surface profile of dimpled pattern. (
+E
+) Skeleton of the spherical Voronoi construction (black lines) obtained from the centers of the dimples (yellow circles), superposed on surface profile. (
+F
+) Voronoi tessellation, color coded according to the coordination number.
+Wrinkling on Curved Surfaces: Our Experiments
+We have recently introduced an experimental system to study wrinkling on curved surfaces, as smart morphable surfaces for aerodynamic drag reduction (
+23
+). Periodic wrinkling patterns emerge from the mechanical instability of a thin stiff film adhered to a soft foundation under compression. Whereas wrinkling of flat-plate–substrate systems is well understood (
+24
+–
+26
+), investigations of the curved counterpart have been mostly limited to numerics (
+26
+–
+28
+) and microscopic experiments (
+29
+,
+30
+), where it is challenging to independently tune the control parameters.
+Our centimetric hemispherical samples (radius
+R
+) comprise a thin–stiff shell adhered to a soft–thick substrate and were fabricated out of silicone-based elastomers using rapid prototyping techniques (see the schematic in
+Fig. 1
+A
+and
+Materials and Methods
+for the fabrication details and ranges of parameters). Using the pneumatic apparatus shown in
+Fig. 1
+C
+, a pressure difference
+Δ
+p
+=
+p
+a
+−
+p
+i
+can be set up between the outside atmospheric pressure,
+p
+a
+and
+p
+i
+, inside the undersurface cavity of radius
+r
+. Above a critical load, an undulatory wrinkling pattern emerges from the originally smooth shell (
+Fig. 1
+B
+), with a characteristic wrinkling wavelength λ dictated by the combination of geometric and material properties of the film and substrate.
+We have found (
+23
+) that the curvature of the substrate leaves the wrinkling length scale unchanged, compared with that predicted for flat infinite substrates (
+25
+),
+λ
+=
+2
+π
+h
+[
+1
+−
+ν
+s
+2
+1
+−
+ν
+f
+2
+E
+f
+3
+E
+s
+]
+1
+/
+3
+,
+[1]
+where
+h
+is the thickness of the film, and
+E
+f
+,
+ν
+f
+and
+E
+s
+,
+ν
+s
+are the Young’s moduli and Poisson’s ratios of the film and substrate, respectively. However, curvature of the substrate (
+23
+,
+29
+,
+30
+) and the level of overstress (
+29
+,
+31
+) can affect the pattern selection mode. For
+h
+/
+R
+≲
+0.01
+(and low overstress) labyrinthine patterns were found (
+23
+). On the other hand, for
+h
+/
+R
+≳
+0.01
+we observed dimpled patterns that pack in a hexagonal-like crystal structure (
+Fig. 1
+B
+). From here on, we focus exclusively on these dimpled patterns to characterize and analyze their crystallographic structure.
+Three-Dimensional Scanning and Spherical Voronoi Construction
+The full 3D surface profile of the samples was digitized using a laser scanner (
+Fig. 1
+C
+). In
+Fig. 1
+D
+, we present the resulting topographic map of the radial surface depth
+d
+(measured from the outer spherical surface) for a representative fully developed dimpled pattern. Dimples (blue regions) are crater-like depressions, separated by ridges (red regions). Using an image processing algorithm developed in-house (
+Materials and Methods
+), we identify the spherical coordinates of the centers (local minima of
+d
+) of all of the dimples in a sample (yellow markers superposed in
+Fig. 1
+E
+). With the coordinates of the dimple locations at hand, we then construct a spherical Voronoi tessellation (black lines superposed in
+Fig. 1
+E
+).
+It is remarkable that the skeleton provided by the Voronoi construction accurately delineates the underlying network of ridges of the experimental pattern (
+Fig. 1
+E
+), suggesting that each dimple is well represented by the corresponding Voronoi cell. As such, the dimples can be regarded as quasi-particles with characteristic interparticle distance λ (given by
+Eq.
+1
+). Because the system is under compression, these quasi-particles repel one another through an elastic potential, the precise characterization of which would require a detailed theoretical description that goes beyond the scope of our experimental work. We regard our dimpled patterns as self-organized tilings of a well-defined individual unit––the dimple––that packs into a quasi-hexagonal arrangement constrained by the underlying curved surface. In
+Fig. 1
+F
+, we show an example of the output of our procedure: a Voronoi tiling, where each dimple is replaced by the corresponding Voronoi cell. This representation will be used extensively below, to analyze our patterns.
+Crystallization of the Dimpled Patterns
+We first turn to the process of nucleation and then describe the structure of the fully developed crystalline patterns.
+Nucleation.
+In
+Fig. 2
+A–H
+we present snapshots (top views) of one of our samples during a loading and unloading cycle, starting from a spherical (undeformed) configuration at
+Δ
+p
+=
+0
+kPa, loading it up to a maximum of
+Δ
+p
+=
+76.4
+kPa, and then unloading to
+Δ
+p
+=
+6.5
+kPa (the experimental uncertainty of all pressure measurements is
+±
+0.12
+kPa). This particular sample has radius
+R
+=
+20.0
+mm and a characteristic dimple size of
+λ
+=
+4.40
+±
+0.60
+mm (set by
+E
+f
+=
+2.10
+±
+0.11
+MPa,
+E
+s
+=
+0.23
+±
+0.01
+MPa,
+ν
+f
+=
+ν
+s
+≈
+0.5
+, and
+h
+=
+0.48
+±
+0.07
+mm that is determined from
+Eq.
+1
+,
+Materials and Methods
+).
+Fig. 2.
+Open in a new tab
+Crystallization of the dimpled patterns. (
+A
+–
+H
+) Top-view snapshots of the surface profile during a loading–unloading cycle. (
+A
+–
+E
+) Loading with increasing
+Δ
+p
+=
+(
+6.5
+,
+13.2
+,
+23.4
+,
+40.3
+,
+76.4
+)
+kPa. (
+E
+–
+H
+) Unloading at the same values of
+Δ
+p
+. Anchor dimples in
+A
+are marked with circles. (
+I
+) Experimental measurements of the average dimple depth
+d
+as a function of
+Δ
+p
+. Three loading paths (increasing
+Δ
+p
+) and two unloading paths (decreasing
+Δ
+p
+) are shown. Solid lines are guides to the eye and the labeled data points correspond to the patterns in
+A
+–
+H
+. The shell thickness is
+h
+=
+0.48
+±
+0.07
+and other parameters identical to
+Fig. 1
+.
+A few dimples first emerge, nonuniformly (
+Fig. 2
+A
+,
+Δ
+p
+=
+6.5
+kPa). These are small regions of the initially smooth shell that buckle inward and eventually act as nucleation sites from which the rest of the pattern progressively grows with
+Δ
+p
+(e.g.,
+Fig. 2
+B
+and
+C
+,
+Δ
+p
+=
+13.1
+kPa and 23.4 kPa, respectively). The front of the crystalline phase spreads into the undimpled portions of the shell, until full coverage of the hemisphere is attained (
+Fig. 2
+D
+,
+Δ
+p
+=
+40.3
+kPa). Beyond this point, and up to
+Δ
+p
+=
+76.4
+kPa, the maximum depressurization explored (
+Fig. 2
+E
+), there is no rearrangement of the dimples. The unloading path is, however, qualitatively different. Gradually decreasing the differential pressure from
+Δ
+p
+=
+76.4
+kPa results in patterns whose morphology remains approximately unchanged (
+Fig. 2
+E–G
+). Back at
+Δ
+p
+=
+6.5
+kPa, the configuration in
+Fig. 2
+H
+is remarkably different from that of
+Fig. 2
+A
+, which is significant of hysteresis.
+In
+Fig. 2
+I
+, we quantify this hysteretic behavior by plotting the average depth of dimples
+d
+as a function of
+Δ
+p
+. For
+Δ
+p
+<
+40.3
+kPa (partial coverage of the sample), there are three distinct paths in the mechanical response: one for the first loading ramp and the other two for subsequent unloading and loading cycles. All paths converge above
+Δ
+p
+≈
+40
+kPa (beyond which the full sample is crystalline), and up to the maximum
+Δ
+p
+≈
+75
+kPa explored. Note that our system is elastic, the viscosity of the elastomers we use is negligible, and there is no delamination between the film and substrate. As such, we attribute this hysteretic behavior to the series of multiple snap-buckling events that must occur on the initially smooth spherical shell for each of the individual dimples to form.
+We highlight that the position of each dimple remains fixed after nucleation and throughout the evolution of the pattern (
+Fig. 2
+A–D
+,
+0
+<
+Δ
+p
+[
+kPa
+]
+<
+40.3
+). Moreover, repeating the experiments with the same sample leads to identical patterns. The loci of nucleation occur presumably at regions of “frozen” material imperfections (e.g., due to small air bubbles trapped in the elastomer during curing). The appearance of subsequent dimples propagates from these nucleation sites, which we therefore refer to as anchor dimples, until the full surface crystallizes. Interestingly, the depth of these anchor dimples does not differ significantly
+(
+≲
+5
+%
+)
+from the average dimple depth once the pattern is fully developed. The mechanism by which anchor dimples emerge is still uncertain. However, based on the work of Paulose and Nelson (
+32
+), we speculate that frozen imperfections may generate small soft regions on the cap, which can snap-buckle.
+Structure of the Crystalized Dimpled Patterns.
+We now make use of the Voronoi representation introduced above to further analyze the experimental patterns. In
+Fig. 3
+A–F
+we show a series of examples of Voronoi tilings superimposed on top of the scanned data for samples with increasing values of
+R
+/
+λ
+, a measure of the relative system size, attained by changing the shell thickness in the range
+0.23
+<
+h
+[
+mm
+]
+<
+0.88
+(which modifies λ through
+Eq.
+1
+), while keeping all other parameters fixed (
+R
+=
+20.0
+mm,
+r
+=
+9.5
+mm, and
+E
+f
+/
+E
+s
+=
+9.13
+). Note that larger values of
+R
+/
+λ
+correspond to thinner shells because
+λ
+∼
+h
+. Regions shaded in gray represent bands of dimples which were taken into account for identifying the coordination number (i.e., number of neighbors) of the dimples inside the solid green line, but otherwise omitted from further quantitative analysis. The coordination numbers of these border dimples are undetermined and they cannot be interpreted under our framework of packing of point-like units. The domain of interest is thus reduced from a hemisphere to a spherical cap.
+Fig. 3.
+Open in a new tab
+Voronoi tessellations and structure of defects. (
+A
+–
+F
+) Top views of tilings superimposed on the scanned data with increasing values of dimensionless system size,
+R
+/
+λ
+=
+(
+2.21
+,
+3.75
+,
+4.71
+,
+6.20
+,
+7.56
+,
+9.06
+)
+, respectively. Pentagonal, hexagonal, and heptagonal cells are colored in yellow, blue, and red, respectively. Physical edges (equators) of the shell samples are encircled black. Only the regions inside the pseudoboundary represented by the thick-solid green envelope were analyzed. Dimples outside this green boundary were not considered. The surface regions in the white annulus were not scanned. (
+G
+) Ratio between the area of a spherical cap and the area of the corresponding full sphere
+α
+as a function of
+R
+/
+λ
+. The samples from
+A
+–
+F
+are marked with red diamonds.
+For all samples in
+Fig. 3
+A–F
+, the most prominent cells are hexagonal (in blue) as expected from crystallinity. As
+R
+/
+λ
+is increased, pentagonal and heptagonal defects (yellow and red, respectively) become more prominent. The “simplest” lattice structure is found for
+R
+/
+λ
+=
+2.21
+(
+Fig. 3
+A
+), representative of small system sizes, with seven hexagons and three isolated pentagonal disclinations. For
+R
+/
+λ
+=
+3.75
+(
+Fig. 3
+B
+), series of dislocation defects (5–7 disclination dipoles) appear, in addition to hexagons and isolated pentagons. This pattern comprises one isolated pentagonal disclination, two isolated dislocations, and two strings of dislocations which resemble a scar and a pleat. Note, however, that a true scar and pleat would start and terminate in the interior of the curved crystal (
+33
+), but in our case they often do so at the boundary. Still, the overall scenario in our experimental patterns is analogous to that found in other curved crystals (
+9
+–
+11
+). For even larger sample sizes (see
+Fig. 3
+D
+–
+F
+, for
+R
+/
+λ
+>
+4.71
+), there is a proliferation of more complex arrangements of defects with clusters, as well as strings of dislocations that are increasingly longer and branched. By contrast, branching of linear arrays of dislocations, as well as isolated dislocations in large system sizes, would not occur in crystals at equilibrium.
+In
+Fig. 3
+G
+, we present the cap ratio
+α
+, the ratio between the area of the spherical cap that is analyzed and the area of the corresponding full sphere
+4
+π
+R
+2
+, as a function of
+R
+/
+λ
+. As expected,
+α
+increases with
+R
+/
+λ
+; the relative size of the dimples decreases, and the required exclusion band is increasingly smaller. The sharp drop in
+α
+for
+R
+/
+λ
+≳
+6.5
+, however, is due to a technical difficulty in our 3D scanning procedure that forced us to only acquire top-view scans for these samples with smaller dimples (instead of the full hemispherical surface obtained from the stitching of multiple perspectives, for
+R
+/
+λ
+≲
+6.5
+). The white annuli in
+Fig. 3
+E
+and
+F
+represent the portions of the samples that were not scanned.
+Polydispersity and Topology of Dimples.
+We proceed by quantifying the area of the Voronoi cells that underlies the crystalized dimpled patterns, as well as the topology of their tilings. For this, we consider statistical ensembles of the individual cells associated with each dimple, whose coordination number allows for their classification as pentagons, hexagons, or heptagons. By way of example, we focus on a set of nine samples (
+R
+=
+20.0
+mm,
+E
+f
+/
+E
+s
+=
+9.13
+and
+λ
+=
+(
+3.07
+±
+0.10
+)
+mm; the uncertainty is the SD of the mean of the set), each with ∼180 dimples.
+Polydispersity is measured using the ratio
+A
+∗
+=
+A
+i
+/
+A
+hex
+, where
+A
+i
+is the area of each Voronoi cell, and
+A
+hex
+=
+3
+λ
+2
+/
+2
+is the area of a regular Euclidean hexagon with a distance λ (defined in
+Eq.
+1
+) between the parallel sides. A constant value of
+A
+∗
+=
+1
+for all cells would correspond to a perfectly monodisperse hexagonal pattern, which is, however, unattainable in a curved system. In
+Fig. 4
+A
+, we present the probability density function (PDF),
+P
+(
+A
+∗
+)
+, of all Voronoi cells in the ensemble. We find that
+P
+(
+A
+∗
+)
+is well described by a Gaussian distribution,
+P
+(
+A
+∗
+)
+=
+[
+1
+/
+(
+σ
+2
+π
+)
+]
+exp
+[
+−
+(
+A
+∗
+−
+A
+¯
+∗
+)
+2
+/
+(
+2
+σ
+2
+)
+]
+, with a mean
+A
+¯
+∗
+=
+0.98
+and SD
+σ
+=
+0.12
+. The near-unity value of
+A
+¯
+∗
+is indicative of the hexagonal crystalline packing but the significant SD conveys that the dimples are polydisperse. We have also classified the area of each cell according to its coordination number,
+A
+7
+∗
+,
+A
+6
+∗
+, and
+A
+5
+∗
+, for heptagons, hexagons, and pentagons, respectively. The corresponding relative PDFs, normalized such that
+∫
+0
+∞
+P
+7
+d
+A
+7
+∗
++
+∫
+0
+∞
+P
+6
+d
+A
+6
+∗
++
+∫
+0
+∞
+P
+5
+d
+A
+5
+∗
+=
+1
+are also Gaussian distributed (see fits in
+Fig. 4
+A
+). Whereas
+P
+6
+(
+A
+6
+∗
+)
+is still peaked near unity,
+(
+A
+¯
+6
+∗
+,
+σ
+6
+)
+=
+(
+0.99
+,
+0.11
+)
+, there is a splitting for the mean areas for heptagons and pentagons,
+(
+A
+¯
+7
+∗
+,
+σ
+7
+)
+=
+(
+1.07
+,
+0.12
+)
+and
+(
+A
+¯
+5
+∗
+,
+σ
+5
+)
+=
+(
+0.88
+,
+0.10
+)
+, respectively. Note that this splitting occurs nearly symmetrically from
+A
+¯
+∗
+. The high coefficients of variation,
+σ
+i
+/
+A
+i
+∗
+≈
+11
+%
+, indicate a high degree of polydispersity for all families of cells.
+Fig. 4.
+Open in a new tab
+Polydispersity and distortion of Voronoi cells. (
+A
+) Probability density function of dimensionless area of Voronoi cells
+A
+∗
+. Area of each cell is normalized by the area of regular hexagons,
+A
+hex
+=
+3
+λ
+2
+/
+2
+, for a characteristic dimple size λ. Gaussian distribution fits are represented with solid lines. (
+B
+) PDF of shape factor ζ. Vertical lines located at the corresponding values for regular pentagons, hexagons, and heptagons,
+ζ
+n
+=
+n
+/
+π
+tan
+(
+π
+/
+n
+)
+, with
+n
+=
+5
+, 6, and 7, respectively. (
+C
+) Representative Voronoi cells for specific values of ζ. Regular polygons are marked with “R.”
+In addition to polydispersity, we quantify the morphology of the Voronoi cells by measuring their shape factor,
+ζ
+=
+C
+i
+2
+/
+(
+4
+π
+A
+i
+)
+, where
+C
+i
+and
+A
+i
+are the perimeter and surface area of each cell, respectively (
+34
+,
+35
+). This quantity accounts for both the topology and the level of distortion of each Voronoi cell. The shape factor is
+ζ
+=
+1
+for a circle and
+ζ
+>
+1
+for all other shapes. For example, regular pentagons, hexagons, and heptagons have
+ζ
+n
+=
+n
+/
+π
+tan
+(
+π
+/
+n
+)
+with
+n
+=
+5,6
+, and 7, respectively.
+In
+Fig. 4
+B
+, we plot the PDF for shape factor of all cells,
+P
+(
+ζ
+)
+. Similarly to
+P
+(
+A
+∗
+)
+above, we also superpose the relative PDFs for the families of heptagons, hexagons, and pentagons, normalized such that
+∫
+1
+∞
+P
+7
+d
+ζ
+7
++
+∫
+1
+∞
+P
+6
+d
+ζ
+6
++
+∫
+1
+∞
+P
+5
+d
+ζ
+5
+=
+1
+. The probability of finding a particular polygon peaks sharply after the value of shape factor that corresponds to its regular shape:
+ζ
+≈
+1.073
+,
+1.103
+, and 1.156 for regular heptagons, hexagons, and pentagons, respectively. After these peaks, the corresponding probabilities decrease but remain finite for an extended range of ζ. Moreover, the PDF for all cells
+P
+(
+ζ
+)
+is nonzero in the broad interval of shape factors
+1.073
+<
+ζ
+<
+1.299
+, meaning that the tilings of our dimpled patterns consist of irregular Voronoi cells. To illustrate this spread, we show in
+Fig. 4
+C
+representative examples of cells obtained by sampling the PDFs at specific values of ζ, for each of the polygon families. For example, at
+ζ
+=
+5
+/
+π
+tan
+(
+π
+/
+5
+)
+, the value for a regular pentagon, distorted hexagons, and heptagons are also found. Likewise, for a specific family, increasing ζ corresponds to increasingly more distorted polygons.
+Quantification of the Defect Structure
+Thus far, we have learned that the tilings of our dimpled patterns consist of polydisperse Voronoi cells, with a distribution of distorted polygons, away from their regular shapes. Whereas previous studies focused on more monodisperse systems (
+9
+,
+10
+,
+16
+), Euler’s packing theorem is applicable to general tilings. As such, we follow an approach similar to that of refs.
+9
+,
+10
+and quantify the defect structure versus system size
+R
+/
+λ
+for 32 samples in the range
+2.09
+<
+λ
+[
+mm
+]
+<
+8.01
+(
+0.23
+<
+h
+[
+mm
+]
+<
+0.88
+, while fixing
+R
+=
+20
+mm and
+E
+f
+/
+E
+s
+=
+9.13
+).
+Net Defect Charge.
+The topological charge
+q
+=
+π
+s
+/
+3
+is commonly used to quantify defects of curved crystals (
+12
+), where the disclination charge,
+s
+=
+6
+−
+Z
+,
+[2]
+is the deviation of the coordination number
+Z
+from that of a perfect hexagonal packing;
+s
+=
++
+1
+for a pentagon and
+s
+=
+−
+1
+for a heptagon, i.e.,
+q
+=
++
+π
+/
+3
+and
+q
+=
+−
+π
+/
+3
+, respectively. From the Gauss–Bonnet and Euler theorems (
+5
+,
+6
+), it follows that, for any triangulation over a spherical surface, there exists a fixed topological constraint on the sum of these discrete charges (
++
+12
+on a sphere). We define the net topological charge for an ensemble of
+N
+α
+lattice units on a spherical cap with area
+4
+π
+R
+2
+α
+(the area ratio
+α
+was quantified in
+Fig. 3
+G
+for our samples) as
+Q
+α
+=
+Q
+α
+=
+∑
+i
+N
+α
+q
+i
+=
+4
+π
+α
+.
+[3]
+We now analyze our data following a procedure recently used for curved colloidal crystals (
+10
+). For a given sample, we measure the net defect charge
+Q
+β
+of spherical “patches” of variable area (defined by the ratio
+β
+of their area with that of a sphere;
+Fig. 5
+A
+,
+Inset
+) up to the maximum possible cap allowed for that sample (
+Fig. 3
+G
+), such that 0 <
+β
+≤
+α
+. Such a measurement includes both the effects of isolated disclinations and the polarization charge due to the nonuniform distribution of disclination dipoles [by analogy with electrostatics (
+10
+)]. In this procedure, the contribution to the polarization charge is accounted for by the cumulative counting when the boundary of the analyzed patches with increasing sizes dissects a pleat or a dislocation and adds toward the total topological charge, which would not occur for a full sample. In
+Fig. 5
+A
+, we plot this net defect charge as a function of the integrated Gaussian curvature,
+∫
+G
+d
+A
+=
+4
+π
+β
+, of the patches (
+G
+=
+1
+/
+R
+2
+in our spherical case) for multiple samples with different values of
+R
+/
+λ
+. The data are consistent with a linear relation between defect charge and integrated Gaussian curvature, with unit slope, that was likewise previously observed on curved crystals, albeit with a significant level of scatter that is also consistent with the experiments in ref.
+10
+. It is striking that, despite the differences in the underlying physics of the two curved systems, our macroscopic wrinkling patterns and colloidal packings can be analyzed and interpreted similarly.
+Fig. 5.
+Open in a new tab
+Quantification of defects. (
+A
+) Net defect charge (sum of disclination and polarization charges) on spherical patches of variable size (within a given sample, with a patch-to-sphere area ratio in the range 0 <
+β
+≤
+α
+), as a function of integrated Gaussian curvature
+4
+π
+β
+. The adjacent color bar represents system size
+R
+/
+λ
+. Different markers are used to better identify different data points. (
+Inset
+) Purple lines represent the edges of the analyzed spherical patches, with increasing values of
+β
+. (
+B
+) Number of counted dimples
+N
+α
+/
+α
+(extrapolated to a full sphere) vs.
+R
+/
+λ
+. Solid line is prediction from
+Eq.
+4
+. (
+C
+) Average coordination number
+Z
+¯
+as a function of
+R
+/
+λ
+. Solid line is prediction from
+Eq.
+5
+, dashed line is
+Z
+¯
+=
+6
+. (
+D
+) Number of dislocations
+N
+α
+d
+/
+α
+(extrapolated to a full sphere) as a function of
+R
+/
+λ
+. The solid line is a linear fit with slope 28.3 (
+±
+2.8
+SD) and intercept with horizontal axis at
+(
+R
+/
+λ
+)
+c
+=
+3.2
+(
+±
+0.7
+SD.). See
+Materials and Methods
+for details on the geometric and material properties of the 32 samples used.
+Average Coordination Number.
+Given the scatter in
+Q
+β
+, we turn to the average coordination number
+Z
+¯
+=
+(
+1
+/
+N
+)
+∑
+i
+=
+1
+N
+Z
+i
+for a tiling with
+N
+dimples. However, before quantifying
+Z
+¯
+, we step back and consider the number of dimples
+N
+α
+in our samples, as a function of
+R
+/
+λ
+. For large systems, where
+R
+is large compared with λ and the hexagonal cells far outnumber disclinations, we assume that the area of each dimple is
+A
+i
+≈
+(
+3
+/
+2
+)
+λ
+2
+. This is supported by the above finding that
+A
+¯
+∗
+≈
+1
+(
+Fig. 4
+A
+). In turn, the total number of dimples on a spherical cap is
+N
+α
+≈
+4
+π
+R
+2
+α
+/
+A
+i
+, which yields
+N
+α
+≈
+8
+π
+α
+3
+(
+R
+λ
+)
+2
+.
+[4]
+In
+Fig. 5
+B
+, we plot the experimental measurements for
+N
+α
+/
+α
+(extrapolated to a sphere), which are in excellent agreement with
+Eq.
+4
+(solid line).
+Toward determining
+Z
+¯
+, the average net topological charge per lattice unit is
+Q
+α
+/
+N
+α
+=
+(
+1
+/
+N
+α
+)
+∑
+i
+=
+1
+N
+α
+q
+i
+=
+4
+π
+α
+/
+N
+α
+, through
+Eq.
+3
+. Combining this result with the definition of
+q
+and making use of
+Eqs.
+2
+and
+4
+gives
+Z
+¯
+≈
+6
+[
+1
+−
+3
+4
+π
+(
+R
+λ
+)
+−
+2
+]
+.
+[5]
+A more general version of
+Eq.
+5
+was provided by Nelson (
+7
+) but, for completeness, we have reproduced the argument applied specifically to our system.
+In
+Fig. 5
+C
+, we plot
+Z
+¯
+measured directly from our samples, as a function of system size, finding that the data are in very good agreement with
+Eq.
+5
+. A perfect hexagonal packing (e.g., on a plane or a cylinder) would have
+Z
+¯
+=
+6
+, but the presence of defects forces
+Z
+¯
+<
+6
+. Moreover, the deviations from the planar result (horizontal dashed line in
+Fig. 5
+C
+, at
+Z
+¯
+=
+6
+) become more pronounced for smaller systems, as the relative importance of pentagonal disclination increases.
+Number of Dislocations.
+Further, we quantify the total number of dislocations
+N
+α
+d
+for our dimpled patterns. In
+Fig. 5
+D
+, we plot
+N
+α
+d
+/
+α
+(experimental value for the spherical cap extrapolated to a sphere) as a function of
+R
+/
+λ
+. We find that the number of dislocations grows linearly with system size,
+N
+α
+d
+/
+α
+∼
+(
+R
+/
+λ
+)
+, with a slope
+m
+=
+28.3
+±
+2.8
+and an intercept with the horizontal axis,
+(
+R
+/
+λ
+)
+c
+=
+3.2
+±
+0.7
+. This finite value of
+(
+R
+/
+λ
+)
+c
+is significant of a threshold system size for the onset of dislocations, below which only isolated, topologically required disclinations are found. Through
+Eq.
+4
+, this translates into a sample with a threshold number of dimples,
+N
+c
+≈
+150
+(after extrapolating to a sphere using
+α
+).
+Remarkably, this scenario is qualitatively identical to that of Bausch et al. (
+9
+), who found
+(
+R
+/
+λ
+)
+c
+≈
+5
+, for a system of colloidal particles on the surface of spherical oil droplets which had previously been predicted by theory (
+16
+,
+33
+), and a critical system size of
+N
+c
+≈
+360
+particles. These similarities are despite the fact that the system of Bausch et al. (
+9
+) was microscopic, whereas ours is macroscopic, and in the measurement procedure for the number of dislocations, they took the average number of dislocations per chain, detached from the boundary, whereas we used all chains because they regularly emanate from the boundary.
+Discussion and Conclusion
+We have introduced a macroscopic experimental model system where a curved crystalline pattern of dimples self-organizes from the wrinkling of an originally smooth thin elastic shell. The system relaxes stresses both by out-of-surface buckling through the formation of arrays of dimples, and by simultaneously developing defects as nonhexagonal dimples in the otherwise hexagonal patterns. Direct parallels were established between the structure of defects in our system and previous studies on the packing of charged particles on curved surfaces (
+14
+–
+16
+) and curved colloidal crystals (
+9
+,
+10
+), despite the differences in the underlying physics. These similarities include the ability to treat the dimples as point-like units, the use of Voronoi tessellation to characterize their packing, as well as the presence of disclinations and, above a threshold system size, the prominent growth of the number of dislocations to screen the underlying curvature. There are however few important distinctions. We observe dislocations that form branched arrays and clusters and proliferate more rapidly than in curved colloidal crystals (
+9
+,
+16
+), and with a different threshold value of system size. We speculate that these differences may be attributed to the fact that we have a different repulsive potential and our system is far from equilibrium due to the random and initially frozen material imperfections that nucleate the pattern, as well as the inability for the dimples to rearrange during crystallization. Consequently, these constraints prevent our system from exploring phase space and lead to additional frustration that increases disorder.
+The interaction potential between neighboring dimples in our system is still unknown. However, Bowick et al. (
+33
+) find that potentials of the form
+1
+/
+r
+γ
+, with
+0
+<
+γ
+<
+2
+, lead to similar defect structures. This provides a possible explanation as to why, despite the different nature of the interdimple elastic potential in our wrinkling system, we still find many of the general features of other 2D curved crystals. We hope that our experimental results will instigate further studies of curved crystallography in more complex geometries (e.g., on a torus) and in instances of far from equilibrium (e.g., with anchoring imperfections), which remain largely unexplored.
+Materials and Methods
+Fabrication of Samples.
+We manufactured 32 hemispherical samples, made of silicone-based elastomers, polydimethylsiloxane (PDMS) and vinylpolysiloxane (VPS), for the film and the substrate, respectively, using a protocol that was described previously (
+23
+). First, a thin outer shell was made by coating a previously vacuum-formed polystyrene mold with the desired radius. The coating process included wetting the surface of the mold and then draining the excess polymer by gravity. A balance between gravity, viscosity, surface tension, and polymerization rate yielded shells of constant thickness (to within
+∼
+10
+%
+variation). This process could be repeated multiple times to obtain thicker shells. Next, pouring the VPS into the mold (now containing the fully polymerized thin shell) produced the soft foundation. Immediately after the elastomer was cast, the mold was covered with an acrylic plate containing a spherical 3D printed part, which produced the undersurface cavity. Upon curing and demolding, the samples were stored in a ventilated area for 1 wk to fully cure before the experimental tests were performed.
+Material and Geometric Properties.
+The mechanical properties of PDMS and VPS were measured on cylindrical specimens subjected to uniaxial compression using a material testing machine (Zwick). We found a linear stress–strain response of these materials within the levels of compression relevant to our experiments. The ratio between the Young moduli of the film and substrate could be controlled within the range
+1.0
+≤
+E
+f
+/
+E
+s
+≤
+162.0
+(for different mixtures of the base and curing agents), whereas the Poisson ratios of the film and the substrate was
+ν
+f
+=
+ν
+s
+≈
+0.5
+. The thickness of the shell was varied in the range
+0.23
+<
+h
+[
+mm
+]
+<
+0.88
+, while fixing the radii of shell,
+R
+=
+20.0
+mm, and the cavity,
+r
+=
+9.5
+mm.
+Three-Dimensional Scanning and Image Analysis.
+The surface topography of the dimpled patterns on the hemispherical samples was digitized using a 3D laser scanner (NextEngine) and the resulting cloud of points was postprocessed using MATLAB. The Cartesian coordinates
+(
+x
+,
+y
+,
+z
+)
+of each point were converted into spherical coordinates
+(
+ϕ
+,
+θ
+,
+ρ
+)
+, where
+ϕ
+and
+θ
+are the azimuth and polar angles, and
+ρ
+is the radial distance from each point to the centroid of the sphere that best fits the outer surface of the sample. In our analysis we used a stitched combination of
+(
+ϕ
+,
+θ
+,
+ρ
+)
+and
+(
+x
+,
+y
+,
+ρ
+)
+coordinate representation to address the distortion of the
+ρ
+(
+ϕ
+,
+θ
+)
+map at small polar angles. A gray-scale image using
+ρ
+as the field variable was thresholded into black and white binaries, corresponding to valleys of the dimples and the ridges, respectively. Determining the centroids of all black blobs yielded the coordinates of the centers of all dimples, from which the final Voronoi tessellation was constructed.
+Acknowledgments
+The authors thank A. Bresson for help with preliminary experiments. P.M.R. acknowledges support from MIT’s Charles E. Reed faculty initiative fund, the National Science Foundation, CMMI-1351449 Faculty Early Career Development (CAREER) Program, and is grateful to U. Deusto for hospitality. M.B. thanks the Fulbright Program. D.T. thanks the Belgian American Education Foundation (BAEF), the Fulbright Program, and the Wallonie-Bruxelles International Excellence Grant WBI World.
+Footnotes
+The authors declare no conflict of interest.
+This article is a PNAS Direct Submission.
+References
+1.
+Kroto HW, Heath JR, O’Brien SC, Curl RF, Smalley RE. C60: Buckminsterfullerene. Nature. 1985;318:162–163.
+[
+Google Scholar
+]
+2.
+Caspar DLD, Klug A. 1962.  Physical principles in the construction of regular viruses. Cold Spring Harbor Symposium 27:1–24.
+3.
+Dinsmore AD, et al.  Colloidosomes: Selectively permeable capsules composed of colloidal particles. Science. 2002;298(5595):1006–1009. doi: 10.1126/science.1074868.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+Fuller R. 1954.  Building construction. US Patent 2,682,235.
+5.
+Sadoc JF, Mosseri R.  Geometrical Frustration. Cambridge Univ Press; Cambridge, UK: 1999.
+[
+Google Scholar
+]
+6.
+Richeson DS.  Euler’s Gem: The Polyhedron Formula and the Birth of Topology. Princeton Univ Press; Princeton, NJ: 2008.
+[
+Google Scholar
+]
+7.
+Nelson DR. Order, frustration, and defects in liquids and glasses. Phys Rev B. 1983;28(10):5515–5535.
+[
+Google Scholar
+]
+8.
+Seung HS, Nelson DR. Defects in flexible membranes with crystalline order. Phys Rev A. 1988;38(2):1005–1018. doi: 10.1103/physreva.38.1005.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Bausch AR, et al.  Grain boundary scars and spherical crystallography. Science. 2003;299(5613):1716–1718. doi: 10.1126/science.1081160.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Irvine WTM, Vitelli V, Chaikin PM. Pleats in crystals on curved surfaces. Nature. 2010;468(7326):947–951. doi: 10.1038/nature09620.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+Irvine WTM, Bowick MJ, Chaikin PM. Fractionalization of interstitials in curved colloidal crystals. Nat Mater. 2012;11(11):948–951. doi: 10.1038/nmat3429.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+Bowick MJ, Giomi L. Two-dimensional matter: Order, curvature and defects. Adv Phys. 2009;58(5):449–563.
+[
+Google Scholar
+]
+13.
+Dodgson MJW. Investigation on the ground states of a model thin film superconductor on a sphere. J Phys Math Gen. 1996;29(10):2499–2508.
+[
+Google Scholar
+]
+14.
+Dodgson MJW, Moore MA. Vortices in a thin-film superconductor with a spherical geometry. Phys Rev B. 1997;55(6):3816–3831.
+[
+Google Scholar
+]
+15.
+Perez-Garrido A, Dodgson JW, Moore MA. Influence of dislocations in Thomson’s Problem. Phys Rev B. 1997;56(7):3640–3643.
+[
+Google Scholar
+]
+16.
+Bowick MJ, Nelson DR, Travesset A. Interacting topological defects on frozen topographies. Phys Rev B. 2000;62(13):8738–8751.
+[
+Google Scholar
+]
+17.
+Vitelli V, Lucks JB, Nelson DR. Crystallography on curved surfaces. Proc Natl Acad Sci USA. 2006;103(33):12323–12328. doi: 10.1073/pnas.0602755103.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Erber T, Hockney GM. Equilibrium configurations of N equal charges on a sphere. J Phys Math Gen. 1991;24(23):1369–1377.
+[
+Google Scholar
+]
+19.
+Grason GM, Davidovitch B. Universal collapse of stress and wrinkle-to-scar transition in spherically confined crystalline sheets. Proc Natl Acad Sci USA. 2013;110(32):12893–12898. doi: 10.1073/pnas.1301695110.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Funkhouser CM, Sknepnek R, de la Cruz MO. Topological defects in the buckling of elastic membranes. Soft Matter. 2013;9:60–68.
+[
+Google Scholar
+]
+21.
+Azadi A, Grason GM. Emergent structure of multidislocation ground states in curved crystals. Phys Rev Lett. 2014;112(22):225502. doi: 10.1103/PhysRevLett.112.225502.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Zhang T, Li X, Ga H. Defects controlled wrinkling and topological design in graphene. J Mech Phys Solids. 2014;67:2–13.
+[
+Google Scholar
+]
+23.
+Terwagne D, Brojan M, Reis PM. 2014;26(38):6608–6611. doi: 10.1002/adma.201401403. Smart morphable surfaces for aerodynamic drag control. Adv Mater.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+Bowden N, Brittain S, Evans AG, Hutchinson JW. Spontaneous formation of ordered structures in thin films of metals supported on an elastomeric polymer. Nature. 1998;393:146–149.
+[
+Google Scholar
+]
+25.
+Chen X, Hutchinson JW. Herringbone buckling patterns of compressed thin films on compliant substrates. J Appl Mech. 2004;71:597–603.
+[
+Google Scholar
+]
+26.
+Li B, Cao YP, Feng XQ, Gao H. Mechanics of morphological instabilities and surface wrinkling in soft materials: A review. Soft Matter. 2012;8:5728–5745.
+[
+Google Scholar
+]
+27.
+Yin J, Cao Z, Li C, Sheinman I, Chen X. Stress-driven buckling patterns in spheroidal core/shell structures. Proc Natl Acad Sci USA. 2008;105(49):19132–19135. doi: 10.1073/pnas.0810443105.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Li B, Jia F, Cao YP, Feng XQ, Gao H. Surface wrinkling patterns on a core-shell soft sphere. Phys Rev Lett. 2011;106(23):234301. doi: 10.1103/PhysRevLett.106.234301.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+29.
+Cai S, Breid D, Crosby AJ, Suo Z, Hutchinson JW. Periodic patterns and energy states of buckled films on compliant substrates. J Mech Phys Solids. 2011;59:1094–1114.
+[
+Google Scholar
+]
+30.
+Breid D, Crosby AJ. Curvature-controlled wrinkle morphologies. Soft Matter. 2013;9:3624–3630.
+[
+Google Scholar
+]
+31.
+Audoly B, Boudaoud A. Buckling of a stiff film bound to a compliant substrate - Part I: Formulation, linear stability of cylindrical patterns, secondary bifurcations. J Mech Phys Solids. 2008;56:2401–2421.
+[
+Google Scholar
+]
+32.
+Paulose J, Nelson DR. Buckling pathways in spherical shells with soft spots. Soft Matter. 2013;9:8227–8245.
+[
+Google Scholar
+]
+33.
+Bowick MJ, Cacciuto A, Nelson DR, Travesset A. Crystalline particle packings on a sphere with long-range power-law potentials. Phys Rev B. 2006;73:024115.
+[
+Google Scholar
+]
+34.
+Reis PM, Ingale RA, Shattuck MD. Crystallization of a quasi-two-dimensional granular fluid. Phys Rev Lett. 2006;96(25):258001. doi: 10.1103/PhysRevLett.96.258001.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+35.
+Moucka F, Nezbeda I. Detection and characterization of structural changes in the hard-disk fluid under freezing and melting conditions. Phys Rev Lett. 2005;94(4):040601. doi: 10.1103/PhysRevLett.94.040601.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+ACTIONS
+View on publisher site
+PDF (1.6 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

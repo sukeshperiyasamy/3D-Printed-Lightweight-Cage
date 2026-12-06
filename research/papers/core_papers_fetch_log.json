@@ -1,0 +1,393 @@
+[
+  {
+    "id": "P01",
+    "doi": "10.1016/S0022-5096(01)00010-2",
+    "pmcid": null,
+    "url": "https://doi.org/10.1016/S0022-5096(01)00010-2",
+    "short": "Deshpande_Fleck_Ashby_2001_Octet",
+    "title": "Effective properties of the octet-truss lattice material",
+    "authors": [
+      "Deshpande, V.S.",
+      "Fleck, N.A.",
+      "Ashby, M.F."
+    ],
+    "year": 2001,
+    "journal": "Journal of the Mechanics and Physics of Solids",
+    "abstract": "",
+    "links": [
+      "https://api.elsevier.com/content/article/PII:S0022509601000102?httpAccept=text/xml",
+      "https://api.elsevier.com/content/article/PII:S0022509601000102?httpAccept=text/plain"
+    ],
+    "oa_is_oa": false,
+    "oa_url": null,
+    "pdf_urls": [],
+    "landing_urls": [
+      "https://doi.org/10.1016/s0022-5096(01)00010-2",
+      "http://publications.eng.cam.ac.uk/336137/",
+      "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.502.7858"
+    ],
+    "full_text_status": "Metadata/Abstract only (OA=False)"
+  },
+  {
+    "id": "P02",
+    "doi": "10.1021/acsmaterialsau.1c00017",
+    "pmcid": "PMC9888614",
+    "url": "https://doi.org/10.1021/acsmaterialsau.1c00017",
+    "short": "ACS_Materials_Au_Porous_Egg",
+    "title": "Structure\u2013Processing\u2013Property Relationships of 3D Printed Porous Polymeric Materials",
+    "authors": [
+      "Cipriani, Ciera E.",
+      "Ha, Taekwang",
+      "Martinez Defill\u00f3, Oliver B.",
+      "Myneni, Manoj",
+      "Wang, Yifei",
+      "Benjamin, Chandler C.",
+      "Wang, Jyhwen",
+      "Pentzer, Emily B.",
+      "Wei, Peiran"
+    ],
+    "year": 2021,
+    "journal": "ACS Materials Au",
+    "abstract": "",
+    "links": [
+      "https://pubs.acs.org/doi/pdf/10.1021/acsmaterialsau.1c00017",
+      "https://pubs.acs.org/doi/pdf/10.1021/acsmaterialsau.1c00017"
+    ],
+    "oa_is_oa": true,
+    "oa_url": "https://doi.org/10.1021/acsmaterialsau.1c00017",
+    "pdf_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9888614/pdf/"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.1021/acsmaterialsau.1c00017",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9888614/",
+      "https://pubmed.ncbi.nlm.nih.gov/36855618",
+      "https://hdl.handle.net/11250/3042933",
+      "https://doaj.org/article/cacf0d7404cf430aa6e32745046a33d1"
+    ],
+    "full_text_status": "EuropePMC XML (57025 chars)"
+  },
+  {
+    "id": "P03",
+    "doi": "10.3390/polym17111476",
+    "pmcid": "PMC12157007",
+    "url": "https://www.mdpi.com/2073-4360/17/11/1476",
+    "short": "MDPI_Polymers_2025_1476",
+    "oa_is_oa": true,
+    "oa_url": "https://www.mdpi.com/2073-4360/17/11/1476/pdf?version=1748265398",
+    "pdf_urls": [
+      "https://www.mdpi.com/2073-4360/17/11/1476/pdf?version=1748265398"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.3390/polym17111476",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12157007/",
+      "https://pubmed.ncbi.nlm.nih.gov/40508719"
+    ],
+    "full_text_status": "HTML (49404 chars)"
+  },
+  {
+    "id": "P04",
+    "doi": "10.3390/ma19091823",
+    "pmcid": "PMC13164603",
+    "url": "https://www.mdpi.com/1996-1944/19/9/1823",
+    "short": "MDPI_Materials_2026_1823",
+    "oa_is_oa": true,
+    "oa_url": "https://doi.org/10.3390/ma19091823",
+    "pdf_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13164603/pdf/"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.3390/ma19091823",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13164603/",
+      "https://pubmed.ncbi.nlm.nih.gov/42124230"
+    ],
+    "full_text_status": "EuropePMC XML (62000 chars)"
+  },
+  {
+    "id": "P05",
+    "doi": "10.3390/app14072788",
+    "pmcid": null,
+    "url": "https://doi.org/10.3390/app14072788",
+    "short": "MDPI_AppSci_2024_Helmet_Graded",
+    "oa_is_oa": true,
+    "oa_url": "https://www.mdpi.com/2076-3417/14/7/2788/pdf?version=1711509905",
+    "pdf_urls": [
+      "https://www.mdpi.com/2076-3417/14/7/2788/pdf?version=1711509905"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.3390/app14072788",
+      "https://doaj.org/article/d88c90fea048434bbcd4a209ced92e45",
+      "https://orbilu.uni.lu/handle/10993/61497"
+    ],
+    "full_text_status": "Metadata/Abstract only (OA=True)"
+  },
+  {
+    "id": "P06",
+    "doi": "10.3390/polym13172986",
+    "pmcid": "PMC8433625",
+    "url": "https://doi.org/10.3390/polym13172986",
+    "short": "MDPI_Polymers_2021_TPU_Lattice",
+    "oa_is_oa": true,
+    "oa_url": "https://www.mdpi.com/2073-4360/13/17/2986/pdf?version=1630661657",
+    "pdf_urls": [
+      "https://www.mdpi.com/2073-4360/13/17/2986/pdf?version=1630661657"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.3390/polym13172986",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8433625/",
+      "https://pubmed.ncbi.nlm.nih.gov/34503026"
+    ],
+    "full_text_status": "HTML (43048 chars)"
+  },
+  {
+    "id": "P07",
+    "doi": "10.1016/j.tws.2025.113490",
+    "pmcid": null,
+    "url": "https://doi.org/10.1016/j.tws.2025.113490",
+    "short": "TWS_2025_Impact_Lattice_Review",
+    "oa_is_oa": true,
+    "oa_url": "https://doi.org/10.1016/j.tws.2025.113490",
+    "pdf_urls": [],
+    "landing_urls": [
+      "https://doi.org/10.1016/j.tws.2025.113490"
+    ],
+    "full_text_status": "Metadata/Abstract only (OA=True)"
+  },
+  {
+    "id": "P08",
+    "doi": "10.1007/s40964-025-01094-5",
+    "pmcid": null,
+    "url": "https://doi.org/10.1007/s40964-025-01094-5",
+    "short": "PAM_2025_Stochastic_Impact",
+    "title": "Energy absorption of 3D printed stochastic lattice structures under impact loading \u2013 design parameters, manufacturing, and testing",
+    "authors": [
+      "Cronau, J.",
+      "Engstler, F."
+    ],
+    "year": 2025,
+    "journal": "Progress in Additive Manufacturing",
+    "abstract": "Abstract\n                  The Voronoi lattice structure is one of the stochastically distributed strut-based lattice structures. In contrast to non-stochastic lattice structures, this means that the geometric structure is based on a random distribution of struts based on the Voronoi algorithm. In distinction to conventional open-pore foams, which also have a stochastic distribution of pores, the additive manufacturing of such structures offers the advantage of being able to vary the design parameters locally. There are two main design parameters defining the density and thus potentially influencing the mechanical characteristics of this structure: the strut diameter and the density of the starting points of the Voronoi algorithm resulting in a density of struts. This quantifies the influence of these design parameters on the energy absorption capability of Voronoi structures. The structures are manufactured from polyamide 12 using the SLS process and are tested at impact speeds of 5\u00a0m/s showing promising potential for energy absorption applications. To furthermore improve these characteristics graded lattice structures are also investigated at which both the density of the structure and the diameter of the struts are varied. A Design of Experiments (DoE) approach was used to proof the results statistically. It was found that structures with a density of 25% have the highest specific energy absorption (SEA) value of the investigated specimens. In addition, the combination of a small strut diameter and a high number of struts should be selected for the application of energy absorption. Grading of the structures can not only reduce the first stress peak after impact but also decreases overall performance. In general, there is room for improvement in terms of energy absorption capabilities of these structures.",
+    "links": [
+      "https://link.springer.com/content/pdf/10.1007/s40964-025-01094-5.pdf",
+      "https://link.springer.com/article/10.1007/s40964-025-01094-5/fulltext.html",
+      "https://link.springer.com/content/pdf/10.1007/s40964-025-01094-5.pdf"
+    ],
+    "oa_is_oa": true,
+    "oa_url": "https://doi.org/10.1007/s40964-025-01094-5",
+    "pdf_urls": [],
+    "landing_urls": [
+      "https://doi.org/10.1007/s40964-025-01094-5"
+    ],
+    "full_text_status": "HTML (38797 chars)"
+  },
+  {
+    "id": "P09",
+    "doi": "10.1016/j.ijmecsci.2025.110245",
+    "pmcid": null,
+    "url": "https://doi.org/10.1016/j.ijmecsci.2025.110245",
+    "short": "IJMS_2025_TPMS_Cyclic",
+    "title": "Energy dissipation of 3D-printed TPMS lattices under cyclic loading",
+    "authors": [
+      "Wan, Yuheng",
+      "Qiu, Na",
+      "Xiao, Mingwei",
+      "Xu, Yanan",
+      "Fang, Jianguang"
+    ],
+    "year": 2025,
+    "journal": "International Journal of Mechanical Sciences",
+    "abstract": "",
+    "links": [
+      "https://api.elsevier.com/content/article/PII:S0020740325003315?httpAccept=text/xml",
+      "https://api.elsevier.com/content/article/PII:S0020740325003315?httpAccept=text/plain"
+    ],
+    "oa_is_oa": true,
+    "oa_url": "https://doi.org/10.1016/j.ijmecsci.2025.110245",
+    "pdf_urls": [],
+    "landing_urls": [
+      "https://doi.org/10.1016/j.ijmecsci.2025.110245",
+      "http://hdl.handle.net/10453/190072"
+    ],
+    "full_text_status": "Metadata/Abstract only (OA=True)"
+  },
+  {
+    "id": "P10",
+    "doi": "10.1038/s41598-026-36271-1",
+    "pmcid": "PMC12992627",
+    "url": "https://doi.org/10.1038/s41598-026-36271-1",
+    "short": "SciRep_2026_TPU_Rebound",
+    "title": "Energy absorption and rebound behavior of 3D-printed TPU lattice structures",
+    "authors": [
+      "Wu, Yin",
+      "Wang, Lvmanlin",
+      "Yi, Zijian",
+      "Su, Qin",
+      "Qin, Yutao",
+      "Cui, Bin"
+    ],
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "abstract": "",
+    "links": [
+      "https://www.nature.com/articles/s41598-026-36271-1.pdf",
+      "https://www.nature.com/articles/s41598-026-36271-1",
+      "https://www.nature.com/articles/s41598-026-36271-1.pdf"
+    ],
+    "oa_is_oa": true,
+    "oa_url": "https://www.nature.com/articles/s41598-026-36271-1.pdf",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41598-026-36271-1.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12992627/pdf/41598_2026_Article_36271.pdf"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.1038/s41598-026-36271-1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12992627/",
+      "https://pubmed.ncbi.nlm.nih.gov/41839931",
+      "https://doaj.org/article/f8e2e9460dce4262a16990d8d66f8ea4"
+    ],
+    "full_text_status": "HTML (50007 chars)"
+  },
+  {
+    "id": "P11",
+    "doi": "10.1177/20414196241284296",
+    "pmcid": null,
+    "url": "https://doi.org/10.1177/20414196241284296",
+    "short": "IJIE_2024_3D_Auxetic_Elastomeric",
+    "oa_is_oa": true,
+    "oa_url": "https://journals.sagepub.com/history/da769ae6-63b9-42a7-a63e-b03961031a6e/20414196241284296.17922314.pdf",
+    "pdf_urls": [
+      "https://journals.sagepub.com/history/da769ae6-63b9-42a7-a63e-b03961031a6e/20414196241284296.17922314.pdf"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.1177/20414196241284296"
+    ],
+    "full_text_status": "Metadata/Abstract only (OA=True)"
+  },
+  {
+    "id": "P12",
+    "doi": null,
+    "pmcid": "PMC8622326",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8622326/",
+    "short": "PMC8622326_Sandwich_Impact",
+    "full_text_status": "HTML (41415 chars)"
+  },
+  {
+    "id": "P13",
+    "doi": null,
+    "pmcid": "PMC11057531",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11057531/",
+    "short": "PMC11057531_ABS_TPU_Honeycomb",
+    "full_text_status": "HTML (45080 chars)"
+  },
+  {
+    "id": "P14",
+    "doi": "10.1016/j.tws.2024.112192",
+    "pmcid": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0263823124006347",
+    "short": "TWS_2024_Eggshell_Dynamic",
+    "oa_is_oa": false,
+    "oa_url": null,
+    "pdf_urls": [],
+    "landing_urls": [
+      "https://doi.org/10.1016/j.tws.2024.112192"
+    ],
+    "full_text_status": "Metadata/Abstract only (OA=False)"
+  },
+  {
+    "id": "P15",
+    "doi": null,
+    "pmcid": "PMC5059593",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5059593/",
+    "short": "PMC5059593_Egg_Dynamic_Strength",
+    "full_text_status": "HTML (27000 chars)"
+  },
+  {
+    "id": "P16",
+    "doi": "10.3390/polym15030713",
+    "pmcid": "PMC9921750",
+    "url": "https://www.mdpi.com/2073-4360/15/3/713",
+    "short": "MDPI_Polymers_2023_Octet_EA",
+    "oa_is_oa": true,
+    "oa_url": "https://www.mdpi.com/2073-4360/15/3/713/pdf?version=1675152638",
+    "pdf_urls": [
+      "https://www.mdpi.com/2073-4360/15/3/713/pdf?version=1675152638",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921750/pdf/polymers-15-00713.pdf"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.3390/polym15030713",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/9921750",
+      "https://pubmed.ncbi.nlm.nih.gov/36772014"
+    ],
+    "full_text_status": "HTML (61695 chars)"
+  },
+  {
+    "id": "P17",
+    "doi": null,
+    "pmcid": "PMC13164603",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13164603/",
+    "short": "PMC13164603_Truss_vs_TPMS",
+    "full_text_status": "EuropePMC XML (62000 chars)"
+  },
+  {
+    "id": "P18",
+    "doi": "10.1016/j.compstruct.2021.114957",
+    "pmcid": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0263822321010680",
+    "short": "CompStruct_Gradient_Lattice",
+    "title": "Fracture behaviour of nanobeams through Two-Phase Local/Nonlocal Stress-Driven model",
+    "authors": [
+      "Scorza, Daniela",
+      "Luciano, Raimondo",
+      "Vantadori, Sabrina"
+    ],
+    "year": 2022,
+    "journal": "Composite Structures",
+    "abstract": "",
+    "links": [
+      "https://api.elsevier.com/content/article/PII:S026382232101388X?httpAccept=text/xml",
+      "https://api.elsevier.com/content/article/PII:S026382232101388X?httpAccept=text/plain"
+    ],
+    "oa_is_oa": false,
+    "oa_url": null,
+    "pdf_urls": [],
+    "landing_urls": [
+      "https://doi.org/10.1016/j.compstruct.2021.114957",
+      "http://hdl.handle.net/11367/99657"
+    ],
+    "full_text_status": "Metadata/Abstract only (OA=False)"
+  },
+  {
+    "id": "P19",
+    "doi": "10.1038/s41598-026-36003-5",
+    "pmcid": "PMC12914005",
+    "url": "https://www.nature.com/articles/s41598-026-36003-5",
+    "short": "SciRep_2026_Auxetic_Impact",
+    "title": "Design, simulation, and 3D-printing of new auxetic metamaterials considering sensitivity analysis under impact loadings",
+    "authors": [
+      "Shahmorad, Amir",
+      "Hashemi, Ramin",
+      "Rajabi, Majid"
+    ],
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "abstract": "",
+    "links": [
+      "https://www.nature.com/articles/s41598-026-36003-5",
+      "https://www.nature.com/articles/s41598-026-36003-5.pdf",
+      "https://www.nature.com/articles/s41598-026-36003-5.pdf"
+    ],
+    "oa_is_oa": true,
+    "oa_url": "https://www.nature.com/articles/s41598-026-36003-5_reference.pdf",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41598-026-36003-5_reference.pdf"
+    ],
+    "landing_urls": [
+      "https://doi.org/10.1038/s41598-026-36003-5",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914005/",
+      "https://pubmed.ncbi.nlm.nih.gov/41606022",
+      "https://doaj.org/article/e5954ea10ad342c49547528a59b8ceb4",
+      "https://zenodo.org/records/19707902"
+    ],
+    "full_text_status": "EuropePMC XML (53762 chars)"
+  }
+]

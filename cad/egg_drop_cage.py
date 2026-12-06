@@ -10,7 +10,8 @@ import pyvista as pv
 from scipy import ndimage
 import trimesh
 
-from cad.octet_truss import LatticeGraph, _strut_manifold
+from cad.octet_truss import LatticeGraph, _hollow_strut_manifold, _strut_manifold
+from cad.topology_graphs import build_geodesic_icosahedral_freq2
 
 
 def _build_lightweight_tpu_cradle(center: np.ndarray, r_suspend_mm: float = 30.0) -> manifold3d.Manifold:
@@ -25,11 +26,45 @@ def _build_lightweight_tpu_cradle(center: np.ndarray, r_suspend_mm: float = 30.0
     if r_suspend_mm > 31.0:
         arms = [shell]
         for rot in ([0.0, 0.0, 0.0], [90.0, 0.0, 0.0], [0.0, 90.0, 0.0], [45.0, 35.0, 0.0], [-45.0, 35.0, 0.0], [45.0, -35.0, 0.0]):
-            spoke = manifold3d.Manifold.cube([2.2, 4.0, 2.0 * (r_suspend_mm + 1.0)], center=True).rotate(rot).translate(center.tolist())
+            spoke = manifold3d.Manifold.cube([2.0, 3.4, 2.0 * (r_suspend_mm + 1.0)], center=True).rotate(rot).translate(center.tolist())
             arms.append(spoke - egg_inner)
         shell = manifold3d.Manifold.batch_boolean(arms, manifold3d.OpType.Add)
         shell = (shell ^ manifold3d.Manifold.sphere(r_suspend_mm + 1.0, 36).translate(center.tolist())) - egg_inner
     return shell
+
+
+def _build_geodesic_p2_edges(
+    center: np.ndarray,
+    r_inner: float,
+    r_mid: float,
+    r_outer: float,
+) -> tuple[list[np.ndarray], set[tuple[int, int]]]:
+    """Generate concentric Frequency-2 icosahedral geodesic sphere vertices and cross-braced edges for Prototype 2."""
+    pts_in, ed_in = build_geodesic_icosahedral_freq2(center, r_inner)
+    pts_mid, ed_mid = build_geodesic_icosahedral_freq2(center, r_mid)
+    pts_out, ed_out = build_geodesic_icosahedral_freq2(center, r_outer)
+    n_v = len(pts_in)
+    nodes = list(pts_in) + list(pts_mid) + list(pts_out)
+    edges: set[tuple[int, int]] = set()
+
+    def ae(u: int, v: int) -> None:
+        if u != v:
+            edges.add((min(u, v), max(u, v)))
+
+    for u, v in ed_in:
+        ae(u, v)
+    for u, v in ed_mid:
+        ae(n_v + u, n_v + v)
+    for u, v in ed_out:
+        ae(2 * n_v + u, 2 * n_v + v)
+    # Radial couplers & diagonal geodesic shear struts between shells
+    for i in range(n_v):
+        ae(i, n_v + i)
+        ae(n_v + i, 2 * n_v + i)
+    for u, v in ed_out:
+        ae(n_v + u, 2 * n_v + v)
+        ae(n_v + v, 2 * n_v + u)
+    return nodes, edges
 
 
 def build_egg_drop_graph_cage(cfg: dict[str, Any]) -> tuple[manifold3d.Manifold, manifold3d.Manifold, LatticeGraph, dict[str, Any]]:
@@ -59,65 +94,67 @@ def build_egg_drop_graph_cage(cfg: dict[str, Any]) -> tuple[manifold3d.Manifold,
     node_map: dict[tuple[int, int, int], int] = {}
     edge_set: set[tuple[int, int]] = set()
 
-    def get_n(ix2: int, iy2: int, iz2: int) -> int:
-        k = (ix2, iy2, iz2)
-        if k not in node_map:
-            node_map[k] = len(node_coords)
-            node_coords.append(np.array([0.5 * ix2 * dx, 0.5 * iy2 * dy, 0.5 * iz2 * dz], dtype=np.float64))
-        return node_map[k]
+    if arch in ("geodesic", "aegis"):
+        r_mid = 0.5 * (r_egg_clear + r_outer_sph)
+        node_coords, edge_set = _build_geodesic_p2_edges(center, r_egg_clear + 1.0, r_mid, r_outer_sph - 0.8)
+    else:
+        def get_n(ix2: int, iy2: int, iz2: int) -> int:
+            k = (ix2, iy2, iz2)
+            if k not in node_map:
+                node_map[k] = len(node_coords)
+                node_coords.append(np.array([0.5 * ix2 * dx, 0.5 * iy2 * dy, 0.5 * iz2 * dz], dtype=np.float64))
+            return node_map[k]
 
-    dy = dz = dx
+        dy = dz = dx
 
-    def add_e(u: int, v: int) -> None:
-        if u != v:
-            edge_set.add((min(u, v), max(u, v)))
+        def add_e(u: int, v: int) -> None:
+            if u != v:
+                edge_set.add((min(u, v), max(u, v)))
 
-    for i in range(n_cells):
-        for j in range(n_cells):
-            for k in range(n_cells):
-                x0, y0, z0 = 2 * i, 2 * j, 2 * k
-                xm, ym, zm = x0 + 1, y0 + 1, z0 + 1
-                x1, y1, z1 = x0 + 2, y0 + 2, z0 + 2
+        for i in range(n_cells):
+            for j in range(n_cells):
+                for k in range(n_cells):
+                    x0, y0, z0 = 2 * i, 2 * j, 2 * k
+                    xm, ym, zm = x0 + 1, y0 + 1, z0 + 1
+                    x1, y1, z1 = x0 + 2, y0 + 2, z0 + 2
 
-                c000 = get_n(x0, y0, z0); c100 = get_n(x1, y0, z0)
-                c010 = get_n(x0, y1, z0); c110 = get_n(x1, y1, z0)
-                c001 = get_n(x0, y0, z1); c101 = get_n(x1, y0, z1)
-                c011 = get_n(x0, y1, z1); c111 = get_n(x1, y1, z1)
-                corners = [c000, c100, c010, c110, c001, c101, c011, c111]
+                    c000 = get_n(x0, y0, z0); c100 = get_n(x1, y0, z0)
+                    c010 = get_n(x0, y1, z0); c110 = get_n(x1, y1, z0)
+                    c001 = get_n(x0, y0, z1); c101 = get_n(x1, y0, z1)
+                    c011 = get_n(x0, y1, z1); c111 = get_n(x1, y1, z1)
+                    corners = [c000, c100, c010, c110, c001, c101, c011, c111]
 
-                if arch in ("octet_graded", "octet_uniform", "fcc"):
-                    fc_xm = get_n(x0, ym, zm); fc_xp = get_n(x1, ym, zm)
-                    fc_ym = get_n(xm, y0, zm); fc_yp = get_n(xm, y1, zm)
-                    fc_zm = get_n(xm, ym, z0); fc_zp = get_n(xm, ym, z1)
-                    for c in (c000, c010, c001, c011): add_e(fc_xm, c)
-                    for c in (c100, c110, c101, c111): add_e(fc_xp, c)
-                    for c in (c000, c100, c001, c101): add_e(fc_ym, c)
-                    for c in (c010, c110, c011, c111): add_e(fc_yp, c)
-                    for c in (c000, c100, c010, c110): add_e(fc_zm, c)
-                    for c in (c001, c101, c011, c111): add_e(fc_zp, c)
-                    if arch != "fcc":
-                        fcs = [fc_xm, fc_xp, fc_ym, fc_yp, fc_zm, fc_zp]
-                        opp = {(fc_xm, fc_xp), (fc_ym, fc_yp), (fc_zm, fc_zp)}
-                        for a in range(6):
-                            for b in range(a + 1, 6):
-                                if (fcs[a], fcs[b]) not in opp and (fcs[b], fcs[a]) not in opp:
-                                    add_e(fcs[a], fcs[b])
-                elif arch in ("bcc", "bccz", "hierarchical"):
-                    bc = get_n(xm, ym, zm)
-                    for c in corners:
-                        add_e(bc, c)
-                    # Add orthogonal grid ribs for isotropic omnidirectional stabilization
-                    for ca, cb in (
-                        (c000, c100), (c010, c110), (c001, c101), (c011, c111),
-                        (c000, c010), (c100, c110), (c001, c011), (c101, c111),
-                        (c000, c001), (c100, c101), (c010, c011), (c110, c111),
-                    ):
-                        add_e(ca, cb)
-                else:
-                    # Kagome / Auxetic fallback uses BCCZ+triangulated struts for omnidirectional protection
-                    bc = get_n(xm, ym, zm)
-                    for c in corners:
-                        add_e(bc, c)
+                    if arch in ("octet_graded", "octet_uniform", "fcc", "hollow_strut"):
+                        fc_xm = get_n(x0, ym, zm); fc_xp = get_n(x1, ym, zm)
+                        fc_ym = get_n(xm, y0, zm); fc_yp = get_n(xm, y1, zm)
+                        fc_zm = get_n(xm, ym, z0); fc_zp = get_n(xm, ym, z1)
+                        for c in (c000, c010, c001, c011): add_e(fc_xm, c)
+                        for c in (c100, c110, c101, c111): add_e(fc_xp, c)
+                        for c in (c000, c100, c001, c101): add_e(fc_ym, c)
+                        for c in (c010, c110, c011, c111): add_e(fc_yp, c)
+                        for c in (c000, c100, c010, c110): add_e(fc_zm, c)
+                        for c in (c001, c101, c011, c111): add_e(fc_zp, c)
+                        if arch != "fcc":
+                            fcs = [fc_xm, fc_xp, fc_ym, fc_yp, fc_zm, fc_zp]
+                            opp = {(fc_xm, fc_xp), (fc_ym, fc_yp), (fc_zm, fc_zp)}
+                            for a in range(6):
+                                for b in range(a + 1, 6):
+                                    if (fcs[a], fcs[b]) not in opp and (fcs[b], fcs[a]) not in opp:
+                                        add_e(fcs[a], fcs[b])
+                    elif arch in ("bcc", "bccz", "hierarchical"):
+                        bc = get_n(xm, ym, zm)
+                        for c in corners:
+                            add_e(bc, c)
+                        for ca, cb in (
+                            (c000, c100), (c010, c110), (c001, c101), (c011, c111),
+                            (c000, c010), (c100, c110), (c001, c011), (c101, c111),
+                            (c000, c001), (c100, c101), (c010, c011), (c110, c111),
+                        ):
+                            add_e(ca, cb)
+                    else:
+                        bc = get_n(xm, ym, zm)
+                        for c in corners:
+                            add_e(bc, c)
 
     nodes_arr = np.asarray(node_coords, dtype=np.float64)
     # Keep struts inside spherical outer truncation shell & outside central egg cradle
@@ -161,11 +198,33 @@ def build_egg_drop_graph_cage(cfg: dict[str, Any]) -> tuple[manifold3d.Manifold,
         d_s = d_inner * (1.0 - rn) + d_outer * rn
         radii.append(0.5 * d_s)
     radii_arr = np.asarray(radii, dtype=np.float64)
+    # Optional hollow strut inner radii for Prototype 2 hollow/AEGIS configurations
+    p2_hollow = float(cfg.get("p2_hollow_ratio", 0.45 if arch in ("hollow_strut", "aegis") else 0.0))
+    p2_ir: list[float] | None = [] if p2_hollow > 0.05 else None
+    if p2_ir is not None:
+        for r_o in radii_arr:
+            p2_ir.append(max(0.0, min(float(r_o) - 0.52, p2_hollow * float(r_o))) if r_o >= 0.92 else 0.0)
+    p2_ir_arr = np.asarray(p2_ir, dtype=np.float64) if p2_ir is not None and any(v > 0.15 for v in p2_ir) else None
 
-    graph = LatticeGraph(nodes=active_nodes, edges=active_edges, radii=radii_arr, node_tags=["cage"] * len(active_nodes))
+    graph = LatticeGraph(
+        nodes=active_nodes,
+        edges=active_edges,
+        radii=radii_arr,
+        node_tags=["cage"] * len(active_nodes),
+        inner_radii=p2_ir_arr,
+    )
 
     # Build watertight Manifold3D solid cage + inner cradle rim + open top split access
-    parts = [_strut_manifold(active_nodes[u], active_nodes[v], float(r), segments=8) for (u, v), r in zip(active_edges, radii_arr)]
+    parts = []
+    bore_cutters = []
+    if p2_ir_arr is not None:
+        for (u, v), r_o, r_i in zip(active_edges, radii_arr, p2_ir_arr):
+            om, bm = _hollow_strut_manifold(active_nodes[u], active_nodes[v], float(r_o), float(r_i), segments=8)
+            parts.append(om)
+            if bm is not None:
+                bore_cutters.append(bm)
+    else:
+        parts.extend(_strut_manifold(active_nodes[u], active_nodes[v], float(r), segments=8) for (u, v), r in zip(active_edges, radii_arr))
     sph = manifold3d.Manifold.sphere(1.0, 8)
     for pt in active_nodes:
         parts.append(sph.scale([0.55 * d_outer + 0.3] * 3).translate(pt.tolist()))
@@ -178,6 +237,8 @@ def build_egg_drop_graph_cage(cfg: dict[str, Any]) -> tuple[manifold3d.Manifold,
     parts.append(cradle_ring.translate(center.tolist()))
 
     cage = manifold3d.Manifold.batch_boolean(parts, manifold3d.OpType.Add)
+    if bore_cutters:
+        cage = cage - manifold3d.Manifold.batch_boolean(bore_cutters, manifold3d.OpType.Add)
     # Truncate cleanly with outer chamfered sphere & clear egg cavity + top egg insertion bore
     cage = cage ^ manifold3d.Manifold.sphere(r_outer_sph + 1.0, 48).translate(center.tolist())
     cage = cage - manifold3d.Manifold.sphere(r_egg_clear - 0.5, 48).translate(center.tolist())

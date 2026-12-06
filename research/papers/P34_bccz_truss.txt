@@ -1,0 +1,862 @@
+--- PAGE 1 ---
+Experimental investigation of mechanical properties
+and energy absorption capabilities of hybrid lattice
+structures manufactured using Fused Filament
+Fabrication
+Daniyar Syrlybayev 
+Asma Perveen 
+Didier Talamona  (  didier.talamona@nu.edu.kz )
+Nazarbayev University https://orcid.org/0000-0002-5969-5770
+Research Article
+Keywords: Hybrid lattice structures, Fused Filament Fabrication, polymeric material, quasi-static
+compression
+Posted Date: September 20th, 2022
+DOI: https://doi.org/10.21203/rs.3.rs-2060330/v1
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.  
+Read Full License
+--- PAGE 2 ---
+1 
+ 
+Experimental investigation of mechanical properties and 
+energy absorption capabilities of hybrid lattice structures 
+manufactured using Fused Filament Fabrication 
+Daniyar Syrlybayev1, Asma Perveen1, Didier Talamona1,* 
+1Mechanical and Aerospace Engineering department, School of 
+Engineering and Digital Sciences, 53 Kabanbay Batyr ave., 
+Nur-Sultan, 010000, Kazakhstan. 
+*Corresponding Author, E-mail: didier.talamona@nu.edu.kz  
+ 
+Abstract 
+Hybrid lattice structures are composed of several dissimilar unit cells arranged in specific patterns. 
+Unlike their one-phase counterparts, hybrid lattices remain relatively unexplored. In this work, 
+novel hybrid lattice structures composed of Pillar Octahedral (PO) and Rhombic Dodecahedron 
+(RD) lattices having variable strut diameters are arranged in different orders to form hybrid vertical 
+piles (HVP), 2D and 3D chessboard order (HCh2D and HCh3D) are proposed and their mechanical 
+properties, energy absorption characteristics, and deformation modes are investigated under 
+quasistatic compression. The empirical results indicated that the mechanical properties of hybrid 
+lattice structures are the average of those of their parent lattices. HVP lattice structure has a high 
+yield stress of 1.2, 2.22, and 3.54 MPa when strut diameter is 1.5, 1.75, and 2 mm respectively, 
+and stable post-buckling region. It was also observed that hybrid lattice structures are more 
+efficient in absorbing the energy of the deformation. When strut diameter is 1.5 mm, PO lattice 
+structure has an efficiency of 50%, while HVP, HCh2D, and HCh3D lattices have an efficiency of 
+about 70-80%. Finally, Gibson-Ashby models were proposed to predict the mechanical properties 
+of lattice structures as the function of relative density. 
+ 
+Keywords: Hybrid lattice structures, Fused Filament Fabrication, polymeric material, quasi-static 
+compression 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- PAGE 3 ---
+2 
+ 
+ 
+Abbreviations 
+Abbreviation Definition 
+AM Additive Manufacturing 
+BCC Body Centered Cubic lattice 
+BCCZ Body Centered Cubic lattice with vertical pilar 
+FCC Face Centered Cubic lattice 
+FCCZ Face Centered Cubic lattice with vertical pilar 
+FFF Fused Filament Fabrication 
+HCh2D Hybrid 2-dimensional Chessboard arrangement 
+HCh3D Hybrid 3-dimensional Chessboard arrangement 
+HVP Hybrid Vertical Pile arrangement 
+PLA Polylactic Acid 
+PO Pillar Octahedral 
+PVA Polyvinyl alcohol 
+RD Rhombic Dodecahedron 
+TPMS Triply Periodic Minimal Surface 
+ 
+Nomenclature 
+Symbol Definition 
+𝐄𝐬 Elastic modulus of the solid parent material 
+𝛜𝐝 Densification strain 
+𝛔𝐩 Plateau Stress of the lattice structure 
+𝛔𝐲 Yield stress of the lattice structure 
+𝛔𝐲𝐬 Yield stress of the parent material 
+𝐀 Initial cross-sectional area of the lattice bounding box 
+𝐄 Elastic modulus of the lattice structure 
+𝐅 Force 
+𝐡 Lattice height 
+𝛅 Deformation of the lattice 
+𝛜 Strain  
+𝛈(𝛜) Energy absorption efficiency at strain ϵ 
+𝛒/𝛒𝐬 Relative density 
+𝛔 Stress 
+𝛙(𝛜) Energy absorption at strain ϵ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- PAGE 4 ---
+3 
+ 
+ 
+1. Introduction 
+Lattice structures belong to the special class of porous materials, which have a periodically ordered 
+structure. Unlike stochastic porous materials, the geometry of the lattice structure is determined 
+by the unit cell which is repetitively arranged in all coordinate directions. Thus, the properties of 
+lattice structures are determined by the strut geometry (length and diameter) and connectivity 
+(topology), and by controlling these parameters the properties of lattice structures can be controlled 
+[1]. In addition, unlike solid materials lattice structures are not occupying the entire bounding box, 
+but leave pores, which reduces the mass of the structure. By varying the strut length and diameter 
+to control the porosity, it is possible to achieve weight reductions of the structure of up to 90-95% 
+compared to the bulk material [2, 3].  
+These advantages recently expanded the applications of lattice structures and now they are used in 
+advanced fields like aerospace, automotive, and biomedical. In biomedical engineering, lattice 
+structures with tailored mechanical properties are used for the manufacturing of the porous 
+implants [4-9]. By controlling the mechanical properties, it is possible to customize the stiffness 
+of the implant, which may be equal to that of the bone, and avoid stress shielding [5]. In addition, 
+low mass, and high strength-to-weight ratio allow the lattice structures to be used in aerospace. 
+For example, Anisogrid composite lattice structures have been used in load-carrying structures to 
+prevent bending and buckling [10, 11]. The reduced mass of the lattice structure has been used to 
+increase the payload of rockets. Finally, lattice structures found their applications in the 
+automotive industry [12] in the design of the optimized structures with the high load carrying 
+capacity [13].  
+Despite the numerous advantages and applications of lattice structures, their manufacturing using 
+conventional methods is complicated due to the intricate geometry of the parts. In one of the recent 
+studies, it was found that vacuum-assisted rapid investment leads to multiple defects such as 
+incomplete filling and premature solidification of several lattice topologies [14]. As a result, 
+additive manufacturing (AM) remains the main method to produce lattice structures. Compared to 
+conventional manufacturing methods, AM has the advantage of producing parts of complex 
+geometry. This is achieved by slicing the part into thin 2D layers and building each layer on top 
+of the other. In metal powder-based AM technologies, the part is built by melting or sintering the 
+powder, while in polymer filament-based Fused Filament Fabrication (FFF) this is done by 
+depositing molten filament [15]. These two methods remain the most popular for the production 
+of polymer and metallic lattice structures.  
+With the recent development of AM technologies, research on lattice structure surged rapidly. 
+Most of the research focuses on the investigation of novel lattice structure topologies, their 
+mechanical properties, and their applications. Cell topology is the most crucial factor affecting the 
+mechanical properties and deformation mode. Different topologies under compression loading 
+produce two main deformation modes: stretch-dominated and bending-dominated. In stretch-
+dominated lattice structures, axial compression is the main deformation mode, which resulted in 
+high strength, stiffness, and buckling of the struts during deformation, producing fluctuating stress-
+strain curves. Bending-dominated lattice structures, on the other hand, deform mainly by bending 
+the struts around the nodes and they have lower mechanical properties and smoother stress-strain 
+response [1, 16, 17]. 
+Depending on their topology, the lattice structures are classified as strut based, which are formed 
+by the interconnection of truss-like struts at the nodes, and triply periodic minimal surface lattice 
+--- PAGE 5 ---
+4 
+ 
+structures, which are mathematically generated periodic surfaces [1, 18, 19]. Numerous strut-based 
+lattice structures were investigated and reported in the literature, including body-centered cell 
+(BCC), face-centered cell (FCC), rhombic, Kelvin, octet truss, pillar octahedral (other name BCCZ) 
+lattice structure topologies [2, 12, 13, 18, 20-28]. It was found that by increasing the diameter of 
+the strut, which leads to a higher relative density of the lattice structure, their mechanical properties, 
+and energy absorption increase, but it is to the detriment of its mass. Increasing nodal connectivity 
+which is also an important factor contributing to the mechanical properties, increases the strength 
+and stiffness of the lattice structure [25]. By comparing different topologies, it was shown that 
+octet truss lattice structure deforming in stretch dominated manner reveals the highest strength and 
+stiffness compared to other strut-based lattices [18, 23]. Similar properties of high strength and 
+stiffness were observed in FCCZ (FCC lattice structure with vertical struts) and BCCZ (also called 
+pillar octahedral) lattice structures formed by the addition of the vertical strut to FCC and BCC 
+cell structures [2, 26]. On the other hand, BCC, Rhombic, and Kelvin topologies experiencing 
+bending-dominated failure have lower mechanical properties and stable plateau range [20, 21, 29]. 
+All the works above used a solid strut of constant diameter. However, it was found that by using 
+hollow struts, it is possible to stabilize the stress fluctuations during the post-buckling of the 
+stretch-dominated octet truss lattice structure, without a significant reduction in strength and 
+elastic modulus. This increases energy absorption [24].   
+Triply Periodic Minimal Surface (TPMS) lattice structures, on the other hand, do not have explicit 
+nodes and struts, and their geometry changes gradually. They are formed from periodic minimal 
+surfaces by adding thickness (sheet-based TPMS) or by enclosing the surfaces to form a strut-like 
+structure (skeletal TPMS) [18]. Several TPMS topologies both skeletal and sheet-based were 
+studied previously including, diamond, gyroid, and Schwarz Primitive lattice structures [18, 30-
+33]. It was found that sheet-based TPMS lattices have higher strength and stiffness compared to 
+skeletal-based TPMS structures, and their mechanical properties can surpass those of the strut-
+based lattice structures [18]. 
+Graded lattice structures in which some parameter variables change gradually have also been 
+investigated experimentally and numerically. Bai et al. studied graded lattice structures in which 
+the diameter and the cell height of BCC lattice varied with the length [20]. In work by Maskery et 
+al., the diameter of the BCC lattice was progressively varied [34]. In both works, it was observed 
+that graded lattice structures can produce a new deformation mode in which several post-buckling 
+stress-strain responses have step-like incremental behavior with multiple plateaus increasing their 
+value with strain. This was not encountered in simple BCC structures. 
+Recently novel lattice structures formed by combining different cell topologies were proposed. 
+These cells usually have dissimilar properties: one having stretch-dominated topology and the 
+other bending-dominated topology. These novel cell structures which incorporated two dissimilar 
+topologies within one single unit were analyzed previously. It was found that these hybrid lattice 
+structures exhibit the average mechanical properties of their parent unit cell topologies [35-37]. 
+Their stress and strain curves showed high strength (as in stretch-dominated lattice structures) and 
+moderate fluctuations (as in bending-dominated phase). This deformation pattern leads to an 
+increase in energy absorption. 
+Although the development of hybrid lattice structures formed by the incorporation of two 
+dissimilar topologies within one single unit is progressing, to the authors’ knowledge, multi-
+morphology lattice structures that are formed by combining different cell unit topologies in 
+specific orders were not studied well. One such work was done by Lei et al. [38], who studied 
+--- PAGE 6 ---
+5 
+ 
+horizontal, vertical, and circular arrangements of BCC, FCC, BFCC, and BFVC cell structures. It 
+was found that vertical arrangement results in the highest mechanical properties. 
+Although the research in additive manufactured lattice structures is currently popular, and many 
+papers have been published on the study of the mechanical properties of strut and TPMS lattices, 
+the development of the multi-morphology or hybrid lattice structures started only recently and 
+limited publications are currently available. Nonetheless, multi-morphology lattice structures have 
+more control over the mechanical properties. By changing the arrangement or relative density of 
+each topology (or phase) it is possible to achieve more diverse deformation behaviors and 
+mechanical properties. This may lead to even further expansion of the lattice structures in 
+engineering fields. For this reason, it is important to perform a further investigation in this field. 
+Thus, this paper focuses on the mechanical properties, deformation behavior, and energy 
+absorption characteristics of hybrid lattice structures formed from stretch-dominated pillar 
+octahedral and bending-dominated rhombic cells structured patterned in several arrangements 
+within one lattice. The performance of the hybrid lattice structures was juxtaposed against their 
+single-phase counterparts. Several strut diameters were analyzed as these parameters affect the 
+relative densities of the lattices as well as the mechanical properties. The Gibson-Ashby models 
+that are based on power regressions were used to predict the strength, elastic modulus, and energy 
+absorption capabilities of one-phase and hybrid lattice structures. 
+ 
+2. Methodology 
+Both simple BCCZ and Rhombic Dodecahedron lattice structures, as well as their hybrids, were 
+analyzed in this work. Hybrid lattice structures were formed by arranging cells of Pilar Octahedral 
+(PO) and Rhombic Dodecahedron (RD) topologies in different orders. This section describes in 
+detail the types of lattice structures, and their manufacturing and performance evaluation 
+methodology. 
+ 
+2.1. Lattice Structures 
+In this work, PO and RD cell structures were investigated. Their geometric topology is shown in 
+Figure 1. PO lattice (Figure 1a) structure is classified as bending dominated according to Maxwell 
+criterion. However, the addition of a strut along the loading direction increases its stiffness and 
+strength significantly [39]. On the other hand, RD cell structure (Figure 1b) is also bending-
+dominated according to Maxwell’s criterion, and it has low stiffness and stable plateau stress 
+region under compression [29]. Initially, the simple lattice structures were created as references to 
+allow the comparison of their performance with that of the hybrid lattice structures. For this, cubic 
+lattice structures with 5 cells along each direction were manufactured and each cell has a size of 
+10 mm in all directions. 
+ 
+--- PAGE 7 ---
+6 
+ 
+ 
+Fig. 1 Simple lattice structures: PO lattice structure (a)  and RD lattice structure (b) 
+Figure 2 shows the arrangements of hybrid lattice structures that were considered. Figure 2a  shows 
+the simple PO lattice structure with red cubes corresponding to PO cells. Similarly, Figure 2b 
+represents the RD lattice structure with blue blocks designating RD cells. In the first hybrid pattern 
+RD and PO, cells are arranged in vertical periodic piles one after the other and formed Hybrid 
+Vertical Pile (HVP) arrangement shown in Figure 2c. Similarly, RD and PO lattice structures were 
+positioned in 2D chessboard order and this pattern was propagated along the third direction, 
+forming the Hybrid 2D Chess (HCh2D) lattice structure arrangement shown in Figure 2d. Finally, 
+when the chessboard order is preserved in three directions, a Hybrid 3D Chess arrangement is 
+formed (HCh3D) as shown in Figure 2e. 
+ 
+Fig. 2 Lattice structures arrangements: (a) simple, PO (b) simple, RD (c) HVP, (d) HCh2D, (e) HCh3D. 
+Red blocks correspond to PO cells, blue blocks designate RD cells 
+
+--- PAGE 8 ---
+7 
+ 
+ 
+All lattice structures were studied with three different strut diameters of 1.5-, 1.75-, and 2- mm. 
+Hence, overall, 15 different lattice structures were analyzed. For ease of interpretation, they 
+received an alphanumeric designation consisting of the arrangement type and strut diameter. Table 
+1 summarizes the designations and corresponding strut diameter and relative density of each lattice. 
+The last letter is a designation for strut diameter, where L, M, and P correspond to 1.5-, 1.75-, and 
+2-mm diameter respectively. 
+ 
+Table 1 Lattice Structures designation 
+Lattice Structure Strut Diameter (mm) Nominal Relative density 
+POL 1.5 0.1199 
+POM 1.75 0.1576 
+POH 2 0.1979 
+RL 1.5 0.1953 
+RM 1.75 0.2545 
+RH 2 0.3177 
+HVPL 1.5 0.1681 
+HVPM 1.75 0.2192 
+HVPH 2 0.2733 
+HCh2DL 1.5 0.1594 
+HCh2DM 1.75 0.2073 
+HCh2DH 2 0.2574 
+HCh3DL 1.5 0.1608 
+HCh3DM 1.75 0.2093 
+HCh3DH 2 0.2601 
+ 
+2.2. Lattice structure manufacturing and characterization 
+Lattice structures were manufactured using Fused Filament Fabrication Technology (FFF). 
+Ultimaker S3 dual nozzle 3D printer was used for the fabrication. Lattices were produced from 
+2.85 mm Tough PLA plastic filament by its extrusion through the heated nozzle and deposition 
+according to the sliced layer. To support overhanging features of the lattice structure, water-soluble 
+supports made from PVA were used. Table 2 summarizes the manufacturing parameters used 
+during the printing. On average, it took about 24 hours to produce each part, and after the 
+manufacturing, the parts were placed into water at 30 °C to dissolve the supports. Each lattice 
+structure was manufactured two times to ensure the repeatability of compression tests. 
+ 
+Table 2 Manufacturing Parameters used in FFF 
+Infill 
+percentage 
+Tough PLA 
+(%) 
+Infill 
+percentage 
+PVA (%) 
+Extrusion 
+temperature 
+Tough PLA (°C) 
+Extrusion 
+temperature 
+PVA (°C) 
+Bed 
+Temperature 
+(°C) 
+Layer 
+Thickness 
+(mm) 
+Nozzle 
+Diameter 
+(mm) 
+100 20 215 225 60 0.2 0.4 
+ 
+After manufacturing the lattices and the removal of supports, quasi-static compression was 
+performed. Liagong CM-50 universal testing machine with 100 mm compression platens and 50 
+--- PAGE 9 ---
+8 
+ 
+kN load cell was used for the compression tests. Lattice structures were placed between the platens 
+and the compression tests were conducted with the strain rate of 0.667 s-1. A digital camera was 
+placed in front of the testing machine to record failure modes of lattices. The frames were 
+processed using the Python OpenCV computer vision module to compute the displacement of the 
+platens. 
+Force F versus displacement δ data was generated from the compression test, and it was converted 
+to the stress σ versus strain ϵ data by 
+σ = F A (1) 
+ϵ = δ h (2) 
+ 
+where A and h are the initial area of the bounding box and height of lattice structure, respectively. 
+Using the stress versus strain data the following data was obtained: 
+ Elastic modulus (E) 
+ Yield strength (σy) 
+ Plateau stress (σp) 
+ Densification strain (ϵd) 
+ Energy absorption (ψ) 
+ Energy absorption efficiency (η)  
+Elastic modulus (E) and Yield strength σy are found directly from the stress and strain curve. To 
+find the energy absorption ψ(ϵx) at some strain ϵx the area under the stress-strain curve from zero 
+to ϵx needs to be obtained by using the following Equation 
+      
+ψ(ϵx) =  ∫ σ(ϵ)
+ϵx
+0
+ dϵ (3) 
+ 
+Energy absorption efficiency determines how efficiently the energy is absorbed and it is calculated 
+by following Equation 
+ 
+η(ϵx) = ∫ σ(ϵ)
+ϵx
+0  dϵ
+max(𝜎(𝜖)) ∗ ϵd
+ 
+(4) 
+ 
+where max(𝜎(𝜖)) is the maximum stress that occurred from zero up to strain ϵx , ϵd  is the 
+densification strain. According to Sun et al. [36] this metric increases and reaches it maximum 
+level at the densification strain ϵd, before starting to decline. From energy absorption efficiency 
+versus strain data, the value of ϵd was obtained. Finally, the plateau stress σp is given by: 
+σp =
+∫ σ(ϵ)
+ϵx
+0  dϵ
+ϵd − ϵ𝑦
+ 
+(5) 
+ 
+--- PAGE 10 ---
+9 
+ 
+The force-displacement data was obtained from the compression tests and a Python script was 
+used to obtain the key mechanical properties according to the equations (1-5). Figure 3 shows the 
+typical stress-strain and energy absorption efficiency curves and summarizes the main 
+performance characteristics used in the following study. 
+ 
+Fig. 3 Typical stress-strain curve and summary of the performance metrics 
+ 
+3. Results 
+Overall, 30 lattices were printed and compression tests were performed to identify their average 
+mechanical properties and energy absorption capabilities. Lattice structures were loaded up to the 
+densification point and tests were stopped manually when the densification stage occurred. 
+ 
+3.1. Stress-Strain Curves 
+After performing compressive tests, the force-displacement data was converted to stress-strain data 
+by using Eq. 1 and Eq. 2, and the result is shown in Figure 4. The solid curves represent stress and 
+strain profile while the “x” mark shows the yield stress of the lattice structure. 
+In Figure 4 the experimental results were repetitive and there is not much deviation in mechanical 
+properties. All the curves have four distinctive regions. In the beginning, the compression platens 
+deform surface irregularities that were introduced by FFF manufacturing technology and for this 
+reason, the small region with constant negligible stress appears at the beginning of the deformation 
+process.  
+When surface irregularities are deformed, the whole lattice starts to experience loading and 
+deformation. Initially, the elastic deformation with the stress proportional to strain is observed. 
+The length of this deformation region depends on the lattice strut diameter and the cell patterning 
+but it does not exceed the strain level of 0.1.  
+
+--- PAGE 11 ---
+10 
+ 
+ 
+Fig. 4 Stress versus strain curves of simple PO (a), simple RD (b), HVP (c), HCh2D (d), HCh3D lattice 
+structure patterns (e) 
+After deformation passes the elastic region the plastic region is observed and the behavior of the 
+lattice structure in that region strongly depends on the lattice patterning and strut diameter. Simple 
+PO lattice structure has fluctuating stress and strain behavior in the plastic region. Furthermore, 
+when the strut diameter is 1.5 mm, five peaks are observed corresponding to the collapse of five 
+layers, however, when the diameter is 2 mm a smother response with 3 peaks is observed. 
+The deformation HVP topology resulted in different deformation behavior with distinctive first 
+stress peaks followed by its moderate drop and relatively stable behavior in the plastic region. 
+Thus, combining the RD and PO lattice structures in a such pattern can lead to the combination of 
+deformation behaviors of both lattice structures. On the other hand, the HCh2D and HCh3D 
+topologies resulted in the most interesting stress and strain profile. After a sharp drop of stress, it 
+starts to accumulate in the plastic deformation region, and the stress increases as the deformation 
+
+--- PAGE 12 ---
+11 
+ 
+progress. In the HCh2D pattern, this accumulation occurs stepwise way: the stress increase, and 
+plateau regions follow each other. It is interesting to note that such deformation behavior was also 
+observed with graded BCC lattice structures in the previous works [20, 34]. 
+Finally, after passing the plastic region, the lattice structures enter the densification stage. In this 
+stage, the struts contact each other and this leads to an increase in stress. The strain at which 
+densification starts to occur depends on the strut diameter, and with its increase, the densification 
+occurs earlier. 
+ 
+3.2. Energy Absorption Characteristics  
+Energy absorption of the lattice structure was defined as the area under the stress versus strain 
+curve as shown in Figure 3 and Eq. 3. The resulting energy absorption versus strain plot is shown 
+in Figure 5. The energy absorption value increases with the increase of the strain. This follows 
+directly from the definition of energy absorption, which is the area under stress vs strain curve, 
+and the more the lattice deforms, the more energy it absorbs.  
+The maximum energy absorption ψ(ϵd) at densification strain ϵd is shown in Figure 6a. As it can 
+be seen, the RD lattice structure has the highest value of maximum energy absorption of 0.55, 1.09, 
+and 1.67 MJ/m3 when strut diameter is 1.5, 1.75, and 2 mm respectively. On the other hand, PO 
+lattice structure results in the lowest value of the maximum energy absorption, which is equal to 
+0.31, 0.7, and 1.28 MJ/m3 at 1.5, 1.75- and 2-mm strut diameter, respectively. This is attributed 
+to the differences in relative densities. RD topology has higher values of the relative density 
+compared to the PO topology and for this reason, its stress levels during the deformations are 
+higher. Thus, the values of the energy absorption are also higher. 
+ 
+--- PAGE 13 ---
+12 
+ 
+ 
+Fig. 5 Energy absorption versus strain profile of Simple PO (a), Simple RD (b), HVP (c), HCh2D (d), 
+HCh3D lattice structure patterns (e) 
+ 
+Fig. 6 Maximum energy absorption per unit volume (a), specific maximum energy absorption of lattice 
+structures (b) 
+ 
+On the other hand, if the specific energy absorption values are compared as shown in Figure 6b. 
+the advantage of the RD topology seems less obvious due to higher mass. PO lattice topology, 
+meanwhile, leads to the highest energy absorption values per unit of mass, which are equal to 2.58, 
+4.37, and 6.38 MJ/kg  when strut diameter is 1.5, 1.75, and 2 mm respectively. Values of the 
+
+--- PAGE 14 ---
+13 
+ 
+maximum energy absorption per unit volume show the dependence on both strut diameter and 
+topology. With the increase in strut diameter, the maximum energy absorption per unit volume 
+increases as well. On the other hand, values of specific energy absorption are less dependent on 
+the topology compared to absolute energy absorption levels and depend mostly on the strut 
+diameter. 
+Figure 7 represents energy absorption efficiency defined by Eq. 4. As it can be seen the PO 
+topology with the strut diameter of 1.5 mm has the lowest energy absorption efficiency of about 
+50%, while RD topology with the same strut diameter has much higher efficiency of about 80%. 
+Hybrid lattice structures have energy absorption efficiencies just below of that of RD lattices. With 
+the strut diameter of 1.5 mm HVP, HCh2D and HCh3D lattice structures have the efficiency of 
+about 70%, which is 40% more compared to PO lattice. It is worth to mention that as the diameter 
+of lattice structure increases the effect of the lattice topology on its efficiency becomes negligible. 
+With the strut diameter of 2 mm, all lattices have efficiency of 70-80%. 
+ 
+ 
+Fig. 7 Energy absorption efficiency of lattice structures 
+ 
+3.3. Mechanical Properties 
+Absolute and specific mechanical properties such as yield stress, plateau stress, and elastic 
+modulus of lattice structures were studied in the following work. Figure 8 shows the absolute 
+mechanical properties of lattices at diameters of 1.5, 1.75, and 2 mm. As the strut diameter 
+increases, the mechanical properties of respective lattice structures increase as well. This occurs 
+due to a rise in the relative density of lattice structures.  
+Similarly, mechanical properties also depend on the lattice structure type. The presence of 
+uninterrupted vertical pillars in PO and HVP lattices leads to the highest elastic moduli among all 
+structures investigated. On the other hand, the bending-dominated nature of RD topology results 
+in the lowest value of elastic modulus. The elastic modulus of HCh2D and HCh3D topologies 
+resulted in an average of that of PO and RD lattices. Similarly, when the specific elastic moduli of 
+different lattice structures shown in Figure 9 are compared, the PO lattice structure has the best 
+performance due to its lower mass with elastic moduli equal to 1985, 2469 3012 MPa/kg at 1.5, 
+1.75- and 2-mm strut diameter respectively. This is followed by HVP, HCh3D, and HCh2D and 
+RD topologies.  
+
+--- PAGE 15 ---
+14 
+ 
+The plateau stress of the PO topology, on the other hand, has the lowest value of plateau stress 
+equal to 0.43, 1.02, and 2.06 MPa when the diameter is equal to 1.5, 1.75, and 2 mm respectively. 
+This occurs because of the fluctuating stress values in the plastic region, which reduces the plateau 
+stress. On the other hand, RD topology with a stable plastic region and higher relative density 
+values at a given diameter has the highest values of plateau stress equal to 1.07, 2.16 and 3.5 MPa 
+at 1.5, 1.75- and 2-mm diameter respectively. By combining these topologies, it is possible to 
+obtain the averaged performance as in the case of HVP, HCh2D, and HCh3D topologies. A similar 
+pattern is observed when specific mechanical properties are compared. However, the difference in 
+the performance of different topologies is insignificant. 
+ 
+ 
+Fig. 8 Yield stress, plateau stress and elastic modulus of lattice structures with diameter of 1.5 mm (a), 
+1.75 mm (b) and 2 mm (c) 
+
+--- PAGE 16 ---
+15 
+ 
+ 
+Fig. 9 Specific yield stress, plateau stress and elastic modulus of lattice structures with diameter of 1.5 
+mm (a) 1.75 mm (b) and 2 mm (c) 
+ 
+Finally, HVP lattice structures have the highest values of yield stress equal to 1.2, 2.22, and 3.54 
+MPa when strut diameter is 1.5, 1.75, and 2 mm respectively. This is slightly higher than the RD 
+lattice structure with a yield stress of 1.11, 2.18, and 3.63 MPa at 1.5-, 1.75-, and 2-mm diameter 
+strut respectively. This occurs due to the combined effect of uninterrupted vertical pillars and 
+denser RD phase present in that topology. On the other hand, despite the presence of the vertical 
+pillars, PO has lower values of the yield stress due to low relative density at a given diameter, 
+while HCh2D and HCh3D patterns show the averaged values. However, when specific yield stress 
+is compared, PO and HVP lattice structures have the highest performance, while HCh2D topology 
+results in the lowest values of specific yield stress. 
+As it was demonstrated, hybrid lattice structures result in the averaged performance of both lattice 
+topologies. Thus, by controlling the relative density of each phase it is possible to obtain tailored 
+mechanical properties for the specific usage. For example, for shock absorption, to protect the 
+body it might be desired to have lower values of plateau stress, a stable stress-strain profile, and 
+higher energy absorption characteristics. Hence, HCh3D topology might be a viable choice for this 
+purpose. 
+ 
+3.4. Gibson and Ashby Model 
+To predict the yield stress, elastic modulus, and energy absorption capabilities of lattice structures 
+the empirical relations based on Gibson and Ashby model [40] were established. According to this 
+model, the mechanical properties are the power relations of the relative density and thus 
+σy
+σsy
+=  C1 ( ρ ρs ) n1  (6) 
+
+--- PAGE 17 ---
+16 
+ 
+E
+Es
+=  C2 ( ρ ρs ) n2  (7) 
+ 
+The resultant mechanical properties are normalized for σsy, Es which are yield stress and elastic 
+modulus of the parent Tough PLA material. Using this power regression relations, values of 
+constants Ci and ni for i=1,2 were obtained for each lattice structure and the result is shown in 
+Figures 10 and Figure 11, respectively, and summarized in Table 3. All lattice structures follow 
+the exponential regression model quite accurately with R2 - score close to 1. This shows that 
+models are reliable at the given range of relative density and can be used for predictive purposes. 
+ 
+ 
+Fig. 10 Exponential regression models for determining yield stress 
+σy
+σsy
+ of PO (a), RD (b), HVP (c), HCh2D 
+(d), HCh3D (e) 
+ 
+For simple PO lattice structure, the values of n1 and n2 are 2.19 and 1.85, respectively which 
+shows that despite of the presence of vertical pillars structures deformation mode is bending 
+
+--- PAGE 18 ---
+17 
+ 
+dominated. On the other hand, lattice structures produced from metal using powder-based 
+techniques showed lesser values of these coefficients. For example, MacKown et al. [41] obtained 
+values of n1 and n2 equal to 1.52 and 2.20 respectively, while Leary at al. [42] found these values 
+to be 1.65 and 1.34, respectively. The difference might be attributed to the difference in 
+manufacturing technology and materials used in this work. To the author’s knowledge, no previous 
+works to investigate the Gibson and Ashby coefficients of BCCZ lattice structures were performed 
+in the past. Hence, more works needs to be done to investigate this issue. 
+The RD lattice structure has the values of n1 and n2 exponents equal to 2.39 and 2.66 which is 
+close to the findings of [43], who produced lattices from metal using electron beam melting and 
+obtained values of n1 and n2 both equal to 2.2. Higher values of exponents show that mechanical 
+properties of RD lattices are more dependent on the strut diameter than those of the PO structures. 
+By forming a hybrid lattice structures it is possible to obtain values of n1 and n2 exponents equal 
+to 2.19 and 1.98 for HVP, 2.44 and 2.00 for HCh2D and 2.16 and 1.75 for HCh3D topologies. 
+ 
+ 
+Fig. 11 Exponential regression models for determining yield stress 
+𝐸
+Es
+ of PO (a), RD (b), HVP (c), HCh2D 
+(d), HCh3D (e) 
+ 
+  
+(a) (b) 
+  
+(c) (d) 
+ 
+(e) 
+ 
+ 
+ 
+a) 
+ 
+ 
+b)  
+ 
+ 
+ 
+c)  
+ 
+ 
+ 
+d)  
+ 
+ 
+ 
+e)  
+  
+  
+ 
+--- PAGE 19 ---
+18 
+ 
+ 
+Table 3 Summary of the power regression coefficients 
+Lattice Structure n1 C1 n2 C2 
+PO 2.19 2.05 1.85 0.70 
+RD 2.39 1.24 2.66 0.67 
+HVP 2.19 1.35 1.98 0.50 
+HCh2D 2.44 1.56 2.00 0.46 
+HCh3D 2.16 1.21 1.75 0.36 
+ 
+4. Discussion 
+From Figure 4 POL lattice structure experienced five peaks in the plastic zone corresponding to 
+the failure of five layers of lattice structures. The buckling of vertical pillars of the PO topology is 
+responsible for this fluctuating behavior [44]. This observation is corroborated by the video 
+captures of the deformation mode associated with the lattice structure shown in Figure 12. Because 
+of the fluctuating behavior, the POL lattice structure cannot absorb deformation energy efficiently 
+and as the result, its efficiency is about 50%. The opposite is true for the rhombic dodecahedron 
+lattice structures which have stable plastic stress zone as shown in Figure 4 and as the result, their 
+efficiency is about 80% at all strut diameters. A similar response of RD lattice was observed by 
+[29]. 
+Combining RD and PO lattice structures results in HVP, HCh2D, and HCh3D hybrid lattice 
+structures. HVP lattice structures have a behavior, which is average to that of their parent lattices. 
+With the relatively high yield stress of 1.2, 2.2, and 3.5 MPa when strut diameter is 1.5, 1.75, and 
+2 mm, respectively, and stable plastic zone. From Figure 10 it seems that the PO phase of the HVP 
+lattice structure fails first by buckling the horizontal struts. After the failure of the PO phase, the 
+load is transferred to the RD phase, and this does not cause a significant drop in stress. Thus, the 
+combination of two phases results in an energy absorption efficiency of 70-80%. 
+With regards to the HCh2D and HCh3D lattice structures, when strain reaches 5-8% both lattice 
+structures fail by buckling the vertical struts, resulting in a stress drop as shown in Figure 4. 
+However, as the deformation progresses, the stress accumulates. The deformation mode of these 
+structures is a failure by forming the shear bands as can be seen in Figure 10. Due to the diagonal 
+placement of the PO phase the shear band failure progresses through this phase, while the RD 
+phase prevents the lattice from a drop in stress in a similar way as it was for the HVP lattice 
+structure. As the result, the energy absorption efficiency of these lattice structures is also about 70-
+80%. 
+The effect of the strut diameter (relative density) on the mechanical performance of lattice 
+structures is also significant. With the increase of the strut diameter, the plastic zone of the lattices 
+during the compression is stabilized and as the result, the energy absorption efficiency of the 
+lattices increases with an increase in diameter.  
+The mechanical properties of lattice structures also increased with the rise in diameter. To compare 
+the mechanical performance of different lattice structures the strength characteristics of each lattice 
+structure were normalized with their respective masses and the results are shown in Figure 9. As 
+it can be seen while the PO lattice structure has the highest elastic modulus and yield stress due to 
+stiff vertical pillars, the fluctuating deformation behavior in the plastic zone causes the modest 
+plateau strength. The opposite is true for the RD lattice structure, which deforms mostly by bending 
+the struts. HVP lattice structure showed the averaged values of the mechanical properties, with 
+--- PAGE 20 ---
+19 
+ 
+relatively high modulus of elasticity, yield, and plateau stresses. However, as the diameter 
+increases the difference between specific mechanical properties of various lattice structures 
+becomes less significant. 
+ 
+ 
+Fig. 12 Deformation modes of lattice structures 
+ 
+5. Conclusions 
+In this paper, an investigation of the mechanical performance and energy absorption characteristics 
+of novel hybrid lattice structures formed from PO and RD cell structures was conducted. Three 
+novel topologies were proposed and their elastic modulus, yield stress, plateau stress, and energy 
+absorption characteristics for different strut diameters were investigated. It was found that PO 
+lattice structures have the lowest absolute mechanical properties and energy absorption due to low 
+relative density at a given diameter. Simple RD lattice structures, on the other hand, have one of 
+the highest mechanical properties. However, when the specific mechanical properties are 
+investigated, the PO has the highest values of specific elastic modulus and yield stress. 
+It was found that hybrid lattice structures have the average mechanical properties of pure lattice 
+structures. HVP has high values of stiffness and yield stress equal to 1.2, 2.21, and 3.54 MPa and 
+
+--- PAGE 21 ---
+20 
+ 
+42, 68.82, and 108.34 MPa at 1.5, 1.75, and 2 – mm respectively. Despite this, the plastic range 
+was relatively stable, which is a characteristic of the RD cell structure. HCh2D and HCh3D lattice 
+structures have yield stress equal to 0.78, 1.54, 2.57, and 1.04, 1.89, and 2.98 MPa respectively for 
+1.5, 1.75, and 2 – mm strut. Meanwhile, their elastic moduli are equal to 31.48, 55.89, 84.12, and 
+40.39, 66.29, and 95.04 MPa respectively, for 1.5, 1.75, and 2 – mm strut diameters. In the plastic 
+range, they have accumulative stepwise stress versus strain behavior similar to that observed in 
+the graded lattice structures. This behavior occurred most likely due to the dispersed RD phase 
+which precluded the collapse of vertical pillars of PO lattice structures. 
+PO lattice structure has the lowest energy absorption efficiency of 50% when strut diameter is 1.5 
+mm due to fluctuations in the plastic deformation zone. On the other hand, RD lattice structures 
+are most effective in energy absorption with efficiency of 80%. By combining these two types of 
+lattice structures to form hybrid lattices, it is possible to achieve the energy absorption efficiency 
+of 70-80%. 
+Finally, Gibson-Ashby power regression models were developed to predict the mechanical 
+properties as the function of the strain. It was observed that the PO lattice structure had the lowest 
+elastic modulus and yield stress exponents equal to 1.85 and 2.19, meaning that it is least dependent 
+on the variation of relative density, while the RD lattice structure has the highest values equal to 
+2.66 and 2.39. Hybrid lattice structures have the exponent values approximately lying in this range. 
+Future work might include the investigation of structure-property relationships of hybrid lattice 
+structures, the investigation of their size effect, and the development of novel arrangements of the 
+phases as well as their optimization using modern algorithms. 
+ 
+Funding 
+This research study was funded by Nazarbayev University under the project “Cost Effective 
+Hybrid Casting Methods for Cellular Structures”, grant No.: 240919FD3923. 
+ 
+Conflicts of interest/Competing interests 
+The authors declare no conflict of interest. 
+ 
+Availability of data and material 
+The data presented in this study are available on request from the corresponding author. 
+ 
+Code availability 
+The Code presented in this study is available on request from the corresponding author. 
+ 
+Ethics approval 
+Not applicable. 
+ 
+--- PAGE 22 ---
+21 
+ 
+Consent to participate 
+Not applicable. 
+Consent for publication 
+Not applicable. 
+ 
+Authors' contributions  
+All authors contributed to the study conception and design. Material preparation, data collection 
+and analysis were performed by Daniyar Syrylbayev, Asma Perveen, and Didier Talamona. The 
+first draft of the manuscript was written by Daniyar Syrylbayev and all authors commented on 
+previous versions of the manuscript. All authors read and approved the final manuscript. 
+ 
+References 
+1. Maconachie, T., et al., SLM lattice structures: Properties, performance, applications and 
+challenges. Materials & Design, 2019. 183: p. 108137. 
+2. Gümrük, R., R. Mines, and S. Karadeniz, Static mechanical behaviours of stainless steel micro-
+lattice structures under different loading conditions. Materials Science and Engineering: A, 2013. 
+586: p. 392-406. 
+3. Xiao, Z., et al., Evaluation of topology-optimized lattice structures manufactured via selective laser 
+melting. Materials & Design, 2018. 143: p. 27-37. 
+4. Abate, K.M., A. Nazir, and J.-Y. Jeng, Design, optimization, and selective laser melting of vin tiles 
+cellular structure-based hip implant. The International Journal of Advanced Manufacturing 
+Technology, 2021. 112(7): p. 2037-2050. 
+5. Bittredge, O., et al., Fabrication and Optimisation of Ti-6Al-4V Lattice-Structured Total Shoulder 
+Implants Using Laser Additive Manufacturing. Materials, 2022. 15(9): p. 3095. 
+6. Dehghan-Manshadi, A., et al., Additively manufactured Fe-35Mn-1Ag lattice structures for 
+biomedical applications. Journal of Manufacturing Processes, 2022. 80: p. 642-650. 
+7. Izri, Z., et al., In silico evaluation of lattice designs for additively manufactured total hip implants. 
+Computers in Biology and Medicine, 2022. 144: p. 105353. 
+8. Tang, H., et al., Tantalum bone implants printed by selective electron beam manufacturing (SEBM) 
+and their clinical applications. Jom, 2020. 72(3): p. 1016-1021. 
+9. Verma, R., et al., Design and Analysis of Biomedical Scaffolds Using TPMS-Based Porous 
+Structures Inspired from Additive Manufacturing. Coatings, 2022. 12(6): p. 839. 
+10. Vasiliev, V. and A. Razin, Anisogrid composite lattice structures for spacecraft and aircraft 
+applications. Composite structures, 2006. 76(1-2): p. 182-189. 
+11. Vasiliev, V.V., V.A. Barynin, and A.F. Razin, Anisogrid composite lattice structures–Development 
+and aerospace applications. Composite structures, 2012. 94(3): p. 1117-1127. 
+12. Boursier Niutta, C., R. Ciardiello, and A. Tridello, Experimental and Numerical Investigation of a 
+Lattice Structure for Energy Absorption: Application to the Design of an Automotive Crash 
+Absorber. Polymers, 2022. 14(6): p. 1116. 
+13. Dong, G., et al., Design and optimization of solid lattice hybrid structures fabricated by additive 
+manufacturing. Additive Manufacturing, 2020. 33: p. 101116. 
+14. Richard, C.T. and T.-H. Kwok, Analysis and Design of Lattice Structures for Rapid-Investment 
+Casting. Materials, 2021. 14(17): p. 4867. 
+15. Wong, K.V. and A. Hernandez, A review of additive manufacturing. International scholarly 
+research notices, 2012. 2012. 
+16. Hanks, B., et al., Mechanical properties of additively manufactured metal lattice structures: Data 
+review and design interface. Additive Manufacturing, 2020. 35: p. 101301. 
+--- PAGE 23 ---
+22 
+ 
+17. Tamburrino, F., S. Graziosi, and M. Bordegoni, The design process of additively manufactured 
+mesoscale lattice structures: a review. Journal of Computing & Information Science in Engineering, 
+2018. 18(4). 
+18. Al-Ketan, O., R. Rowshan, and R.K.A. Al-Rub, Topology-mechanical property relationship of 3D 
+printed strut, skeletal, and sheet based periodic metallic cellular materials. Additive 
+Manufacturing, 2018. 19: p. 167-183. 
+19. Xu, Z., et al., Quasi-static behavior of 3D printed lattice structures of various scales. Procedia 
+Structural Integrity, 2021. 33: p. 578-585. 
+20. Bai, L., et al., Mechanical properties and energy absorption capabilities of functionally graded 
+lattice structures: Experiments and simulations. International Journal of Mechanical Sciences, 
+2020. 182: p. 105735. 
+21. Bai, L., et al., Heterogeneous compressive responses of additively manufactured Ti-6Al-4V lattice 
+structures by varying geometric parameters of cells. International Journal of Mechanical Sciences, 
+2022. 214: p. 106922. 
+22. Bertocco, A., et al., Lattice structures in stainless steel 17-4PH manufactured via selective laser 
+melting (SLM) process: Dimensional accuracy, satellites formation, compressive response and 
+printing parameters optimization. The International Journal of Advanced Manufacturing 
+Technology, 2022. 120(7): p. 4935-4949. 
+23. Della Ripa, M., et al., Numerical modelling of the mechanical response of lattice structures 
+produced through AM. Procedia Structural Integrity, 2021. 33: p. 714-723. 
+24. Intrigila, C., N.A. Nodargi, and P. Bisegna, The compressive response of additively-manufactured 
+hollow truss lattices: an experimental investigation. The International Journal of Advanced 
+Manufacturing Technology, 2022. 120(5): p. 3529-3541. 
+25. Li, C., et al., Architecture design of periodic truss-lattice cells for additive manufacturing. Additive 
+Manufacturing, 2020. 34: p. 101172. 
+26. Mazur, M., et al., Deformation and failure behaviour of Ti-6Al-4V lattice structures manufactured 
+by selective laser melting (SLM). The International Journal of Advanced Manufacturing 
+Technology, 2016. 84(5): p. 1391-1411. 
+27. Sadeghzade, M., H. Gharehbaghi, and A. Farrokhabadi, Experimental and analytical studies of 
+mechanical properties of additively manufactured lattice structure based on octagonal bipyramid 
+cubic unit cell. Additive Manufacturing, 2021. 48: p. 102403. 
+28. Sing, S.L., F.E. Wiria, and W.Y. Yeong, Selective laser melting of lattice structures: A statistical 
+approach to manufacturability and mechanical behavior. Robotics and Computer-Integrated 
+Manufacturing, 2018. 49: p. 170-180. 
+29. Saremian, R., et al., Experimental and numerical investigation on lattice structures fabricated by 
+selective laser melting process under quasi-static and dynamic loadings. The International Journal 
+of Advanced Manufacturing Technology, 2021. 112(9): p. 2815-2836. 
+30. Al-Ketan, O., et al., Functionally graded and multi-morphology sheet TPMS lattices: Design, 
+manufacturing, and mechanical properties. Journal of the Mechanical Behavior of Biomedical 
+Materials, 2020. 102: p. 103520. 
+31. Al‐Ketan, O., et al., Microarchitected stretching‐dominated mechanical metamaterials with 
+minimal surface topologies. Advanced Engineering Materials, 2018. 20(9): p. 1800029. 
+32. Guo, X., et al., Enhancement in the mechanical behaviour of a Schwarz Primitive periodic minimal 
+surface lattice structure design. International Journal of Mechanical Sciences, 2022. 216: p. 106977. 
+33. Maconachie, T., et al., The compressive behaviour of ABS gyroid lattice structures manufactured 
+by fused deposition modelling. The International Journal of Advanced Manufacturing Technology, 
+2020. 107(11): p. 4449-4467. 
+34. Maskery, I., et al., A mechanical property evaluation of graded density Al-Si10-Mg lattice 
+structures manufactured by selective laser melting. Materials Science and Engineering: A, 2016. 
+670: p. 264-274. 
+35. Sun, Z., Y. Guo, and V. Shim, Deformation and energy absorption characteristics of additively-
+manufactured polymeric lattice structures—Effects of cell topology and material anisotropy. Thin-
+Walled Structures, 2021. 169: p. 108420. 
+36. Sun, Z., Y. Guo, and V. Shim, Characterisation and modeling of additively-manufactured 
+polymeric hybrid lattice structures for energy absorption. International Journal of Mechanical 
+Sciences, 2021. 191: p. 106101. 
+--- PAGE 24 ---
+23 
+ 
+37. Xiao, L., et al., Compressive performance and energy absorption of additively manufactured 
+metallic hybrid lattice structures. International Journal of Mechanical Sciences, 2022. 219: p. 
+107093. 
+38. Lei, H., et al., Deformation behavior of heterogeneous multi-morphology lattice core hybrid 
+structures. Additive Manufacturing, 2021. 37: p. 101674. 
+39. Leary, M., et al., Selective laser melting (SLM) of AlSi12Mg lattice structures. Materials & Design, 
+2016. 98: p. 344-357. 
+40. Gibson, L.J., Cellular solids. Mrs Bulletin, 2003. 28(4): p. 270-274. 
+41. McKown, S., et al., The quasi-static and blast loading response of lattice structures. International 
+Journal of Impact Engineering, 2008. 35(8): p. 795-810. 
+42. Leary, M., et al., Inconel 625 lattice structures manufactured by selective laser melting (SLM): 
+Mechanical properties, deformation and failure modes. Materials & Design, 2018. 157: p. 179-199. 
+43. Li, S., et al., Influence of cell shape on mechanical properties of Ti–6Al–4V meshes fabricated by 
+electron beam melting method. Acta biomaterialia, 2014. 10(10): p. 4537-4547. 
+44. Smith, M., Z. Guan, and W. Cantwell, Finite element modelling of the compressive response of 
+lattice structures manufactured using the selective laser melting technique. International Journal 
+of Mechanical Sciences, 2013. 67: p. 28-41. 
+ 

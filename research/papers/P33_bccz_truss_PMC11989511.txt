@@ -1,0 +1,1541 @@
+Additive Manufacturing and Influencing Factors of Lattice Structures: A Review - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+Materials (Basel)
+. 2025 Mar 21;18(7):1397. doi:
+10.3390/ma18071397
+Additive Manufacturing and Influencing Factors of Lattice Structures: A Review
+Jinlin Yang
+Jinlin Yang
+1
+School of Mechanical Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, China
+Find articles by
+Jinlin Yang
+1
+,
+Hui Liu
+Hui Liu
+1
+School of Mechanical Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, China
+Find articles by
+Hui Liu
+1
+,
+Gaoshen Cai
+Gaoshen Cai
+1
+School of Mechanical Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, China
+2
+Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China
+Find articles by
+Gaoshen Cai
+1,
+2,
+*
+,
+Haozhe Jin
+Haozhe Jin
+1
+School of Mechanical Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, China
+3
+Institute of Flow-Induced Corrosion, Zhejiang Sci-Tech University, Hangzhou 310018, China
+Find articles by
+Haozhe Jin
+1,
+3,
+*
+Editor:
+Vadim Sufiiarov
+Author information
+Article notes
+Copyright and License information
+1
+School of Mechanical Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, China
+2
+Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China
+3
+Institute of Flow-Induced Corrosion, Zhejiang Sci-Tech University, Hangzhou 310018, China
+*
+Correspondence:
+caigaocan@zstu.edu.cn
+(G.C.);
+haozhejin@zstu.edu.cn
+(H.J.)
+Roles
+Vadim Sufiiarov
+:
+Academic Editor
+Received 2025 Feb 17; Revised 2025 Mar 14; Accepted 2025 Mar 19; Collection date 2025 Apr.
+© 2025 by the authors.
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (
+https://creativecommons.org/licenses/by/4.0/
+).
+PMC Copyright notice
+PMCID: PMC11989511  PMID:
+40271564
+Abstract
+Lattice structures have the characteristics of light weight, excellent heat dissipation and mechanical properties. Because of excellent properties, lattice structures have been widely used in aerospace, automobile manufacturing, biomedical and other fields. At present, additive manufacturing is the mainstream method for manufacturing lattice structures. This study reviews the existing literature on additive manufacturing of lattice structures, introduces manufacturing methods, and summarizes the influencing factors of forming quality. In addition, the topology optimization of the unit cell and the gradient design of the lattice structure are discussed, and the future research direction of the lattice structure is proposed.
+Keywords:
+lattice structure, additive manufacturing, advanced manufacturing technology, topology optimization
+1. Introduction
+The lattice structure is a porous structure formed by arranging units, which reduces the weight, realizes lightweight and has high structural strength. The properties of the lattice structure depend directly on the shape and structure of the unit cell [
+1
+]. At present, the lattice structures studied more can be divided into two categories. One is the strut lattice structure shown in
+Figure 1
+, such as cubic structure, body-centered cubic (BCC) structure, face-centered cubic (FCC) structure and so on [
+2
+]. The other is the lattice structure based on the triply periodic minimal surface (TPMS), as shown in
+Figure 2
+, namely the TPMS lattice structure [
+3
+]. Compared with other solid structures, it has a series of ideal properties such as light weight, noise suppression, high specific strength and stiffness, and good heat dissipation performance [
+4
+,
+5
+]. It has been widely used in aerospace, automobile manufacturing, biomedical and other fields [
+1
+,
+4
+,
+6
+,
+7
+,
+8
+,
+9
+,
+10
+,
+11
+,
+12
+].
+Figure 3
+lists some application examples of the lattice structure [
+13
+,
+14
+,
+15
+].
+Figure 1.
+Open in a new tab
+Strut-based lattice structures: (
+A
+) BCC; (
+B
+) BCCZ; (
+C
+) FCC; (
+D
+) FCCZ; (
+E
+) cubic; (
+F
+) octet-truss; (
+G
+) diamond [
+2
+].
+Figure 2.
+Open in a new tab
+Triply periodic minimal surface unit cells: (
+a
+) gyroid; (
+b
+) primitive; (
+c
+) diamond; (
+d
+) IWP; (
+e
+) lidinoid; (
+f
+) neovius; (
+g
+) octo; (
+h
+) split P [
+3
+].
+Figure 3.
+Open in a new tab
+Application of lattice structure: (
+a
+) hemi-pelvic; (
+b
+) ankle lattice implant [
+13
+]; (
+c
+) lattice heat exchanger [
+14
+]; (
+d
+) parts for commercial airliners [
+15
+].
+The classical manufacturing techniques of lattice structure mainly include investment casting [
+16
+], snap fit [
+17
+], expanded metal sheet [
+18
+], metallic wire assembly [
+19
+], extrusion and electro discharge machining [
+20
+], etc. Conventional methods are time-consuming, cumbersome, low material utilization, and difficult to fabricate more complex structures [
+4
+]. The emergence and development of additive manufacturing has overcome the limitations of conventional methods. Additive manufacturing requires only a few steps to complete the manufacturing, which greatly saves materials and time costs. Due to the forming characteristics of additive manufacturing, the manufacturing of lattice structures with complex shapes can be realized [
+21
+]. Additive manufacturing has become the mainstream method of lattice structures. Although additive manufacturing technology has great advantages, it is largely affected by processing parameters. Improper parameter settings can result in defective parts, for example, high surface roughness, high porosity and high residual stress, etc. [
+22
+,
+23
+]. At present, many relevant studies have proved that defects can be reduced by adjusting appropriate process parameters and post-treatment [
+24
+,
+25
+,
+26
+,
+27
+,
+28
+], which will be explained in the following chapters.
+In recent years, there have been more and more studies on the density distribution inside the lattice structure, mainly focusing on the graded lattice structure and topology optimization. The reason is that the relative density distribution strategy has a great influence on the mechanical properties. In addition, additive manufacturing improves the freedom of structural design [
+29
+].
+The article by Junio et al. [
+30
+] focuses on the characteristics, production and application of auxetic structures. Joseph et al. [
+31
+] focus on assessing the progress, impact and capabilities of additive manufacturing techniques for modern application of lattice structures manufacturing. Isaac et al. [
+32
+] paid more attention to the fabrication and structural properties of energy-absorbing structures. Zhang et al. [
+33
+] reviewed the fabrication and characteristics of metal lattice structures. Askari [
+34
+], Fan [
+35
+] and Mazur [
+36
+] have introduced the structural characteristics and applications of metamaterials, but there are no reviews of manufacturing methods. The content of the existing review is relatively scattered, and the purpose of this review is to provide as comprehensive a presentation as possible from all aspects of the fabrication and performance factors of lattice structures. In
+Section 2
+, the additive manufacturing of lattice structures is summarized. In
+Section 3
+, the influence of process parameters on the forming quality of the lattice structure is explained.
+Section 4
+shows that post-processing can be used to optimize the quality of lattice structures.
+Section 5
+provides a discussion from the aspects of structural optimization. Finally, the problems existing in the current lattice structure are put forward, and the future development direction is proposed.
+2. Additive Manufacturing Processes of Lattice Structures
+The development of AM began in the 1980s. Different from conventional methods, the AM process has better adaptability and accuracy, and can use raw materials more effectively, reduce costs and improve material utilization [
+37
+]. AM can be divided into several types according to the different materials and energy sources. Some processes use the thermal energy of a laser or electron beam to optically guide the melting or sintering of metal or plastic powders. Other processes spray binders or solvents onto powdered ceramics or polymers through a print head [
+38
+,
+39
+]. With the maturity of AM, some of these methods have been gradually used to produce lattice structures [
+40
+,
+41
+,
+42
+,
+43
+].
+2.1. Fused Deposition Modeling
+FDM is a method commonly used to fabricate a lattice structure. FDM has a low maintenance cost and simple printing process. FDM puts the material into a temperature-adjustable nozzle, heats it to melt, squeezes the thermoplastic filament through the nozzle, accurately squeezes and controls the material to stack layer by layer according to the specified path, and the material solidifies to form the final part [
+44
+,
+45
+]. At the beginning of the FDM process, the material is extruded according to the designed path. The material interacts with the previous deposited material. If the cooling is too fast, there may be voids between the layers, which will significantly reduce the mechanical properties of the produced parts [
+46
+]. The principle of FDM is shown in
+Figure 4
+a.
+Figure 4.
+Open in a new tab
+Additive manufacturing method: (
+a
+) fused deposition modeling [
+36
+]; (
+b
+) directed energy deposition [
+33
+]; (
+c
+) binder jetting [
+47
+]; (
+d
+) powder bed fusion [
+48
+].
+FDM materials are mainly plastic, ceramic and composite materials. The commonly used materials are ABS, PLA and nylon [
+49
+]. Alberto et al. [
+50
+] used ABS to print the lattice structure and established a lattice damage model. The deformation and damage of lattice structures under compressive loads were observed at the microscopic scale. Kuma et al. [
+44
+], inspired by the morphology of sea urchins, used TPU as a material to manufacture a new lattice structure without adding support in the manufacturing process. It can improve the overall manufacturing speed, save materials without affecting quality, and has excellent mechanical properties. Liu et al. [
+50
+] proposed a new method to fabricate the lattice structure by combining the FDM with the snap fit method, as shown in
+Figure 5
+a. Compared with the conventional FDM process, this method can make all the filaments deposit along the length direction of the pillar, and the fabricated lattice part has good surface finish and low surface roughness. According to the test results of
+Figure 5
+b, it can be seen that the mechanical properties have also been significantly improved.
+Figure 5.
+Open in a new tab
+(
+a
+) Snap fit FDM method; (
+b
+) comparison of the mechanical properties of integrated FDM structures and snap fit FDM structures [
+50
+].
+The existing research results prove that this method of combining additive manufacturing with conventional methods is feasible, but the current research is still relatively small, which can become a new direction for future lattice structure manufacturing research.
+2.2. Directed Energy Deposition
+DED is commonly used in metal fabrication, where the raw material can be in the form of powder or wire, and uses lasers or electron beams as energy sources. During manufacturing, the focus is on the surface of the substrate or final sediment layer to form a molten pool. At the same time, the raw material is sent to the molten pool in the form of powder or metal wire. When the heat source moves forward, the deposited metal solidifies on the substrate, and can form arbitrary shapes on both uniform and non-uniform parts by depositing metal materials line by line [
+33
+,
+51
+,
+52
+]. Because of this feature, DED can be used to repair parts, and the low complexity of large component maintenance can use DED [
+53
+,
+54
+,
+55
+]. The principle of DED is shown in
+Figure 4
+b.
+It has also been used in the fabrication of lattice structures in recent years. Baranowski et al. [
+56
+] designed and fabricated two honeycomb topologies with Ti6Al4V alloy powder using laser-engineered net shaping (LENS) in DED, and compared their mechanical properties. Krishna et al. [
+57
+] fabricated the CP Ti lattice part by LENS, and found that the porosity and mechanical properties of the adjusted structure can be obtained by changing the process parameters. Dudka et al. [
+58
+] fabricated four different sizes of thin-walled honeycomb structures using LENS, and studied the energy absorption property under static and dynamic loading conditions. It was also found that post-treatment is necessary to improve the mechanical properties.
+Since DED uses an in situ powder feeding process, the material composition can be flexibly controlled. Therefore, DED is suitable for the manufacture of functionally graded materials. At present, many studies have proved that the graded lattice has better performance than the uniform lattice [
+59
+,
+60
+,
+61
+]. The graded lattice structure will be introduced in
+Section 5
+.
+2.3. Binder Jetting
+Binder jetting (BJ) was invented by MIT in 1993 [
+47
+]. Binder jetting can work with many material systems, including polymers, ceramics, metals and their composites, and has thus received extensive attention from the scientific and industrial communities. In the printing process, the BJ first selectively sprays the liquid binder onto the powder bed according to the CAD model. The sprayed binder interacts with the powder particles to print the cambium, which is cured by a heater after completion. Then, a new powder is applied over the print layer and the process repeated. This process is repeated until it is completed [
+62
+,
+63
+,
+64
+,
+65
+,
+66
+,
+67
+].
+Figure 4
+c is a typical binder jetting system.
+Xu et al. [
+68
+] prepared the tensile parts and lattice structure with BJ technology, conducted tensile and compression experiments, and studied the mechanical properties. Xie et al. [
+69
+] prepared the TPMS lattice structure via BJ technology, and studied the deformation behavior and compression properties of the structure, finding good plastic deformation capacity and energy absorption capacity. The results showed that BJ can successfully fabricate porous titanium structures with customized porosity changes.
+Compared with other AM methods, the time required for BJ to construct parts is short, and the materials available are more extensive. BJ uses a binder instead of an electron beam and laser, which greatly reduces the cost. However, even when there is a great adhesion between the powder and the binder, the strength of the part is still very low. Therefore, post-processing is needed to improve the performance of parts in most cases when BJ is used to manufacture lattice structures [
+33
+].
+2.4. Powder Bed Fusion
+PBF is a common method to fabricate lattice structures. Compared with the conventional manufacturing method, PBF can produce lattice materials with higher complexity [
+70
+]. PBF uses concentrated thermal energy to selectively melt the area of the powder bed. The main energy sources are laser or electron beams [
+71
+,
+72
+]. The main process of PBF is as follows: first, the powder is uniformly dispersed in the working area. Then, the laser beam or electron beam is selectively irradiated and melted according to the planned path. Then, the part layer is reduced, and a new layer of powder is laid. The process of layer-by-layer powdering, melting and curing is repeated until the part is manufactured [
+73
+,
+74
+]. The principle of PBF is shown in
+Figure 4
+d.
+PBF includes selective laser sintering (SLS), selective laser melting (SLM) and electron beam melting (EBM). The SLS method sinters each atomized particle of the powder together at each edge. The powder particles sintered by SLS are unevenly distributed and the interior is prone to errors. In contrast, the SLM method melts the powder into the surrounding powder, which makes the part layer formed by the melted powder more uniform [
+75
+]. Moreover, the parts have a shorter processing time and higher reliability, but heat treatment is recommended to enhance its mechanical properties [
+76
+]. In this method, the particle size in the range of 10–150 μm is preferred. The ideal laser energy density is determined by the melting point of the binder or powder, which can be set by adjusting the laser power and scanning speed [
+77
+]. The materials used in SLM are mainly alloys in the form of powder. At present, the known materials that can be reliably processed by SLM are still limited. The focus is on aluminum alloys, nickel alloys, steel and titanium alloys, as well as some cobalt alloys, copper alloys, magnesium alloys and pure metals of concern [
+78
+]. A large amount of heat is generated during SLM formation. In order to prevent the metal from oxidizing in a high-temperature environment, the building chamber is usually filled with nitrogen or argon to make the forming process in an inert gas [
+79
+].
+EBM is similar to SLM, but EBM uses electron beam as a heat source [
+79
+]. Compared with the laser beam, the electron beam has a higher energy density and efficiency, so the EBM is more efficient. Unlike SLM, EBM needs to be carried out in a highly vacuum environment because the electron beam will collide with the gas molecules, resulting in direction change and energy loss. And manufacturing under high vacuum conditions means a cleaner environment, so EBM has advantages in dealing with active substances [
+71
+,
+80
+,
+81
+].
+Ma et al. [
+82
+] studied the effect of geometric defects on the mechanical properties of lattice structures prepared by SLM technology and discussed them in detail. Peng et al. [
+83
+] used the SLM method to prepare seven groups of lattice structures with different pillar sizes. The effect of the size of the pillar on the mechanical properties of the lattice structure is studied by means of simulation and experiment. Wally et al. [
+84
+] verified that SLM can fabricate a series of well-controlled porous Ti6Al4V structures with uniform and graded porosity, and pointed out that SLM as a manufacturing method for dental implants is very promising and more cost-effective than the currently available methods. Jabarzadeh et al. [
+85
+] prepared functional fractionated pore samples with SLM, and studied the significant influence of different pore distributions on fracture and deformation behavior. Condruz et al. [
+86
+] prepared a variety of lattice structures with SLM using Ti-6Al-4V and Inconel 625 as materials, and evaluated their bending properties.
+Table 1
+summarizes and compares each additive manufacturing technology. Different technologies have their own advantages and disadvantages. Although these techniques have advantages in building lattice structures, they still face many problems. At present, there is no method for the mass production of lattice structures with a unit length of 10 cm or larger [
+87
+]. In addition, the additive manufacturing process is prone to warpage or deformation when manufacturing overhanging structures, and it is necessary to add support to ensure structural stability. However, adding support will increase the time cost and need to minimize the support. A lattice structure also needs to face these problems. These problems in production need further research to achieve large-scale production and improve production efficiency.
+Table 1.
+Additive manufacturing of lattice structures.
+Method
+Material
+Principle
+Characteristic
+Refs.
+FDM
+Metal, thermoplastic materials
+The material is melted and extruded in the nozzle, cooled and solidified
+Low maintenance cost and simple printing process
+[
+44
+,
+45
+,
+46
+,
+49
+,
+50
+]
+DED
+Metal, ceramic
+The material is melted and cooled to solidify
+Flexible control
+[
+51
+,
+55
+,
+56
+,
+57
+,
+58
+]
+BJ
+Metals, ceramics, polymers
+Sprayed and sewed with adhesive
+Low cost, wide range of available materials, low part strength
+[
+33
+,
+68
+,
+69
+]
+PBF
+Metal, ceramic, thermoplastic materials
+The material is melted and cooled to solidify
+High material utilization rate, high precision
+[
+70
+,
+75
+,
+76
+]
+Open in a new tab
+3. Processing Parameters
+Although AM technology can be used to manufacture lattice structures, the quality of lattice structures manufactured by even the same method will be very different. In the manufacturing process, inappropriate parameters may lead to defects, which will adversely affect the quality and mechanical properties of the parts [
+33
+,
+74
+,
+88
+]. Therefore, in order to improve the quality of parts, it is necessary to study the machining parameters [
+46
+,
+88
+,
+89
+].
+The processing parameters of FDM include layer thickness, printing temperature, printing speed, etc. Tian et al. [
+90
+] used the FDM to fabricate continuous fiber and PLA material samples. It was found that changing the processing parameters can easily control the fiber content of the printed sample, thus affecting the parts. Tang et al. [
+91
+] fabricated the lattice structure of PLA by FDM, and analyzed the effect of processing parameters on the sample. With the increase in printing temperature, the tensile strength and elastic modulus increased first and then decreased, and the mechanical property of the lattice structure decreased. As the printing speed increased, the tensile strength and elastic modulus also increased. Wu et al. [
+92
+] studied the effects of layer thickness and raster angle on the mechanical properties of 3d printed PEEK. The results showed that the raster angle and layer thickness have a significant effect on the tensile, compressive and three-point bending properties of the material.
+The processing parameters of SLM mainly include scanning speed, scanning spacing, laser power, layer thickness and layering mode [
+25
+,
+93
+]. Salem et al. [
+22
+] fabricated the Ti6Al4V lattice structure by SLM to study the influence of laser power and scanning speed. The effects of these two parameters on the size and internal porosity of the strut were studied by scanning electron microscopy (SEM) and optical microscopy (OM). The results are shown in
+Figure 6
+. The strut size decreases with increasing scan speeds for low-laser-power conditions, while at the highest laser powers, insignificant differences were observed at various scan speeds. Sing et al. [
+94
+] fabricated a new type of titanium tantalum alloy sample by SLM. The SLM processing parameters have a significant effect on the dimensional accuracy, porosity, yield strength and elastic modulus. The mechanical properties are affected by laser correlation and layer thickness. More than any other factor, the support size of the lattice structure is most sensitive to laser power. Controlling the processing parameters can not only improve the dimensional accuracy of the lattice structure, but also better control the mechanical properties.
+Figure 6.
+Open in a new tab
+Influence of laser power and scan speed: (
+a
+) strut size; (
+b
+) influence of laser power internal porosity [
+22
+].
+In addition, Sairam et al. [
+95
+] fabricated lattice structures with different shapes by B, and studied the effects of sintering time, sintering temperature and other process parameters on these parts. The results show that the sintering time and temperature will change the sintering mechanics and affect the performance of the lattice.
+Scanning strategy is also an important factor. Scanning strategy is the motion behavior of energy beam such as laser and electron beam. The scanning strategy has a certain effect on the microstructure and mechanical properties of the structure. Many researchers have studied the scanning strategy to improve the quality of parts [
+96
+,
+97
+].
+Radek et al. [
+97
+] studied the lattice structure of the AlSi10Mg powder material fabricated by SLM, and the production of laser strategies and parameters recommended by suppliers would lead to defects. They changed the default bending scanning strategy of AlSi10Mg powder material to the contour strategy. The results showed that the contour strategy reduces the porosity of the part and improves the accuracy.
+Mahmoud et al. [
+98
+] proposed three different scanning strategies to make pore gradient lattice structures, as shown in
+Figure 7
+a, and studied their effects on volume fraction and support size. It can be seen from
+Figure 7
+b,c that the scanning strategy has a significant effect. The deviation values of volume fraction and pillar size in each layer of the parts manufactured by different scanning strategies are different. The above research results show that the scanning strategy has a real effect on the quality of the parts.
+Figure 7.
+Open in a new tab
+(
+a
+) Different scanning strategies; (
+b
+) strut size compared to design values; (
+c
+) volume fraction compared to design values [
+98
+].
+The simulation of the AM process will be a powerful tool to optimize process parameters and improve forming quality [
+99
+]. By simulating the forming of different materials in different parameters, it can save the cost and improve the quality of future parts manufacturing. More research is necessary to obtain more reasonable parameters for manufacturing lattice structures.
+4. Post-Processing
+The process limitations of additive manufacturing or the selection of process parameters will more or less lead to defects in the lattice structure, such as high surface porosity and high surface roughness, which will affect the mechanical properties and the manufacturing of parts. Faced with this problem, the researchers chose to improve the reliability of the product through post-processing adjustments or performance enhancements. However, at present, there are few relevant studies in this area, so the post-processing of complex lattice is still challenging and needs further research. In this paper, the existing post-treatment of lattice structures is reviewed. The common post-treatment methods include surface modification, heat treatment and hot isostatic pressing.
+4.1. Surface Modification
+The lattice structure manufactured by AM may have poor surface quality, and surface modification is needed to improve the surface quality. Surface modification methods include finishing, shot peening, sandblasting, electrochemical polishing, chemical etching, etc. Yang et al. [
+100
+] found that sandblasting post-treatment can remove the bonded powder particles during the powder bed fusion process, making the surface smooth. The sandblasted surface is shown in
+Figure 8
+, which improves the fatigue resistance of gyroid cellular structures (a typical TPMS structure). Chemical etching and electrochemical polishing are also commonly used techniques. Pyka et al. [
+101
+] used the electrochemical polishing method to reduce the surface roughness of Ti6Al4 V porous structure, which greatly reduced the roughness difference between the top and bottom of the supporting surface, making the whole structure obtain more controllable and uniform roughness, but the mechanical properties of the structure decreased after treatment. Hooreweder et al. [
+102
+] used a mixture of hydrochloric acid and hydrogen peroxide to treat the surface of the cobalt–chromium F75 bracket produced by SLM by chemical etching, which not only removed the particles attached to the surface, but also improved the surface finish and maintained the quasi-static and fatigue properties of the parts.
+Figure 8.
+Open in a new tab
+Surface of lattice structure before and after post-treatment [
+100
+].
+4.2. Heat Treatment
+The microstructure of AM parts has an obvious influence on its mechanical properties [
+23
+]. Heat treatment is usually used to reduce the thermal stress inside the part and control the microstructure of the material. Li et al. [
+103
+] studied the effect of heat treatment on AlSi10Mg samples fabricated by SLM. It had been found that the microstructure and mechanical properties of the alloy can be controlled by different heat treatments. Maskery et al. [
+104
+] proved that the deformation behavior of the SLM aluminum lattice structure can be improved by heat treatment. The heat-treated part absorbed the same energy as the built lattice structure under compression deformation, but they experienced significantly lower peak stress. Liu et al. [
+105
+] prepared the lattice structure of Ti-24Nb-4Zr-8Sn and observed the mixed microstructure of the α + β phase. After heat treatment, only β phase existed in the specimen tissue, the compressive strength increased and Young’s modulus decreased. The effect of heat treatment on reducing the internal residual stress of production parts and the structure of customized production parts was verified.
+4.3. Hot Isostatic Pressing
+Hot isostatic pressing (HIP) can reduce the porosity and improve the density of parts, but it is difficult to play a role in surface cracks and pores. Tillmann et al. [
+106
+] studied the effect of HIP processing parameters on the density and microstructure of IN718 SLM parts. It was found that HIP can densify most of the pores, but it can’t achieve 100% density through HIP due to the capture of inert gas in SLM. Mower et al. [
+107
+] carried out hot isostatic pressing post-treatment on DMLS Ti6Al4V and SS316L, which significantly improved the fatigue strength. Wu et al. [
+108
+] designed SLM Ti-6Al-4V lattice structure and studied the effect of HIP on its fatigue properties. It was found that HIP treatment at a high temperature of 1000 °C/150 MPa can eliminate the pores in the strut. The fatigue durability ratio of the lattice increased from 0.3 to 0.55, and the fatigue performance was improved. Wu et al. [
+109
+] also conducted another study to observe the effect of HIP on the microstructure, densification, flexural strength, impact toughness and fracture behavior of Ti-6Al-4V alloy. Due to the elimination of lamellar pores and low-toughness α′-martensite, the impact energy of vertical and horizontal alloys increased by 560% and 190%, respectively. The anisotropy in bending and impact properties had also been fully alleviated.
+Although it has been confirmed that post-processing can improve the quality of lattice structure, the current research is still very limited, and post-processing may cause some damage while improving the quality of parts. For example, electrochemical polishing is an ideal method to improve surface finish, but too-long contact time with a chemical solution will weaken the quality of parts and reduce mechanical properties. In the face of such problems, it is necessary to find or improve post-processing methods to reduce the damage to parts, which is a work worth exploring.
+5. Structural Optimization and Design
+5.1. Design of the Lattice Structure
+The cell is the most basic element that makes up the entire lattice structure. It can design lattice by performing Boolean operations on geometric figures, which is usually used for a lattice of truss class. There are also methods based on implicit surface through the establishment of mathematical equations to achieve the establishment of the structure, such as a TPMS lattice that is generated by this method. And topology optimization methods can also be used to create entirely new units. Additionally, 3-Matic (Materialise, Leuven, Belgium), Within (Autodesk, San Francisco, CA, USA), Optistruct (Altair, Troy, MI, USA) and Rhino (McNeel, Barcelona, Spain) are all available as design tools [
+110
+]. Comsol, ANSYS, and ABAQUS are all conventional software that can be used to perform the finite element analysis of lattice structure performance to verify the rationality and reliability of the design.
+5.2. Topology Structure
+The unit cell and arrangement of the lattice structure have a great influence on the overall performance. Topology optimization is a design method that maximizes structural performance by optimizing material distribution, automatically seeking the best material layout under given constraints. Widely used in aerospace, mechanical engineering and other fields, can significantly reduce weight and improve performance [
+111
+]. Topologically optimized parts usually have complex shapes and are difficult to fabricate by ordinary methods The emergence of additive manufacturing technology makes the fabrication of topological structures convenient and promotes the related research.
+Cuttlebone is a natural material with desirable mechanical properties such as high compressive strength, high porosity and high permeability. These properties are sought after in both biomimetic and biomedical structural materials. Inspired by the microstructure of cuttlefish bone [
+112
+]. Hu et al. [
+113
+] designed the lightweight multi-functional lattice structure, as shown in
+Figure 9
+a. Li et al. [
+114
+] observed and analyzed ants in a weight-bearing state, where the position of their legs kept them stable. Inspired by this, the lattice structure is designed to support the payload of Fengyun-3 satellite, as shown in
+Figure 9
+b, ensuring the stiffness and strength while achieving the lightweight design goal. Zhang et al. [
+115
+] used SLM to fabricate the topologically optimized cell, as shown in
+Figure 9
+c. The finite element analysis was performed using COMSOL software, and its mechanical properties were studied experimentally. The lattice structure is compared with that in other studies, as shown in
+Figure 10
+a. The results show that the relative elastic modulus of the designed lattice structure is better than most of the current lattice structures. Xiao et al. [
+116
+] combined AM and topology optimization to design three kinds of structures: center cube (FCC), vertex cube (VC) and edge-center cube (ECC), as shown in
+Figure 9
+d, and evaluated their mechanical properties.
+Figure 10
+b shows the comparison of these three structures with various lattice structures made of 316 L stainless steel, which proves that the performance of the topologically optimized is better than that of most lattice structures.
+Figure 9.
+Open in a new tab
+(
+a
+) Bionic cuttlefish bone [
+113
+]; (
+b
+) ant [
+114
+]. (
+c
+) Topological structure designed by Zhang et al. [
+115
+]: (
+d
+) FCC, VC, ECC [
+116
+].
+Figure 10.
+Open in a new tab
+(
+a
+) Comparison between the topology optimization structure and relative elastic modulus of the structure [
+115
+]. (
+b
+) Comparison of properties of different lattice structures [
+116
+].
+Moreover, the design of topology optimization that combines a lattice structure with solid has also been proposed, and it has great performance. Wang et al. [
+117
+] proposed a multi-scale design method, combining topology optimization and lattice-based optimization to create a solid–lattice hybrid structure in order to improve the mechanical properties and reduce weight. Two typical aerospace structures were optimized and the superiority of the structures was verified by experiments. The results showed that the solid–lattice hybrid design significantly improves the stiffness and natural frequency compared with the pure solid design and the pure lattice design. Dong et al. [
+118
+] proposed a design method of a solid–lattice hybrid structure, and used this method to design a three-point bending beam. The superiority of the design was verified by a simulation and experiment. The simulation results showed that the mechanical properties of the solid–lattice hybrid structure are the best. The experimental results showed that the stiffness and ultimate strength of the hybrid structure are better than those of the pure lattice and pure solid structure.
+A reasonable topology has better performance than a general structure, but there is still a lot of research space for the design of new topological shapes. New unit shapes need to be designed to meet the requirements of lightweight and versatility. A bionic structure has important reference significance. In addition, the lattice–solid hybrid structure also has excellent performance, but there are few related studies and great development potential.
+5.3. Graded Structure
+With the research and development of lattice structure, gradient lattice has been proposed. Compared with the uniform lattice structure, the cells of the gradient lattice structure can show different relative densities in any direction. The design of a graded lattice structure is usually to change the strut diameter, unit type, material composition and unit size [
+1
+]. At present, the research on a graded lattice structure focuses on the influence of various graded strategies on the mechanical properties.
+Maskery et al. [
+119
+] studied the BCC and the reinforced variant BCCz, and fabricated their uniform and graded structures, as shown in
+Figure 11
+a. Quasi-static compression experiments were carried out to compare the performance; the results show that the energy absorption of the gradient structure is 114% higher than that of the uniform structure, at 1371 ± 9 kJ/m
+3
+and 640 ± 10 kJ/m
+3
+, respectively. In their other paper, the compressive deformation behavior of uniform and graded lattice structures is introduced. As shown in
+Figure 12
+, the uniform structure will produce lateral expansion, vertical crack propagation, and eventually form a 45° shear failure, and the graded lattice structure exhibits a layer-by-layer failure deformation mode [
+45
+]. Inspired by bamboo, Wen et al. [
+120
+] created a bionic bamboo lattice structure with a gradual change in strut diameter, as shown in
+Figure 11
+b. Through quasi-static compression experiments, it was found that the main failure mode is the breakage of the laminated layer, starting from the support layer with a low relative density to the part with a high relative density, while the initial collapse of the uniform lattice structure occurs randomly. Based on BCC, Rodrigo et al. [
+121
+] designed graded lattice structures with unidirectional and bidirectional density grading, as shown in
+Figure 11
+c. The plateau stress and energy absorption capacity of the bidirectional density graded lattice are higher than those of the uniform and unidirectional density graded lattice structure. The finite element simulation shows that the enhancement of strength and energy absorption is related to the periodic collapse of the graded structure corresponding to the density graded strategy. Lin et al. [
+122
+] proposed five kinds of graded functional lattice structures with different densities perpendicular to the loading direction. Through finite element simulation and experiments, it was found that when the loading direction is perpendicular to the density graded forming direction, the failure mode of the graded lattice structure is almost the same as that of the uniform structure, showing a certain angle shear failure. The high-density part of the lattice structure is the main bearing part, and the greater the density difference between the two ends of the lattice structure, the greater the elastic modulus. The maximum elastic modulus, yield strength and compressive strength of gradient structure are 28.99%, 16.77% and 14.46% higher than those of uniform structure, respectively.
+Figure 11.
+Open in a new tab
+(
+a
+) BCC and BCCz graded structures [
+119
+]; (
+b
+) bionic bamboo lattice structure [
+120
+]; (
+c
+) unidirectional and bidirectional graded lattice structures [
+121
+].
+Figure 12.
+Open in a new tab
+The deformation modes of different lattice structures: (
+a
+) uniform lattice structure; (
+b
+) graded lattice structure [
+59
+].
+Compared with uniform lattice structures, graded lattice structures usually have different deformation behaviors and better mechanical properties. The density distribution has a great influence on the mechanical properties of graded lattice structures. Exploring more density distribution forms can promote the development of graded lattice structures. The existing research adopts the most variable strut diameter graded strategy. The graded strategy has a continuous distribution of relative density, which is easy to control, and the structural graded design is simple and feasible. There is a lack of research on complex graded change mode, and there is a problem of node connection in changing the graded change mode of element structure size and structure type. The transition at the node is abrupt, which makes it is easy to produce sharp stress concentration, resulting in the decrease in the overall mechanical properties of the graded lattice structure. If we want to study a more complex graded structure, a way to make the node transition smoother is an important problem to be solved.
+6. Conclusions
+The excellent properties of lattice structures have attracted wide attention, as they have great potential in the fields of biomedicine, automobile and aerospace. In this study, the additive manufacturing methods, quality influencing factors and performance improvement design of lattice structures were sorted out and summarized through literature search.
+In the face of the drawbacks of the additive manufacturing process, it is necessary to find the optimization measures of process parameters and appropriate post-processing methods to improve the quality of parts. Simulation of the additive manufacturing process will be a powerful tool to optimize process parameters and improve forming quality.
+A reasonable topological design can bring good performance, and a bionic structure and solid–lattice hybrid form can be used as future research objects. In order to meet the requirements of light weight and versatility, it is necessary to design new unit shapes, and bionic structures will be a great design direction.
+A graded lattice structure has greater advantages than a uniform lattice structure. The mechanical response and failure mechanism of the graded lattice structure are closely related to the graded mode. The gradient strategies in the existing research are relatively simple and lack the design and research of complex gradient lattice structures, so it is possible to design gradient lattice structures combining multiple gradient strategies. At the same time, the design of graded structures needs to solve the node connection as an important problem.
+Author Contributions
+Conceptualization, G.C. and H.J.; writing—original draft preparation, H.L. and J.Y.; Supervision, H.J.; Investigation, J.Y. and H.L.; Writing—review and editing, G.C. and J.Y. All authors have read and agreed to the published version of the manuscript.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Funding Statement
+This work was supported by the Excellent Postgraduate Dissertation Cultivation Foundation of Zhejiang Sci-Tech University, grant No. LW-YP2024045, Fundamental Research Funds of Zhejiang Sci-Tech University, grant no. 22242297-Y, Zhejiang Provincial Natural Science Foundation of China, grant no. LQ18E050010, and China Postdoctoral Science Foundation Funded Project, grant no. 2018M642482.
+Footnotes
+Disclaimer/Publisher’s Note:
+The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+References
+1.
+Seharing A., Azman A.H., Abdullah S. A review on integration of lightweight gradient lattice structures in additive manufacturing parts. Adv. Mech. Eng. 2020;12:1687814020916951.
+[
+Google Scholar
+]
+2.
+Maconachie T., Leary M., Lozanovski B., Zhang X.X., Qian M., Farque O., Brandt M. SLM lattice structures: Properties, performance, applications and challenges. Mater. Des. 2019;183:108137.
+[
+Google Scholar
+]
+3.
+Paneasr A., Abdi M., Hickman D., Ashcroft I. Strategies for functionally graded lattice structures derived using topology optimisation for Additive Manufacturing. Addit. Manuf. 2018;19:81–94.
+[
+Google Scholar
+]
+4.
+Pan C., Han Y., Lu J. Design and Optimization of Lattice Structures: A Review. Appl. Sci. 2020;10:6374.  doi: 10.3390/app10186374.
+[
+DOI
+] [
+Google Scholar
+]
+5.
+Liu J., Chen T., Zhang Y., Wen G., Qing Q., Wang H., Sedaghati R.M., Xie Y. On sound insulation of pyramidal lattice sandwich structure. Compos. Struct. 2018;208:385–394.
+[
+Google Scholar
+]
+6.
+Xue Y., Gao P., Zhou L., Han F. An Enhanced Three-Dimensional Auxetic Lattice Structure with Improved Property. Materials. 2020;13:1008.  doi: 10.3390/ma13041008.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+7.
+Li C., Lei H., Liu Y., Zhang X., Xiong J., Zhou H., Fang D. Crushing behavior of multi-layer metal lattice panel fabricated by selective laser melting. Int. J. Mech. Sci. 2018;145:389–399.
+[
+Google Scholar
+]
+8.
+Li D., Qin R., Chen B., Zhou J. Analysis of mechanical properties of lattice structures with stochastic geometric defects in additive manufacturing. Mater. Sci. Eng. A. 2021;822:141666.
+[
+Google Scholar
+]
+9.
+Garcia-Moreno F. Commercial Applications of Metal Foams: Their Properties and Production. Materials. 2016;9:85.  doi: 10.3390/ma9020085.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Izard A., Alfonso R., McKnigh G., Valdevit L. Optimal design of a cellular material encompassing negative stiffness elements for unique combinations of stiffness and elastic hysteresis. Mater. Des. 2017;135:37–50.
+[
+Google Scholar
+]
+11.
+Nagesha B.K., Dhinakaran V., Shree M.V., Kumar K.P.M., Chalawadi D., Sathish T. Review on characterization and impacts of the lattice structure in additive manufacturing. Mater. Today Proc. 2020;21:916–919.
+[
+Google Scholar
+]
+12.
+Wang X., Wang C., Zhou X., Wang D., Zhang M., Gao Y., Wang L., Zhang P. Evaluating Lattice Mechanical Properties for Lightweight Heat-Resistant Load-Bearing Structure Design. Materials. 2020;13:4786.  doi: 10.3390/ma13214786.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+13.
+Zhang X.Z., Leary M., Tang H.P., Song T., Qian M. Selective electron beam manufactured Ti-6Al-4V lattice structures for orthopedic implant applications: Current status and outstanding challenges. Curr. Opin. Solid State Mat. Sci. 2018;22:75–99.
+[
+Google Scholar
+]
+14.
+Liu J., Xu M.Y., Zhang R.D., Zhang X.R., Xi W.X. Progress of Porous/Lattice Structures Applied in Thermal Management Technology of Aerospace Applications. Aerospace. 2022;9:827.  doi: 10.3390/aerospace9120827.
+[
+DOI
+] [
+Google Scholar
+]
+15.
+Maskery I., Aremu A.O., Simonelli M., Tuck C., Wildman R.D., Ashcroft I.A., Hague R.J.M. Mechanical Properties of Ti-6Al-4V Selectively Laser Melted Parts with Body-Centred-Cubic Lattices of Varying cell size. Exp. Mech. 2015;55:1261–1272.
+[
+Google Scholar
+]
+16.
+Zhang L., Chen Y., He R., Bai X., Zhang S., Ai S.G., Yang Y., Fang D. Bending behavior of lightweight C/SiC pyramidal lattice core sandwich panels. Int. J. Mech. Sci. 2020;171:105409.
+[
+Google Scholar
+]
+17.
+Dong L., Deshpande V., Wadley H. Mechanical response of Ti-6Al-4V octet-truss lattice structures. Int. J. Solids. Struct. 2015;60:107–124.
+[
+Google Scholar
+]
+18.
+Kooistra G., Wadley H.N.G. Lattice truss structures from expanded metal sheet. Mater. Des. 2007;28:507–514.
+[
+Google Scholar
+]
+19.
+Kang K.J. Wire-woven cellular metals: The present and future. Prog Mater. Sci. 2015;69:213–307.
+[
+Google Scholar
+]
+20.
+Queheillalt D.T., Murty Y., Wadley H.N.G. Mechanical properties of an extruded pyramidal lattice truss sandwich structure. Scr. Mater. 2008;58:76–79.
+[
+Google Scholar
+]
+21.
+Borikar G.P., Patil A.R., Kolekar S.B. Additively Manufactured Lattice Structures and Materials: Present Progress and Future Scope. Int. J. Precis. Eng. Manuf. 2023;24:2133–2180. doi: 10.1007/s12541-023-00848-x.
+[
+DOI
+] [
+Google Scholar
+]
+22.
+Salem H., Carter L.N., Attallah M.M., Salem H.G. Influence of processing parameters on internal porosity and types of defects formed in Ti6Al4V lattice structure fabricated by selective laser melting. Mater. Sci. Eng. A. 2019;767:138387. doi: 10.1016/j.msea.2019.138387.
+[
+DOI
+] [
+Google Scholar
+]
+23.
+Bagherifard S., Beretta N., Monti S., Riccio M., Bandini M., Guagliano M. On the fatigue strength enhancement of additive manufactured AlSi10Mg parts by mechanical and thermal post-processing. Mater. Des. 2018;145:28–41. doi: 10.1016/j.matdes.2018.02.055.
+[
+DOI
+] [
+Google Scholar
+]
+24.
+Read N., Wang W., Essa K., Attallah M.M. Selective laser melting of AlSi10Mg alloy: Process optimisation and mechanical properties development. Mater. Des. 2015;65:417–424. doi: 10.1016/j.matdes.2014.09.044.
+[
+DOI
+] [
+Google Scholar
+]
+25.
+Jiang X., Ye T., Zhu Y. Effect of process parameters on residual stress in selective laser melting of AlSi10Mg. Mater. Sci. Technol. 2020;36:342–352. doi: 10.1080/02670836.2019.1705560.
+[
+DOI
+] [
+Google Scholar
+]
+26.
+Li D.M., Zhang X., Qin R.X., Xu J.X., Yue D.Y., Chen B.Z. Influence of processing parameters on AlSi10Mg lattice structure during selective laser melting: Manufacturing defects, thermal behavior and compression properties. Opt. Laser Technol. 2023;161:109182. doi: 10.1016/j.optlastec.2023.109182.
+[
+DOI
+] [
+Google Scholar
+]
+27.
+Stavropoulos P., Foteinopoulos P. Modelling of Additive Manufacturing Processes: A Review and Classification. Manuf. Rev. 2018;5:8–34. doi: 10.1051/mfreview/2017014.
+[
+DOI
+] [
+Google Scholar
+]
+28.
+Majeed M., Khan H.M., Wheatley G., Situ R. Influence of post-processing on additively manufactured lattice structures. J. Braz. Soc. Mech. Sci. Eng. 2022;44:389. doi: 10.1007/s40430-022-03703-8.
+[
+DOI
+] [
+Google Scholar
+]
+29.
+Al-Ketan O., Abu Al-Rub R.K. Multifunctional mechanical-metamaterials based on triply periodic minimal surface lattices. Adv. Eng. Mater. 2019;21:1900524. doi: 10.1002/adem.201900524.
+[
+DOI
+] [
+Google Scholar
+]
+30.
+Junio R.F.P., da Silveira P.H.P.M., Neuba L.D., Monteriro S.N., Nascimento L.F.C. Development and Applications of 3D Printing-Processed Auxetic Structures for High-Velocity Impact Protection: A Review. Eng. 2023;4:903–940. doi: 10.3390/eng4010054.
+[
+DOI
+] [
+Google Scholar
+]
+31.
+Joseph A., Mahesh V., Harursampath D. On the application of additive manufacturing methods for auxetic structures: A review. Adv. Manuf. 2021;9:342–368. doi: 10.1007/s40436-021-00357-y.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+32.
+Isaac C.W., Diddeck F. Current trends in additively manufactured (3D printed) energy absorbing structures for crashworthiness application—A review. Virtual Phys. Prototyp. 2022;17:1058–1101.
+[
+Google Scholar
+]
+33.
+Chen L.Y., Liang S.X., Liu Y.J., Zhang L.C. Additive manufacturing of metallic lattice structures: Unconstrained design, accurate fabrication, fascinated performances, and challenges. Mater. Sci. Eng. R Rep. 2021;146:100648.
+[
+Google Scholar
+]
+34.
+Askari M., Hutchins D.A., Thomas P.J., Astolfi L., Watson R.L., Abdi M., Ricci M., Laureti S., Nie L.Z., Freear S., et al.  Additive manufacturing of metamaterials: A review. Addit. Manuf. 2021;36:101562.
+[
+Google Scholar
+]
+35.
+Fan J.X., Zhang L., Wei S.S., Zhang Z., Choi S.K., Song B., Shi Y.S. A review of additive manufacturing of metamaterials and developing trends. Mater. Today. 2021;50:303–328.
+[
+Google Scholar
+]
+36.
+Mazur E., Shishkovsky I. Additively Manufactured Hierarchical Auxetic Mechanical Metamaterials. Materials. 2022;15:5600.  doi: 10.3390/ma15165600.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+37.
+Chen L., He Y., Yang Y., Niu S., Ren H. The research status and development trend of additive manufacturing technology. Int. J. Adv. Manuf. Technol. 2017;89:3651–3660.
+[
+Google Scholar
+]
+38.
+Huang S., Liu P., Mokasdar A., Hou L. Additive manufacturing and its societal impact: A literature review. Int. J. Adv. Manuf. Technol. 2013;67:1191–1203. doi: 10.1007/s00170-012-4558-5.
+[
+DOI
+] [
+Google Scholar
+]
+39.
+Abdulhameed O., Al-Ahmari A., Ameen W., Mian S.H. Additive manufacturing: Challenges, trends, and applications. Adv. Mech. Eng. 2019;11:1687814018822880.
+[
+Google Scholar
+]
+40.
+Huang Y., Xue Y., Wang X., Han F. Effect of cross sectional shape of struts on the mechanical properties of aluminum based pyramidal lattice structures. Mater. Lett. 2017;202:55–58.
+[
+Google Scholar
+]
+41.
+Hernandez-Nava E., Smith C.J., Derguti F., Tammas-Williams S., Leonard F., Withers P.J., Todd I., Goodall R. The effect of defects on the mechanical response of Ti-6Al-4V cubic lattice structures fabricated by electron beam melting. Acta Mater. 2016;108:279–292.
+[
+Google Scholar
+]
+42.
+Crupi V., Kara E., Epasto G., Guglielmino E., Aykul H. Static behavior of lattice structures produced via direct metal laser sintering technology. Mater. Des. 2017;135:246–256.
+[
+Google Scholar
+]
+43.
+Yan C., Hao L., Hussein A., Raymont D. Evaluations of cellular lattice structures manufactured using selective laser melting. Int. J. Mach. Tools Manuf. 2012;62:32–38.
+[
+Google Scholar
+]
+44.
+Kumar A., Verma S., Jeng J.Y. Supportless Lattice Structures for Energy Absorption Fabricated by Fused Deposition Modeling. 3D Print. Addit. Manuf. 2020;7:85–96. doi: 10.1089/3dp.2019.0089.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+45.
+Mishra A.K., Chavan H., Kumar A. Effect of material variation on the uniaxial compression behavior of FDM manufactured polymeric TPMS lattice materials. Mater. Today Proc. 2021;46:7752–7759. doi: 10.1016/j.matpr.2021.02.276.
+[
+DOI
+] [
+Google Scholar
+]
+46.
+Swapnil V., Soham T., Deepak P., Shailendra K. Fused deposition modelling: A review. Rapid Prototyp. J. 2020;26:176–201.
+[
+Google Scholar
+]
+47.
+Ziaee M., Crane N.B. Binder jetting: A review of process, materials, and methods. Addit. Manuf. 2019;28:781–801.
+[
+Google Scholar
+]
+48.
+Echeta I., Feng X., Dutton B., Leach R., Piano S. Review of defects in lattice structures manufactured by powder bed fusion. Int. J. Adv. Manuf. Technol. 2020;106:2649–2668. doi: 10.1007/s00170-019-04753-4.
+[
+DOI
+] [
+Google Scholar
+]
+49.
+Mohan N., Senthil P., Vinodh S., Jayanth N. A review on composite materials and process parameters optimisation for the fused deposition modelling process. Virtual. Phys. Prototyp. 2017;12:47–59.
+[
+Google Scholar
+]
+50.
+Liu W., Song H., Wang Z., Wang J., Huang C. Improving mechanical performance of fused deposition modeling lattice structures by a snap-fitting method. Mater. Des. 2019;181:108065.
+[
+Google Scholar
+]
+51.
+Corvi A., Collini L., Sciancalepore C., Kumar A. Analysis and modelling of damage mechanism in FDM 3D-printed lattice structure under compression loading. J. Mech. Sci. Technol. 2023;37:1089–1095. doi: 10.1007/s12206-022-2104-4.
+[
+DOI
+] [
+Google Scholar
+]
+52.
+Saboori A., Gallo D., Biamino S., Fino P., Lombardi M. An Overview of Additive Manufacturing of Titanium Components by Directed Energy Deposition: Microstructure and Mechanical Properties. Appl. Sci. 2017;7:883.  doi: 10.3390/app7090883.
+[
+DOI
+] [
+Google Scholar
+]
+53.
+Shim D.S., Baek G.Y., Seo J.S., Shin G.Y., Kim K.P., Lee K.Y. Effect of layer thickness setting on deposition characteristics in direct energy deposition (DED) process. Opt. Laser Technol. 2016;86:69–78.
+[
+Google Scholar
+]
+54.
+Svetlizky D., Das M., Zheng B., Vytskikh A.L., Bose S., Bandyopadhyay A., Schoenung J.M., Lavernia E.J., Eliaz N. Directed energy deposition (DED) additive manufacturing: Physical characteristics, defects, challenges and applications. Mater. Today. 2021;49:271–295.
+[
+Google Scholar
+]
+55.
+Ngo T.D., Kashani A., Imbalzano G., Nguyen K.T.Q., Hui D. Additive manufacturing (3D printing): A review of materials. methods, applications and challenges. Compos. B Eng. 2018;143:172–196.
+[
+Google Scholar
+]
+56.
+Baranowski P., Platek P., Antolak-Dudka A., Sarzynski M., Kucewicz M., Durejko T., Malachowski J., Janiszewski J., Czujko T. Deformation of honeycomb cellular structures manufactured with Laser Engineered Net Shaping (LENS) technology under quasi-static loading: Experimental testing and simulation. Addit. Manuf. 2019;25:307–316. doi: 10.1016/j.addma.2018.11.018.
+[
+DOI
+] [
+Google Scholar
+]
+57.
+Krishna B.V., Bose S., Bandyopadhyay A. Low stiffness porous Ti structures for load-bearing implants. Acta Biomater. 2007;3:997–1006. doi: 10.1016/j.actbio.2007.03.008.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+58.
+Antolak-Dudka A., Platek P., Durejko T., Baranowski P., Malachowski J., Sarzynski M., Czujko T. Static and Dynamic Loading Behavior of Ti6Al4V Honeycomb Structures Manufactured by Laser Engineered Net Shaping (LENSTM) Technology. Materials. 2019;12:1225.  doi: 10.3390/ma12081225.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+59.
+Maskery I., Aboulkhair N.T., Aremu A.O., Tuck C.J., Ashcroft I.A., Wildman R.D., Hague R.J.M. A mechanical property evaluation of graded density Al-Si10-Mg lattice structures manufactured by selective laser melting. Mater. Sci. Eng. A. 2016;670:264–274.
+[
+Google Scholar
+]
+60.
+Al-Saedi D.S.J., Masood S.H., Faizan-Ur-Rab M., Alomarah A., Ponnusamy P. Mechanical properties and energy absorption capability of functionally graded F2BCC lattice fabricated by SLM. Mater. Des. 2018;144:32–44.
+[
+Google Scholar
+]
+61.
+Sienkiew J., Platek P., Jiang F., Sun X., Rusinek A. Investigations on the Mechanical Response of Gradient Lattice Structures Manufactured via SLM. Metals. 2020;10:213.  doi: 10.3390/met10020213.
+[
+DOI
+] [
+Google Scholar
+]
+62.
+Li M., Du W., Elwany A., Pei Z., Ma C. Metal Binder Jetting Additive Manufacturing: A Literature Review. J. Manuf. Sci. Eng. 2020;142:090801.
+[
+Google Scholar
+]
+63.
+Lv X., Ye F., Cheng L., Fan S., Liu Y. Binder jetting of ceramics: Powders, binders, printing parameters, equipment, and post-treatment. Ceram. Int. 2019;45:12609–12624.
+[
+Google Scholar
+]
+64.
+Bai Y., Wall C., Pham H., Esker A., Williams C.B. Characterizing Binder-Powder Interaction in Binder Jetting Additive Manufacturing Via Sessile Drop Goniometry. J. Manuf. Sci. Eng. 2018;141:011005.
+[
+Google Scholar
+]
+65.
+Bai Y., Williams C.B. Binder jetting additive manufacturing with a particle-free metal ink as a binder precursor. Mater. Des. 2018;147:146–156.
+[
+Google Scholar
+]
+66.
+Lecis N., Mariani M., Beltrami R., Emanuelli L., Casati R., Vedani M., Molinari A. Effects of process parameters, debinding and sintering on the microstructure of 316L stainless steel produced by binder jetting. Mater. Sci. Eng. A. 2021;828:142108.
+[
+Google Scholar
+]
+67.
+Snelling D., Li N., Meisel Q., Williams C.B., Batra R.C., Druschitz A.P. Lightweight Metal Cellular Structures Fabricated via 3D Printing of Sand Cast Molds. Adv. Eng. Mater. 2015;17:923–932.
+[
+Google Scholar
+]
+68.
+Xu M., Guo H., Wang Y., Hou Y., Dong Z., Zhang L. Mechanical properties and microstructural characteristics of 316L stainless steel fabricated by laser powder bed fusion and binder jetting. J. Mater. Res. Technol. 2023;24:4427–4439.
+[
+Google Scholar
+]
+69.
+Xie Y., Mao Y., Heng Y., Tao J., Xiang L., Qin X., Wei Q. Mechanical responses of triply periodic minimal surface gyroid lattice structures fabricated by binder jetting additive manufacturing. J. Mater. Res. Technol. 2025;35:2803–2814.
+[
+Google Scholar
+]
+70.
+Uribe-Lam E., Trevino-Quintanilla C.D., Cuan-Urquizo E., Olvera-Silva O. Use of additive manufacturing for the fabrication of cellular and lattice materials: A review. Mater. Manuf. Process. 2020;36:257–280.
+[
+Google Scholar
+]
+71.
+Luo Z., Zhao Y. A survey of finite element analysis of temperature and thermal stress fields in powder bed fusion Additive Manufacturing. Addit. Manuf. 2018;21:318–332.
+[
+Google Scholar
+]
+72.
+Sabzi H.E. Powder bed fusion additive layer manufacturing of titanium alloys. Mater. Sci. Technol. 2019;35:875–890.
+[
+Google Scholar
+]
+73.
+McCann R., Obeidi M.A., Hughes C., McCarthy E., Egan D.S., Vijayaraghavan R.K., Joshi A.M., Garzon V.A., Dowling D.P., McNally P.J. In-situ sensing, process monitoring and machine control in Laser Powder Bed Fusion: A review. Addit. Manuf. 2021;45:102058.
+[
+Google Scholar
+]
+74.
+Sanchez S., Smith P., Xu Z., Gaspard G., Hyde C.J., Wits W.W., Ashcroft I.A., Chen H., Clare A.T. Powder Bed Fusion of nickel-based superalloys: A review. Int. J. Mach. Tools. Manuf. 2021;165:103729.
+[
+Google Scholar
+]
+75.
+Helou M., Vongbunyong S., Kara S. Finite Element Analysis and Validation of Cellular Structures. Procedia CIRP. 2016;50:94–99.
+[
+Google Scholar
+]
+76.
+Shirazi S.F.S., Gharehkhani S., Mehrali M., Yarmand H., Metselaar H.S.C., Kadri N.A., Abu Osman N.A. A review on powder-based additive manufacturing for tissue engineering: Selective laser sintering and inkjet 3D printing. Sci. Technol. Adv. Mater. 2015;16:033502. doi: 10.1088/1468-6996/16/3/033502.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+77.
+Aboulkhair N.T., Simonelli M., Parry L., Ashicroft I., Tuck C., Hague R. 3D printing of Aluminium alloys: Additive Manufacturing of Aluminium alloys using selective laser melting. Prog. Mater. Sci. 2019;106:100578.
+[
+Google Scholar
+]
+78.
+Yap C.Y., Chua C.K., Dong Z., Liu Z., Zhang D., Loh L.E., Sing S.L. Review of selective laser melting: Materials and applications. Appl. Phys. Rev. 2015;2:041101.
+[
+Google Scholar
+]
+79.
+Koerner C. Additive manufacturing of metallic components by selective electron beam melting—A review. Int. Mater. Rev. 2016;61:361–377.
+[
+Google Scholar
+]
+80.
+Rafi H.K., Karthik N.V., Gong H., Starr T.L., Stucker B.E. Microstructures and Mechanical Properties of Ti6Al4V Parts Fabricated by Selective Laser Melting and Electron Beam Melting. J. Mater. Eng. Perform. 2013;22:3872–3883.
+[
+Google Scholar
+]
+81.
+Zhang L., Liu Y., Li S., Hao Y. Additive Manufacturing of Titanium Alloys by Electron Beam Melting: A Review. Adv. Eng. Mater. 2018;20:1700842. doi: 10.1002/adem.201700842.
+[
+DOI
+] [
+Google Scholar
+]
+82.
+Ma S., Zhu R., Yang S., Yang Q., Wei K., Qu Z. Influence of geometric imperfections on the mechanical behavior for Invar 36 alloy lattice structures fabricated by selective laser melting. Int. J. Mech. Sci. 2024;274:109252. doi: 10.1016/j.ijmecsci.2024.109252.
+[
+DOI
+] [
+Google Scholar
+]
+83.
+Peng K., Cai G.S., Hu B., Huang X.N. Investigation on effect of pillar size on the comprehensive properties of Ti6Al4V lattice fabricated by selective laser melting. Mater. Sci. Eng. A. 2023;892:146037. doi: 10.1016/j.msea.2023.146037.
+[
+DOI
+] [
+Google Scholar
+]
+84.
+Wally Z.J., Haque A.M., Feteira A., Claeyssens F., Godall R., Reilly G.C. Selective laser melting processed Ti6Al4V lattices with graded porosities for dental applications. J. Mech. Behav. Biomed. Mater. 2019;90:20–29. doi: 10.1016/j.jmbbm.2018.08.047.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+85.
+Jabarzadeh S., Ghasemi-Ghalebahman A., Najibi A. Investigation into microstructure, mechanical properties, and compressive failure of functionally graded porous cylinders fabricated by SLM. Eng. Fail. Anal. 2024;165:108794. doi: 10.1016/j.engfailanal.2024.108794.
+[
+DOI
+] [
+Google Scholar
+]
+86.
+Condruz M., Badea T., Paraschiv A. Numerical and experimental investigation on flexural properties of selective laser melting (SLM) manufactured strut lattices structures from Ti-6Al-4V and Inconel 625. Mater. Today Commun. 2024;40:110150. doi: 10.1016/j.mtcomm.2024.110150.
+[
+DOI
+] [
+Google Scholar
+]
+87.
+Helou M., Kara S. Design, analysis and manufacturing of lattice structures: An overview. Int. J. Comput. Integr. Manuf. 2018;31:243–261. doi: 10.1080/0951192X.2017.1407456.
+[
+DOI
+] [
+Google Scholar
+]
+88.
+Tsopanos S., Mines R.A.W., McKown S., Cantwell W.J., Brooks W., Sutcliffe C.J. The Influence of Processing Parameters on the Mechanical Properties of Selectively Laser Melted Stainless Steel Microlattice Structures. J. Manuf. Sci. Eng. 2010;132:041011. doi: 10.1115/1.4001743.
+[
+DOI
+] [
+Google Scholar
+]
+89.
+Rashid R.A.R., Mallavarapu J., Palanisamy S., Masood S.H. A comparative study of flexural properties of additively manufactured aluminium lattice structures. Mater. Today Proc. 2017;4:8597–8604. doi: 10.1016/j.matpr.2017.07.207.
+[
+DOI
+] [
+Google Scholar
+]
+90.
+Tian X., Liu T., Yang C., Wang Q., Li D. Interface and performance of 3D printed continuous carbon fiber reinforced PLA composites. Compos. Part A Appl. Sci. Manuf. 2016;88:198–205. doi: 10.1016/j.compositesa.2016.05.032.
+[
+DOI
+] [
+Google Scholar
+]
+91.
+Tang C., Liu J., Yang Y., Liu Y., Jiang S., Hao W. Effect of process parameters on mechanical properties of 3D printed PLA lattice structures. Compos. Part C Open Access. 2020;3:100076.
+[
+Google Scholar
+]
+92.
+Wu W., Geng P., Li G., Zhao D., Zhang H., Zhao J. Influence of Layer Thickness and Raster Angle on the Mechanical Properties of 3D-Printed PEEK and a Comparative Mechanical Study between PEEK and ABS. Materials. 2015;8:5834–5846. doi: 10.3390/ma8095271.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+93.
+Egan D.S., Dowling D.P. Influence of process parameters on the correlation between in-situ process monitoring data and the mechanical properties of Ti-6Al-4V non-stochastic cellular structures. Addit. Manuf. 2019;30:100890. doi: 10.1016/j.addma.2019.100890.
+[
+DOI
+] [
+Google Scholar
+]
+94.
+Sing S.L., Wiria F.E., Yeong W.Y. Selective laser melting of lattice structures: A statistical approach to manufacturability and mechanical behavior. Robot Comput. Integr. Manuf. 2018;49:170–180.
+[
+Google Scholar
+]
+95.
+Vangapally S., Agarwal K., Sheldon A., Cai S. Effect of Lattice Design and Process Parameters on Dimensional and Mechanical Properties of Binder Jet Additively Manufactured Stainless Steel 316 for Bone Scaffolds. Procedia Manuf. 2017;10:750–759.
+[
+Google Scholar
+]
+96.
+Jia H., Sun H., Wang H., Wu Y., Wang H. Scanning strategy in selective laser melting (SLM): A review. Int. J. Adv. Manuf. Technol. 2021;113:2413–2435.
+[
+Google Scholar
+]
+97.
+Vrana R., Jaros J., Koutny D., Nosek J., Zikmund T., Kaiser J., Palousek D. Contour laser strategy and its benefits for lattice structure manufacturing by selective laser melting technology. J. Manuf. Process. 2022;74:640–657.
+[
+Google Scholar
+]
+98.
+Mahmoud D., Elbestawi M.A. Selective laser melting of porosity graded lattice structures for bone implants. Int. J. Adv. Manuf. Technol. 2019;100:2915–2927.
+[
+Google Scholar
+]
+99.
+Foteinopoulos P., Papacharalampopoulos A., Stavropoulos P. Additive manufacturing simulations: An approach based on space partitioning and dynamic 3D mesh adaptation. Addit. Manuf. Lett. 2024;11:100256. doi: 10.1016/j.addlet.2024.100256.
+[
+DOI
+] [
+Google Scholar
+]
+100.
+Yang L., Yan C., Cao W., Liu Z., Song B., Wen S., Zhang C., Shi Y., Yang S. Compression-compression fatigue behaviour of gyroid-type triply periodic minimal surface porous structures fabricated by selective laser melting. Acta Mater. 2019;181:49–66.
+[
+Google Scholar
+]
+101.
+Pyka G., Burakowski A., Kerckhofs G., Moesen M., Van Bael S., Schrooten J., Wevers M. Surface Modification of Ti6Al4V Open Porous Structures Produced by Additive Manufacturing. Adv. Eng. Mater. 2012;14:363–370.
+[
+Google Scholar
+]
+102.
+Van Hooreweder B., Lietaert K., Neirinck B., Lippiatt N., Weves M. CoCr F75 scaffolds produced by additive manufacturing: Influence of chemical etching on powder removal and mechanical performance. J. Mech. Behav. Biomed. Mater. 2017;68:216–223. doi: 10.1016/j.jmbbm.2017.02.005.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+103.
+Li W., Li S., Liu J., Zhang A., Zhou Y., Wei Q., Yan C., Shi Y. Effect of heat treatment on AlSi10Mg alloy fabricated by selective laser melting: Microstructure evolution, mechanical properties and fracture mechanism. Mater. Sci. Eng. A. 2016;663:116–125.
+[
+Google Scholar
+]
+104.
+Maskery I., Aboulkhair N.T., Aremu A.O., Tuck C.J., Ashicroft I.A. Compressive failure modes and energy absorption in additively manufactured double gyroid lattices. Addit. Manuf. 2018;16:24–29.
+[
+Google Scholar
+]
+105.
+Liu Y., Li S., Wang H., Hou W., Hao Y., Yang R., Sercombe T.B., Zhang L. Microstructure, defects and mechanical behavior of beta-type titanium porous structures manufactured by electron beam melting and selective laser melting. Acta Mater. 2016;113:56–67.
+[
+Google Scholar
+]
+106.
+Tillmann W., Schaak C., Nellesen J., Schaper M., Aydinoz M.E., Hoyer K.P. Hot isostatic pressing of IN718 components manufactured by selective laser melting. Addit. Manuf. 2017;13:93–102.
+[
+Google Scholar
+]
+107.
+Mower T.M., Long M.J. Mechanical behavior of additive manufactured, powder-bed laser-fused materials. Mater. Sci. Eng A. 2016;651:198–213.
+[
+Google Scholar
+]
+108.
+Wu M., Chen J., Lin B., Chiang P. Improved fatigue endurance ratio of additive manufactured Ti-6Al-4V lattice by hot isostatic pressing. Mater. Des. 2017;134:163–170.
+[
+Google Scholar
+]
+109.
+Wu M.W., Lai P. The positive effect of hot isostatic pressing on improving the anisotropies of bending and impact properties in selective laser melted Ti-6Al-4V alloy. Mater. Sci. Eng. A. 2016;658:429–438.
+[
+Google Scholar
+]
+110.
+Tao W.J., Leu M.C. Design of Lattice Structure for Additive Manufacturing; Proceedings of the 2016 International Symposium on Flexible Automation; Cleveland, OH, USA. 1–3 August 2016; p. 7790182.
+[
+Google Scholar
+]
+111.
+Lin J.K., Gaynor A.T., Chen S.K., Kang Z., Suresh K., Takezawa A., Li L., Kato J., Tang J.Y., Wang C.L., et al.  Current and future trends in topology optimization for additive manufacturing. Struct. Multidiscip. Optim. 2018;57:2457–2483.
+[
+Google Scholar
+]
+112.
+Checa A.G., Cartwright J.H.E., Sánchez-Almazo I., Andrade J.P., Ruiz-Raya F. The cuttlefish Sepia officinalis (Sepiidae, Cephalopoda) constructs cuttlebone from a liquid-crystal precursor. Sci. Rep. 2015;5:11513.  doi: 10.1038/srep11513.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+113.
+Hu Z., Gadipudi V.K., Salem D.R. Topology Optimization of Lightweight Lattice Structural Composites Inspired by Cuttlefish Bone. Appl. Compos. Mater. 2019;26:15–27. doi: 10.1007/s10443-018-9680-6.
+[
+DOI
+] [
+Google Scholar
+]
+114.
+Li H., Liu R.Y., Wang H.J., Xin R.L., Xu Z.B., Yu Z.L. Ant-Inspired Bionic Design Method for the Support Structure of the Fengyun-3 Satellite Payload Infilled with Lattice Structure. Materials. 2023;16:736.  doi: 10.3390/ma16020736.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+115.
+Zhang L., Song B., Fu J., Wei S., Yang L., Yan C., Li H., Gao L., Shi Y. Topology-optimized lattice structures with simultaneously high stiffness and light weight fabricated by selective laser melting: Design, manufacturing and characterization. J. Manuf. Process. 2020;56:1166–1177. doi: 10.1016/j.jmapro.2020.06.005.
+[
+DOI
+] [
+Google Scholar
+]
+116.
+Xiao Z., Yang Y., Xiao R., Bai Y., Song C., Wang D. Evaluation of topology-optimized lattice structures manufactured via selective laser melting. Mater. Des. 2018;143:27–37. doi: 10.1016/j.matdes.2018.01.023.
+[
+DOI
+] [
+Google Scholar
+]
+117.
+Wang C., Zhu J., Wu M., Hou J., Zhou H., Meng L., Li C., Zhang W. Multi-scale design and optimization for solid-lattice hybrid structures and their application to aerospace vehicle components. Chin. J. Aeronaut. 2021;34:386–398.
+[
+Google Scholar
+]
+118.
+Dong G., Tang Y., Li D., Zhao Y.F. Design and optimization of solid lattice hybrid structures fabricated by additive manufacturing. Addit. Manuf. 2020;33:01116. doi: 10.1016/j.addma.2020.101116.
+[
+DOI
+] [
+Google Scholar
+]
+119.
+Maskey I., Hussey A., Panesar A., Aremu A., Tuck C., Shcroft I.A., Hague R. An investigation into reinforced and functionally graded lattice structures. J. Cell. Plast. 2017;53:151–165. doi: 10.1177/0021955X16639035.
+[
+DOI
+] [
+Google Scholar
+]
+120.
+Wen Z., Li M. Compressive Properties of Functionally Graded Bionic Bamboo Lattice Structures Fabricated by FDM. Materials. 2021;14:4410.  doi: 10.3390/ma14164410.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+121.
+Rodrigo C., Xu S.Q., Durandet Y., Fraser D., Ruan D. Quasi-static and dynamic compression of additively manufactured functionally graded lattices: Experiments and simulations. Eng. Struct. 2023;284:115909.
+[
+Google Scholar
+]
+122.
+Lin Y.X., Shi W.T., Sun X.H., Liu S., Li J.H., Zhou Y.S., Han Y.F. Influence of Density Gradient on the Compression of Functionally Graded BCC Lattice Structure. Materials. 2023;16:520.  doi: 10.3390/ma16020520.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+ACTIONS
+View on publisher site
+PDF (6.0 MB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

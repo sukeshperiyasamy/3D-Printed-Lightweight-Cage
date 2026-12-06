@@ -119,7 +119,10 @@ def _subdivide_graph(graph: LatticeGraph, n_sub: int) -> LatticeGraph:
     nodes = list(graph.nodes)
     tags = list(graph.node_tags)
     edges, radii = [], []
-    for (u, v), r in zip(graph.edges, graph.radii):
+    ir_in = graph.inner_radii
+    ir_out: list[float] | None = [] if ir_in is not None else None
+    for idx_e, ((u, v), r) in enumerate(zip(graph.edges, graph.radii)):
+        ri = float(ir_in[idx_e]) if ir_in is not None else 0.0
         prev = int(u)
         for s in range(1, n_sub):
             t = s / n_sub
@@ -129,10 +132,20 @@ def _subdivide_graph(graph: LatticeGraph, n_sub: int) -> LatticeGraph:
             tags.append("interior")
             edges.append([prev, idx])
             radii.append(float(r))
+            if ir_out is not None:
+                ir_out.append(ri)
             prev = idx
         edges.append([prev, int(v)])
         radii.append(float(r))
-    return LatticeGraph(np.asarray(nodes, dtype=np.float64), np.asarray(edges, dtype=np.int64), np.asarray(radii, dtype=np.float64), tags)
+        if ir_out is not None:
+            ir_out.append(ri)
+    return LatticeGraph(
+        np.asarray(nodes, dtype=np.float64),
+        np.asarray(edges, dtype=np.int64),
+        np.asarray(radii, dtype=np.float64),
+        tags,
+        inner_radii=np.asarray(ir_out, dtype=np.float64) if ir_out is not None else None,
+    )
 
 
 def run_beam_compression_fea(
@@ -169,9 +182,14 @@ def run_beam_compression_fea(
         p1, p2 = graph.nodes[u], graph.nodes[v]
         R, L = _element_rotation_3x3(p1, p2)
         T = _transform_12x12(R)
-        A = math.pi * r * r
-        Iy = Iz = 0.25 * math.pi * (r**4)
-        J = 0.5 * math.pi * (r**4)
+        ri = float(graph.inner_radii[e_idx]) if graph.inner_radii is not None else 0.0
+        if ri > 0.1 and ri < r - 0.1:
+            A = math.pi * (r * r - ri * ri)
+            Iy = Iz = 0.25 * math.pi * (r**4 - ri**4)
+        else:
+            A = math.pi * r * r
+            Iy = Iz = 0.25 * math.pi * (r**4)
+        J = 2.0 * Iy
         ke_loc, _ = _beam_local_matrices(E_mpa, G_mpa, A, Iy, Iz, J, L, 0.0)
         ke_glob = T.T @ ke_loc @ T
 

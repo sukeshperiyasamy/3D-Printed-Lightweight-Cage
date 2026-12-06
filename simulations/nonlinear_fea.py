@@ -54,9 +54,10 @@ def _build_occ_from_graph(
     zs = (np.arange(nz) + 0.5) * dz
     GX, GY = np.meshgrid(xs, ys, indexing="ij")
 
+    has_hollow = graph.inner_radii is not None
     q_edges = [
-        (u, v, float(r))
-        for (u, v), r in zip(graph.edges, graph.radii)
+        (u, v, float(r), float(graph.inner_radii[idx]) if has_hollow else 0.0)
+        for idx, ((u, v), r) in enumerate(zip(graph.edges, graph.radii))
         if min(graph.nodes[u, 0], graph.nodes[v, 0]) <= x_max + 2.5
         and min(graph.nodes[u, 1], graph.nodes[v, 1]) <= y_max + 2.5
     ]
@@ -102,7 +103,7 @@ def _build_occ_from_graph(
         if top_t > 0.0 and z >= z_max - top_t:
             sl |= top_plate_mask
 
-        for u, v, r in q_edges:
+        for u, v, r, ri in q_edges:
             p1, p2 = graph.nodes[u], graph.nodes[v]
             if z < min(p1[2], p2[2]) - r - 0.5 or z > max(p1[2], p2[2]) + r + 0.5:
                 continue
@@ -112,7 +113,12 @@ def _build_occ_from_graph(
                 continue
             t = np.clip(((GX - p1[0]) * ab[0] + (GY - p1[1]) * ab[1] + (z - p1[2]) * ab[2]) / ab2, 0.0, 1.0)
             dd2 = (GX - (p1[0] + t * ab[0])) ** 2 + (GY - (p1[1] + t * ab[1])) ** 2 + (z - (p1[2] + t * ab[2])) ** 2
-            sl |= dd2 <= (r * r)
+            if ri > 0.15:
+                L_seg = math.sqrt(ab2)
+                in_mid_bore = (t * L_seg > 0.75 * r) & ((1.0 - t) * L_seg > 0.75 * r)
+                sl |= (dd2 <= (r * r)) & (~(in_mid_bore & (dd2 < (ri * ri))))
+            else:
+                sl |= dd2 <= (r * r)
 
         for pt, nr in q_nodes:
             if abs(z - pt[2]) <= nr + 0.1:

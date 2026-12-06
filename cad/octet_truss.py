@@ -15,8 +15,9 @@ class LatticeGraph:
 
     nodes: np.ndarray  # (N, 3) float64 in mm
     edges: np.ndarray  # (M, 2) int64 node indices
-    radii: np.ndarray  # (M,) float64 strut radii in mm
+    radii: np.ndarray  # (M,) float64 outer strut radii in mm
     node_tags: list[str]
+    inner_radii: np.ndarray | None = None  # Optional (M,) inner bore radii in mm for hollow struts
 
 
 def _rotation_matrix_from_z(direction: np.ndarray) -> np.ndarray:
@@ -60,6 +61,40 @@ def _strut_manifold(
     mat[:, :3] = rot
     mat[:, 3] = mid
     return cyl.transform(mat.tolist())
+
+
+def _hollow_strut_manifold(
+    p1: np.ndarray,
+    p2: np.ndarray,
+    r_outer: float,
+    r_inner: float,
+    segments: int = 12,
+    drain_port_radius: float = 0.0,
+) -> tuple[manifold3d.Manifold, manifold3d.Manifold | None]:
+    """Create hollow annular strut outer shell and inner bore cutter (keeping nodal ends solid).
+
+    Returns (outer_cyl, bore_cutter). Caller batch-unions outer shells first, then subtracts bore cutters
+    so adjacent struts never leak into nodal joints, while optional transverse drain ports vent SLS/MJF powder.
+    """
+    vec = p2 - p1
+    length = float(np.linalg.norm(vec))
+    outer = _strut_manifold(p1, p2, r_outer, segments=segments)
+    if r_inner <= 0.15 or length <= 2.2 * r_outer:
+        return outer, None
+    rot = _rotation_matrix_from_z(vec)
+    mid = 0.5 * (p1 + p2)
+    mat = np.zeros((3, 4), dtype=np.float64)
+    mat[:, :3] = rot
+    mat[:, 3] = mid
+    # Keep solid nodal plug caps (~0.75 * r_outer each end) for joint fracture resistance
+    bore_len = max(0.5, length - 1.5 * r_outer)
+    bore = manifold3d.Manifold.cylinder(bore_len, r_inner, r_inner, max(8, segments - 2), center=True).transform(mat.tolist())
+    if drain_port_radius > 0.25 and r_outer > r_inner + 0.3:
+        # Transverse radial breather hole near mid-span allowing powder drainage to atmosphere
+        port = manifold3d.Manifold.cylinder(2.4 * r_outer, drain_port_radius, drain_port_radius, 8, center=True)
+        port_rot = port.rotate([90.0, 0.0, 0.0]).transform(mat.tolist())
+        bore = bore + port_rot
+    return outer, bore
 
 
 def _is_point_in_exclusion(pt: np.ndarray, cfg: dict[str, Any], margin: float = 0.0) -> bool:

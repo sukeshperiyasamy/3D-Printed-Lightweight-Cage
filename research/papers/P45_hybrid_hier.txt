@@ -1,0 +1,864 @@
+--- PAGE 1 ---
+Materials Research
+Express
+             
+PAPER • OPEN ACCESS
+Compression and energy absorption properties of the truss-like
+lightweight materials based on symmetric groups
+To cite this article: Zhenhao Ma et al 2023 Mater. Res. Express 10 016504
+ 
+View the article online for updates and enhancements.
+This content was downloaded from IP address 165.101.246.250 on 06/12/2026 at 15:26
+--- PAGE 2 ---
+Mater. Res. Express 10 (2023) 016504 https://doi.org/10.1088/2053-1591/acaef2
+PAPER
+Compression and energy absorption properties of the truss-like
+lightweight materials based on symmetric groups
+Zhenhao Ma1, Wensuo Ma1,∗ , Zhenyu Ma1 , Zhaohua Huang1, Liguang Yang2 and Yonghao Xu1
+1 Henan University of Science and Technology, Luoyang 471003, Henan, People’s Republic of China
+2 Luoyang Bearing Research Institute, Luoyang 471039, Henan, People’s Republic of China
+∗ Author to whom any correspondence should be addressed.
+E-mail: mawensuo@haust.edu.cn
+Keywords: truss-like lightweight material (TLM), meso-structure, mechanical model, ﬁnite element analysis, compression and energy
+absorption properties
+Abstract
+Truss-like lightweight materials (TLMs) have been widely used in aeronautics and astronautics,
+because of excellent mechanical property and superior energy absorption capability. The design of
+TLMs’ meso-structures was a critical task to improve its performance. Hence, a structure design
+method based on the symmetric groups was proposed for TLMs, and a novel hexagonal prism TLM’s
+meso-structure was deduced by the symmetric and translational operations of the space group P6mm.
+To investigate the performance of the novel TLM, the mechanical analysis model was established. The
+predictive equations of compression performance was proposed based on Euler–Bernoulli beam
+theory. The stress distribution of the novel TLM’s meso-structure under compression load was
+discussed by the ﬁnite element analysis method, and its compression and energy absorption properties
+were investigated. The simulation results were in agreement with the predictive results. In addition,
+the common FCC and BCC TLMs were discussed using the symmetry group analysis method, and
+their compression properties were predicted. The results showed that the proposed novel TLM in this
+study had better compression property than BCC and FCC TLMs at the same relative density.
+1. Introduction
+Truss-like lightweight materials (TLMs) have promising applications in aerospace, aircraft and automotive due
+to the advantages of low density, high speciﬁc strength and speciﬁc stiffness, excellent seismic performance and
+superior energy absorption property [1, 2]. Among these essential performance, compression and energy
+absorption properties have been identiﬁed as the most promising features for lightweight industrial applications
+[3, 4]. The meso-structures of TLMs are open-cell structures composed of one or more repeating unit cells in x, y
+and z directions [5]. It was found that the topology of TLM’s representative volume unit (RVU) and the relative
+density of TLM’s meso-structure are the major factors which inﬂuence the mechanical properties of TLM
+signiﬁcantly [6–8]. Thus, the research that focuses on the design of TLM’s meso-structures has important
+signiﬁcance to obtain lightweight components with superior compression and energy absorption properties.
+To further investigate the effect of the topology of TLM’s RVU on its compression and energy absorption
+properties, various types of TLM’s RVUs such as Pyramid [9], Kagome [10], Octet-truss [11], body-centered
+cubic (BCC) [12], face-centered cubic (FCC) [13] and some complex geometric conﬁgurations composed of
+multiple struts [14, 15] have been studied in recent years. A series of experimental results showed that the TLMs
+with different types of RVUs exhibited different compressive behavior and energy absorption capacity [16–19].
+Therefore, the meso-structure design of TLM is the most direct and effective way to improve its performance.
+Currently, there are two main strategies to design TLMs’ meso-structures: (1) the topological optimization
+design for the TLM’s meso-structures composed of single type RVU [20, 21]; (2) the hybrid design for the TLM’s
+meso-structures composed of different RVUs [22].
+OPEN ACCESS
+RECEIVED
+23 October 2022
+REVISED
+16 December 2022
+ACCEPTED FOR PUBLICATION
+28 December 2022
+PUBLISHED
+11 January 2023
+Original content from this
+work may be used under
+the terms of the Creative
+Commons Attribution 4.0
+licence.
+Any further distribution of
+this work must maintain
+attribution to the
+author(s) and the title of
+the work, journal citation
+and DOI.
+© 2023 The Author(s). Published by IOP Publishing Ltd
+--- PAGE 3 ---
+Some optimized TLMs’ RVUs were proposed based on the current types according to the method (1), and
+the ﬁnite element analysis (FEA) and experiments were carried out to discuss the compression and energy
+absorption properties of the optimized TLMs. Zhang et al [23] designed enhanced pyramidal TLM through node
+optimization design. Ding and Yao et al [24, 25] fabricated ARCH TLM by optimizing the center line of BCC
+strut. Wang et al [13] modiﬁed the traditional FCC TLM by adding a cross-rod at the center of its RVU. Zhang
+et al [26] presented the optimization method for the critical buckling loads of TLMs to obtain the new 3D-
+Kagome TLMs for energy absorption application.
+As for the method (2), the hybrid TLMs that obtained by combining two or more different types of RVUs
+exhibited superior compression and energy absorption properties compared to TLMs composed of a single type
+of RVU [22, 27–29]. Al-Saedi et al [27] obtained a F2BCC TLM based on the hybrid design method, and its
+meso-structure was composed of the BCC and FCC RVUs. Zhang et al [22] designed and fabricated two hybrid
+TLMs based on grid and octet RVUs. Sun et al [28] proposed and examined the novel hybrid TLM which
+combined the geometrical features of both octet and bending-dominated RVUs. Xiao et al [29] combined octet
+unit and rhombic dodecahedron unit, and the hybrid TLM exhibited superior energy absorption capacity.
+Due to limited innovations of the optimization and the hybrid meso-structures, the improvement of the
+above obtained TLMs’ compression and energy absorption properties is not obvious. The design of RVU’s
+structure is still a challenge to develop high-performance TLMs. As a result of the similar geometric features of
+TLM’s meso-structures and crystal structures, the symmetric groups will be adopted to deduce TLM’s meso-
+structure and a novel structure based on the symmetric operations of the space group P6mm can be determined.
+Through the mechanical analysis model and ﬁnite element simulation, the compression and energy absorption
+properties of the novel TLM will be studied in detail.
+2. The design method of TLM’s meso-structures based on space group
+TLM’s meso-structures are constructed by the stacking of RVUs in x, y and z directions, which means that the
+structures must have three-dimensional periodicity. By simulating the spatial conﬁguration of molecules,
+researchers had designed a series of TLM’s meso-structures such as BCC and FCC. Some TLMs’ meso-
+structures, such as triangular prism, square prism and hexagonal prism, could also be designed by laying
+constant-section struts along the edges and across faces of solid structures. However, there was no research
+focused on theoretical deduction of TLMs’ meso-structures using mathematical method.
+According to the existing TLMs’ meso-structures, it was found that all of TLMs’ RVUs could be deduced by
+symmetric operations based on one or several struts and the whole TLMs’ meso-structures were obtained by
+translating these RVUs, as shown in ﬁgure 1. Symmetric group theory was a mathematical tool to describe the
+symmetry of crystal structures, and the theory had been successfully used to describe and design the meso-
+structure of braided materials [30–32]. Compared to braided structures, the symmetry of TLMs’ meso-
+structures have mirror elements. Hence, some space symmetric groups, which contain mirror elements, could
+be adopted to describe and design TLMs’ meso-structures in this study.
+In order to investigate TLMs’ meso-structures using the symmetric group theory, it is necessary to
+understand the concept of symmetric groups. The symmetric groups include point groups, translation groups of
+space lattices and space groups. Point groups are composed of symmetric operations such as rotations (C),
+Figure 1. Several meso-structures and RVUs of TLMs.
+2
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 4 ---
+mirror reﬂections (s) and rotation-reﬂections (S) that could be expressed as: {}=P WW W1, , , .h12 If the
+position of one or more struts in 3D space could be expressed as the vector =++rabcxyz, then the struts of
+TLMs’ RVUs could be obtained by the symmetric operations of point groups and the positions of other struts in
+RVUs was =¢rrW . The initial struts could be expressed as the point group element E, and the corresponding
+symmetric operation was WE;the point group elements cn i described that the initial struts were rotated pin2
+successively around the rotation axis C ;n the point group element /svhdescribed that the initial struts were
+reﬂected along the vertical or horizontal mirror s; the point group elements /scn i vhdescribed the composite
+operations of the rotations and reﬂection. If the rotation axis C2 was z-axis and reﬂection plane was xoy plane in
+3D coordinate system o-xyz, all of the symmetric operations could be expressed as the following matrixes:
+==
+-
+- =
+-
+==
+-
+-
+-
+sssW WWWWW
+100
+010
+001
+,
+100
+010
+001
+,
+10 0
+01 0
+00 1
+,
+10 0
+010
+00 1
+Ec cch h h2 2 2
+⎛
+⎝
+⎜
+⎞
+⎠
+⎟
+⎛
+⎝
+⎜
+⎞
+⎠
+⎟
+⎛
+⎝
+⎜
+⎞
+⎠
+⎟
+⎛
+⎝
+⎜
+⎞
+⎠
+⎟
+Translation groups T of space lattices are deﬁned as: { ∣}=++tabcTnnnn 123(n ,1 n2 and n3 were integers, a,
+b and c were translational vectors), and space groups are composed of point and translation groups. TLMs’
+RVUs obtained by the symmetric operations of point groups could be translated based on the corresponding
+translation groups, and the whole TLMs’ meso-structures could be obtained. Therefore, the meso-structures of
+TLMs can be described and deduced using space groups. Due to the mirror symmetry of TLMs’ meso-structures,
+only some special symmetric groups can be used to investigate the structures. There are 32 point groups, 14
+space lattice and 230 space groups in the symmetric group theory, but the symmetric groups with mirror
+elements only include 18 point groups, 13 translation groups of space lattice and 160 space groups, and these
+symmetric groups could be used to investigate TLM’s meso-structure. According to the symmetric operations
+described by the 18 point groups that have mirror elements, some TLM’s RVUs could be deduced based on one
+or several struts, as shown in ﬁgure 2.
+Taking the space group P6mm that have mirror elements as an example, and the corresponding TLM’s
+meso-structure was deduced in detail. The space group P6mm contained the point group 6mm and space lattice
+hP. The point group 6mm have 12 group elements: sssE cccc c c c,, ,, , ,, , ,vv v6 6 2 6 3 6 4 6 5 6 6 2 sssccc,,.vvv6 3 6 4 6 5 The
+element E represented the position of the initial strut in the 3D space. When the strut was rotated /p 3, /p23,p,
+/p4 3 and /p5 3 successively around the rotation axis C ,6 the positions of the obtained struts were expressed as
+the elements c .n 6 The positions of the struts obtained through mirror reﬂections could be described by the
+elements sv and sc .n v6 The symmetric operations of the point group 6mm could be expressed as follows:
+()= =-+ =---W xyzWxyxyzW xyxyz,, , 1 2 3 2 , 3 2 1 2 ,, 1 2 3 2 , 3 2 1 2 ,Ec c6 6 2⎜⎟⎜ ⎟ ⎛ ⎝ ⎞ ⎠ ⎛ ⎝ ⎞ ⎠
+()=-- =-+ -- =+ -+W xyzW xyxyzW xyxyz,,, 1 2 3 2 , 3 2 1 2 ,, 1 2 3 2 , 3 2 1 2 ,cc c6 3 6 4 6 5⎜⎟⎜⎟ ⎛ ⎝ ⎞ ⎠ ⎛ ⎝ ⎞ ⎠
+Figure 2. Some simple TLM’s RVUs corresponding to the 18 point groups.
+3
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 5 ---
+()=- = - + + = + -ss sW xyzW xyxyzW xyxyz,, , 1 2 3 2 , 3 2 1 2 ,, 1 2 3 2 , 3 2 1 2 ,ccv v v6 6 2⎜⎟⎜⎟ ⎛ ⎝ ⎞ ⎠ ⎛ ⎝ ⎞ ⎠
+()=- = - - - =-- - +ss sW x yz W x y x yz W x y x yz,,, 1 2 3 2 , 3 2 1 2 ,, 1 2 3 2 , 3 2 1 2 ,cc cvv v6 3 6 4 6 5⎜⎟⎜ ⎟⎛ ⎝ ⎞ ⎠ ⎛ ⎝ ⎞ ⎠
+Set the rotation axis as z-axis in 3D coordinates o-xyz, and the reﬂection plane was the yoz plane. The
+symmetric operations of the point group 6mm and the corresponding TLM’s RVU were shown in ﬁgure 3(a).
+The single-layer structure could be formed by translating the RVU along the directions: ( )a2,0,0, ( )- a2,0,0,
+( )b0, 2 , 0 , ( )- b0, 2 , 0 , ( )ab2,2,0,( )--ab2, 2,0,as shown in ﬁgure 3(b). The single-layer structure was
+translated along the vector c, and then the novel hexagonal prism TLM’s meso-structure could be designed
+based on the space group P6mm, as shown in ﬁgure 3(c).
+The deduction process showed that the symmetric groups could be used to design novel TLM’s meso-
+structure. But TLM’s meso-structures that obtained by the symmetric and translational operations of space
+groups are not ﬁxed, which means that a space group can correspond to multiple TLMs’ meso-structures with
+the same symmetry. The ﬁnal structures are determined by the position and number of the initial struts, the
+positions of the rotation axis and reﬂection plane. Hence, 160 space groups that contained mirror elements
+corresponded at least 160 types of TLMs’ meso-structures.
+The current TLM’s meso-structures could also be described by these space groups. For example, BCC and
+square prism structures can be described and deduced by the by the space group P4/m, which contains a rotation
+axis C4 and a horizontal mirror plane; the space group P4mm which can be used to describe and deduce FCC
+structure contains a rotation axis C4 and a vertical mirror plane; triangular prism structure corresponds to the
+space group Pm2m that have two mutually perpendicular mirror planes and a rotation axis C ;2 hexagonal prism
+structure have a rotation axis C3 and a horizontal mirror plane, and the structure corresponds to the space group
+¯P6. Although some TLMs’ meso-structures are similar, such as the hexagonal prism TLM’s meso-structure and
+the novel TLM’s meso-structures deduced by the space group P6mm, the two structures have different
+symmetries and correspond to different space groups. Therefore, the two structures are considered as different
+TLM’s meso-structures in this study.
+Figure 3. The deduction of TLM’s meso-structure: (a) symmetric operations and TLM’s RVU, (b) translational operations and single-
+layer structure, (c) complete structure.
+4
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 6 ---
+In order to further investigate the mechanical properties of the novel TLM’s meso-structures ,the related
+geometric parameters of the struts in the structure were deﬁned as follows: l was the effective length of strut; d
+represented the diameter of strut; a was the inclination angle of strut. In this paper, the inclination angle (a) of
+the strut was set as 45°, then the relative density of the hexagonal prism TLM’s meso-structure could be obtained
+by the following equation:
+()rp==* V V d l61 c 2 ⎛ ⎝ ⎞ ⎠
+It was found that the relative density of the novel TLM’s meso-structure could be increased with the diameter-
+to-length ratio (d/l).
+3. Compression and energy absorption properties analysis of TLM
+3.1. The prediction of TLM’s compression property
+Due to the symmetry and periodicity of TLM’s meso-structures, the mechanical properties of TLM and its RVU
+could be predicted by analyzing the stress on a group of struts. The novel hexagonal prism TLM’s meso-structure
+was taken as an example to investigate the equivalent elastic modulus in z-axis based on Euler–Bernoulli beam
+theory. But before the theoretical analysis, the following basic assumptions need to be proposed: (1) the struts of
+TLM’s meso-structures were slender rods; (2) the struts only occurred small deformation under the external
+load; (3) the axial tension and compression, shear and bending deformation of the struts need to be considered,
+while the torsion deformation of the struts was ignored; (4) the interaction between RVUs was not considered.
+According to Maxwell criterion, it can be inferred that the novel hexagonal prism TLM’s meso-structure was
+bending-dominated.
+The hexagonal prism TLM’s RVU was subjected to the external load P, and the load could be equally
+distributed by each strut due to its symmetry, as shown in ﬁgure 4(a). The compressive load of each group struts
+was P ,s and =P P12 .s The stress condition of struts AB and BC was shown in ﬁgure 4(b).
+The bending moment caused by Ps moving from point A to B was as follows:
+()
+a==
+=
+MPl Pl
+l l
+1
+2 cos 2 4
+2
+2
+Bs s11
+1
+⎧
+⎨
+⎪
+⎩⎪
+The section Method and Euler–Bernoulli beam theory were adopted to solve the bending moment of the
+strut BC under compressive load, respectively.
+() ( )
+()
+()
+aa=--=-
+=
+Mx Pl P l x P x l
+dw
+dx
+Mx
+EI
+1
+2 cos cos 2 22 3 ss s11 1 2
+2
+⎧
+⎨
+⎪
+⎩
+⎪
+⎛
+⎝
+⎞
+⎠
+Where x was the distance from the assumed section to the point C, E was the elastic modulus of matrix material, I
+was the moment of inertia for the struts, w was the deﬂection of the struts.
+Figure 4. Force analysis of the novel TLM: (a) TLM’s RVU, (b) a group of symmetric struts.
+5
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 7 ---
+The rotation angle and deﬂection at the ﬁxed-point C were 0, and the deﬂection equation could be expressed
+as follows:
+()=-EIw P x l P x2 12 2 8 4ss3 1 2
+The displacement of point B along z-axis and the moment of inertia for the strut BC were expressed as
+follows:
+∣∣
+()
+a
+p
+==
+=
+hw Pl EI
+I d
+cos 24
+64
+5
+s
+1
+1 3
+4
+⎧
+⎨
+⎪
+⎩⎪
+Since the novel hexagonal prism TLM’s meso-structure was bending-dominated, all the struts mainly
+occurred bending deformation under the external load. The displacement of point B caused by bending moment
+was much larger than that caused by shear and axial force. Therefore, the effects of shear and axial force were
+ignored. The displacement of point B could be expressed as follows:
+()p==hh P Ed l d 8 3 6s 1 1 3 ⎛ ⎝ ⎞ ⎠
+The stress and strain of the hexagonal prism TLM’s RVU could be expressed as follows:
+()
+s
+e p
+==
+==
+P
+S
+P
+l
+h
+H
+Pl
+Ed
+16
+3
+222
+3
+7
+z
+s
+z
+s
+2
+2
+4
+⎧
+⎨
+⎪
+⎩⎪
+Where S was the effective area of TLM’s RVU under the z-axis compression load, H was the height of
+TLM’s RVU.
+The equivalent elastic modulus of the novel hexagonal prism TLM under the z-axis compression load could
+be expressed as follows:
+()s e p==*EEd l46 8z z 4 ⎛ ⎝ ⎞ ⎠
+TLMs could yield under compression load when the the struts reached the plastic limit bending moment.
+According to the equation (3), it was found that the maximum bending moment appeared at the joints of struts,
+and the absolute value of the maximum bending moment could be expressed as follows:
+()=MPl2 8 9smax
+The bending moment of the beam when it approached the limit of plastic deformation was as follows:
+()s p s==MWd 32 10ss s 3
+Where ss was the yield strength of matrix material, W was the section modulus in bending of circular cross-
+section strut.
+Therefore, the ultimate load when the struts of the hexagonal TLM reached the yield moment was:
+()ps=P d l 2 8 11s s 3
+For struts with circular cross-section, the yield strength was twice the ultimate stress. Therefore, the yield
+strength of the novel TLM’s meso-structure was as follows:
+()sps=⋅ =* P S d l2 12 42 12s s 3 ⎛ ⎝ ⎞ ⎠
+Through the above analysis, it was found that the compression properties of the novel TLM was related to
+the matrix material, the diameter-to-length ratio of strut (d/l). Due to the relationship between these geometric
+parameters and the structural relative density, the equivalent elastic modulus and yield strength of the hexagonal
+prism TLM can be considered as increasing with the relative density.
+6
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 8 ---
+3.2. Finite element analysis
+FEA method was adopted to further discuss the compression and energy absorption properties of the novel
+hexagonal prism TLM, and a group of TLMs with different geometric parameters was designed to verify that the
+theoretical equations could be used to predict TLM’s compression properties. The geometric parameters were
+shown in table 1.
+The matrix material selected for the novel hexagonal prism TLMs was A1Si10Mg alloy in this simulation,
+and all the FEA models were given the input material properties based on Liu’s study [17]: the density of the
+matrix material was 2.67 g cm−3; the elastic modulus was 60 GPa; the Poisson’s ratio was 0.3; the yield strength
+was 200 MPa. The bilinear isotropic hardening model was chosen for the plastic behavior of the matrix material,
+and the tangent modulus of the material was set to 0, which meant the matrix material was ideal elastic-plastic
+material. According to the symmetric operations of the space group P6mm, FEA models with different diameter-
+to-length ratios were established using SolidWorks software. All of TLM’s meso-structures in the simulation
+had 3 layers, and each layer contained 7 RVUs. The height of TLM’s meso-structures was 22 mm. Two circular
+plates were respectively placed on the top and bottom sides of TLM’s meso-structures and the thickness of each
+circular plate was 2 mm, as shown in ﬁgure 5.
+The simulations were performed by the commercial ﬁnite-element software ANSYS Workbench. The
+element type of TLM’s meso-structures were Solid186, and the meso-structures were meshed using tetrahedron
+mesh based on the Patch Conforming algorithm. By adjusting the mesh element size, the average mesh element
+qualities of TLM’s meso-structures with different diameter-length ratios were kept around 0.88 and the most
+mesh element qualities were above 0.8. The top and bottom circular plates, which could simulate the indenter
+and ﬁxed platform in compression test, were deﬁned as rigid bodies, and the two rigid circular plates established
+frictionless contact conditions with the top and bottom surfaces of TLM’s meso-structure respectively. The
+boundary conditions reproduced the compression test, in which the top rigid circular plate was moved 8 mm in
+z-axis at a constant velocity and ﬁxed in other directions, whereas the bottom rigid circular plate was completely
+ﬁxed in all degrees of freedom. The computational time was about 0.5 h.
+According to the simulation results, with the increased of strain, the stress of the four types of TLM’s meso-
+structures also increased gradually. When the strain was 0.01, the maximum Mises stress in the four hexagonal
+prism TLM’s meso-structures both exceeds the yield strength of the matrix material. The Mises stress
+distribution in the hexagonal prism TLM’s meso-structures was shown in ﬁgure 6. It was found that the results
+of Mises stress distribution were the same as those of theoretical analysis, that was, stress concentration occurred
+at the joints of the struts, while the stress in the middle of the struts was the smallest. With the increase of strut
+diameter, the area of high Mises stress area was larger.
+Figure 7 showed the compressive stress-strain curves of the novel TLM’s meso-structures from FEA. As a
+result, the loading capacity of the novel TLM could be improved with the increase of strut diameter. The stress-
+strain curves could be divided into two stages: elastic deformation and plastic yield. The stress increased linearly
+with the strain in the elastic deformation stage, which satisﬁed Hooke’s law, and the equivalent elastic modulus
+Figure 5. FEA model of the novel TLM’s meso-structures.
+Table 1. Geometric parameters of the novel TLM’s
+meso-structure.
+Group d(mm) d/l a r*
+A1 0.8 0.08 45° 0.049
+A2 1 0.1 45° 0.077
+A3 1.2 0.12 45° 0.111
+A4 1.4 0.14 45° 0.151
+7
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 9 ---
+of the structure could be obtained based on the slope of the curve, as shown in ﬁgure 6(a). The meso-structures
+of TLM can be restored to the initial state when the external force was unloaded. The plastic deformation mainly
+occurred in the plastic yield stage. The stress value stayed at a stage with the increase of strain, and the growth
+Figure 6. Mises stress distribution of the novel TLM’s meso-structures.
+Figure 7. Compressive behavior of the novel TLM’s meso-structures: (a) elastic deformation stage, (b) plastic yield stage.
+8
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 10 ---
+trend was slow, as shown in ﬁgure 6(b). Therefore, the hexagonal prism TLM had a large plastic deformation
+plateau period, which indicated that it exhibited excellent energy absorption capacity.
+The equivalent elastic modulus and yield strength of the hexagonal prism TLMs with different geometric
+parameters could be obtained by the theoretical analysis and FEA, as shown in table 2. According to the data
+comparison in table 2, there were some errors between the prediction and simulation results. The reasons for
+these errors may be caused by the following: (1) with the increase of the strut diameter, the deformation caused
+by shear force and axial force will become a factor that cannot be ignored in the theoretical analysis, and will
+affect the theoretical calculation results; (2) the failure to consider the interaction of TLM’s RVUs is also an
+important factor causing errors between the theoretical predictions and the simulation results.
+3.3. Energy absorption analysis
+According to the analysis of ﬁnite element simulations, it was found that the novel hexagonal prism TLM had
+excellent energy absorption capacity. The impact resistance and energy absorption properties were measured
+using two important indicators: speciﬁc energy absorption (SEA) and ideal energy absorption efﬁciency [24, 25].
+The energy absorbed per unit mass was deﬁned as SEA, which could be expressed as follows:
+()ò se rr=
+e
+*W
+d
+130
+Where s was the stress of the hexagonal prism TLM’s meso-structures, e was the strain of the structures, r* was
+the relative density of the structures, and r was the density of the A1Si10Mg alloy.
+The ideal energy absorption efﬁciency was the ratio of the absorbed energy to the corresponding
+compression stress, which could be expressed as follows:
+()òh se se=
+e
+d
+140
+max max
+Figure 8 showed the SEA curves and ideal energy absorption efﬁciency curves of the four hexagonal prism TLMs.
+The SEA of the novel TLMs increased with the increase of strain, and it could be improved with the increase of strut
+diameter. This is because the larger the diameter-length ratio of the hexagonal prism TLM’s meso-structures is, the
+larger the proportion of struts in TLM’s RVUs is. When the structure generated strain, the structure with larger
+diameter-length ratio could bear greater stress, so the energy absorbed by the plastic yield of struts was larger. The
+ideal energy absorption efﬁciency decreased slightly at the beginning of compression, and then the curve showed the
+Figure 8. Energy absorption property of the novel hexagonal prism TLM: (a) SEA, (b) ideal energy absorption efﬁciency.
+Table 2. Comparison of the theory and simulation results.
+Group
+*E (MPa) s*(MPa)
+Theoretical Simulation Theoretical Simulation
+A1 75.648 108.529 1.82 1.905
+A2 184.687 237.747 3.554 3.647
+A3 382.967 542.837 6.142 6.185
+A4 709.494 952.836 9.753 9.618
+9
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 11 ---
+upward trend at the elastic deformation stage. The energy absorption efﬁciency of TLM’s meso-structures will
+gradually become stable with the increase of the strut diameter. The energy absorption efﬁciency of the hexagonal
+prism TLM’s meso-structures with smaller diameter-length ratio is higher than that of structures with large diameter-
+length ratio. This is because the structure with small diameter-length ratio could ﬁrstly reach the yield stress, and the
+struts occurred plastic yield, thus absorbing a lot of energy.
+4. Comparison of three different TLMs’ performance based on theoretical analysis
+To verify that the novel hexagonal prism TLM obtained by the space group P6mm has better compression
+property, other two common TLMs (FCC and BCC) were taken as the comparison objects using the theoretical
+analysis method. FCC structure could be considered as the results of symmetric and translational operations
+based on the space group P4mm, and its RVU was deduced by the point group 4mm. The group elements were
+expressed as: ssssE ccc c c c,,,, , , , ,vvvv4 4 2 4 3 4 4 2 4 3 and each element represented the position of a strut. In the same
+way, BCC structure could be deduced by the space group P4/m, and the positions of struts in its RVU were
+described by the elements of point group 4/m: ssssE ccc c c c,,,, , , , .hhhh4 4 2 4 3 4 4 2 4 3 Since the inclination angles of
+the struts in FCC and BCC structures were ﬁxed, the relationship between the relative density and the strut
+diameter can be obtained as follows:
+()
+()
+()
+r p aa p
+r p a p
+=´ =
+=´ =
+*
+*
+dl
+ll
+d
+l
+dl
+l
+d
+l
+8
+4
+1
+2cos sin 22
+8
+4
+1
+2sin
+33
+4
+15
+F
+B
+2
+2
+2
+2
+3
+2
+⎧
+⎨
+⎪
+⎩
+⎪
+⎛
+⎝
+⎞
+⎠
+⎛
+⎝
+⎞
+⎠
+The compression properties of three TLMs could be discussed using Euler–Bernoulli beam theory, and the
+analytical models were shown in ﬁgure 9.
+When TLM’s RVUs were subjected to the z-axis compressive loads P, PF and P ,B each group of symmetric
+struts was subjected to the compressive load P ,s and ///===P PPP1284,sFBas shown in ﬁgure 3(b). The
+stress and strain of each TLM could be respectively expressed as follows:
+()
+se
+se
+se
+== = = =
+=== ==
+=== ==
+p
+p
+p
+,
+,
+,
+16
+z
+P
+S
+P
+S
+P
+l z
+h
+H
+Pl
+Ed
+F
+P
+S
+P
+S
+P
+l F
+h
+H
+Pl
+Ed
+B
+P
+S
+P
+S
+P
+l B
+h
+H
+Pl
+Ed
+12 16
+3
+222
+3
+88 222
+3
+43 2323
+9
+ss s
+F
+F
+s
+F
+s
+F
+s
+B
+B
+s
+B
+s
+B
+s
+2
+2
+4
+2
+2
+4
+2
+2
+4
+⎧
+⎨
+⎪⎪
+⎩
+⎪⎪
+Where SF and SB were the effective area of TLM’s RVUs under the z-axis compression load, HF and HB were the
+height of TLM’s RVUs.
+Then, based on equations (12), (15) and (16), the equivalent elastic modulus and yield strengths of three
+TLM’s meso-structures could be obtained:
+()
+()
+()
+()
+()
+()
+()
+s
+e pr
+s
+e pr
+s
+e pr
+spssr
+spssr
+spssr
+== =
+== =
+== =
+=⋅ = =
+=⋅ = =
+=⋅ = =
+**
+**
+**
+**
+**
+**
+EEd l E
+EEd l E
+EEd l E
+P
+S
+d
+l
+P
+S
+d
+l
+P
+S
+d
+l
+4 6 0.521
+6 2 0.338
+93
+32 0.092
+,
+2 12 4 2 0.833
+2 8 2 2 0.355
+2 432 4 0.404
+17
+z
+z
+F
+F
+z
+F
+B
+B
+z
+B
+s
+ss
+F
+s
+F
+ssF
+B
+s
+B
+ssB
+4
+2
+4
+2
+4
+2
+3 3
+2
+3 3
+2
+3 3
+2
+⎧
+⎨
+⎪
+⎪⎪
+⎩
+⎪
+⎪
+⎪
+⎛
+⎝
+⎞
+⎠
+⎛
+⎝
+⎞
+⎠
+⎛
+⎝
+⎞
+⎠
+⎧
+⎨
+⎪
+⎪⎪
+⎩
+⎪
+⎪
+⎪
+⎛
+⎝
+⎞
+⎠
+⎛
+⎝
+⎞
+⎠
+⎛
+⎝
+⎞
+⎠
+Figure 9. The analytical models of three TLM’s RUVs.
+10
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 12 ---
+According to equation (17), the relationships between the compression property and relative density of each
+TLM’s meso-structure were shown in ﬁgure 10.
+Compared with BCC and FCC TLMs, the equivalent elastic modulus of the novel hexagonal prism TLM at
+the same relative density increased by 466.3% and 54.1%, respectively, and the yield strength of the novel TLM
+at the same relative density was signiﬁcantly higher than others. The results indicated that the novel TLM based
+on the space base P6mm exhibited better compression property with the premise of ensuring lightweight.
+5. Conclusions
+A novel hexagonal prism TLM’s meso-structure was deduced based on the symmetric and translational
+operations that described by space group P6mm. The compression property of the novel hexagonal prism TLM’s
+meso-structure was investigated based on Euler–Bernoulli beam theory. The stress distribution, compression
+behavior and energy absorption property were discussed using FEA method. The compression performance of
+the hexagonal prism, FCC and BCC TLMs was compared, and the main conclusions could be summarized as
+follows:
+(1) TLM’s RVU can be deduced by the symmetric operations of point groups, and TLM’s meso-structures can
+be obtained by the symmetric and translational operations that described by space groups.
+(2) The equivalent elastic modulus and yield strength of the novel TLM based on the space group P6mm under
+the z-axis compression load can be predicted by the Euler–Bernoulli beam theory, and the compression
+property was related to the diameter-to-length ratio of initial strut.
+(3) The simulation results were consistent with the theoretical predictions. The novel TLM’s meso-structure
+showed superior compression and energy absorption performance, but there was stress concentration at the
+joints. The phenomenon could be relieved with the increase of strut diameter.
+(4) Compared with the common BCC and FCC TLMs, the novel TLM based on the space group P6mm
+exhibited better compression property. The equivalent elastic modulus of the novel TLM under the z-axis
+compression load respectively increased by 466.3% and 54.1% at the same relative density.
+Data availability statement
+All data that support the ﬁndings of this study are included within the article (and any supplementary ﬁles).
+Competing interests
+The authors declare that they have no conﬂict of interest.
+Funding
+There is no funding source.
+Figure 10. The compression properties of three different TLM’s meso-structures: (a) equivalent elastic modulus, (b) yield strengths.
+11
+Mater. Res. Express 10 (2023) 016504 ZMaet al
+--- PAGE 13 ---
+ORCID iDs
+Wensuo Ma https://orcid.org/0000-0002-6843-6594
+Zhenyu Ma https://orcid.org/0000-0002-1498-2477
+References
+[1] Thomas T D, Adriaan B S and Dirk M 2016 Additively-manufactured metallic micro-lattice materials for high speciﬁc energy
+absorption under static and dynamic loading Acta Mater. 116 14–28
+[2] Wang Y et al 2020 Lattice structure design optimization coupling anisotropy and constraints of additive manufacturing Mater Design
+196 109089
+[3] Ha N S and Lu G 2020 A review of recent research on bio-inspired structures and materials for energy absorption applications Compos
+B Eng 181 107496
+[4] Maconachie T et al 2019 SLM lattice structures: properties, performance, applications and challenges Mater Design 183 108137
+[5] Seharing A, Azman A H and Abdullah S 2020 A review on integration of lightweight gradient lattice structures in additive
+manufacturing parts Adv Mech Eng 12 1–12
+[6] Yeo S J, Oh M J and Yoo P J 2019 Structurally controlled cellular architectures for high-performance ultra-lightweight materials Adv.
+Mater. 31 1803670
+[7] Zadpoor A A 2018 Mechanical performance of additively manufactured meta-biomaterials Acta Biomater. 85 41–59
+[8] Bonatti C and Mohr D 2017 Large deformation response of additively-manufactured FCC metamaterials: From octet truss lattices
+towards continuous shell mesostructures Int. J. Plast. 92 122–47
+[9] Nazir A et al 2019 A state-of-the-art review on types, design, optimization, and additive manufacturing of cellular structures Int J Adv
+Manuf Tech 104 3489–510
+[10] Wei K et al 2018 Mechanical responses of titanium 3D kagome lattice structure manufactured by selective laser melting Extreme Mech
+Lett 23 41–8
+[11] Wang L P et al 2021 Single-parameter mechanical design of a 3D-printed octet truss topological scaffold to match natural cancellous
+bones Mater Design 209 109986
+[12] Wang S et al 2019 Compressive behavior and energy absorption of polymeric lattice structures made by additive manufacturing Front
+Mech Eng-Prc 15 319–27
+[13] Wang P et al 2021 Design and additive manufacturing of a modiﬁed face-centered cubic lattice with enhanced energy absorption
+capability Extreme Mech Lett 47 101358
+[14] Dragoni E and Ciace V A 2021 Mechanical design and modelling of lightweight additively manufactured lattice structures evolved from
+regular three-dimensional tessellations P I Mech Eng C-J Mec 235 1759–73
+[15] Bonatti C and Mohr D 2018 Mechanical performance of additively-manufactured anisotropic and isotropic smooth shell-lattice
+materials: simulations & experiments J. Mech. Phys. Solids 122 1–26
+[16] Habib F N et al 2018 Fabrication of polymeric lattice structures for optimum energy absorption using Multi Jet Fusion technology
+Mater Design 155 86–98
+[17] Liu X Y et al 2020 Compressive properties of Al-Si alloy lattice structures with three different unit cells fabricated via laser powder bed
+fusion Materials 13 2902
+[18] Xiao Z F et al 2018 Evaluation of topology-optimized lattice structures manufactured via selective laser melting Mater Design 143 27–37
+[19] Jin N et al 2019 Failure and energy absorption characteristics of four lattice structures under dynamic loading Mater Design 169 107655
+[20] Bai L et al 2018 Conﬁguration optimization design of Ti6Al4V lattice structure formed by SLM Materials 11 1856
+[21] Zhu L et al 2021 Optimisation of three-dimensional hierarchical structures with tailored lattice metamaterial anisotropy Mater Design
+210 110083
+[22] Zhang J H et al 2021 Stiffness and energy absorption of additive manufactured hybrid lattice structures Virtual Phys Prototy 16 428–43
+[23] Zhang H R et al 2021 Compressive and energy absorption properties of pyramidal lattice structures by various preparation methods
+Materials 14 6484
+[24] Ding R C et al 2020 Mechanical properties and energy absorption capability of ARCH lattice structures manufactured by selective laser
+melting Adv. Eng. Mater. 22 1901534
+[25] Yao J et al 2021 Study on the quasistatic compression performance of arch microstrut lattice structure by selective laser melting Adv.
+Eng. Mater. 24 2101156
+[26] Zhang L et al 2018 Buckling optimization of Kagome lattice cores with free-form trusses Mater Design 145 144–55
+[27] Al-Saedi D S J et al 2018 Mechanical properties and energy absorption capability of functionally graded F2BCC lattice fabricated by
+SLM Mater Design 144 32–44
+[28] Sun Z P, Guo Y B and Shim V P W 2021 Characterisation and modeling of additively-manufactured polymeric hybrid lattice structures
+for energy absorption Int. J. Mech. Sci. 191 106101
+[29] Xiao L J et al 2022 Compressive performance and energy absorption of additively manufactured metallic hybrid lattice structures Int. J.
+Mech. Sci. 219 107093
+[30] Feng W and M W S 2005 Group theory analysis of braided geometry structures Sci. Bull. 50 2529–33
+[31] Ma W S, Ma Z Y and Zhu J X 2017 Meso-structure and processing of three-dimensional braided material based on space group
+symmetry Text Res J 87 1765–71
+[32] Ma W S et al 2020 3D angle-interlock woven fabric based on plain group P4mm symmetry Compos. Struct. 231 111539
+12
+Mater. Res. Express 10 (2023) 016504 ZMaet al
