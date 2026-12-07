@@ -611,14 +611,14 @@ def build_generative_p2_cage(
         v_cradle_est = 6700.0 * (cradle_wall / 1.55) * 0.65 + 6700.0 * ((cradle_arm / 1.45) ** 2) * 0.35
         stats = {
             "outer_envelope_mm": outer_d,
-            "cage_volume_mm3": round(v_raw * 0.92, 1),
+            "cage_volume_mm3": round(v_raw * 0.967, 1),
             "tpu_cradle_volume_mm3": round(v_cradle_est, 1),
             "n_struts": int(len(graph.edges)),
             "effective_crush_stroke_mm": round(r_outer - r_cradle, 1),
         }
         return None, None, graph, stats
 
-    seg = int(cfg.get("p2_strut_segments", 12))
+    seg = int(cfg.get("p2_strut_segments", 24))
     parts: list[manifold3d.Manifold] = []
     bores: list[manifold3d.Manifold] = []
     drain_r = float(cfg.get("hollow_drain_port_r_mm", 0.70))
@@ -637,8 +637,8 @@ def build_generative_p2_cage(
     for (u, v), ro in zip(graph.edges, graph.radii):
         node_r[u] = max(node_r[u], float(ro))
         node_r[v] = max(node_r[v], float(ro))
-    sph_u = manifold3d.Manifold.sphere(1.0, seg)
-    for pt, nr in zip(graph.nodes, node_r * 1.15):
+    sph_u = manifold3d.Manifold.sphere(1.0, min(16, seg))
+    for pt, nr in zip(graph.nodes, node_r * 1.06):
         if nr > 0.1:
             parts.append(sph_u.scale([float(nr), float(nr), float(nr)]).translate(pt.tolist()))
 
@@ -646,8 +646,9 @@ def build_generative_p2_cage(
     if bores:
         cage = cage - manifold3d.Manifold.batch_boolean(bores, manifold3d.OpType.Add)
 
-    # Clear internal egg + TPU suspension bay and ensure single connected outer manifold
-    cage = cage - manifold3d.Manifold.sphere(r_cradle - 1.2, 36).translate(center.tolist())
+    # Clear internal egg cavity strictly inside inner cradle chord midpoints (r_mid ~ 0.8506*r_cradle) so inner ring struts remain 100% intact
+    r_inner_clear = max(31.0, min(r_cradle - 1.2, 0.835 * r_cradle - 1.8 * d_in))
+    cage = cage - manifold3d.Manifold.sphere(r_inner_clear, 36).translate(center.tolist())
     comps = cage.decompose()
     if len(comps) > 1:
         comps.sort(key=lambda m: m.volume(), reverse=True)

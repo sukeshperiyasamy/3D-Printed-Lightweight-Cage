@@ -75,8 +75,13 @@ C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/run_official_score_o
 # Skip Optuna search and resume directly at Stage 2 multi-egg + credibility verification
 C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/run_official_score_optimization.py --resume --skip-opt --verify-top 5
 
-# Full regression & official-score unit suite
+# Full regression, CAD-to-FEA parity & official-score unit suite
 C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/smoke_test.py
-C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe -m unittest tests/test_baseline_pipeline.py tests/test_phase2_pipeline.py tests/test_aegis_architectures.py tests/test_phase3_rank1.py tests/test_official_scoring.py -v
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe -m unittest tests/test_baseline_pipeline.py tests/test_phase2_pipeline.py tests/test_aegis_architectures.py tests/test_phase3_rank1.py tests/test_official_scoring.py tests/test_phase4_official_verification.py -v
 ```
+
+## 7. Final Design Freeze & Physical Test Package
+- `docs/FINAL_DESIGN_FREEZE.md`, `docs/CAD_FEA_RECONCILIATION_REPORT.md`, `optimization/VERIFIED_FINAL_LEADERBOARD.csv`
+- `PRINTING_QUOTATION_PACKAGE/` (`QUOTE_BOM_SUMMARY.csv`, `README_VENDOR_RFQ.md`, primary/backup/cushion/coupon watertight STLs)
+- `docs/EXPERIMENTAL_DATA_RECORDING_TEMPLATE.csv`, `docs/FINAL_PHYSICAL_TEST_CHECKLIST.md`
 - **Checkpoint Artifacts:** `optimization/optuna_official_score.db` (SQLite Optuna study), `optimization/official_score_trials.jsonl` (append-only deduplicated trial cache by `config_hash`), `optimization/official_score_checkpoint.json`, and `simulations/impact/official_opt_logs/`.

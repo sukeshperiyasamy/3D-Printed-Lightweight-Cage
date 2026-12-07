@@ -15,13 +15,13 @@
   - Calibrated `EggshellFractureModel` Reissner patch attenuation floor (`0.24`), lowered spring viscosity to realistic elastomer damping ($\zeta = 0.06$), fixed `/PROP/TYPE3` beam end-release flags (`"000 000"` rigid fused joints), enabled `subdivide_per_strut = 2` midspan Euler buckling resolution, and added lower-bay pinch & force-lockup checks ([explicit_audit.py](simulations/impact/explicit_audit.py)).
 - **Resumable SQLite Optuna Optimization & Task 5 Study (`Done`):**
   - Completed `32`-trial buckling-resolved Optuna search across `{40..60} g` eggs ([run_official_score_optimization.py](scripts/run_official_score_optimization.py), `optuna_official_score.db`), `3×` mesh convergence checks, oblique drops, `±15%` sensitivity, and Task 5 extreme-score (`0.25–0.40 ft/g`) feasibility proof ([PHASE4_FINAL_REPORT.md](docs/PHASE4_FINAL_REPORT.md)).
-  - **#1 Paired Competition Track (`TOPO_DUAL` / `PA12_MJF`):**
-    - P1 Compression Cube: `P1_TOPO_DUAL_PA12` (`71.36 g` CAD, `K = 6,035.8 N/mm`, `P99_lin = 10,395.9 N`)
-    - P2 50 g Winner: `P2_TOPO_DUAL_SERP_FINAL` (`45.65 g` CAD + `8.19 g` tuned serpentine + `1.00 g` + `50 g` egg = `104.84 g`, **`20.0 ft` -> `0.1908 ft/g` CAD-reconciled**)
-    - P2 All-Weight Winner (`40–60 g`): `P2_TOPO_DUAL_TENS_FINAL` (`50.96 g` CAD + `4.84 g` tuned tensegrity + `1.00 g` + `50 g` egg = `106.80 g`, **`20.0 ft` -> `0.1873 ft/g` CAD-reconciled, `0.1900 ft/g` mean across `40–60 g`**)
-  - **Alt Paired Track (`AEGIS_V2` / `PA12_MJF`):** `P1_PAIR_AEGIS_V2` (`92.70 g`, `13,023.2 N` P99_lin) + `P2_AEGIS_V2_ALT` (`35.24 g` CAD cage, `90.84 g` total w/ egg, lowest **`90.7 G`** egg decel at `14.0 ft` -> `0.1541 ft/g`).
-- **Final Minimum Viable Physical Manufacturing Batch (`Done`):**
-  - Exported all `18` packages (`24` manifest entries: `STL`, `STEP`, `3MF`, `100%` verified watertight) with exact CAD-reconciled OpenCourant scores and ASTM `C1/C2/C5` coupons ([FINAL_MANUFACTURING_SHORTLIST.md](docs/FINAL_MANUFACTURING_SHORTLIST.md), [manufacturing_manifest.json](outputs/manufacturing_packages/manufacturing_manifest.json)).
+  - **#1 Paired Competition Track (`TOPO_DUAL` / `PA12_MJF` — Intact Reconciled Baseline):**
+    - P1 Compression Cube: `P1_TOPO_DUAL_PA12` (`71.36 g` CAD, exact-STL `C3D8I K = 3,138.08 N/mm`, `NL Peak = 3,738.8 N` / `381.3 kgf`)
+    - P2 #1 Track (`TOPO_DUAL + Tuned Serpentine`): `P2_TOPO_DUAL_SERP_FINAL` (`56.40 g` intact CAD + `8.19 g` PEBA/TPU + `1.00 g` + `50 g` egg = `115.59 g`, **`24.0 ft` all canonical+oblique+Drop-2 -> `0.2076 ft/g`**; `24/24/24/22/20 ft` over `{40..60} g`)
+    - P2 #2 Alt Cradle (`TOPO_DUAL + Tuned Tensegrity`): `P2_TOPO_DUAL_TENS_FINAL` (`61.53 g` intact CAD + `4.84 g` PEBA/TPU + `1.00 g` + `50 g` egg = `117.37 g`, **`22.0 ft` -> `0.1874 ft/g`**; `24/22/22/20/18 ft` over `{40..60} g`)
+  - **Backup Paired Tracks:** `AEGIS_V2` (`P1_PAIR_AEGIS_V2` `92.70 g` + `P2_AEGIS_V2_ALT` `41.66 g` CAD, `18.0 ft` single / `16.0 ft` rep @ `50 g` -> `0.1851 ft/g`) and `BCCZ` (`PARETO-150G-BCCZ` `132.75 g` `PLA_STD` + `P2_BCCZ_SERP_FINAL` `34.28 g` `PA11_SLS`, `12.0 ft` -> `0.1286 ft/g`).
+- **Final Design Freeze & Quotation Package (`Done`):**
+  - Resolved inner cradle bay slicing (`r_inner_clear`), OpenCourant mass double-count, and exact N-gon section parity ([CAD_FEA_RECONCILIATION_REPORT.md](docs/CAD_FEA_RECONCILIATION_REPORT.md)), produced [VERIFIED_FINAL_LEADERBOARD.csv](optimization/VERIFIED_FINAL_LEADERBOARD.csv) and [FINAL_DESIGN_FREEZE.md](docs/FINAL_DESIGN_FREEZE.md), and froze vendor-ready [PRINTING_QUOTATION_PACKAGE/](PRINTING_QUOTATION_PACKAGE/README_VENDOR_RFQ.md) + test sheets ([EXPERIMENTAL_DATA_RECORDING_TEMPLATE.csv](docs/EXPERIMENTAL_DATA_RECORDING_TEMPLATE.csv), [FINAL_PHYSICAL_TEST_CHECKLIST.md](docs/FINAL_PHYSICAL_TEST_CHECKLIST.md)).
 
 ---
 

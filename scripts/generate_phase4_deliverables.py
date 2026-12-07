@@ -94,7 +94,7 @@ def main() -> int:
     ax1.plot(ods, [r["60g"] for r in brows], marker="s", lw=1.8, ls="--", color="#059669", label="Parametric Kin. Bound (60g Egg)")
     ax1.scatter([r["cage_outer_size_mm"] for r in fin[:6]], [r["official_score_50g"] for r in fin[:6]], s=95, marker="*", c="#dc2626", zorder=5, label="Verified Buckling-Resolved Finalists (50g)")
     ax1.scatter([r["outer_diam_mm"] for r in ocp], [r["official_competition_score_50g"] for r in ocp], s=70, marker="X", c="#7c3aed", label="Wide BCCZ Untuned Probes (320-360mm)")
-    for thr, col, lbl in ((0.25, "#f59e0b", "0.25 ft/g Target"), (0.30, "#ea580c", "0.30 ft/g Target"), (0.40, "#991b1b", "0.40 ft/g Unreachable (No Drag)")):
+    for thr, col, lbl in ((0.25, "#f59e0b", "0.25 ft/g Target"), (0.30, "#ea580c", "0.30 ft/g Target"), (0.40, "#991b1b", "0.40 ft/g Benchmark")):
         ax1.axhline(thr, color=col, ls=":", lw=1.4, label=lbl)
     ax1.set_xlabel("Outer Exoskeleton Diameter (mm)")
     ax1.set_ylabel("Official Competition Score (ft / g Incl. Egg)")

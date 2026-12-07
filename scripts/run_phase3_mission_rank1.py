@@ -97,7 +97,7 @@ def build_p2_graph_for_arch(cfg: dict[str, Any], mat: dict[str, Any]) -> tuple[A
                 edges_t.append((in_ids[idx_i], int(k_out), 0.5 * (1.38 + 0.52 * w_r) * d_scale, 0.0))
         graph = _canonical_edge_merge(nodes_t, edges_t, merge_tol_mm=0.55)
         lens = np.linalg.norm(graph.nodes[graph.edges[:, 1]] - graph.nodes[graph.edges[:, 0]], axis=1)
-        cage_vol = float(np.sum(math.pi * (graph.radii**2) * lens)) * 0.92
+        cage_vol = float(np.sum(math.pi * (graph.radii**2) * lens)) * 0.967
     else:
         # Graph-only fast estimation matching build_egg_drop_graph_cage for fcc, bccz, octet_graded, octet_uniform
         old_flag = cfg.get("p2_fast_graph_only", True)

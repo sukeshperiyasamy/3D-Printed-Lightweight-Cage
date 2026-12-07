@@ -18,6 +18,16 @@ G_ACCEL = 9.80665
 STANDARD_DROP_HEIGHTS_FT = (4.0, 6.0, 8.0, 10.0, 12.0, 16.0, 20.0, 24.0, 30.0, 40.0)
 
 
+def _polygon_section_factors(strut_segments: int) -> tuple[float, float]:
+    """Return exact inscribed regular N-gon area and second-moment ratios relative to a circle."""
+    n = int(strut_segments)
+    if n <= 0 or n >= 64:
+        return 1.0, 1.0
+    fa = (n * math.sin(2.0 * math.pi / n)) / (2.0 * math.pi)
+    fi = ((n / 48.0) * math.sin(2.0 * math.pi / n) * (2.0 + 4.0 * (math.cos(math.pi / n) ** 2))) / (math.pi / 4.0)
+    return fa, fi
+
+
 def run_audited_opencourant_drop(
     graph: Any,
     cage_mass_g: float,
@@ -28,12 +38,17 @@ def run_audited_opencourant_drop(
     job_name: str,
     rot_euler_deg: tuple[float, float, float] = (0.0, 0.0, 0.0),
     egg_mass_g: float = 50.0,
+    fittings_mass_g: float = 0.0,
+    adhesive_mass_g: float = 0.0,
     tpu_total_stiffness_n_per_mm: float = 8.0,
     tpu_plateau_n: float = 30.0,
     eff_bay_clear_mm: float = 14.0,
     damping_ratio_zeta: float = 0.06,
     t_end_s: float = 0.026,
     subdivide_per_strut: int = 2,
+    strut_segments: int = 24,
+    imperfection_radial_mm: float = 0.0,
+    material_uncertainty_scale: float = 1.0,
 ) -> dict[str, Any]:
     """Build & execute full 3D explicit OpenCourant /BEAM + /MAT/LAW2 + nonlinear plateau /SPRING impact."""
     work_dir.mkdir(parents=True, exist_ok=True)
@@ -44,13 +59,30 @@ def run_audited_opencourant_drop(
 
     # Preserve exact cradle attachment endpoints on primary vertices before beam subdivision
     n_orig = len(nodes)
+    center0 = nodes.mean(axis=0)
     if subdivide_per_strut >= 2:
         nodes_list = list(nodes)
         new_edges = []
         new_radii = []
         new_ir = []
+        rng = np.random.default_rng(42)
         for (u, v), ro, ri in zip(edges, radii, inner_radii):
             mid = 0.5 * (nodes[int(u)] + nodes[int(v)])
+            if imperfection_radial_mm > 0.0:
+                dv = nodes[int(v)] - nodes[int(u)]
+                dv_n = max(1e-6, float(np.linalg.norm(dv)))
+                ax = dv / dv_n
+                perp = mid - center0
+                perp = perp - float(np.dot(perp, ax)) * ax
+                pn = float(np.linalg.norm(perp))
+                if pn > 1e-6:
+                    perp = perp / pn
+                else:
+                    perp = rng.normal(size=3)
+                    perp = perp - float(np.dot(perp, ax)) * ax
+                    perp /= max(1e-6, float(np.linalg.norm(perp)))
+                sign = 1.0 if (u + v) % 2 == 0 else -1.0
+                mid = mid + sign * float(imperfection_radial_mm) * perp
             m_idx = len(nodes_list)
             nodes_list.append(mid)
             new_edges.append([int(u), m_idx])
@@ -100,13 +132,18 @@ def run_audited_opencourant_drop(
     bay_bot_nid = int(cradle_indices[int(np.argmin(c_z))]) + 1
     bay_top_nid = int(cradle_indices[int(np.argmax(c_z))]) + 1
 
-    rho_raw = float(mat["density_g_cm3"]["nominal"])
-    rho_mg_mm3 = rho_raw * 1.0e-9
+    fa_sec, fi_sec = _polygon_section_factors(strut_segments)
+    mat_id_s = str(mat.get("id", ""))
+    mat_fill = 0.99 if ("SLS" in mat_id_s or "MJF" in mat_id_s) else 0.97
+    rho_raw = float(mat["density_g_cm3"]["nominal"]) * mat_fill
     beam_len = np.linalg.norm(nodes[edges[:, 1]] - nodes[edges[:, 0]], axis=1)
-    beam_vol = np.sum(math.pi * np.maximum(1e-4, radii**2 - inner_radii**2) * beam_len)
-    beam_mass_g = beam_vol * rho_raw * 1e-3
-    extra_cage_g = max(1.5, cage_mass_g - beam_mass_g)
-    m_node_cage_mg = (extra_cage_g / max(1, n_lat)) * 1.0e-6
+    beam_vol = np.sum((fa_sec * math.pi * np.maximum(1e-4, radii**2 - inner_radii**2)) * beam_len)
+    beam_mass_nominal_g = max(1e-6, float(beam_vol * rho_raw * 1e-3))
+    # Reconcile distributed structural beam mass directly to exact CAD cage_mass_g (eliminates artificial extra_cage clamping!)
+    mass_scale_ratio = max(0.25, float(cage_mass_g) / beam_mass_nominal_g)
+    rho_mg_mm3 = (rho_raw * mass_scale_ratio) * 1.0e-9
+    hardware_g = max(0.0, float(fittings_mass_g) + float(adhesive_mass_g))
+    m_hardware_per_attach_mg = (hardware_g / len(cradle_indices)) * 1.0e-6
     m_cradle_per_attach_mg = (tpu_cradle_mass_g / len(cradle_indices)) * 1.0e-6
     m_egg_mg = egg_mass_g * 1.0e-6
 
@@ -114,9 +151,10 @@ def run_audited_opencourant_drop(
     q_edges = np.quantile(d_mm, [0.0, 0.33, 0.67, 1.0])
     bins = np.clip(np.digitize(d_mm, q_edges[1:-1]), 0, 2)
 
-    E_mpa = float(mat["youngs_modulus_z_mpa"]["nominal"])
+    mat_sc = max(0.4, float(material_uncertainty_scale))
+    E_mpa = float(mat["youngs_modulus_z_mpa"]["nominal"]) * mat_sc
     nu = float(mat["poisson_ratio"])
-    sig_y = float(mat["yield_strength_compression_mpa"]["nominal"]) * 0.85
+    sig_y = float(mat["yield_strength_compression_mpa"]["nominal"]) * 0.85 * mat_sc
     eps_max = max(0.06, float(mat["elongation_at_break_pct"]["nominal"]) / 100.0)
     sig_max = sig_y * 1.25
 
@@ -154,11 +192,11 @@ def run_audited_opencourant_drop(
         r_m = float(np.mean(radii[mask])) if np.any(mask) else float(np.mean(radii))
         ri_m = float(np.mean(inner_radii[mask])) if np.any(mask) else float(np.mean(inner_radii))
         if ri_m > 0.1 and ri_m < r_m - 0.1:
-            A = math.pi * (r_m**2 - ri_m**2)
-            I = 0.25 * math.pi * (r_m**4 - ri_m**4)
+            A = fa_sec * math.pi * (r_m**2 - ri_m**2)
+            I = fi_sec * 0.25 * math.pi * (r_m**4 - ri_m**4)
         else:
-            A = math.pi * (r_m**2)
-            I = 0.25 * math.pi * (r_m**4)
+            A = fa_sec * math.pi * (r_m**2)
+            I = fi_sec * 0.25 * math.pi * (r_m**4)
         J = 2.0 * I
         pid = b_id + 1
         lines.extend([
@@ -173,7 +211,7 @@ def run_audited_opencourant_drop(
     lines.extend([
         "/PROP/TYPE4/4",
         "TPU_CRADLE_SPRING",
-        f"{(tpu_cradle_mass_g / 12.0) * 1e-6:20.6e}                              {0:10d}{0:10d}{0:10d}",
+        f"{(tpu_cradle_mass_g / len(cradle_indices)) * 1e-6:20.6e}                              {0:10d}{0:10d}{0:10d}",
         f"{0.0:20.6f}{c_each_spring:20.6f}{0.0:20.6f}{0.0:20.6f}{0.0:20.6f}",
         f"{1:10d}{0:10d}{0:10d}{0:10d}                    {-1e30:20.6e}{1e30:20.6e}",
         f"{1.0:20.4f}{1.0:20.4f}{1.0:20.4f}",
@@ -225,10 +263,13 @@ def run_audited_opencourant_drop(
     lines.append("EGG_CG_NODE")
     lines.append(f"{egg_nid:10d}")
 
+    # Cradle mass is already carried cleanly by /PROP/TYPE4/4 across the 12 springs; only hardware + egg use /ADMAS
+    if hardware_g > 1e-6:
+        lines.extend([
+            "/ADMAS/0/1", "FITTINGS_ADHESIVE_MASS", f"{m_hardware_per_attach_mg:20.6e}{3:10d}",
+        ])
     lines.extend([
-        "/ADMAS/0/1", "CAGE_JUNCTION_MASS", f"{m_node_cage_mg:20.6e}{2:10d}",
-        "/ADMAS/0/2", "TPU_CRADLE_MASS", f"{m_cradle_per_attach_mg:20.6e}{3:10d}",
-        "/ADMAS/0/3", "EGG_MASS", f"{m_egg_mg:20.6e}{4:10d}",
+        "/ADMAS/0/2", "EGG_MASS", f"{m_egg_mg:20.6e}{4:10d}",
         "/INIVEL/TRA/1", "FREEFALL_IMPACT_VEL",
         f"{0.0:20.4f}{0.0:20.4f}{v0_mm_s:20.4f}{1:10d}{0:10d}",
         "/RWALL/PLANE/1", "CONCRETE_FLOOR",
@@ -281,7 +322,17 @@ def run_audited_opencourant_drop(
     if c_proc.returncode != 0 or not csv_path.exists():
         return {"job_name": job_name, "error": f"th_to_csv rc={c_proc.returncode}"}
 
-    return {"job_name": job_name, "csv_path": str(csv_path), "c_tot_n_s_mm": round(c_tot_n_s_mm, 5), "k_tot_n_mm": round(k_tot, 2)}
+    return {
+        "job_name": job_name,
+        "csv_path": str(csv_path),
+        "c_tot_n_s_mm": round(c_tot_n_s_mm, 5),
+        "k_tot_n_mm": round(k_tot, 2),
+        "beam_mass_nominal_g": round(beam_mass_nominal_g, 3),
+        "reconciled_cage_mass_g": round(cage_mass_g, 3),
+        "mass_scale_ratio": round(mass_scale_ratio, 4),
+        "section_area_factor": round(fa_sec, 4),
+        "section_inertia_factor": round(fi_sec, 4),
+    }
 
 
 def inspect_t01_energy_balance(csv_path: Path, c_tot_n_s_mm: float = 0.008) -> dict[str, Any]:
@@ -384,6 +435,7 @@ def inspect_t01_energy_balance(csv_path: Path, c_tot_n_s_mm: float = 0.008) -> d
         "hourglass_max_J": round(float(np.max(np.abs(hg_arr))), 5),
         "hourglass_pct_KE0": round(float(100.0 * np.max(np.abs(hg_arr)) / e0_j), 4),
         "KE0_J": round(e0_j, 4),
+        "solver_total_mass_g": round((2.0 * e0_j / max(1e-6, vz0**2)) * 1000.0, 2),
         "IE_end_J": round(float(ie_arr[-1]), 4),
         "KE_end_J": round(float(ke_arr[-1]), 4),
         "plastic_work_J": round(float(np.max(pw_arr)), 4),
@@ -513,6 +565,9 @@ def run_explicit_height_sweep(
     repeated_drop_check: bool = True,
     stop_on_all_orient_fail: bool = False,
     subdivide_per_strut: int = 2,
+    strut_segments: int = 24,
+    imperfection_radial_mm: float = 0.0,
+    material_uncertainty_scale: float = 1.0,
 ) -> dict[str, Any]:
     """Run OpenCourant explicit sweeps across heights 4..40 ft and Face/Edge/Corner."""
     from optimization.official_scoring import compute_competition_metrics
@@ -540,7 +595,7 @@ def run_explicit_height_sweep(
             jdir = work_dir / f"h{int(round(h_ft))}_{oname}"
             raw = run_audited_opencourant_drop(
                 graph=graph,
-                cage_mass_g=cage_mass_g + fittings_mass_g + adhesive_mass_g,
+                cage_mass_g=cage_mass_g,
                 tpu_cradle_mass_g=cradle_mass_g,
                 drop_height_ft=h_ft,
                 mat=mat,
@@ -548,12 +603,17 @@ def run_explicit_height_sweep(
                 job_name=jname,
                 rot_euler_deg=rot,
                 egg_mass_g=egg_mass_g,
+                fittings_mass_g=fittings_mass_g,
+                adhesive_mass_g=adhesive_mass_g,
                 tpu_total_stiffness_n_per_mm=k_tpu_oc,
                 tpu_plateau_n=float(cs["tpu_plateau_n"]),
                 eff_bay_clear_mm=eff_bay_clear,
                 damping_ratio_zeta=damping_ratio_zeta,
                 t_end_s=0.026,
                 subdivide_per_strut=subdivide_per_strut,
+                strut_segments=strut_segments,
+                imperfection_radial_mm=imperfection_radial_mm,
+                material_uncertainty_scale=material_uncertainty_scale,
             )
             if "error" in raw:
                 h_results.append({"height_ft": h_ft, "orientation": oname, "error": raw["error"], "mc_P_intact_pct": 0.0, "cushion_bottomed_out": True})

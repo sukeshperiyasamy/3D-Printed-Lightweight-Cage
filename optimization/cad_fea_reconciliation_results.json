@@ -1,0 +1,122 @@
+{
+  "runtime_sec": 135.38,
+  "p2_reconciliation": {
+    "P2_TOPO_DUAL_SERP_FINAL": {
+      "n_struts_intact": 186,
+      "n_struts_severed_bug": 156,
+      "raw_circle_beam_mass_g": 58.58,
+      "prior_092_sim_mass_g": 54.44,
+      "20gon_unmerged_mass_g": 57.62,
+      "intact_cad_volume_mm3": 56406.4,
+      "intact_cad_mass_g": 56.4,
+      "nodal_union_overlap_pct": -2.12,
+      "section_20gon_area_factor": 0.98363,
+      "section_20gon_inertia_factor": 0.96758,
+      "intact_ccx_b32": {
+        "ccx_b32_linear_stiffness_n_mm": 23.84,
+        "ccx_b32_eigen_buckle_load_n": null,
+        "ccx_b32_nl_35mm_peak_n": 9.7
+      },
+      "severed_ccx_b32": {
+        "ccx_b32_linear_stiffness_n_mm": 10.11,
+        "ccx_b32_eigen_buckle_load_n": null,
+        "ccx_b32_nl_35mm_peak_n": 3.6
+      }
+    },
+    "P2_TOPO_DUAL_TENS_FINAL": {
+      "n_struts_intact": 186,
+      "n_struts_severed_bug": 156,
+      "raw_circle_beam_mass_g": 63.94,
+      "prior_092_sim_mass_g": 59.42,
+      "20gon_unmerged_mass_g": 62.9,
+      "intact_cad_volume_mm3": 61538.0,
+      "intact_cad_mass_g": 61.53,
+      "nodal_union_overlap_pct": -2.17,
+      "section_20gon_area_factor": 0.98363,
+      "section_20gon_inertia_factor": 0.96758,
+      "intact_ccx_b32": {
+        "ccx_b32_linear_stiffness_n_mm": 25.27,
+        "ccx_b32_eigen_buckle_load_n": null,
+        "ccx_b32_nl_35mm_peak_n": 13.1
+      },
+      "severed_ccx_b32": {
+        "ccx_b32_linear_stiffness_n_mm": 10.89,
+        "ccx_b32_eigen_buckle_load_n": null,
+        "ccx_b32_nl_35mm_peak_n": 3.7
+      }
+    }
+  },
+  "joint_3d_c3d10_vs_beam": {
+    "n_incident_struts": 7,
+    "c3d10_nodes": 38321,
+    "c3d10_elements": 18136,
+    "cluster_stiffness_beam_n_mm": 103.65,
+    "cluster_stiffness_c3d10_3d_n_mm": 107.88,
+    "joint_stiffening_ratio_3d_vs_beam": 1.041
+  },
+  "p1_topo_dual_pa12_nonlinear": {
+    "job_name": "P1_TOPO_DUAL_PA12_NL",
+    "symmetry_mode": "quarter_1_4",
+    "element_type": "C3D8I",
+    "pitch_mm": 1.25,
+    "n_hex_elements": 9618,
+    "meshed_full_volume_mm3": 75140.6,
+    "mesh_time_s": 0.01,
+    "lin_solve_time_s": 1.39,
+    "lin_stiffness_N_per_mm": 3138.08,
+    "lin_p99_vm_mpa": 32.392,
+    "lin_max_vm_mpa": 67.617,
+    "lin_scf": 2.09,
+    "lin_max_principal_tensile_mpa": 45.403,
+    "lin_load_p99_yield_N": 4843.9,
+    "lin_load_interlayer_tens_N": 3179.3,
+    "cavity_inward_disp_at_1mm_mm": 0.0,
+    "nonlinear": {
+      "converged_rc": 0,
+      "solve_time_s": 28.72,
+      "imperfection_amp_mm": 0.2,
+      "max_disp_reached_mm": 4.0,
+      "peak_nonlinear_load_N": 3738.8,
+      "peak_nonlinear_load_kgf": 381.3,
+      "specific_peak_load_N_per_g": 52.39,
+      "specific_peak_load_kgf_per_g": 5.343,
+      "energy_absorbed_J": 11.74,
+      "max_cavity_inward_disp_mm": 0.0,
+      "load_disp_curve": [
+        {
+          "disp_mm": 0.4,
+          "load_N": 1223.5
+        },
+        {
+          "disp_mm": 0.8,
+          "load_N": 2339.1
+        },
+        {
+          "disp_mm": 1.4,
+          "load_N": 3440.1
+        },
+        {
+          "disp_mm": 2.0,
+          "load_N": 3738.8
+        },
+        {
+          "disp_mm": 2.6,
+          "load_N": 3699.1
+        },
+        {
+          "disp_mm": 3.2,
+          "load_N": 3542.2
+        },
+        {
+          "disp_mm": 3.8,
+          "load_N": 3361.3
+        },
+        {
+          "disp_mm": 4.0,
+          "load_N": 3304.8
+        }
+      ],
+      "vtu_note": "P1_TOPO_DUAL_PA12_NL_nl.frd"
+    }
+  }
+}

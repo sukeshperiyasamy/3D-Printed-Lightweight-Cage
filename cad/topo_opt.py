@@ -572,30 +572,33 @@ def build_topo_dual_p2_shell(
 
     graph = _canonical_edge_merge(nodes, edges, merge_tol_mm=0.55)
     from cad.topology_graphs import _hollow_strut_manifold
+    seg = int(cfg.get("p2_strut_segments", 20))
     parts = []
     bore_cutters = []
     ir = graph.inner_radii if graph.inner_radii is not None else np.zeros_like(graph.radii)
     for (u, v), ro, ri in zip(graph.edges, graph.radii, ir):
         if ri > 0.15:
-            om, bm = _hollow_strut_manifold(graph.nodes[u], graph.nodes[v], float(ro), float(ri), segments=12)
+            om, bm = _hollow_strut_manifold(graph.nodes[u], graph.nodes[v], float(ro), float(ri), segments=seg)
             parts.append(om)
             if bm is not None:
                 bore_cutters.append(bm)
         else:
-            parts.append(_strut_manifold(graph.nodes[u], graph.nodes[v], float(ro), segments=12))
+            parts.append(_strut_manifold(graph.nodes[u], graph.nodes[v], float(ro), segments=seg))
     node_r = np.zeros(len(graph.nodes), dtype=np.float64)
     for (u, v), ro in zip(graph.edges, graph.radii):
         node_r[u] = max(node_r[u], float(ro))
         node_r[v] = max(node_r[v], float(ro))
-    sph_u = manifold3d.Manifold.sphere(1.0, 12)
-    for pt, nr in zip(graph.nodes, node_r * 1.02):
+    sph_u = manifold3d.Manifold.sphere(1.0, 16)
+    for pt, nr in zip(graph.nodes, node_r * 1.06):
         if nr > 0.1:
             parts.append(sph_u.scale([float(nr), float(nr), float(nr)]).translate(pt.tolist()))
 
     cage = manifold3d.Manifold.batch_boolean(parts, manifold3d.OpType.Add)
     if bore_cutters:
         cage = cage - manifold3d.Manifold.batch_boolean(bore_cutters, manifold3d.OpType.Add)
-    cage = cage - manifold3d.Manifold.sphere(r_cradle - 1.2, 36).translate(center.tolist())
+    # Clear only the innermost egg zone inside chord midpoints (r_mid ~ 0.8506*r_cradle) so all 30 inner bay struts remain 100% intact!
+    r_inner_clear = max(32.0, min(r_cradle - 1.2, 0.835 * r_cradle - 2.0 * d_in_s))
+    cage = cage - manifold3d.Manifold.sphere(r_inner_clear, 36).translate(center.tolist())
     comps = cage.decompose()
     if len(comps) > 1:
         comps.sort(key=lambda m: m.volume(), reverse=True)

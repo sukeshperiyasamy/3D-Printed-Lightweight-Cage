@@ -9,6 +9,8 @@ import sqlite3
 import tempfile
 import unittest
 
+import numpy as np
+
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -71,6 +73,51 @@ class TestPhase4OfficialVerification(unittest.TestCase):
         for item in res:
             self.assertTrue(item["is_watertight"], f"Coupon {item['coupon_id']} not watertight")
             self.assertGreater(item["volume_mm3"], 2000.0)
+
+    def test_final_design_freeze_reconciliation_and_quotation_bom(self) -> None:
+        from cad.topo_opt import build_topo_dual_p2_shell
+        from simulations.impact.explicit_audit import _polygon_section_factors
+
+        fa20, fi20 = _polygon_section_factors(20)
+        self.assertAlmostEqual(fa20, 0.98363, places=4)
+        self.assertAlmostEqual(fi20, 0.96758, places=4)
+
+        # Ensure intact inner cradle bay ring is NOT severed (volume >= 55,000 mm^3 for OPT4_01 SERP)
+        dens = np.asarray(json.loads((ROOT / "optimization" / "_topo_dual_cache.json").read_text(encoding="utf-8"))["density_full"], dtype=np.float64)
+        cfg_serp = {"architecture": "topo_dual", "cage_outer_size_mm": 290.6, "p2_n_cells": 4, "p2_inner_cradle_outer_r_mm": 75.3, "p2_outer_truncation_r_mm": 145.3, "p2_d_inner_mm": 2.35, "p2_d_outer_mm": 2.16, "p2_hollow_ratio": 0.0}
+        m_s, _, gr_s, _ = build_topo_dual_p2_shell(dens, cfg_serp)
+        self.assertEqual(m_s.status().name, "NoError")
+        self.assertEqual(len(m_s.decompose()), 1)
+        self.assertEqual(len(gr_s.edges), 186)
+        self.assertGreater(m_s.volume(), 55000.0)
+
+        # Verify VERIFIED_FINAL_LEADERBOARD.csv covers 40..60 g eggs with <0.25 g solver mass parity
+        v_csv = ROOT / "optimization" / "VERIFIED_FINAL_LEADERBOARD.csv"
+        self.assertTrue(v_csv.exists())
+        with v_csv.open(encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        self.assertGreaterEqual(len(rows), 20)
+        for r in rows:
+            self.assertLess(abs(float(r["mass_parity_err_g"])), 0.25)
+
+        # Verify quotation package BOM is complete and 100% watertight
+        q_bom = ROOT / "PRINTING_QUOTATION_PACKAGE" / "QUOTE_BOM_SUMMARY.csv"
+        self.assertTrue(q_bom.exists())
+        with q_bom.open(encoding="utf-8") as fh:
+            brows = list(csv.DictReader(fh))
+        self.assertGreaterEqual(len(brows), 13)
+        for br in brows:
+            self.assertEqual(br["watertight"], "True")
+            stl_p = ROOT / "PRINTING_QUOTATION_PACKAGE" / br["folder"] / br["stl_filename"]
+            self.assertTrue(stl_p.exists(), f"Missing quotation STL: {stl_p}")
+
+        for req_doc in (
+            ROOT / "docs" / "FINAL_DESIGN_FREEZE.md",
+            ROOT / "docs" / "CAD_FEA_RECONCILIATION_REPORT.md",
+            ROOT / "docs" / "EXPERIMENTAL_DATA_RECORDING_TEMPLATE.csv",
+            ROOT / "docs" / "FINAL_PHYSICAL_TEST_CHECKLIST.md",
+        ):
+            self.assertTrue(req_doc.exists() and req_doc.stat().st_size > 1000, f"Missing/tiny {req_doc}")
 
 
 if __name__ == "__main__":

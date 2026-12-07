@@ -60,6 +60,9 @@ simulations/impact/phase4_oc/
 simulations/impact/official_opt_oc/
 simulations/impact/cad_reconciled_oc/
 simulations/impact/diag_z06/
+simulations/impact/_diag_parity/
+simulations/impact/reconciliation_audit/
+simulations/impact/freeze_verification_oc/
 simulations/impact/_smoke*/
 research/papers/*.pdf
 research/papers/*.xml
