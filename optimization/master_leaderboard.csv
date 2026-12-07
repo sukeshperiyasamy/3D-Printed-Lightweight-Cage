@@ -1,0 +1,18 @@
+phase,design_id,architecture,material_id,process,p1_mass_g,p1_cap_kgf,p1_specific_kgf_g,p1_source,p2_assy_g,p2_worst_or_90_ft,predicted_stage3_assy_ft_g,predicted_stage3_with_egg_ft_g,mc_p10_ft,measured_physical,rank
+Phase 4 Opt,P4-01-AEGIS-ASA_FDM,aegis_v2,ASA_FDM,FDM/FFF,76.83,950.8,12.38,CalculiX_NLGEOM_3D,22.77,8.0,0.3514,0.1099,6.0,Pending physical 3D print & drop test,1
+Phase 4 Opt,P4-03-AEGIS-PA11_SLS,aegis_v2,PA11_SLS,SLS,83.91,1146.1,13.66,CalculiX_NLGEOM_3D,23.45,8.0,0.3412,0.1089,6.0,Pending physical 3D print & drop test,2
+Phase 4 Opt,P4-02-AEGIS-PA12_SLS,aegis_v2,PA12_SLS,SLS,75.96,835.5,11.0,CalculiX_NLGEOM_3D,22.04,6.0,0.2722,0.0833,6.0,Pending physical 3D print & drop test,3
+Phase 4 Opt,P4-04-COSIN-PA12_SLS,cosine_crumple,PA12_SLS,SLS,63.17,956.8,15.15,CalculiX_NLGEOM_3D,27.71,6.0,0.2165,0.0772,4.0,Pending physical 3D print & drop test,4
+Phase 4 Opt,P4-06-HELIC-PA12_SLS,helical_vortex,PA12_SLS,SLS,64.37,971.0,15.09,CalculiX_Linear_P99,37.47,8.0,0.2135,0.0915,5.8,Pending physical 3D print & drop test,5
+Phase 4 Opt,P4-TOPO-DUAL-PA11,topo_dual,PA11_SLS,SLS,97.85,650.5,6.65,CalculiX_Linear_P99,21.39,4.0,0.187,0.056,0.0,Pending physical 3D print & drop test,6
+Phase 4 Opt,P4-08-COSIN-PLA_PLUS,cosine_crumple,PLA_PLUS,FDM/FFF,56.88,805.6,14.16,CalculiX_Linear_P99,33.81,6.0,0.1775,0.0716,0.0,Pending physical 3D print & drop test,7
+Phase 4 Opt,P4-05-AEGIS-PA12_MJF,aegis_v2,PA12_MJF,MJF,72.69,709.8,9.77,CalculiX_Linear_P99,34.53,6.0,0.1737,0.071,4.0,Pending physical 3D print & drop test,8
+Phase 4 Opt,P4-07-AEGIS-PETG,aegis_v2,PETG,FDM/FFF,135.91,1271.5,9.36,CalculiX_Linear_P99,35.27,6.0,0.1701,0.0704,4.0,Pending physical 3D print & drop test,9
+Phase 4 Opt,P4-10-AEGIS-CF_PA,aegis_v2,CF_PA,FDM/FFF,87.17,1515.7,17.39,CalculiX_Linear_P99,40.82,6.0,0.147,0.0661,0.0,Pending physical 3D print & drop test,10
+Phase 4 Opt,P4-09-AEGIS-PC_ABS_FDM,aegis_v2,PC_ABS_FDM,FDM/FFF,88.8,1206.5,13.59,CalculiX_Linear_P99,44.55,6.0,0.1347,0.0635,0.0,Pending physical 3D print & drop test,11
+Phase 1-3 Ref,AEGIS-PA12-SLS,aegis,PA12_SLS,SLS,73.52,799.3,10.87,CalculiX_Linear_P99,61.86,8.0,0.1293,0.0715,,Not printed yet,12
+Phase 1-3 Ref,AEGIS-PA12-MJF,aegis,PA12_MJF,MJF,79.87,540.2,6.76,CalculiX_NLGEOM_3D,66.49,8.0,0.1203,0.0687,,Not printed yet,13
+Phase 1-3 Ref,ARCH-HOLLOW-STRUT,hollow_strut,PA12_MJF,MJF,108.01,1378.3,12.76,CalculiX_NLGEOM_3D,39.94,4.0,0.1002,0.0445,,Not printed yet,14
+Phase 1-3 Ref,AEGIS-PETG-FDM,aegis,PETG,FDM/FFF,100.12,760.7,7.6,CalculiX_Linear_P99,80.03,8.0,0.1,0.0615,,Not printed yet,15
+Phase 1-3 Ref,ARCH-OCTET-GRAD,octet_graded,PLA_PLUS,FDM/FFF,110.99,1276.7,11.5,CalculiX_NLGEOM_3D,46.15,4.0,0.0867,0.0416,,Not printed yet,16
+Phase 1-3 Ref,CTRL-OCTET-UNIF,octet_uniform,PLA_STD,FDM/FFF,128.97,260.7,2.02,Beam_Euler_Buckling_Control,48.07,0.0,0.0,0.0,,Not printed yet,17

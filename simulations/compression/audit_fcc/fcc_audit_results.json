@@ -1,0 +1,151 @@
+{
+  "cad_body_vol_cm3": 83.48,
+  "cad_total_mass_g": 103.09,
+  "slicer_total_mass_g": 97.69,
+  "phase2_orig_pitch100": {
+    "vol_cm3": 93.75,
+    "peak_nl_N": 20217.8,
+    "interlayer_tens_N": 14171.2,
+    "cavity_disp_nl_mm": 3.078
+  },
+  "fine_qsym_078": {
+    "job_name": "fcc_qsym_078",
+    "symmetry_mode": "quarter_1_4",
+    "element_type": "C3D8I",
+    "pitch_mm": 0.7812,
+    "n_hex_elements": 46527,
+    "meshed_full_volume_mm3": 88743.2,
+    "mesh_time_s": 0.49,
+    "lin_solve_time_s": 8.62,
+    "lin_stiffness_N_per_mm": 12064.54,
+    "lin_p99_vm_mpa": 32.684,
+    "lin_max_vm_mpa": 57.818,
+    "lin_scf": 1.77,
+    "lin_max_principal_tensile_mpa": 36.436,
+    "lin_load_p99_yield_N": 21409.4,
+    "lin_load_interlayer_tens_N": 9933.5,
+    "cavity_inward_disp_at_1mm_mm": 0.5565,
+    "nonlinear": {
+      "error": "Command '['C:\\\\Users\\\\LOKIKENDE\\\\miniconda3\\\\envs\\\\icamc\\\\Library\\\\bin\\\\ccx.exe', '-i', 'fcc_qsym_078_nl']' timed out after 360 seconds"
+    }
+  },
+  "full_cube_asym_128": {
+    "job_name": "fcc_full_128",
+    "symmetry_mode": "full_cube",
+    "element_type": "C3D8I",
+    "pitch_mm": 1.2821,
+    "n_hex_elements": 39676,
+    "meshed_full_volume_mm3": 83607.3,
+    "mesh_time_s": 1.34,
+    "lin_solve_time_s": 6.5,
+    "lin_stiffness_N_per_mm": 12669.09,
+    "lin_p99_vm_mpa": 32.366,
+    "lin_max_vm_mpa": 46.633,
+    "lin_scf": 1.44,
+    "lin_max_principal_tensile_mpa": 30.075,
+    "lin_load_p99_yield_N": 22703.1,
+    "lin_load_interlayer_tens_N": 12637.5,
+    "cavity_inward_disp_at_1mm_mm": 0.6424,
+    "nonlinear": {
+      "error": "Command '['C:\\\\Users\\\\LOKIKENDE\\\\miniconda3\\\\envs\\\\icamc\\\\Library\\\\bin\\\\ccx.exe', '-i', 'fcc_full_128_nl']' timed out after 360 seconds"
+    }
+  },
+  "lower_bound_defect_085": {
+    "job_name": "fcc_low_085",
+    "symmetry_mode": "quarter_1_4",
+    "element_type": "C3D8I",
+    "pitch_mm": 0.8475,
+    "n_hex_elements": 37841,
+    "meshed_full_volume_mm3": 92124.8,
+    "mesh_time_s": 0.41,
+    "lin_solve_time_s": 6.25,
+    "lin_stiffness_N_per_mm": 9941.03,
+    "lin_p99_vm_mpa": 26.083,
+    "lin_max_vm_mpa": 38.865,
+    "lin_scf": 1.49,
+    "lin_max_principal_tensile_mpa": 25.728,
+    "lin_load_p99_yield_N": 17150.9,
+    "lin_load_interlayer_tens_N": 6955.0,
+    "cavity_inward_disp_at_1mm_mm": 0.5534,
+    "nonlinear": {
+      "converged_rc": 0,
+      "solve_time_s": 345.08,
+      "imperfection_amp_mm": 0.35,
+      "max_disp_reached_mm": 3.2,
+      "peak_nonlinear_load_N": 16138.6,
+      "peak_nonlinear_load_kgf": 1645.7,
+      "specific_peak_load_N_per_g": 156.55,
+      "specific_peak_load_kgf_per_g": 15.964,
+      "energy_absorbed_J": 35.84,
+      "max_cavity_inward_disp_mm": 2.891,
+      "load_disp_curve": [
+        {
+          "disp_mm": 0.32,
+          "load_N": 3180.2
+        },
+        {
+          "disp_mm": 0.64,
+          "load_N": 6372.0
+        },
+        {
+          "disp_mm": 1.12,
+          "load_N": 11177.8
+        },
+        {
+          "disp_mm": 1.6,
+          "load_N": 15452.0
+        },
+        {
+          "disp_mm": 1.72,
+          "load_N": 15906.9
+        },
+        {
+          "disp_mm": 1.84,
+          "load_N": 16099.2
+        },
+        {
+          "disp_mm": 2.02,
+          "load_N": 16138.6
+        },
+        {
+          "disp_mm": 2.2,
+          "load_N": 15831.6
+        },
+        {
+          "disp_mm": 2.38,
+          "load_N": 15255.1
+        },
+        {
+          "disp_mm": 2.56,
+          "load_N": 14597.8
+        },
+        {
+          "disp_mm": 2.83,
+          "load_N": 13633.1
+        },
+        {
+          "disp_mm": 2.898,
+          "load_N": 13413.8
+        },
+        {
+          "disp_mm": 2.965,
+          "load_N": 13200.5
+        },
+        {
+          "disp_mm": 3.066,
+          "load_N": 12892.0
+        },
+        {
+          "disp_mm": 3.168,
+          "load_N": 12600.2
+        },
+        {
+          "disp_mm": 3.2,
+          "load_N": 12510.2
+        }
+      ],
+      "vtu_note": "fcc_low_085_nl.frd"
+    }
+  },
+  "elapsed_s": 1098.66
+}

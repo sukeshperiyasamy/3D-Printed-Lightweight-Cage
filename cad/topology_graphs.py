@@ -653,6 +653,10 @@ def build_architecture_graph(cfg: dict[str, Any]) -> LatticeGraph:
                     p_plat = get_pt_node(("gp_t", idx), np.array([p_cur[0], p_cur[1], ext[2]]))
                     add_edge(idx, p_plat, radius=0.5 * d_geo_out)
 
+    elif arch in ("cosine_crumple", "helical_vortex", "aegis_v2"):
+        from cad.generative_architectures import build_generative_p1_graph
+        return build_generative_p1_graph(cfg)
+
     else:
         raise ValueError(f"Unsupported graph architecture: {arch}")
 

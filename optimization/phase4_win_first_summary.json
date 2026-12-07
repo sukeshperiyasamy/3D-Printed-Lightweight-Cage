@@ -1,0 +1,779 @@
+{
+  "generated_elapsed_s": 604.65,
+  "evolutionary_search_stats": {
+    "n_evaluated": 200,
+    "n_feasible": 103,
+    "elapsed_s": 222.6,
+    "rf_feature_importance_stage3": {
+      "p2_d_out_mm": 0.1699,
+      "p2_r_cradle_mm": 0.1629,
+      "d_sec_mm": 0.1508,
+      "p2_d_in_mm": 0.1255,
+      "bow_amp_mm": 0.1099,
+      "d_vert_mm": 0.0786,
+      "tpu_plateau_n": 0.074,
+      "p2_r_out_mm": 0.0663,
+      "hollow_ratio": 0.0621
+    }
+  },
+  "physical_04_feasibility_envelope": [
+    {
+      "outer_diameter_mm": 170.0,
+      "egg_g_limit": 75.0,
+      "assy_mass_g": 24.2,
+      "max_drop_ft": 6.0,
+      "score_cage_cushion_ft_g": 0.2479,
+      "score_with_50g_egg_ft_g": 0.0809
+    },
+    {
+      "outer_diameter_mm": 170.0,
+      "egg_g_limit": 85.0,
+      "assy_mass_g": 24.2,
+      "max_drop_ft": 6.0,
+      "score_cage_cushion_ft_g": 0.2479,
+      "score_with_50g_egg_ft_g": 0.0809
+    },
+    {
+      "outer_diameter_mm": 190.0,
+      "egg_g_limit": 75.0,
+      "assy_mass_g": 26.7,
+      "max_drop_ft": 6.0,
+      "score_cage_cushion_ft_g": 0.2247,
+      "score_with_50g_egg_ft_g": 0.0782
+    },
+    {
+      "outer_diameter_mm": 190.0,
+      "egg_g_limit": 85.0,
+      "assy_mass_g": 26.7,
+      "max_drop_ft": 8.0,
+      "score_cage_cushion_ft_g": 0.2996,
+      "score_with_50g_egg_ft_g": 0.1043
+    },
+    {
+      "outer_diameter_mm": 210.0,
+      "egg_g_limit": 75.0,
+      "assy_mass_g": 29.2,
+      "max_drop_ft": 6.0,
+      "score_cage_cushion_ft_g": 0.2055,
+      "score_with_50g_egg_ft_g": 0.0758
+    },
+    {
+      "outer_diameter_mm": 210.0,
+      "egg_g_limit": 85.0,
+      "assy_mass_g": 29.2,
+      "max_drop_ft": 8.0,
+      "score_cage_cushion_ft_g": 0.274,
+      "score_with_50g_egg_ft_g": 0.101
+    },
+    {
+      "outer_diameter_mm": 225.0,
+      "egg_g_limit": 75.0,
+      "assy_mass_g": 31.2,
+      "max_drop_ft": 8.0,
+      "score_cage_cushion_ft_g": 0.2564,
+      "score_with_50g_egg_ft_g": 0.0985
+    },
+    {
+      "outer_diameter_mm": 225.0,
+      "egg_g_limit": 85.0,
+      "assy_mass_g": 31.2,
+      "max_drop_ft": 10.0,
+      "score_cage_cushion_ft_g": 0.3205,
+      "score_with_50g_egg_ft_g": 0.1232
+    },
+    {
+      "outer_diameter_mm": 245.0,
+      "egg_g_limit": 75.0,
+      "assy_mass_g": 34.2,
+      "max_drop_ft": 8.0,
+      "score_cage_cushion_ft_g": 0.2339,
+      "score_with_50g_egg_ft_g": 0.095
+    },
+    {
+      "outer_diameter_mm": 245.0,
+      "egg_g_limit": 85.0,
+      "assy_mass_g": 34.2,
+      "max_drop_ft": 10.0,
+      "score_cage_cushion_ft_g": 0.2924,
+      "score_with_50g_egg_ft_g": 0.1188
+    },
+    {
+      "outer_diameter_mm": 265.0,
+      "egg_g_limit": 75.0,
+      "assy_mass_g": 37.7,
+      "max_drop_ft": 10.0,
+      "score_cage_cushion_ft_g": 0.2653,
+      "score_with_50g_egg_ft_g": 0.114
+    },
+    {
+      "outer_diameter_mm": 265.0,
+      "egg_g_limit": 85.0,
+      "assy_mass_g": 37.7,
+      "max_drop_ft": 12.0,
+      "score_cage_cushion_ft_g": 0.3183,
+      "score_with_50g_egg_ft_g": 0.1368
+    }
+  ],
+  "verified_phase4_finalists": [
+    {
+      "design_id": "P4-01-AEGIS-ASA_FDM",
+      "architecture": "aegis_v2",
+      "material_id": "ASA_FDM",
+      "process": "FDM/FFF",
+      "params": {
+        "d_vert_mm": 4.425,
+        "d_sec_mm": 3.319,
+        "hollow_ratio": 0.385,
+        "p2_d_out_mm": 1.559,
+        "p2_d_in_mm": 1.546,
+        "p2_r_out_mm": 97.05,
+        "p2_r_cradle_mm": 57.25,
+        "bow_amp_mm": 1.36,
+        "tpu_plateau_n": 26.77
+      },
+      "min_feature_mm": 1.361,
+      "p1_cad_mass_g": 76.83,
+      "p1_slicer_mass_g": 83.04,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 15.83,
+      "p1_cap_kgf": 950.8,
+      "p1_sustained_15s_creep_kgf": 808.2,
+      "p1_specific_kgf_g": 12.38,
+      "p1_cap_source": "CalculiX_NLGEOM_3D",
+      "p1_cavity_def_1mm_mm": 0.5331,
+      "p2_cage_g": 14.56,
+      "p2_cradle_g": 8.21,
+      "p2_assy_g": 22.77,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 263.24,
+          "plateau_n": 49.94
+        },
+        "edge": {
+          "k_n_per_mm": 240.65,
+          "plateau_n": 53.53
+        },
+        "corner": {
+          "k_n_per_mm": 232.75,
+          "plateau_n": 48.83
+        },
+        "effective_crush_stroke_mm": 26.67,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 8.0,
+      "p2_90pct_ft": 8.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 8.0,
+      "p2_mc_p10_ft": 6.0,
+      "score_assy_worst100_ft_g": 0.3514,
+      "score_assy_90pct_ft_g": 0.3514,
+      "score_with_50g_egg_90pct_ft_g": 0.1099,
+      "opencourant_verification": {
+        "face_10ft": {
+          "peak_egg_G_linear_spring": 397.0,
+          "plastic_work_J": 0.631,
+          "stroke_mm": 28.15
+        },
+        "corner_10ft": {
+          "peak_egg_G_linear_spring": 391.4,
+          "plastic_work_J": 0.44,
+          "stroke_mm": 17.07
+        }
+      },
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-02-AEGIS-PA12_SLS",
+      "architecture": "aegis_v2",
+      "material_id": "PA12_SLS",
+      "process": "SLS",
+      "params": {
+        "d_vert_mm": 4.634254544328467,
+        "d_sec_mm": 3.572758456796987,
+        "hollow_ratio": 0.4160927449831253,
+        "p2_d_out_mm": 1.663820645758158,
+        "p2_d_in_mm": 2.019621235266047,
+        "p2_r_out_mm": 97.29765898572695,
+        "p2_r_cradle_mm": 57.4587409530773,
+        "bow_amp_mm": 1.6606111522799223,
+        "tpu_plateau_n": 26.52673191534601
+      },
+      "min_feature_mm": 1.353,
+      "p1_cad_mass_g": 75.96,
+      "p1_slicer_mass_g": 75.96,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 15.57,
+      "p1_cap_kgf": 835.5,
+      "p1_sustained_15s_creep_kgf": 710.2,
+      "p1_specific_kgf_g": 11.0,
+      "p1_cap_source": "CalculiX_NLGEOM_3D",
+      "p1_cavity_def_1mm_mm": 0.4823,
+      "p2_cage_g": 15.04,
+      "p2_cradle_g": 7.0,
+      "p2_assy_g": 22.04,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 300.23,
+          "plateau_n": 65.96
+        },
+        "edge": {
+          "k_n_per_mm": 301.25,
+          "plateau_n": 67.94
+        },
+        "corner": {
+          "k_n_per_mm": 235.81,
+          "plateau_n": 54.57
+        },
+        "effective_crush_stroke_mm": 28.82,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 6.0,
+      "p2_90pct_ft": 6.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 7.0,
+      "p2_mc_p10_ft": 6.0,
+      "score_assy_worst100_ft_g": 0.2722,
+      "score_assy_90pct_ft_g": 0.2722,
+      "score_with_50g_egg_90pct_ft_g": 0.0833,
+      "opencourant_verification": {
+        "face_10ft": {
+          "peak_egg_G_linear_spring": 425.5,
+          "plastic_work_J": 0.573,
+          "stroke_mm": 27.65
+        },
+        "corner_10ft": {
+          "peak_egg_G_linear_spring": 393.4,
+          "plastic_work_J": 0.271,
+          "stroke_mm": 16.11
+        }
+      },
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-03-AEGIS-PA11_SLS",
+      "architecture": "aegis_v2",
+      "material_id": "PA11_SLS",
+      "process": "SLS",
+      "params": {
+        "d_vert_mm": 5.30078715394953,
+        "d_sec_mm": 3.4089367201498058,
+        "hollow_ratio": 0.4050538930681459,
+        "p2_d_out_mm": 1.6403467535177132,
+        "p2_d_in_mm": 2.163521445624996,
+        "p2_r_out_mm": 98.55376272869421,
+        "p2_r_cradle_mm": 57.91586234829719,
+        "bow_amp_mm": 1.9539082708570294,
+        "tpu_plateau_n": 26.724617116225375
+      },
+      "min_feature_mm": 1.577,
+      "p1_cad_mass_g": 83.91,
+      "p1_slicer_mass_g": 83.91,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 15.09,
+      "p1_cap_kgf": 1146.1,
+      "p1_sustained_15s_creep_kgf": 974.2,
+      "p1_specific_kgf_g": 13.66,
+      "p1_cap_source": "CalculiX_NLGEOM_3D",
+      "p1_cavity_def_1mm_mm": 0.5642,
+      "p2_cage_g": 16.44,
+      "p2_cradle_g": 7.01,
+      "p2_assy_g": 23.45,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 149.02,
+          "plateau_n": 36.21
+        },
+        "edge": {
+          "k_n_per_mm": 293.43,
+          "plateau_n": 60.17
+        },
+        "corner": {
+          "k_n_per_mm": 278.87,
+          "plateau_n": 55.39
+        },
+        "effective_crush_stroke_mm": 34.54,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 8.0,
+      "p2_90pct_ft": 8.0,
+      "p2_repeated_1cage_ft": 8.0,
+      "p2_mc_median_ft": 8.0,
+      "p2_mc_p10_ft": 6.0,
+      "score_assy_worst100_ft_g": 0.3412,
+      "score_assy_90pct_ft_g": 0.3412,
+      "score_with_50g_egg_90pct_ft_g": 0.1089,
+      "opencourant_verification": {
+        "face_10ft": {
+          "peak_egg_G_linear_spring": 380.8,
+          "plastic_work_J": 0.481,
+          "stroke_mm": 28.51
+        },
+        "corner_10ft": {
+          "peak_egg_G_linear_spring": 411.2,
+          "plastic_work_J": 0.061,
+          "stroke_mm": 16.39
+        }
+      },
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-04-COSIN-PA12_SLS",
+      "architecture": "cosine_crumple",
+      "material_id": "PA12_SLS",
+      "process": "SLS",
+      "params": {
+        "d_vert_mm": 6.572,
+        "d_sec_mm": 4.425,
+        "hollow_ratio": 0.378,
+        "p2_d_out_mm": 1.879,
+        "p2_d_in_mm": 2.259,
+        "p2_r_out_mm": 97.68,
+        "p2_r_cradle_mm": 57.23,
+        "bow_amp_mm": 1.37,
+        "tpu_plateau_n": 26.8
+      },
+      "min_feature_mm": 1.879,
+      "p1_cad_mass_g": 63.17,
+      "p1_slicer_mass_g": 63.17,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 13.12,
+      "p1_cap_kgf": 956.8,
+      "p1_sustained_15s_creep_kgf": 813.3,
+      "p1_specific_kgf_g": 15.15,
+      "p1_cap_source": "CalculiX_NLGEOM_3D",
+      "p1_cavity_def_1mm_mm": 0.0,
+      "p2_cage_g": 20.71,
+      "p2_cradle_g": 7.0,
+      "p2_assy_g": 27.71,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 269.52,
+          "plateau_n": 93.1
+        },
+        "edge": {
+          "k_n_per_mm": 415.69,
+          "plateau_n": 59.04
+        },
+        "corner": {
+          "k_n_per_mm": 404.64,
+          "plateau_n": 84.13
+        },
+        "effective_crush_stroke_mm": 29.26,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 6.0,
+      "p2_90pct_ft": 6.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 6.0,
+      "p2_mc_p10_ft": 4.0,
+      "score_assy_worst100_ft_g": 0.2165,
+      "score_assy_90pct_ft_g": 0.2165,
+      "score_with_50g_egg_90pct_ft_g": 0.0772,
+      "opencourant_verification": {
+        "face_10ft": {
+          "peak_egg_G_linear_spring": 269.7,
+          "plastic_work_J": 0.052,
+          "stroke_mm": 55.32
+        },
+        "corner_10ft": {
+          "peak_egg_G_linear_spring": 489.3,
+          "plastic_work_J": 0.0,
+          "stroke_mm": 45.75
+        }
+      },
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-05-AEGIS-PA12_MJF",
+      "architecture": "aegis_v2",
+      "material_id": "PA12_MJF",
+      "process": "MJF",
+      "params": {
+        "d_vert_mm": 4.445,
+        "d_sec_mm": 3.348,
+        "hollow_ratio": 0.516,
+        "p2_d_out_mm": 2.17,
+        "p2_d_in_mm": 1.547,
+        "p2_r_out_mm": 111.96,
+        "p2_r_cradle_mm": 57.4,
+        "bow_amp_mm": 1.24,
+        "tpu_plateau_n": 25.17
+      },
+      "min_feature_mm": 1.076,
+      "p1_cad_mass_g": 72.69,
+      "p1_slicer_mass_g": 72.69,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 15.54,
+      "p1_cap_kgf": 709.8,
+      "p1_sustained_15s_creep_kgf": 603.4,
+      "p1_specific_kgf_g": 9.77,
+      "p1_cap_source": "CalculiX_Linear_P99",
+      "p1_cavity_def_1mm_mm": 0.946,
+      "p2_cage_g": 27.53,
+      "p2_cradle_g": 7.0,
+      "p2_assy_g": 34.53,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 320.72,
+          "plateau_n": 123.58
+        },
+        "edge": {
+          "k_n_per_mm": 375.68,
+          "plateau_n": 157.48
+        },
+        "corner": {
+          "k_n_per_mm": 247.94,
+          "plateau_n": 149.18
+        },
+        "effective_crush_stroke_mm": 38.74,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 6.0,
+      "p2_90pct_ft": 6.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 6.0,
+      "p2_mc_p10_ft": 4.0,
+      "score_assy_worst100_ft_g": 0.1737,
+      "score_assy_90pct_ft_g": 0.1737,
+      "score_with_50g_egg_90pct_ft_g": 0.071,
+      "opencourant_verification": {},
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-06-HELIC-PA12_SLS",
+      "architecture": "helical_vortex",
+      "material_id": "PA12_SLS",
+      "process": "SLS",
+      "params": {
+        "d_vert_mm": 6.08,
+        "d_sec_mm": 3.432,
+        "hollow_ratio": 0.359,
+        "p2_d_out_mm": 1.802,
+        "p2_d_in_mm": 1.962,
+        "p2_r_out_mm": 102.92,
+        "p2_r_cradle_mm": 58.62,
+        "bow_amp_mm": 2.32,
+        "tpu_plateau_n": 27.53
+      },
+      "min_feature_mm": 1.802,
+      "p1_cad_mass_g": 64.37,
+      "p1_slicer_mass_g": 64.37,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 9.25,
+      "p1_cap_kgf": 971.0,
+      "p1_sustained_15s_creep_kgf": 825.4,
+      "p1_specific_kgf_g": 15.09,
+      "p1_cap_source": "CalculiX_Linear_P99",
+      "p1_cavity_def_1mm_mm": 0.0,
+      "p2_cage_g": 30.46,
+      "p2_cradle_g": 7.01,
+      "p2_assy_g": 37.47,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 1052.24,
+          "plateau_n": 110.14
+        },
+        "edge": {
+          "k_n_per_mm": 722.4,
+          "plateau_n": 67.13
+        },
+        "corner": {
+          "k_n_per_mm": 569.68,
+          "plateau_n": 48.37
+        },
+        "effective_crush_stroke_mm": 32.04,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 8.0,
+      "p2_90pct_ft": 8.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 8.0,
+      "p2_mc_p10_ft": 5.8,
+      "score_assy_worst100_ft_g": 0.2135,
+      "score_assy_90pct_ft_g": 0.2135,
+      "score_with_50g_egg_90pct_ft_g": 0.0915,
+      "opencourant_verification": {},
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-07-AEGIS-PETG",
+      "architecture": "aegis_v2",
+      "material_id": "PETG",
+      "process": "FDM/FFF",
+      "params": {
+        "d_vert_mm": 5.052,
+        "d_sec_mm": 4.457,
+        "hollow_ratio": 0.435,
+        "p2_d_out_mm": 1.874,
+        "p2_d_in_mm": 2.186,
+        "p2_r_out_mm": 116.87,
+        "p2_r_cradle_mm": 52.22,
+        "bow_amp_mm": 1.23,
+        "tpu_plateau_n": 25.1
+      },
+      "min_feature_mm": 1.427,
+      "p1_cad_mass_g": 135.91,
+      "p1_slicer_mass_g": 128.51,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 15.54,
+      "p1_cap_kgf": 1271.5,
+      "p1_sustained_15s_creep_kgf": 1080.8,
+      "p1_specific_kgf_g": 9.36,
+      "p1_cap_source": "CalculiX_Linear_P99",
+      "p1_cavity_def_1mm_mm": 0.548,
+      "p2_cage_g": 27.13,
+      "p2_cradle_g": 8.14,
+      "p2_assy_g": 35.27,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 164.41,
+          "plateau_n": 67.35
+        },
+        "edge": {
+          "k_n_per_mm": 282.06,
+          "plateau_n": 77.7
+        },
+        "corner": {
+          "k_n_per_mm": 143.93,
+          "plateau_n": 63.97
+        },
+        "effective_crush_stroke_mm": 44.61,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 6.0,
+      "p2_90pct_ft": 6.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 6.0,
+      "p2_mc_p10_ft": 4.0,
+      "score_assy_worst100_ft_g": 0.1701,
+      "score_assy_90pct_ft_g": 0.1701,
+      "score_with_50g_egg_90pct_ft_g": 0.0704,
+      "opencourant_verification": {},
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-08-COSIN-PLA_PLUS",
+      "architecture": "cosine_crumple",
+      "material_id": "PLA_PLUS",
+      "process": "FDM/FFF",
+      "params": {
+        "d_vert_mm": 4.029,
+        "d_sec_mm": 3.625,
+        "hollow_ratio": 0.374,
+        "p2_d_out_mm": 1.879,
+        "p2_d_in_mm": 2.152,
+        "p2_r_out_mm": 97.5,
+        "p2_r_cradle_mm": 57.23,
+        "bow_amp_mm": 1.37,
+        "tpu_plateau_n": 26.57
+      },
+      "min_feature_mm": 1.261,
+      "p1_cad_mass_g": 56.88,
+      "p1_slicer_mass_g": 52.08,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 15.34,
+      "p1_cap_kgf": 805.6,
+      "p1_sustained_15s_creep_kgf": 684.7,
+      "p1_specific_kgf_g": 14.16,
+      "p1_cap_source": "CalculiX_Linear_P99",
+      "p1_cavity_def_1mm_mm": 0.0,
+      "p2_cage_g": 25.6,
+      "p2_cradle_g": 8.21,
+      "p2_assy_g": 33.81,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 374.62,
+          "plateau_n": 95.43
+        },
+        "edge": {
+          "k_n_per_mm": 584.61,
+          "plateau_n": 74.57
+        },
+        "corner": {
+          "k_n_per_mm": 561.1,
+          "plateau_n": 104.28
+        },
+        "effective_crush_stroke_mm": 22.54,
+        "ductility_factor": 0.87
+      },
+      "p2_worst100_ft": 6.0,
+      "p2_90pct_ft": 6.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 6.0,
+      "p2_mc_p10_ft": 0.0,
+      "score_assy_worst100_ft_g": 0.1775,
+      "score_assy_90pct_ft_g": 0.1775,
+      "score_with_50g_egg_90pct_ft_g": 0.0716,
+      "opencourant_verification": {},
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-09-AEGIS-PC_ABS_FDM",
+      "architecture": "aegis_v2",
+      "material_id": "PC_ABS_FDM",
+      "process": "FDM/FFF",
+      "params": {
+        "d_vert_mm": 4.048,
+        "d_sec_mm": 3.596,
+        "hollow_ratio": 0.444,
+        "p2_d_out_mm": 2.37,
+        "p2_d_in_mm": 1.692,
+        "p2_r_out_mm": 110.79,
+        "p2_r_cradle_mm": 55.05,
+        "bow_amp_mm": 1.16,
+        "tpu_plateau_n": 26.76
+      },
+      "min_feature_mm": 1.125,
+      "p1_cad_mass_g": 88.8,
+      "p1_slicer_mass_g": 86.65,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 16.06,
+      "p1_cap_kgf": 1206.5,
+      "p1_sustained_15s_creep_kgf": 1025.5,
+      "p1_specific_kgf_g": 13.59,
+      "p1_cap_source": "CalculiX_Linear_P99",
+      "p1_cavity_def_1mm_mm": 0.536,
+      "p2_cage_g": 36.37,
+      "p2_cradle_g": 8.18,
+      "p2_assy_g": 44.55,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 359.96,
+          "plateau_n": 207.49
+        },
+        "edge": {
+          "k_n_per_mm": 497.05,
+          "plateau_n": 244.07
+        },
+        "corner": {
+          "k_n_per_mm": 281.94,
+          "plateau_n": 196.24
+        },
+        "effective_crush_stroke_mm": 39.58,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 6.0,
+      "p2_90pct_ft": 6.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 4.0,
+      "p2_mc_p10_ft": 0.0,
+      "score_assy_worst100_ft_g": 0.1347,
+      "score_assy_90pct_ft_g": 0.1347,
+      "score_with_50g_egg_90pct_ft_g": 0.0635,
+      "opencourant_verification": {},
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-10-AEGIS-CF_PA",
+      "architecture": "aegis_v2",
+      "material_id": "CF_PA",
+      "process": "FDM/FFF",
+      "params": {
+        "d_vert_mm": 4.445,
+        "d_sec_mm": 3.348,
+        "hollow_ratio": 0.391,
+        "p2_d_out_mm": 2.17,
+        "p2_d_in_mm": 1.547,
+        "p2_r_out_mm": 114.73,
+        "p2_r_cradle_mm": 55.31,
+        "bow_amp_mm": 1.56,
+        "tpu_plateau_n": 25.09
+      },
+      "min_feature_mm": 1.354,
+      "p1_cad_mass_g": 87.17,
+      "p1_slicer_mass_g": 80.99,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 15.82,
+      "p1_cap_kgf": 1515.7,
+      "p1_sustained_15s_creep_kgf": 1288.4,
+      "p1_specific_kgf_g": 17.39,
+      "p1_cap_source": "CalculiX_Linear_P99",
+      "p1_cavity_def_1mm_mm": 0.5505,
+      "p2_cage_g": 32.63,
+      "p2_cradle_g": 8.18,
+      "p2_assy_g": 40.82,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 493.43,
+          "plateau_n": 205.4
+        },
+        "edge": {
+          "k_n_per_mm": 647.45,
+          "plateau_n": 209.08
+        },
+        "corner": {
+          "k_n_per_mm": 384.58,
+          "plateau_n": 204.19
+        },
+        "effective_crush_stroke_mm": 27.78,
+        "ductility_factor": 0.75
+      },
+      "p2_worst100_ft": 6.0,
+      "p2_90pct_ft": 6.0,
+      "p2_repeated_1cage_ft": 6.0,
+      "p2_mc_median_ft": 4.0,
+      "p2_mc_p10_ft": 0.0,
+      "score_assy_worst100_ft_g": 0.147,
+      "score_assy_90pct_ft_g": 0.147,
+      "score_with_50g_egg_90pct_ft_g": 0.0661,
+      "opencourant_verification": {},
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    },
+    {
+      "design_id": "P4-TOPO-DUAL-PA11",
+      "architecture": "topo_dual",
+      "material_id": "PA11_SLS",
+      "process": "SLS",
+      "min_feature_mm": 1.45,
+      "p1_cad_mass_g": 97.85,
+      "p1_slicer_mass_g": 97.85,
+      "p1_all_checks": true,
+      "p1_overhang_pct": 22.08,
+      "p1_cap_kgf": 650.5,
+      "p1_sustained_15s_creep_kgf": 552.9,
+      "p1_specific_kgf_g": 6.65,
+      "p1_cap_source": "CalculiX_Linear_P99",
+      "p1_cavity_def_1mm_mm": 0.0,
+      "p2_cage_g": 14.42,
+      "p2_cradle_g": 6.97,
+      "p2_assy_g": 21.39,
+      "p2_comps": 1,
+      "p2_crush_law": {
+        "face": {
+          "k_n_per_mm": 209.91,
+          "plateau_n": 22.68
+        },
+        "edge": {
+          "k_n_per_mm": 174.37,
+          "plateau_n": 18.96
+        },
+        "corner": {
+          "k_n_per_mm": 192.48,
+          "plateau_n": 19.19
+        },
+        "effective_crush_stroke_mm": 45.05,
+        "ductility_factor": 1.0
+      },
+      "p2_worst100_ft": 4.0,
+      "p2_90pct_ft": 4.0,
+      "p2_repeated_1cage_ft": 4.0,
+      "p2_mc_median_ft": 4.0,
+      "p2_mc_p10_ft": 0.0,
+      "score_assy_worst100_ft_g": 0.187,
+      "score_assy_90pct_ft_g": 0.187,
+      "score_with_50g_egg_90pct_ft_g": 0.056,
+      "opencourant_verification": {},
+      "physical_validation_status": "Pending physical 3D print & drop test"
+    }
+  ]
+}

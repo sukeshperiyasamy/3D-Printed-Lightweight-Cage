@@ -52,5 +52,11 @@ C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/task7_rank_candidate
 - `research/` - Prior-art matrix (`9` entries), `50`-paper literature corpus (`44` full texts in `research/papers/`), `references.bib`, benchmark tables, and `research/SIMULATION_VALIDATION_PLAN.md`
 - `scripts/validate_published_benchmarks.py` -> `simulations/validation/published_benchmark_validation.json` & `outputs/plots/published_benchmark_validation.png`
 - `scripts/run_aegis_architecture_and_process_study.py` -> evaluates `CTRL-OCTET-UNIF` control, 8 architectures (`hollow_strut`, `geodesic`, `hybrid_truss_shell`, etc.), and `AEGIS` across `PA12_MJF`, `PA12_SLS`, `PLA_PLUS`, `PETG`, `CF_PA`, `TPU_95A` (`optimization/aegis_study_summary.json`)
-- `docs/AEGIS_RESEARCH_AND_DESIGN_REPORT.md` - Complete Phase 3 synthesis & engineering trade-off report
-- `tests/test_aegis_architectures.py` - CAD + Beam FEA + Prototype 2 + deliverable regression checks
+- `docs/AEGIS_RESEARCH_AND_DESIGN_REPORT.md` - Prior-art, benchmark & AEGIS synthesis report
+- `docs/SIMULATION_AUDIT.md` - 17-point forensic CalculiX & analytical audit of `PARETO-100G-FCC`
+- `docs/MATERIAL_CALIBRATION_PLAN.md` - Coupons C1-C6 calibration protocol prior to final prints
+- `docs/PHYSICAL_TEST_PLAN.md` - Stage 1 UTM/15s-hold & Stage 2 concrete drop tower SOPs
+- `docs/PROTOTYPE_MANUFACTURING_GUIDE.md` - Complete STL/STEP/3MF build parameters for all 13 parts (`outputs/manufacturing_packages/`)
+- `docs/PHASE3_REPORT.md` - Master Phase 3 Mission Rank #1 report (`COMMON_ARCHITECTURE_RANKING.csv`, `IMPACT_OPTIMIZATION_RESULTS.csv`)
+- `simulations/eggshell_model.py`, `cad/cushion_specimens.py`, `simulations/impact/explicit_audit.py` - Mechanistic Weibull egg model, 4 TPU cushions (`serpentine`, `gyroid`, `honeycomb`, `tensegrity`), and OpenCourant `/FUNCT/1` multi-height explicit sweep engine
+- `tests/test_aegis_architectures.py` & `tests/test_phase3_rank1.py` - Automated unit and deliverable verification tests

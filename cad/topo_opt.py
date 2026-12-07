@@ -292,3 +292,303 @@ def build_topo_opt_solids(
 
     meta["threshold_used"] = round(thresh, 4)
     return body, plug, sdf, meta
+
+
+def run_dual_stage_overhang_simp(
+    cfg: dict[str, Any],
+    vol_frac_target: float = 0.082,
+    nx: int = 14,
+    ny: int = 14,
+    nz: int = 28,
+    n_iters: int = 18,
+    penal: float = 3.0,
+    beta_schedule: tuple[float, ...] = (1.5, 3.0, 5.0),
+) -> tuple[np.ndarray, dict[str, Any]]:
+    """Overhang-aware Heaviside-projected multi-load 3D SIMP topology optimization (70-100 g target)."""
+    t0 = time.perf_counter()
+    hx, hy, Lz = 50.0, 50.0, 100.0
+    dx = hx / nx
+    Ke0 = _hex8_stiffness_matrix(E=1.0, nu=0.35, dx=dx)
+
+    xc = (np.arange(nx) + 0.5) * (hx / nx)
+    yc = (np.arange(ny) + 0.5) * (hy / ny)
+    zc = (np.arange(nz) + 0.5) * (Lz / nz)
+    XC, YC, ZC = np.meshgrid(xc, yc, zc, indexing="ij")
+
+    cav = cfg["egg_cavity"]
+    cx, cy, cz = [float(v) for v in cav["center_mm"]]
+    r_cav = 0.5 * float(cav["sphere_diameter_mm"]) + 0.6
+    r_open = 0.5 * float(cfg.get("egg_insertion_opening", {}).get("opening_diameter_mm", 51.0)) + 0.6
+
+    r_sph = np.sqrt((XC - cx) ** 2 + (YC - cy) ** 2 + (ZC - cz) ** 2)
+    r_xy = np.hypot(XC - cx, YC - cy)
+    passive_void = (r_sph < r_cav) | ((ZC >= cz) & (r_xy < r_open))
+    passive_solid = ((ZC <= 2.8) & (r_xy >= 19.0)) | ((ZC >= 97.2) & (r_xy >= r_open))
+    design_mask = (~passive_void) & (~passive_solid)
+
+    n_elems = nx * ny * nz
+    n_nodes = (nx + 1) * (ny + 1) * (nz + 1)
+    n_dof = 3 * n_nodes
+
+    def nid(ix, iy, iz):
+        return ix * ((ny + 1) * (nz + 1)) + iy * (nz + 1) + iz
+
+    ii, jj, kk = np.meshgrid(np.arange(nx), np.arange(ny), np.arange(nz), indexing="ij")
+    ii, jj, kk = ii.ravel(), jj.ravel(), kk.ravel()
+    elem_nodes = np.stack(
+        [
+            nid(ii, jj, kk), nid(ii + 1, jj, kk), nid(ii + 1, jj + 1, kk), nid(ii, jj + 1, kk),
+            nid(ii, jj, kk + 1), nid(ii + 1, jj, kk + 1), nid(ii + 1, jj + 1, kk + 1), nid(ii, jj + 1, kk + 1),
+        ],
+        axis=1,
+    )
+    edof = np.empty((n_elems, 24), dtype=np.int64)
+    for a in range(8):
+        edof[:, 3 * a] = 3 * elem_nodes[:, a]
+        edof[:, 3 * a + 1] = 3 * elem_nodes[:, a] + 1
+        edof[:, 3 * a + 2] = 3 * elem_nodes[:, a] + 2
+    iK = np.repeat(edof, 24, axis=1).ravel()
+    jK = np.tile(edof, (1, 24)).ravel()
+
+    nix, niy, niz = np.meshgrid(np.arange(nx + 1), np.arange(ny + 1), np.arange(nz + 1), indexing="ij")
+    nix, niy, niz = nix.ravel(), niy.ravel(), niz.ravel()
+    nx_c = nix * (hx / nx)
+    ny_c = niy * (hy / ny)
+    nz_c = niz * (Lz / nz)
+
+    sym_x = np.where(nix == nx)[0]
+    sym_y = np.where(niy == ny)[0]
+    bot = np.where(niz == 0)[0]
+    top_ring = np.where((niz == nz) & (np.hypot(nx_c - cx, ny_c - cy) >= r_open))[0]
+    fixed = np.unique(np.concatenate([3 * sym_x, 3 * sym_y + 1, 3 * bot + 2]))
+    free = np.where(~np.isin(np.arange(n_dof), fixed))[0]
+
+    F1 = np.zeros(n_dof, dtype=np.float64)
+    F1[3 * top_ring + 2] = -1.0 / max(1, len(top_ring))
+    F2 = np.zeros(n_dof, dtype=np.float64)
+    mid_outer = np.where((np.abs(nz_c - 50.0) <= 3.0) & (nx_c <= 3.5))[0]
+    if len(mid_outer) > 0:
+        F2[3 * mid_outer] = 0.28 / len(mid_outer)
+    # Load case 3: platen corner torsional shear stabilizes off-axis impacts & diagonal ribs
+    F3 = np.zeros(n_dof, dtype=np.float64)
+    corner_mid = np.where((np.abs(nz_c - 50.0) <= 4.0) & (nx_c <= 5.0) & (ny_c <= 5.0))[0]
+    if len(corner_mid) > 0:
+        F3[3 * corner_mid] = 0.18 / len(corner_mid)
+        F3[3 * corner_mid + 1] = 0.18 / len(corner_mid)
+
+    rho = np.full((nx, ny, nz), vol_frac_target, dtype=np.float64)
+    rho[passive_void] = 1e-3
+    rho[passive_solid] = 1.0
+    Emin = 1e-4
+    ke_flat = Ke0.ravel()
+    comp_history = []
+    iters_per_stage = max(6, n_iters // len(beta_schedule))
+
+    for beta in beta_schedule:
+        for _it in range(iters_per_stage):
+            # Heaviside smooth binary projection
+            rho_p = (math.tanh(0.5 * beta) + np.tanh(beta * (rho - 0.5))) / (2.0 * math.tanh(0.5 * beta))
+            # Stricter self-supporting downward overhang regularizer (penalizes unsupported flat roofs)
+            sup = np.ones_like(rho_p)
+            sup[:, :, 1:] = ndimage.maximum_filter(rho_p[:, :, :-1], size=(3, 3, 1))
+            rho_print = np.minimum(rho_p, 0.12 + 0.88 * sup)
+            rho_print[passive_void] = 1e-3
+            rho_print[passive_solid] = 1.0
+
+            rho_flat = rho_print.ravel()
+            E_elem = Emin + (rho_flat**penal) * (1.0 - Emin)
+            sK = (E_elem[:, None] * ke_flat[None, :]).ravel()
+            K = sparse.coo_matrix((sK, (iK, jK)), shape=(n_dof, n_dof)).tocsc()
+            lu = sparse.linalg.splu(K[free, :][:, free])
+            rhs = np.column_stack([F1[free], F2[free], F3[free]])
+            U_mat = lu.solve(rhs)
+
+            ce_sum = np.zeros(n_elems, dtype=np.float64)
+            for col_i, w_i in enumerate((0.76, 0.14, 0.10)):
+                U = np.zeros(n_dof, dtype=np.float64)
+                U[free] = U_mat[:, col_i]
+                Ue = U[edof]
+                ce_sum += w_i * np.sum((Ue @ Ke0) * Ue, axis=1)
+
+            comp_history.append(round(float(np.sum(E_elem * ce_sum)), 4))
+            dc = (-penal * (rho_flat ** (penal - 1.0)) * (1.0 - Emin) * ce_sum).reshape((nx, ny, nz))
+            dc_filt = ndimage.gaussian_filter(dc * rho, sigma=0.95) / np.maximum(1e-4, rho)
+            dc_filt[passive_void] = 0.0
+            dc_filt[passive_solid] = 0.0
+
+            l1, l2, move = 0.0, 1e6, 0.14
+            for _ in range(32):
+                lmid = 0.5 * (l1 + l2)
+                rho_new = rho.copy()
+                cand = np.clip(rho * np.sqrt(np.maximum(1e-12, -dc_filt / lmid)), 1e-3, 1.0)
+                rho_new[design_mask] = np.clip(cand[design_mask], np.maximum(1e-3, rho[design_mask] - move), np.minimum(1.0, rho[design_mask] + move))
+                rho_new[passive_void] = 1e-3
+                rho_new[passive_solid] = 1.0
+                if float(np.mean(rho_new)) > vol_frac_target:
+                    l1 = lmid
+                else:
+                    l2 = lmid
+            rho = rho_new
+
+    rho_x = np.concatenate([rho, rho[::-1, :, :]], axis=0)
+    rho_full = np.concatenate([rho_x, rho_x[:, ::-1, :]], axis=1)
+    meta = {
+        "grid": [2 * nx, 2 * ny, nz],
+        "final_vol_frac": round(float(np.mean(rho_full)), 4),
+        "compliance_history": comp_history,
+        "opt_time_s": round(time.perf_counter() - t0, 2),
+    }
+    return rho_full, meta
+
+
+def build_topo_dual_solids(
+    cfg: dict[str, Any],
+    vol_frac_target: float = 0.082,
+    out_grid_n: int = 91,
+    rho_full: np.ndarray | None = None,
+) -> tuple[manifold3d.Manifold, manifold3d.Manifold | None, np.ndarray, dict[str, Any]]:
+    """Build Prototype 1 overhang-aware SIMP dual-stage topology-optimized cube + plug."""
+    if rho_full is None:
+        rho_full, meta = run_dual_stage_overhang_simp(cfg, vol_frac_target=vol_frac_target)
+    else:
+        meta = {"grid": list(rho_full.shape), "reused_rho": True}
+    zoom_f = (out_grid_n / rho_full.shape[0], out_grid_n / rho_full.shape[1], out_grid_n / rho_full.shape[2])
+    rho_hi = ndimage.gaussian_filter(ndimage.zoom(rho_full, zoom_f, order=1), sigma=0.72)
+    thresh = float(np.clip(np.quantile(rho_hi, 1.0 - min(0.95, vol_frac_target * 1.08)), 0.25, 0.60))
+    sdf = rho_hi - thresh
+
+    occ = sdf >= 0.0
+    labeled, n_comp = ndimage.label(occ)
+    if n_comp > 1:
+        sizes = np.bincount(labeled.ravel()); sizes[0] = 0
+        sdf = np.where(labeled == int(np.argmax(sizes)), sdf, -0.2)
+
+    sdf_c = sdf.copy()
+    sdf_c[0, :, :] = -0.2; sdf_c[-1, :, :] = -0.2
+    sdf_c[:, 0, :] = -0.2; sdf_c[:, -1, :] = -0.2
+    sdf_c[:, :, 0] = -0.2; sdf_c[:, :, -1] = -0.2
+
+    sp = 100.0 / (out_grid_n - 1)
+    grid = pv.ImageData(dimensions=(out_grid_n, out_grid_n, out_grid_n), spacing=(sp, sp, sp), origin=(0.0, 0.0, 0.0))
+    grid.point_data["sdf"] = sdf_c.ravel(order="F")
+    surf = grid.contour([0.0], scalars="sdf").triangulate()
+    tm = trimesh.Trimesh(vertices=np.asarray(surf.points, dtype=np.float64), faces=np.asarray(surf.faces, dtype=np.int64).reshape(-1, 4)[:, 1:4], process=True)
+    tm.fix_normals()
+    m_core = manifold3d.Manifold(manifold3d.Mesh(vert_properties=np.asarray(tm.vertices, dtype=np.float32), tri_verts=np.asarray(tm.faces, dtype=np.uint32)))
+
+    plate_parts, plug = build_bearing_plates_and_plug(cfg)
+    body = manifold3d.Manifold.batch_boolean([m_core] + plate_parts, manifold3d.OpType.Add)
+    body = body ^ manifold3d.Manifold.cube([100.0, 100.0, 100.0], center=False)
+
+    cav = cfg["egg_cavity"]
+    cx, cy, cz = [float(v) for v in cav["center_mm"]]
+    void = manifold3d.Manifold.sphere(0.5 * float(cav["sphere_diameter_mm"]), 48).translate([cx, cy, cz])
+    opening = cfg.get("egg_insertion_opening", {})
+    if opening.get("mode") == "top_access_shaft":
+        r_open = 0.5 * float(opening.get("opening_diameter_mm", 51.0))
+        void = void + manifold3d.Manifold.cylinder(102.0 - cz, r_open, r_open, 48, center=False).translate([cx, cy, cz])
+    body = body - void
+    comps = body.decompose()
+    if len(comps) > 1:
+        comps.sort(key=lambda m: m.volume(), reverse=True)
+        body = comps[0]
+    meta["threshold_used"] = round(thresh, 4)
+    return body, plug, sdf, meta
+
+
+def build_topo_dual_p2_shell(
+    rho_full: np.ndarray,
+    cfg: dict[str, Any],
+) -> tuple[manifold3d.Manifold, manifold3d.Manifold, Any, dict[str, Any]]:
+    """Project P1 SIMP arch density field onto a sparse lightweight (~24-36 g) spherical P2 truss graph."""
+    from cad.generative_architectures import _canonical_edge_merge, build_ultralight_serpentine_cradle
+    from cad.topology_graphs import _strut_manifold, build_geodesic_icosahedral_freq2
+
+    outer_d = float(cfg.get("cage_outer_size_mm", 216.0))
+    half = 0.5 * outer_d
+    center = np.array([half, half, half], dtype=np.float64)
+    r_cradle = float(cfg.get("p2_inner_cradle_outer_r_mm", 55.0))
+    r_outer = float(cfg.get("p2_outer_truncation_r_mm", 0.50 * outer_d))
+
+    pts_out, ed_out = build_geodesic_icosahedral_freq2(center, r_outer)
+    phi = (1.0 + math.sqrt(5.0)) / 2.0
+    ico = np.array([
+        [-1, phi, 0], [1, phi, 0], [-1, -phi, 0], [1, -phi, 0],
+        [0, -1, phi], [0, 1, phi], [0, -1, -phi], [0, 1, -phi],
+        [phi, 0, -1], [phi, 0, 1], [-phi, 0, -1], [-phi, 0, 1],
+    ], dtype=np.float64)
+    ico /= np.linalg.norm(ico, axis=1, keepdims=True)
+
+    # Sample P1 SIMP density ridge field along unit radial direction -> size each P2 strut proportionally!
+    def _sample_simp_rho(pt: np.ndarray) -> float:
+        dvec = pt - center
+        rn = max(1e-6, float(np.linalg.norm(dvec)))
+        rx = np.clip((50.0 + 40.0 * dvec[0] / rn) / 100.0 * (rho_full.shape[0] - 1), 0.0, rho_full.shape[0] - 1)
+        ry = np.clip((50.0 + 40.0 * dvec[1] / rn) / 100.0 * (rho_full.shape[1] - 1), 0.0, rho_full.shape[1] - 1)
+        rz = np.clip((50.0 + 40.0 * dvec[2] / rn) / 100.0 * (rho_full.shape[2] - 1), 0.0, rho_full.shape[2] - 1)
+        return float(ndimage.map_coordinates(rho_full, [[rx], [ry], [rz]], order=1, mode="nearest")[0])
+
+    nodes: list[np.ndarray] = []
+    edges: list[tuple[int, int, float, float]] = []
+    out_ids = []
+    for p in pts_out:
+        nodes.append(p)
+        out_ids.append(len(nodes) - 1)
+    for u, v in ed_out:
+        mid = 0.5 * (pts_out[u] + pts_out[v])
+        w_rho = np.clip(_sample_simp_rho(mid), 0.0, 1.0)
+        d_e = 1.45 + 0.65 * w_rho  # high-SIMP load paths get thicker arch ribs!
+        edges.append((out_ids[u], out_ids[v], 0.5 * d_e, 0.0))
+
+    in_ids = []
+    for dvec in ico:
+        nodes.append(center + r_cradle * dvec)
+        in_ids.append(len(nodes) - 1)
+    for i in range(12):
+        for j in range(i + 1, 12):
+            if float(np.dot(ico[i], ico[j])) > 0.40:
+                edges.append((in_ids[i], in_ids[j], 0.92, 0.0))
+
+    pts_out_arr = np.asarray(pts_out)
+    for idx_i, dvec in enumerate(ico):
+        target = center + r_outer * dvec
+        nn = np.argsort(np.sum((pts_out_arr - target[None, :]) ** 2, axis=1))[:3]
+        for k_out in nn:
+            p0 = nodes[in_ids[idx_i]]
+            p1 = nodes[out_ids[int(k_out)]]
+            w_rho = np.clip(_sample_simp_rho(0.5 * (p0 + p1)), 0.0, 1.0)
+            d_sp = 1.38 + 0.52 * w_rho
+            edges.append((in_ids[idx_i], out_ids[int(k_out)], 0.5 * d_sp, 0.0))
+
+    graph = _canonical_edge_merge(nodes, edges, merge_tol_mm=0.55)
+    parts = [_strut_manifold(graph.nodes[u], graph.nodes[v], float(ro), segments=8) for (u, v), ro in zip(graph.edges, graph.radii)]
+    node_r = np.zeros(len(graph.nodes), dtype=np.float64)
+    for (u, v), ro in zip(graph.edges, graph.radii):
+        node_r[u] = max(node_r[u], float(ro))
+        node_r[v] = max(node_r[v], float(ro))
+    sph_u = manifold3d.Manifold.sphere(1.0, 8)
+    for pt, nr in zip(graph.nodes, node_r * 1.15):
+        if nr > 0.1:
+            parts.append(sph_u.scale([float(nr), float(nr), float(nr)]).translate(pt.tolist()))
+
+    cage = manifold3d.Manifold.batch_boolean(parts, manifold3d.OpType.Add)
+    cage = cage - manifold3d.Manifold.sphere(r_cradle - 0.5, 36).translate(center.tolist())
+    comps = cage.decompose()
+    if len(comps) > 1:
+        comps.sort(key=lambda m: m.volume(), reverse=True)
+        cage = comps[0]
+
+    tpu_cradle = build_ultralight_serpentine_cradle(
+        center=center,
+        r_cradle=r_cradle,
+        d_arm_mm=float(cfg.get("cradle_arm_d_mm", 1.45)),
+        wall_mm=float(cfg.get("cradle_wall_mm", 1.55)),
+    )
+    stats = {
+        "outer_envelope_mm": outer_d,
+        "cage_volume_mm3": round(float(cage.volume()), 1),
+        "tpu_cradle_volume_mm3": round(float(tpu_cradle.volume()), 1),
+        "n_struts": int(len(graph.edges)),
+        "effective_crush_stroke_mm": round(r_outer - r_cradle, 1),
+    }
+    return cage, tpu_cradle, graph, stats

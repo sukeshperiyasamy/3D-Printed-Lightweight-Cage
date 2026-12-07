@@ -48,6 +48,16 @@ simulations/impact/aegis_opencourant/
 simulations/compression/aegis_nonlinear/
 simulations/validation/work/
 outputs/stl/aegis_p*/
+outputs/stl/phase4_*/
+outputs/manufacturing_packages/**/*.stl
+outputs/manufacturing_packages/**/*.step
+outputs/manufacturing_packages/**/*.3mf
+simulations/compression/audit_fcc/
+!simulations/compression/audit_fcc/fcc_audit_results.json
+simulations/impact/phase3_rank1_oc/
+simulations/impact/p4_cal/
+simulations/impact/phase4_oc/
+simulations/impact/_smoke*/
 research/papers/*.pdf
 research/papers/*.xml
 

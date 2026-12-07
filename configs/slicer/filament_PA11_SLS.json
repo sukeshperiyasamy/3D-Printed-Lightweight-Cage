@@ -1,0 +1,35 @@
+{
+  "type": "filament",
+  "name": "ICAMC_PA11_SLS",
+  "from": "system",
+  "filament_type": [
+    "PLA"
+  ],
+  "filament_density": [
+    "1.03"
+  ],
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_flow_ratio": [
+    "0.98"
+  ],
+  "nozzle_temperature": [
+    "215"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "215"
+  ],
+  "hot_plate_temp": [
+    "60"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "60"
+  ],
+  "fan_max_speed": [
+    "20"
+  ],
+  "fan_min_speed": [
+    "20"
+  ]
+}

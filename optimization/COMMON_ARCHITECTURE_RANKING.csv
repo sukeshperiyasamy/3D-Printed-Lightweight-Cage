@@ -1,0 +1,9 @@
+arch_family,p1_id,p1_material,p1_mass_g,p1_raw_peak_N,p1_audited_15s_N,p1_audited_kgf_per_g,p2_outer_mm,p2_cushion,p2_cage_mass_g,p2_cradle_mass_g,p2_total_mass_g,p2_oc_verified_all_orient_ft,p2_oc_best_orient_ft,p2_ft_per_g_cage,p2_ft_per_g_with_egg,p2_drop2_mc_survival_pct,mfg_access_factor,combined_rank_score,is_control
+BCCZ,PARETO-150G-BCCZ,PLA_STD,126.28,25391.2,14219.1,11.482,214.0,serpentine,25.23,8.69,33.92,6.0,12.0,0.1769,0.0715,99.41,1.0,0.8051,False
+TOPO_DUAL,P4-TOPO-DUAL-PA11,PA11_SLS,97.85,6379.2,5103.4,5.318,216.0,serpentine,19.47,7.4,26.87,8.0,10.0,0.2978,0.1041,99.61,0.94,0.7685,False
+AEGIS_V2,P4-AEGIS-ASA-80G,ASA_FDM,76.83,9324.2,6713.4,8.91,248.0,gyroid,22.66,17.33,39.99,4.0,8.0,0.1,0.0444,99.98,1.0,0.5871,False
+HELICAL_VORTEX,P4-HELICAL-ASA-92G,ASA_FDM,91.5,7698.2,5542.7,6.177,228.0,serpentine,35.41,8.69,44.1,4.0,8.0,0.0907,0.0425,99.79,1.0,0.4721,False
+FCC,PARETO-100G-FCC,PLA_STD,97.69,20217.8,9704.5,10.13,208.0,serpentine,27.74,8.69,36.43,0.0,0.0,0.0,0.0,0.0,1.0,0.4705,False
+OCTET_GRADED,PARETO-150G-OCTET,PLA_STD,136.0,12200.0,6710.0,5.031,200.0,serpentine,41.28,8.69,49.97,4.0,10.0,0.08,0.04,99.66,1.0,0.413,False
+COSINE_CRUMPLE,P4-COSINE-PA11-88G,PA11_SLS,88.2,8041.5,6111.5,7.066,196.0,serpentine,55.56,7.4,62.96,0.0,0.0,0.0,0.0,0.0,0.94,0.3525,False
+OCT-BASE-001,OCT-BASE-001,PLA_STD,125.16,4200.0,2604.0,2.122,148.0,honeycomb,32.64,12.13,44.77,0.0,4.0,0.0,0.0,0.0,1.0,0.1776,True
