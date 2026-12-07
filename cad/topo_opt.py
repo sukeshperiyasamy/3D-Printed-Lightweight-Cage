@@ -528,6 +528,10 @@ def build_topo_dual_p2_shell(
         rz = np.clip((50.0 + 40.0 * dvec[2] / rn) / 100.0 * (rho_full.shape[2] - 1), 0.0, rho_full.shape[2] - 1)
         return float(ndimage.map_coordinates(rho_full, [[rx], [ry], [rz]], order=1, mode="nearest")[0])
 
+    d_scale = float(cfg.get("p2_d_outer_mm", 1.45)) / 1.45
+    d_in_s = float(cfg.get("p2_d_inner_mm", 1.84)) / 1.84
+    p2_hollow = float(cfg.get("p2_hollow_ratio", 0.0))
+
     nodes: list[np.ndarray] = []
     edges: list[tuple[int, int, float, float]] = []
     out_ids = []
@@ -537,8 +541,10 @@ def build_topo_dual_p2_shell(
     for u, v in ed_out:
         mid = 0.5 * (pts_out[u] + pts_out[v])
         w_rho = np.clip(_sample_simp_rho(mid), 0.0, 1.0)
-        d_e = 1.45 + 0.65 * w_rho  # high-SIMP load paths get thicker arch ribs!
-        edges.append((out_ids[u], out_ids[v], 0.5 * d_e, 0.0))
+        d_e = (1.45 + 0.65 * w_rho) * d_scale
+        ro = 0.5 * d_e
+        ri = max(0.0, min(ro - 0.52, p2_hollow * ro)) if (p2_hollow > 0.1 and ro >= 0.90) else 0.0
+        edges.append((out_ids[u], out_ids[v], ro, ri))
 
     in_ids = []
     for dvec in ico:
@@ -547,7 +553,9 @@ def build_topo_dual_p2_shell(
     for i in range(12):
         for j in range(i + 1, 12):
             if float(np.dot(ico[i], ico[j])) > 0.40:
-                edges.append((in_ids[i], in_ids[j], 0.92, 0.0))
+                ro_in = 0.92 * d_in_s
+                ri_in = max(0.0, min(ro_in - 0.52, p2_hollow * ro_in)) if (p2_hollow > 0.1 and ro_in >= 0.90) else 0.0
+                edges.append((in_ids[i], in_ids[j], ro_in, ri_in))
 
     pts_out_arr = np.asarray(pts_out)
     for idx_i, dvec in enumerate(ico):
@@ -557,22 +565,37 @@ def build_topo_dual_p2_shell(
             p0 = nodes[in_ids[idx_i]]
             p1 = nodes[out_ids[int(k_out)]]
             w_rho = np.clip(_sample_simp_rho(0.5 * (p0 + p1)), 0.0, 1.0)
-            d_sp = 1.38 + 0.52 * w_rho
-            edges.append((in_ids[idx_i], out_ids[int(k_out)], 0.5 * d_sp, 0.0))
+            d_sp = (1.38 + 0.52 * w_rho) * d_scale
+            ro_sp = 0.5 * d_sp
+            ri_sp = max(0.0, min(ro_sp - 0.52, p2_hollow * ro_sp)) if (p2_hollow > 0.1 and ro_sp >= 0.90) else 0.0
+            edges.append((in_ids[idx_i], out_ids[int(k_out)], ro_sp, ri_sp))
 
     graph = _canonical_edge_merge(nodes, edges, merge_tol_mm=0.55)
-    parts = [_strut_manifold(graph.nodes[u], graph.nodes[v], float(ro), segments=8) for (u, v), ro in zip(graph.edges, graph.radii)]
+    from cad.topology_graphs import _hollow_strut_manifold
+    parts = []
+    bore_cutters = []
+    ir = graph.inner_radii if graph.inner_radii is not None else np.zeros_like(graph.radii)
+    for (u, v), ro, ri in zip(graph.edges, graph.radii, ir):
+        if ri > 0.15:
+            om, bm = _hollow_strut_manifold(graph.nodes[u], graph.nodes[v], float(ro), float(ri), segments=12)
+            parts.append(om)
+            if bm is not None:
+                bore_cutters.append(bm)
+        else:
+            parts.append(_strut_manifold(graph.nodes[u], graph.nodes[v], float(ro), segments=12))
     node_r = np.zeros(len(graph.nodes), dtype=np.float64)
     for (u, v), ro in zip(graph.edges, graph.radii):
         node_r[u] = max(node_r[u], float(ro))
         node_r[v] = max(node_r[v], float(ro))
-    sph_u = manifold3d.Manifold.sphere(1.0, 8)
-    for pt, nr in zip(graph.nodes, node_r * 1.15):
+    sph_u = manifold3d.Manifold.sphere(1.0, 12)
+    for pt, nr in zip(graph.nodes, node_r * 1.02):
         if nr > 0.1:
             parts.append(sph_u.scale([float(nr), float(nr), float(nr)]).translate(pt.tolist()))
 
     cage = manifold3d.Manifold.batch_boolean(parts, manifold3d.OpType.Add)
-    cage = cage - manifold3d.Manifold.sphere(r_cradle - 0.5, 36).translate(center.tolist())
+    if bore_cutters:
+        cage = cage - manifold3d.Manifold.batch_boolean(bore_cutters, manifold3d.OpType.Add)
+    cage = cage - manifold3d.Manifold.sphere(r_cradle - 1.2, 36).translate(center.tolist())
     comps = cage.decompose()
     if len(comps) > 1:
         comps.sort(key=lambda m: m.volume(), reverse=True)

@@ -57,8 +57,12 @@ def simulate_analytical_single_and_repeated_drop(
     tpu_plateau_n: float = 29.0,
     bay_clearance_mm: float = 28.0,
     seed: int = 42,
+    fittings_mass_g: float = 0.0,
+    adhesive_mass_g: float = 0.0,
 ) -> dict[str, Any]:
     """Run coupled 2-DOF elastoplastic outer cage + compliant TPU inner cradle across orientations & cumulative drops."""
+    from optimization.official_scoring import compute_competition_metrics
+
     rng = np.random.default_rng(seed)
     rand_vecs = rng.normal(size=(n_random_orientations, 3))
     rand_vecs /= np.linalg.norm(rand_vecs, axis=1, keepdims=True)
@@ -69,10 +73,10 @@ def simulate_analytical_single_and_repeated_drop(
         ("corner_111", np.array([1.0, 1.0, 1.0]) / math.sqrt(3.0)),
     ] + [(f"rand_{i:02d}", v) for i, v in enumerate(rand_vecs)]
 
-    m_cage_kg = (cage_mass_g + 0.5 * cushion_mass_g) / 1000.0
+    m_cage_kg = (cage_mass_g + fittings_mass_g + adhesive_mass_g + 0.5 * cushion_mass_g) / 1000.0
     m_egg_kg = (egg_mass_g + 0.5 * cushion_mass_g) / 1000.0
     m_tot_kg = m_cage_kg + m_egg_kg
-    m_assy_only_g = cage_mass_g + cushion_mass_g
+    m_assy_only_g = cage_mass_g + cushion_mass_g + fittings_mass_g + adhesive_mass_g
 
     def _run_2dof(h_ft: float, k_cage_eff: float, f_plat_eff: float, avail_stroke_mm: float) -> dict[str, float]:
         v0 = -math.sqrt(2.0 * G_ACCEL * (h_ft * FT_TO_M))  # m/s
@@ -214,20 +218,43 @@ def simulate_analytical_single_and_repeated_drop(
         else:
             break
 
+    m_single = compute_competition_metrics(
+        outer_cage_mass_g=cage_mass_g,
+        cushion_mass_g=cushion_mass_g,
+        fittings_mass_g=fittings_mass_g,
+        adhesive_mass_g=adhesive_mass_g,
+        egg_mass_g=egg_mass_g,
+        survived_drop_height_ft=max_single_all_orient_ft,
+    )
+    m_rep = compute_competition_metrics(
+        outer_cage_mass_g=cage_mass_g,
+        cushion_mass_g=cushion_mass_g,
+        fittings_mass_g=fittings_mass_g,
+        adhesive_mass_g=adhesive_mass_g,
+        egg_mass_g=egg_mass_g,
+        survived_drop_height_ft=max_cum_ft,
+    )
     return {
         "cage_mass_g": round(cage_mass_g, 2),
         "cushion_mass_g": round(cushion_mass_g, 2),
+        "fittings_mass_g": m_single["fittings_mass_g"],
+        "adhesive_mass_g": m_single["adhesive_mass_g"],
         "egg_mass_g": egg_mass_g,
+        "protector_mass_g": m_single["protector_mass_g"],
+        "total_assembly_mass_g": m_single["total_assembly_mass_g"],
         "assy_mass_no_egg_g": round(m_assy_only_g, 2),
-        "assy_mass_with_egg_g": round(m_assy_only_g + egg_mass_g, 2),
+        "assy_mass_with_egg_g": m_single["total_assembly_mass_g"],
         "nominal_stroke_mm": nominal_stroke_mm,
         "max_single_drop_face_ft": max_face_ft,
         "max_single_drop_corner_ft": max_corner_ft,
         "max_single_drop_90pct_all_orient_ft": max_single_all_orient_ft,
         "max_repeated_progressive_drop_ft": max_cum_ft,
-        "p_score_cage_only_single": round(max_single_all_orient_ft / max(1.0, m_assy_only_g), 5),
-        "p_score_cage_only_repeated": round(max_cum_ft / max(1.0, m_assy_only_g), 5),
-        "p_score_incl_egg_repeated": round(max_cum_ft / max(1.0, m_assy_only_g + egg_mass_g), 5),
+        "official_competition_score": m_single["official_competition_score"],
+        "official_competition_score_single": m_single["official_competition_score"],
+        "official_competition_score_repeated": m_rep["official_competition_score"],
+        "cage_only_efficiency": m_single["cage_only_efficiency"],
+        "cage_only_efficiency_repeated": m_rep["cage_only_efficiency"],
+        "p_score_incl_egg_repeated": m_rep["official_competition_score"],
         "height_sweep": height_results,
         "repeated_cumulative_drops": cum_drops,
     }

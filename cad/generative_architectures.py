@@ -618,7 +618,7 @@ def build_generative_p2_cage(
         }
         return None, None, graph, stats
 
-    seg = int(cfg.get("p2_strut_segments", 8))
+    seg = int(cfg.get("p2_strut_segments", 12))
     parts: list[manifold3d.Manifold] = []
     bores: list[manifold3d.Manifold] = []
     drain_r = float(cfg.get("hollow_drain_port_r_mm", 0.70))
@@ -647,7 +647,7 @@ def build_generative_p2_cage(
         cage = cage - manifold3d.Manifold.batch_boolean(bores, manifold3d.OpType.Add)
 
     # Clear internal egg + TPU suspension bay and ensure single connected outer manifold
-    cage = cage - manifold3d.Manifold.sphere(r_cradle - 0.5, 36).translate(center.tolist())
+    cage = cage - manifold3d.Manifold.sphere(r_cradle - 1.2, 36).translate(center.tolist())
     comps = cage.decompose()
     if len(comps) > 1:
         comps.sort(key=lambda m: m.volume(), reverse=True)

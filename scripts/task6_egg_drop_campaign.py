@@ -208,10 +208,10 @@ def main() -> int:
         oc_f_g = oc_runs.get("face_8ft", {}).get("peak_egg_G_filtered", "N/A")
         oc_c_g = oc_runs.get("corner_8ft", {}).get("peak_egg_G_filtered", "N/A")
         print(
-            f"  {did:20s} | m_cage+tpu={rec['slicer_total_assy_no_egg_g']:5.1f}g | "
+            f"  {did:20s} | m_prot={rec['slicer_total_assy_no_egg_g']:5.1f}g | "
             f"AnaMax(90%Orient)={ana['max_single_drop_90pct_all_orient_ft']:4.0f}ft | "
             f"Repeated={ana['max_repeated_progressive_drop_ft']:4.0f}ft | "
-            f"P(noEgg)={ana['p_score_cage_only_repeated']:.4f} | OC 8ft Face={oc_f_g}G Corner={oc_c_g}G"
+            f"Official_P(inclEgg)={ana['official_competition_score_repeated']:.4f} | OC 8ft Face={oc_f_g}G Corner={oc_c_g}G"
         )
 
     out_json = PROJECT_ROOT / "simulations" / "impact" / "task6_impact_summary.json"
@@ -231,16 +231,16 @@ def main() -> int:
     ax1.legend(fontsize=8)
 
     dids = [r["design_id"].replace("P2-", "") for r in results]
-    p_sing = [r["analytical_impact"]["p_score_cage_only_single"] for r in results]
-    p_rep = [r["analytical_impact"]["p_score_cage_only_repeated"] for r in results]
+    p_sing = [r["analytical_impact"].get("official_competition_score_single", r["analytical_impact"].get("p_score_cage_only_single", 0.0)) for r in results]
+    p_rep = [r["analytical_impact"].get("official_competition_score_repeated", r["analytical_impact"].get("p_score_incl_egg_repeated", 0.0)) for r in results]
     x = np.arange(len(dids))
     w = 0.36
-    ax2.bar(x - w / 2, p_sing, w, color="#2A9D8F", label="Single Drop P-score (ft/g, cage+TPU)")
-    ax2.bar(x + w / 2, p_rep, w, color="#E76F51", label="Repeated Progressive P-score (ft/g)")
+    ax2.bar(x - w / 2, p_sing, w, color="#2A9D8F", label="Single Drop Official Score P (ft/g incl. 50g egg)")
+    ax2.bar(x + w / 2, p_rep, w, color="#E76F51", label="Repeated Progressive Official Score P (ft/g incl. egg)")
     ax2.set_xticks(x)
     ax2.set_xticklabels(dids, rotation=20, ha="right", fontsize=8)
-    ax2.set_ylabel("Competition P-score (ft / g)")
-    ax2.set_title("Prototype 2 Egg-Drop Competition Score Across Architectures")
+    ax2.set_ylabel("Official Competition P-score (ft / g Total Assembly)")
+    ax2.set_title("Prototype 2 Official Egg-Drop Competition Score Across Architectures")
     ax2.grid(True, axis="y", linestyle="--", alpha=0.4)
     ax2.legend(fontsize=8)
 

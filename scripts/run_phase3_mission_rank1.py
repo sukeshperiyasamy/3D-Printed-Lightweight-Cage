@@ -453,19 +453,21 @@ def main() -> int:
                 "p2_oc_best_orient_ft": sw["max_verified_best_orient_ft"],
                 "p2_ft_per_g_cage": sw["impact_efficiency_ft_per_g_cage"],
                 "p2_ft_per_g_with_egg": sw["impact_efficiency_ft_per_g_with_egg"],
+                "official_competition_score": sw["official_competition_score"],
+                "cage_only_efficiency_diagnostic": sw["cage_only_efficiency"],
                 "p2_drop2_mc_survival_pct": d2.get("mc_P_intact_pct", 0.0),
                 "mfg_access_factor": mfg_penalty,
                 "is_control": sp["arch_family"] == "OCT-BASE-001",
                 "p2_sweep": sw,
             }
             common_rows.append(row)
-            print(f"  [{sp['arch_family']:14s}] P1={row['p1_audited_kgf_per_g']:.2f} kgf/g | P2={row['p2_total_mass_g']:5.1f}g @ {row['p2_outer_mm']}mm -> {row['p2_oc_verified_all_orient_ft']:4.1f} ft ({row['p2_ft_per_g_cage']:.3f} ft/g)", flush=True)
+            print(f"  [{sp['arch_family']:14s}] P1={row['p1_audited_kgf_per_g']:.2f} kgf/g | P2={row['p2_total_mass_g']:5.1f}g @ {row['p2_outer_mm']}mm -> {row['p2_oc_verified_all_orient_ft']:4.1f} ft (Official_P={row['official_competition_score']:.4f} ft/g, cage_diag={row['p2_ft_per_g_cage']:.3f})", flush=True)
 
         max_p1_e = max(1e-6, max(r["p1_audited_kgf_per_g"] for r in common_rows))
-        max_p2_e = max(1e-6, max(r["p2_ft_per_g_cage"] for r in common_rows))
+        max_p2_e = max(1e-6, max(r["official_competition_score"] for r in common_rows))
         for r in common_rows:
             r["combined_rank_score"] = round(
-                0.42 * (r["p1_audited_kgf_per_g"] / max_p1_e) + 0.48 * (r["p2_ft_per_g_cage"] / max_p2_e) + 0.10 * r["mfg_access_factor"],
+                0.42 * (r["p1_audited_kgf_per_g"] / max_p1_e) + 0.48 * (r["official_competition_score"] / max_p2_e) + 0.10 * r["mfg_access_factor"],
                 4,
             )
         common_rows.sort(key=lambda r: r["combined_rank_score"], reverse=True)
@@ -474,7 +476,8 @@ def main() -> int:
             "arch_family", "p1_id", "p1_material", "p1_mass_g", "p1_raw_peak_N", "p1_audited_15s_N",
             "p1_audited_kgf_per_g", "p2_outer_mm", "p2_cushion", "p2_cage_mass_g", "p2_cradle_mass_g",
             "p2_total_mass_g", "p2_oc_verified_all_orient_ft", "p2_oc_best_orient_ft", "p2_ft_per_g_cage",
-            "p2_ft_per_g_with_egg", "p2_drop2_mc_survival_pct", "mfg_access_factor", "combined_rank_score", "is_control",
+            "p2_ft_per_g_with_egg", "official_competition_score", "cage_only_efficiency_diagnostic",
+            "p2_drop2_mc_survival_pct", "mfg_access_factor", "combined_rank_score", "is_control",
         ]
         with common_csv_path.open("w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=csv_cols)
@@ -532,7 +535,8 @@ def main() -> int:
         )
         h_all = float(sw_q["max_verified_all_orient_ft"])
         h_best = float(sw_q["max_verified_best_orient_ft"])
-        eff = float(sw_q["impact_efficiency_ft_per_g_cage"])
+        eff_cage = float(sw_q["impact_efficiency_ft_per_g_cage"])
+        eff_official = float(sw_q["official_competition_score"])
         rows_4 = [r for r in sw_q["sweep_rows"] if abs(r["height_ft"] - max(4.0, h_all)) < 0.1]
         min_mc = min([r["mc_P_intact_pct"] for r in rows_4]) if rows_4 else 0.0
         rec = {
@@ -547,13 +551,15 @@ def main() -> int:
             "max_safe_ft_2dof": h_all,
             "best_orient_ft": h_best,
             "worst_p_intact_2dof_pct": round(min_mc, 2),
-            "eff_ft_per_g": round(eff, 4),
+            "official_competition_score": round(eff_official, 4),
+            "cage_only_efficiency_diagnostic": round(eff_cage, 4),
+            "eff_ft_per_g": round(eff_official, 4),
         }
         trial_records.append(rec)
-        print(f"  [TR{trial.number:03d}] {arch[:7]:7s} {mat_id[:6]:6s} {cush[:4]:4s} OD={cfg['cage_outer_size_mm']:5.1f} bay={cfg['p2_inner_cradle_outer_r_mm']:4.1f} m={tot_m:4.1f}g -> {h_all:4.1f}ft ({eff:.3f}ft/g, MC={min_mc:4.1f}%)", flush=True)
+        print(f"  [TR{trial.number:03d}] {arch[:7]:7s} {mat_id[:6]:6s} {cush[:4]:4s} OD={cfg['cage_outer_size_mm']:5.1f} bay={cfg['p2_inner_cradle_outer_r_mm']:4.1f} m={tot_m:4.1f}g -> {h_all:4.1f}ft (Official_P={eff_official:.4f}, MC={min_mc:4.1f}%)", flush=True)
         if h_all < 4.0:
             return float(0.05 * h_best + 0.002 * min_mc - 0.5)
-        return float(eff + 0.025 * h_all + 0.001 * min_mc)
+        return float(eff_official + 0.004 * h_all + 0.0005 * min_mc)
 
     study = optuna.create_study(direction="maximize", sampler=optuna.samplers.TPESampler(seed=2027, n_startup_trials=12))
     # Enqueue physics-guided anchors across architectures & all 4 cushions
@@ -568,9 +574,9 @@ def main() -> int:
         study.enqueue_trial(seed_p)
     study.optimize(objective, n_trials=40, n_jobs=2)
     feas = [r for r in trial_records if r.get("feasible")]
-    feas.sort(key=lambda r: (r["eff_ft_per_g"], r["max_safe_ft_2dof"]), reverse=True)
+    feas.sort(key=lambda r: (r["official_competition_score"], r["max_safe_ft_2dof"]), reverse=True)
     if feas:
-        print(f"Optuna 40 Direct-OC trials -> {len(feas)} verified >=4ft [20-80 g, 115-290 mm]. Top eff={feas[0]['eff_ft_per_g']:.4f} ({feas[0]['max_safe_ft_2dof']}ft)", flush=True)
+        print(f"Optuna 40 Direct-OC trials -> {len(feas)} verified >=4ft [20-80 g, 115-290 mm]. Top Official_P={feas[0]['official_competition_score']:.4f} ({feas[0]['max_safe_ft_2dof']}ft)", flush=True)
     else:
         feas = sorted(trial_records, key=lambda r: (r["best_orient_ft"], r["worst_p_intact_2dof_pct"]), reverse=True)
 
@@ -647,6 +653,8 @@ def main() -> int:
             "oc_best_orient_ft": sw["max_verified_best_orient_ft"],
             "eff_ft_per_g_cage": sw["impact_efficiency_ft_per_g_cage"],
             "eff_ft_per_g_with_egg": sw["impact_efficiency_ft_per_g_with_egg"],
+            "official_competition_score": sw["official_competition_score"],
+            "cage_only_efficiency_diagnostic": sw["cage_only_efficiency"],
             "worst_peak_G_at_max": worst_max_row.get("effective_peak_G"),
             "worst_eggshell_MPa_at_max": worst_max_row.get("peak_eggshell_tensile_MPa"),
             "mc_survival_at_max_pct": worst_max_row.get("mc_P_intact_pct"),
@@ -661,9 +669,9 @@ def main() -> int:
             "sweep_rows": sw["sweep_rows"],
         }
         explicit_champions.append(out_c)
-        print(f"  [{tag:24s}] OD={out_c['outer_diam_mm']:5.1f}mm m={out_c['total_p2_mass_g']:5.1f}g -> OC={out_c['oc_verified_all_orient_ft']:4.1f}ft (eff={out_c['eff_ft_per_g_cage']:.3f} ft/g, G={out_c['worst_peak_G_at_max']}, sig={out_c['worst_eggshell_MPa_at_max']} MPa, MC={out_c['mc_survival_at_max_pct']}%)", flush=True)
+        print(f"  [{tag:24s}] OD={out_c['outer_diam_mm']:5.1f}mm m={out_c['total_p2_mass_g']:5.1f}g -> OC={out_c['oc_verified_all_orient_ft']:4.1f}ft (Official_P={out_c['official_competition_score']:.4f} ft/g, G={out_c['worst_peak_G_at_max']}, sig={out_c['worst_eggshell_MPa_at_max']} MPa, MC={out_c['mc_survival_at_max_pct']}%)", flush=True)
 
-    explicit_champions.sort(key=lambda x: (x["eff_ft_per_g_cage"], x["oc_verified_all_orient_ft"]), reverse=True)
+    explicit_champions.sort(key=lambda x: (x["official_competition_score"], x["oc_verified_all_orient_ft"]), reverse=True)
 
     # Save IMPACT_OPTIMIZATION_RESULTS.csv
     imp_cols = [k for k in explicit_champions[0].keys() if k != "sweep_rows"]
@@ -733,15 +741,15 @@ def main() -> int:
     axes[0].grid(True, alpha=0.25)
     axes[0].legend(fontsize=8)
 
-    # Panel 2: Head-to-head Cushion Trade on Top Exoskeleton
+    # Panel 2: Head-to-head Cushion Trade on Top Exoskeleton (Official Competition Score!)
     ctypes = list(cushion_ablation.keys())
-    effs = [cushion_ablation[c]["impact_efficiency_ft_per_g_cage"] for c in ctypes]
+    effs = [cushion_ablation[c]["official_competition_score"] for c in ctypes]
     hts = [cushion_ablation[c]["max_verified_all_orient_ft"] for c in ctypes]
     bars = axes[1].bar(ctypes, effs, color=[c_colors[c] for c in ctypes], alpha=0.88)
     for b, h_v in zip(bars, hts):
-        axes[1].text(b.get_x() + b.get_width() / 2.0, b.get_height() + 0.005, f"{h_v:.0f} ft", ha="center", va="bottom", fontsize=9, fontweight="bold")
-    axes[1].set_title("4-Cushion Controlled Explicit Comparison")
-    axes[1].set_ylabel("Explicit Efficiency (ft / g total P2 mass)")
+        axes[1].text(b.get_x() + b.get_width() / 2.0, b.get_height() + 0.002, f"{h_v:.0f} ft", ha="center", va="bottom", fontsize=9, fontweight="bold")
+    axes[1].set_title("4-Cushion Controlled Explicit Comparison (Official Score)")
+    axes[1].set_ylabel("Official Competition Score (ft / g Incl. 50g Egg)")
     axes[1].grid(axis="y", alpha=0.25)
 
     # Panel 3: Paired Common Two-Prototype Architecture Score

@@ -181,7 +181,9 @@
           "stroke_mm": 17.07
         }
       },
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.1099,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-02-AEGIS-PA12_SLS",
@@ -249,7 +251,9 @@
           "stroke_mm": 16.11
         }
       },
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.0833,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-03-AEGIS-PA11_SLS",
@@ -317,7 +321,9 @@
           "stroke_mm": 16.39
         }
       },
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.1089,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-04-COSIN-PA12_SLS",
@@ -385,7 +391,9 @@
           "stroke_mm": 45.75
         }
       },
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.0772,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-05-AEGIS-PA12_MJF",
@@ -442,7 +450,9 @@
       "score_assy_90pct_ft_g": 0.1737,
       "score_with_50g_egg_90pct_ft_g": 0.071,
       "opencourant_verification": {},
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.071,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-06-HELIC-PA12_SLS",
@@ -499,7 +509,9 @@
       "score_assy_90pct_ft_g": 0.2135,
       "score_with_50g_egg_90pct_ft_g": 0.0915,
       "opencourant_verification": {},
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.0915,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-07-AEGIS-PETG",
@@ -556,7 +568,9 @@
       "score_assy_90pct_ft_g": 0.1701,
       "score_with_50g_egg_90pct_ft_g": 0.0704,
       "opencourant_verification": {},
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.0704,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-08-COSIN-PLA_PLUS",
@@ -613,7 +627,9 @@
       "score_assy_90pct_ft_g": 0.1775,
       "score_with_50g_egg_90pct_ft_g": 0.0716,
       "opencourant_verification": {},
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.0716,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-09-AEGIS-PC_ABS_FDM",
@@ -670,7 +686,9 @@
       "score_assy_90pct_ft_g": 0.1347,
       "score_with_50g_egg_90pct_ft_g": 0.0635,
       "opencourant_verification": {},
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.0635,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-10-AEGIS-CF_PA",
@@ -727,7 +745,9 @@
       "score_assy_90pct_ft_g": 0.147,
       "score_with_50g_egg_90pct_ft_g": 0.0661,
       "opencourant_verification": {},
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.0661,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     },
     {
       "design_id": "P4-TOPO-DUAL-PA11",
@@ -773,7 +793,9 @@
       "score_assy_90pct_ft_g": 0.187,
       "score_with_50g_egg_90pct_ft_g": 0.056,
       "opencourant_verification": {},
-      "physical_validation_status": "Pending physical 3D print & drop test"
+      "physical_validation_status": "Pending physical 3D print & drop test",
+      "official_competition_score": 0.056,
+      "superseded_note": "Pre-score-fix 2DOF analytical archive; see official_score_optimization_summary.json for buckling-resolved official score winners."
     }
   ]
 }

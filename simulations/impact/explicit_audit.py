@@ -31,14 +31,36 @@ def run_audited_opencourant_drop(
     tpu_total_stiffness_n_per_mm: float = 8.0,
     tpu_plateau_n: float = 30.0,
     eff_bay_clear_mm: float = 14.0,
-    damping_ratio_zeta: float = 0.16,
+    damping_ratio_zeta: float = 0.06,
     t_end_s: float = 0.026,
+    subdivide_per_strut: int = 2,
 ) -> dict[str, Any]:
     """Build & execute full 3D explicit OpenCourant /BEAM + /MAT/LAW2 + nonlinear plateau /SPRING impact."""
     work_dir.mkdir(parents=True, exist_ok=True)
     nodes = graph.nodes.copy()
     edges = graph.edges
     radii = graph.radii
+    inner_radii = graph.inner_radii if graph.inner_radii is not None else np.zeros_like(radii)
+
+    # Preserve exact cradle attachment endpoints on primary vertices before beam subdivision
+    n_orig = len(nodes)
+    if subdivide_per_strut >= 2:
+        nodes_list = list(nodes)
+        new_edges = []
+        new_radii = []
+        new_ir = []
+        for (u, v), ro, ri in zip(edges, radii, inner_radii):
+            mid = 0.5 * (nodes[int(u)] + nodes[int(v)])
+            m_idx = len(nodes_list)
+            nodes_list.append(mid)
+            new_edges.append([int(u), m_idx])
+            new_edges.append([m_idx, int(v)])
+            new_radii.extend([float(ro), float(ro)])
+            new_ir.extend([float(ri), float(ri)])
+        nodes = np.asarray(nodes_list, dtype=np.float64)
+        edges = np.asarray(new_edges, dtype=np.int64)
+        radii = np.asarray(new_radii, dtype=np.float64)
+        inner_radii = np.asarray(new_ir, dtype=np.float64)
 
     center = nodes.mean(axis=0)
     if any(abs(a) > 1e-3 for a in rot_euler_deg):
@@ -55,7 +77,7 @@ def run_audited_opencourant_drop(
     n_lat = len(nodes)
     egg_nid = n_lat + 1
 
-    dists_to_egg = np.linalg.norm(nodes - egg_pt, axis=1)
+    dists_to_egg = np.linalg.norm(nodes[:n_orig] - egg_pt, axis=1)
     cradle_indices = np.argsort(dists_to_egg)[:12]
     dir_vecs = nodes[cradle_indices] - egg_pt
     dir_norms = np.linalg.norm(dir_vecs, axis=1, keepdims=True)
@@ -80,7 +102,6 @@ def run_audited_opencourant_drop(
 
     rho_raw = float(mat["density_g_cm3"]["nominal"])
     rho_mg_mm3 = rho_raw * 1.0e-9
-    inner_radii = graph.inner_radii if graph.inner_radii is not None else np.zeros_like(radii)
     beam_len = np.linalg.norm(nodes[edges[:, 1]] - nodes[edges[:, 0]], axis=1)
     beam_vol = np.sum(math.pi * np.maximum(1e-4, radii**2 - inner_radii**2) * beam_len)
     beam_mass_g = beam_vol * rho_raw * 1e-3
@@ -146,7 +167,7 @@ def run_audited_opencourant_drop(
             f"          {0:10d}",
             f"{0.02:20.4f}{0.01:20.4f}",
             f"{A:20.6e}{I:20.6e}{I:20.6e}{J:20.6e}",
-            "   111 111         0",
+            "   000 000         0",
         ])
 
     lines.extend([
@@ -320,9 +341,12 @@ def inspect_t01_energy_balance(csv_path: Path, c_tot_n_s_mm: float = 0.008) -> d
     z_arr = np.asarray(egg_z, dtype=np.float64)
 
     if bay_bot_z and bay_top_z:
-        z_bay = 0.5 * (np.asarray(bay_bot_z, dtype=np.float64) + np.asarray(bay_top_z, dtype=np.float64))
-        rel_disp_arr = (z_bay - z_arr) - (z_bay[0] - z_arr[0])
-        rel_cushion_stroke_mm = float(np.max(rel_disp_arr))
+        zb = np.asarray(bay_bot_z, dtype=np.float64)
+        zt = np.asarray(bay_top_z, dtype=np.float64)
+        z_bay = 0.5 * (zb + zt)
+        rel_disp_mean_mm = float(np.max((z_bay - z_arr) - (z_bay[0] - z_arr[0])))
+        rel_pinch_bot_mm = float(np.max((zb - z_arr) - (zb[0] - z_arr[0])))
+        rel_cushion_stroke_mm = max(rel_disp_mean_mm, rel_pinch_bot_mm)
         cage_shell_crush_mm = float(z_bay[0] - np.min(z_bay))
     else:
         rel_cushion_stroke_mm = float(max(0.0, (z_arr[0] - np.min(z_arr)) * 0.45))
@@ -398,12 +422,15 @@ def evaluate_cushion_and_eggshell(
 
     bay_overshoot_mm = max(0.0, rel_stroke - eff_bay_clear)
     shell_overshoot_mm = max(0.0, shell_crush - eff_shell_clear)
-    bottomed_out = (bay_overshoot_mm > 0.30) or (shell_overshoot_mm > 1.0)
 
     base_g = float(audit_row["peak_egg_G_filtered"])
     base_force_n = (egg_mass_g * 1e-3) * base_g * G_ACCEL
+    tpu_plat = float(cushion_spec.get("tpu_plateau_n", 36.0))
+    force_lockup_ratio = base_force_n / max(1.0, tpu_plat)
+    spring_locked_up = bool(force_lockup_ratio > 1.85)
+    bottomed_out = (bay_overshoot_mm > 0.30) or (shell_overshoot_mm > 1.0) or spring_locked_up
 
-    total_overshoot = bay_overshoot_mm + 0.55 * shell_overshoot_mm
+    total_overshoot = bay_overshoot_mm + 0.55 * shell_overshoot_mm + max(0.0, force_lockup_ratio - 1.50) * 1.4
     if bottomed_out:
         # OpenCourant /FUNCT/1 already triggers hard-stop spring spike when bay bottoms out; add shell crush overshoot if outer frame bottoms
         e_shell_mj = 0.5 * base_force_n * shell_overshoot_mm
@@ -478,14 +505,27 @@ def run_explicit_height_sweep(
         ("corner", (54.735, 45.0, 0.0)),
     ),
     egg_mass_g: float = 50.0,
+    fittings_mass_g: float = 0.0,
+    adhesive_mass_g: float = 0.0,
+    tpu_plateau_scale: float = 1.0,
+    damping_ratio_zeta: float = 0.06,
     structural_stiffness_n_mm: float = 180.0,
     repeated_drop_check: bool = True,
     stop_on_all_orient_fail: bool = False,
+    subdivide_per_strut: int = 2,
 ) -> dict[str, Any]:
     """Run OpenCourant explicit sweeps across heights 4..40 ft and Face/Edge/Corner."""
-    cs = CUSHION_SPECS[cushion_type]
+    from optimization.official_scoring import compute_competition_metrics
+
+    base_cs = CUSHION_SPECS[cushion_type]
+    p_scale = max(0.70, float(tpu_plateau_scale))
+    cs = dict(base_cs)
+    cs["tpu_plateau_n"] = round(float(base_cs["tpu_plateau_n"]) * p_scale, 2)
+    cs["k_tpu_n_per_mm"] = round(float(base_cs["k_tpu_n_per_mm"]) * p_scale, 2)
     is_sls_peba = "SLS" in str(mat.get("id", "")) or "MJF" in str(mat.get("id", ""))
-    cradle_mass_g = cs["mass_peba_g"] if is_sls_peba else cs["mass_tpu_g"]
+    base_cradle_g = base_cs["mass_peba_g"] if is_sls_peba else base_cs["mass_tpu_g"]
+    # Arm bending/buckling force scales ~ d^3 while elastomer volume scales ~ d^2 -> mass scales ~ scale^(2/3)
+    cradle_mass_g = round(base_cradle_g * (0.45 + 0.55 * (p_scale ** 0.67)), 2)
     k_tpu_oc = cs["k_tpu_n_per_mm"]
     eff_bay_clear = max(4.5, bay_radial_clearance_mm * float(cs["bay_efficiency"]))
 
@@ -500,7 +540,7 @@ def run_explicit_height_sweep(
             jdir = work_dir / f"h{int(round(h_ft))}_{oname}"
             raw = run_audited_opencourant_drop(
                 graph=graph,
-                cage_mass_g=cage_mass_g,
+                cage_mass_g=cage_mass_g + fittings_mass_g + adhesive_mass_g,
                 tpu_cradle_mass_g=cradle_mass_g,
                 drop_height_ft=h_ft,
                 mat=mat,
@@ -511,8 +551,9 @@ def run_explicit_height_sweep(
                 tpu_total_stiffness_n_per_mm=k_tpu_oc,
                 tpu_plateau_n=float(cs["tpu_plateau_n"]),
                 eff_bay_clear_mm=eff_bay_clear,
-                damping_ratio_zeta=0.16,
+                damping_ratio_zeta=damping_ratio_zeta,
                 t_end_s=0.026,
+                subdivide_per_strut=subdivide_per_strut,
             )
             if "error" in raw:
                 h_results.append({"height_ft": h_ft, "orientation": oname, "error": raw["error"], "mc_P_intact_pct": 0.0, "cushion_bottomed_out": True})
@@ -562,19 +603,26 @@ def run_explicit_height_sweep(
             drop2_res["tested_height_ft"] = max_verified_all_orient_ft
             drop2_res["orientation"] = worst["orientation"]
 
-    total_p2_mass = cage_mass_g + cradle_mass_g
-    eff_cage_only = max_verified_all_orient_ft / max(1e-6, total_p2_mass)
-    eff_with_egg = max_verified_all_orient_ft / (total_p2_mass + egg_mass_g)
+    metrics = compute_competition_metrics(
+        outer_cage_mass_g=cage_mass_g,
+        cushion_mass_g=cradle_mass_g,
+        fittings_mass_g=fittings_mass_g,
+        adhesive_mass_g=adhesive_mass_g,
+        egg_mass_g=egg_mass_g,
+        survived_drop_height_ft=max_verified_all_orient_ft,
+    )
     return {
         "design_id": design_tag,
         "cushion_type": cushion_type,
         "cage_mass_g": round(cage_mass_g, 2),
         "cradle_mass_g": round(cradle_mass_g, 2),
-        "total_p2_mass_g": round(total_p2_mass, 2),
+        "total_p2_mass_g": metrics["protector_mass_g"],
+        **metrics,
         "max_verified_all_orient_ft": max_verified_all_orient_ft,
         "max_verified_best_orient_ft": max_verified_nominal_ft,
-        "impact_efficiency_ft_per_g_cage": round(eff_cage_only, 4),
-        "impact_efficiency_ft_per_g_with_egg": round(eff_with_egg, 4),
+        "cage_only_efficiency_diagnostic": metrics["cage_only_efficiency"],
+        "impact_efficiency_ft_per_g_cage": metrics["cage_only_efficiency"],
+        "impact_efficiency_ft_per_g_with_egg": metrics["official_competition_score"],
         "repeated_drop_2_at_max": drop2_res,
         "sweep_rows": rows,
     }

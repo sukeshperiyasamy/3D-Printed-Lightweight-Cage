@@ -219,29 +219,35 @@ def build_egg_drop_graph_cage(cfg: dict[str, Any]) -> tuple[manifold3d.Manifold,
     bore_cutters = []
     if p2_ir_arr is not None:
         for (u, v), r_o, r_i in zip(active_edges, radii_arr, p2_ir_arr):
-            om, bm = _hollow_strut_manifold(active_nodes[u], active_nodes[v], float(r_o), float(r_i), segments=8)
+            om, bm = _hollow_strut_manifold(active_nodes[u], active_nodes[v], float(r_o), float(r_i), segments=12)
             parts.append(om)
             if bm is not None:
                 bore_cutters.append(bm)
     else:
-        parts.extend(_strut_manifold(active_nodes[u], active_nodes[v], float(r), segments=8) for (u, v), r in zip(active_edges, radii_arr))
-    sph = manifold3d.Manifold.sphere(1.0, 8)
-    for pt in active_nodes:
-        parts.append(sph.scale([0.55 * d_outer + 0.3] * 3).translate(pt.tolist()))
+        parts.extend(_strut_manifold(active_nodes[u], active_nodes[v], float(r), segments=12) for (u, v), r in zip(active_edges, radii_arr))
+    sph = manifold3d.Manifold.sphere(1.0, 12)
+    # Tightly size junction spheres (>=1.06x) so 12-gon strut intersections clear tangent seams cleanly while reconciling mass
+    node_max_r = np.zeros(len(active_nodes), dtype=np.float64)
+    for (u, v), r_val in zip(active_edges, radii_arr):
+        node_max_r[u] = max(node_max_r[u], float(r_val))
+        node_max_r[v] = max(node_max_r[v], float(r_val))
+    for pt, r_nd in zip(active_nodes, node_max_r):
+        parts.append(sph.scale([max(0.55, r_nd * 1.06)] * 3).translate(pt.tolist()))
 
-    # Thin inner geodesic support ring around egg cradle (connects inner lattice nodes smoothly)
-    cradle_ring = manifold3d.Manifold.sphere(r_egg_clear + 1.1, 36) - manifold3d.Manifold.sphere(r_egg_clear - 0.4, 36)
-    # Perforate inner ring with 6 orthogonal port windows for mass savings & air venting
-    port = manifold3d.Manifold.cylinder(2.0 * (r_egg_clear + 4.0), 17.0, 17.0, 24, center=True)
-    cradle_ring = cradle_ring - port - port.rotate([90.0, 0.0, 0.0]) - port.rotate([0.0, 90.0, 0.0])
-    parts.append(cradle_ring.translate(center.tolist()))
+    # Optional solid inner spherical cradle liner (omitted by default for reconciled lightweight CAD vs FEA parity;
+    # inner bay nodes already ring r_egg_clear to seat the TPU suspension arms without adding ~30-38g dead shell mass)
+    if bool(cfg.get("p2_solid_cradle_shell", False)):
+        cradle_ring = manifold3d.Manifold.sphere(r_egg_clear + 1.1, 36) - manifold3d.Manifold.sphere(r_egg_clear - 0.4, 36)
+        port = manifold3d.Manifold.cylinder(2.0 * (r_egg_clear + 4.0), 17.0, 17.0, 24, center=True)
+        cradle_ring = cradle_ring - port - port.rotate([90.0, 0.0, 0.0]) - port.rotate([0.0, 90.0, 0.0])
+        parts.append(cradle_ring.translate(center.tolist()))
 
     cage = manifold3d.Manifold.batch_boolean(parts, manifold3d.OpType.Add)
     if bore_cutters:
         cage = cage - manifold3d.Manifold.batch_boolean(bore_cutters, manifold3d.OpType.Add)
     # Truncate cleanly with outer chamfered sphere & clear egg cavity + top egg insertion bore
-    cage = cage ^ manifold3d.Manifold.sphere(r_outer_sph + 1.0, 48).translate(center.tolist())
-    cage = cage - manifold3d.Manifold.sphere(r_egg_clear - 0.5, 48).translate(center.tolist())
+    cage = cage ^ manifold3d.Manifold.sphere(r_outer_sph + 2.0, 48).translate(center.tolist())
+    cage = cage - manifold3d.Manifold.sphere(r_egg_clear - max(1.0, 0.52 * d_inner), 48).translate(center.tolist())
 
     # 3D-printed TPU 95A compliant inner egg suspension cradle (~9-11 g open spider + radial leaf arms around 44x57 mm egg)
     tpu_cradle = _build_lightweight_tpu_cradle(center, r_suspend_mm=r_egg_clear)

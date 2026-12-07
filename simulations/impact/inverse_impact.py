@@ -267,8 +267,13 @@ def evaluate_100_orient_and_monte_carlo_uq(
     egg_g_limit: float = 84.0,
     n_mc: int = 30,
     seed: int = 2027,
+    egg_mass_g: float = 50.0,
+    fittings_mass_g: float = 0.0,
+    adhesive_mass_g: float = 0.0,
 ) -> dict[str, Any]:
     """Sweep all 100 3D landing orientations + Monte Carlo material/egg uncertainty quantification."""
+    from optimization.official_scoring import compute_competition_metrics
+
     kf, ff = crush_law["face"]["k_n_per_mm"], crush_law["face"]["plateau_n"]
     ke, fe = crush_law["edge"]["k_n_per_mm"], crush_law["edge"]["plateau_n"]
     kc, fc = crush_law["corner"]["k_n_per_mm"], crush_law["corner"]["plateau_n"]
@@ -285,9 +290,9 @@ def evaluate_100_orient_and_monte_carlo_uq(
     fv_arr = (wf * ff + we * fe + wc * fc) / ws
     sv_arr = st_nom * ((wf * 0.96 + we * 1.02 + wc * 1.08) / ws)
 
-    mc_100 = np.full(n_or, m_cage_g, dtype=np.float64)
+    mc_100 = np.full(n_or, m_cage_g + fittings_mass_g + adhesive_mass_g, dtype=np.float64)
     mt_100 = np.full(n_or, m_cushion_g, dtype=np.float64)
-    me_100 = np.full(n_or, 50.0, dtype=np.float64)
+    me_100 = np.full(n_or, egg_mass_g, dtype=np.float64)
     kt_100 = np.full(n_or, k_tpu_n_mm, dtype=np.float64)
     ft_100 = np.full(n_or, tpu_plateau_n, dtype=np.float64)
 
@@ -321,7 +326,7 @@ def evaluate_100_orient_and_monte_carlo_uq(
     max_cum_1cage_ft = 0.0
     for h in heights:
         rr = _run_2dof_batch(
-            h, np.array([m_cage_g]), np.array([m_cushion_g]), np.array([50.0]),
+            h, np.array([m_cage_g + fittings_mass_g + adhesive_mass_g]), np.array([m_cushion_g]), np.array([egg_mass_g]),
             np.array([ke]), np.array([fe]), np.array([st_nom]),
             np.array([k_tpu_n_mm]), np.array([tpu_plateau_n]),
             bay_clear_mm, egg_g_limit, prev_perm_crush_mm=cum_perm,
@@ -338,7 +343,7 @@ def evaluate_100_orient_and_monte_carlo_uq(
     me_mc = rng.uniform(40.0, 60.0, size=n_mc)
     sc_f = np.clip(rng.normal(1.0, 0.10, size=n_mc), 0.78, 1.22)
     sc_t = np.clip(rng.normal(1.0, 0.07, size=n_mc), 0.85, 1.15)
-    mc_1 = np.full(n_mc, m_cage_g, dtype=np.float64)
+    mc_1 = np.full(n_mc, m_cage_g + fittings_mass_g + adhesive_mass_g, dtype=np.float64)
     mt_1 = np.full(n_mc, m_cushion_g, dtype=np.float64)
     mc_heights = np.zeros(n_mc, dtype=np.float64)
     still_alive = np.ones(n_mc, dtype=bool)
@@ -354,9 +359,26 @@ def evaluate_100_orient_and_monte_carlo_uq(
         if not np.any(still_alive):
             break
 
-    assy_mass = m_cage_g + m_cushion_g
+    m_90 = compute_competition_metrics(
+        outer_cage_mass_g=m_cage_g,
+        cushion_mass_g=m_cushion_g,
+        fittings_mass_g=fittings_mass_g,
+        adhesive_mass_g=adhesive_mass_g,
+        egg_mass_g=egg_mass_g,
+        survived_drop_height_ft=pass90_ft,
+    )
+    m_w100 = compute_competition_metrics(
+        outer_cage_mass_g=m_cage_g,
+        cushion_mass_g=m_cushion_g,
+        fittings_mass_g=fittings_mass_g,
+        adhesive_mass_g=adhesive_mass_g,
+        egg_mass_g=egg_mass_g,
+        survived_drop_height_ft=worst_all100_ft,
+    )
+    assy_mass = m_90["protector_mass_g"]
     mc_p10 = float(np.percentile(mc_heights, 10))
     return {
+        **m_w100,
         "assy_mass_g": round(assy_mass, 2),
         "assy_plus_50g_egg_g": round(assy_mass + 50.0, 2),
         "worst_case_100pct_all_orient_ft": worst_all100_ft,
@@ -364,8 +386,12 @@ def evaluate_100_orient_and_monte_carlo_uq(
         "repeated_1cage_cumulative_ft": max_cum_1cage_ft,
         "mc_median_ft": round(float(np.median(mc_heights)), 1),
         "mc_p10_conservative_ft": round(mc_p10, 1),
-        "score_cage_cushion_90pct_ft_g": round(pass90_ft / max(1.0, assy_mass), 4),
-        "score_cage_cushion_worst100_ft_g": round(worst_all100_ft / max(1.0, assy_mass), 4),
+        "official_competition_score_worst100": m_w100["official_competition_score"],
+        "official_competition_score_90pct": m_90["official_competition_score"],
+        "cage_only_efficiency_90pct": m_90["cage_only_efficiency"],
+        "cage_only_efficiency_worst100": m_w100["cage_only_efficiency"],
+        "score_cage_cushion_90pct_ft_g": m_90["cage_only_efficiency"],
+        "score_cage_cushion_worst100_ft_g": m_w100["cage_only_efficiency"],
         "score_with_50g_egg_90pct_ft_g": round(pass90_ft / max(1.0, assy_mass + 50.0), 4),
         "score_with_50g_egg_worst100_ft_g": round(worst_all100_ft / max(1.0, assy_mass + 50.0), 4),
         "height_sweep_100_orient": sweep_summary,

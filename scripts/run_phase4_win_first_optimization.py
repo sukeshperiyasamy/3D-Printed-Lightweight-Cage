@@ -105,7 +105,7 @@ def main() -> int:
     def _rank_key(r: dict[str, Any]) -> tuple:
         return (
             1 if r["feasible"] else 0,
-            round(float(r["score_assy_worst100_ft_g"]) + 0.020 * float(r["p2_mc_p10_ft"]), 4),
+            round(float(r["official_competition_score_worst100"]) + 0.008 * float(r["p2_mc_p10_ft"]), 4),
             float(r["p1_specific_kgf_g"]),
         )
 
@@ -272,6 +272,13 @@ def main() -> int:
             "p1_specific_kgf_g": round(p1_cap_kgf / max(1.0, p1_mass), 2),
             "p1_cap_source": cap_src,
             "p1_cavity_def_1mm_mm": nl_res.get("cavity_inward_disp_at_1mm_mm"),
+            "outer_cage_mass_g": uq["outer_cage_mass_g"],
+            "cushion_mass_g": uq["cushion_mass_g"],
+            "fittings_mass_g": uq["fittings_mass_g"],
+            "adhesive_mass_g": uq["adhesive_mass_g"],
+            "egg_mass_g": uq["egg_mass_g"],
+            "protector_mass_g": uq["protector_mass_g"],
+            "total_assembly_mass_g": uq["total_assembly_mass_g"],
             "p2_cage_g": round(p2_cage_g, 2),
             "p2_cradle_g": round(p2_cradle_g, 2),
             "p2_assy_g": round(p2_assy_g, 2),
@@ -282,6 +289,9 @@ def main() -> int:
             "p2_repeated_1cage_ft": uq["repeated_1cage_cumulative_ft"],
             "p2_mc_median_ft": uq["mc_median_ft"],
             "p2_mc_p10_ft": uq["mc_p10_conservative_ft"],
+            "official_competition_score": uq["official_competition_score_90pct"],
+            "official_competition_score_worst100": uq["official_competition_score_worst100"],
+            "cage_only_efficiency": uq["cage_only_efficiency_90pct"],
             "score_assy_worst100_ft_g": uq["score_cage_cushion_worst100_ft_g"],
             "score_assy_90pct_ft_g": uq["score_cage_cushion_90pct_ft_g"],
             "score_with_50g_egg_90pct_ft_g": uq["score_with_50g_egg_90pct_ft_g"],
@@ -290,8 +300,8 @@ def main() -> int:
         }
         verified_finalists.append(row_f)
         print(f"  [{did}] P1: {row_f['p1_cad_mass_g']}g, {row_f['p1_cap_kgf']}kgf ({row_f['p1_specific_kgf_g']} kgf/g) | "
-              f"P2: {row_f['p2_assy_g']}g, w100={row_f['p2_worst100_ft']}ft, 90%={row_f['p2_90pct_ft']}ft -> "
-              f"assy={row_f['score_assy_90pct_ft_g']} ft/g (w/egg={row_f['score_with_50g_egg_90pct_ft_g']})")
+              f"P2: prot={row_f['p2_assy_g']}g (tot={row_f['total_assembly_mass_g']}g), w100={row_f['p2_worst100_ft']}ft, 90%={row_f['p2_90pct_ft']}ft -> "
+              f"official_P={row_f['official_competition_score']} ft/g (cage_only_diag={row_f['cage_only_efficiency']})")
 
     # Also evaluate our upgraded Overhang-Aware Dual-Stage SIMP (topo_dual) in PA11_SLS
     print("\n>>> Stage 3: Evaluating Upgraded Overhang-Aware Dual-Stage SIMP (topo_dual)...")
@@ -334,6 +344,13 @@ def main() -> int:
         "p2_cage_g": round(p2_t_cage_g, 2),
         "p2_cradle_g": round(p2_t_cradle_g, 2),
         "p2_assy_g": round(p2_t_assy_g, 2),
+        "outer_cage_mass_g": uq_t["outer_cage_mass_g"],
+        "cushion_mass_g": uq_t["cushion_mass_g"],
+        "fittings_mass_g": uq_t["fittings_mass_g"],
+        "adhesive_mass_g": uq_t["adhesive_mass_g"],
+        "egg_mass_g": uq_t["egg_mass_g"],
+        "protector_mass_g": uq_t["protector_mass_g"],
+        "total_assembly_mass_g": uq_t["total_assembly_mass_g"],
         "p2_comps": len(c_t.decompose()),
         "p2_crush_law": law_topo,
         "p2_worst100_ft": uq_t["worst_case_100pct_all_orient_ft"],
@@ -341,6 +358,9 @@ def main() -> int:
         "p2_repeated_1cage_ft": uq_t["repeated_1cage_cumulative_ft"],
         "p2_mc_median_ft": uq_t["mc_median_ft"],
         "p2_mc_p10_ft": uq_t["mc_p10_conservative_ft"],
+        "official_competition_score": uq_t["official_competition_score_90pct"],
+        "official_competition_score_worst100": uq_t["official_competition_score_worst100"],
+        "cage_only_efficiency": uq_t["cage_only_efficiency_90pct"],
         "score_assy_worst100_ft_g": uq_t["score_cage_cushion_worst100_ft_g"],
         "score_assy_90pct_ft_g": uq_t["score_cage_cushion_90pct_ft_g"],
         "score_with_50g_egg_90pct_ft_g": uq_t["score_with_50g_egg_90pct_ft_g"],
@@ -349,7 +369,7 @@ def main() -> int:
     }
     verified_finalists.append(topo_row)
     print(f"  [P4-TOPO-DUAL-PA11] P1: {topo_row['p1_cad_mass_g']}g, {topo_row['p1_cap_kgf']}kgf ({topo_row['p1_specific_kgf_g']} kgf/g) | "
-          f"P2: {topo_row['p2_assy_g']}g, 90%={topo_row['p2_90pct_ft']}ft -> {topo_row['score_assy_90pct_ft_g']} ft/g")
+          f"P2: {topo_row['p2_assy_g']}g (tot={topo_row['total_assembly_mass_g']}g), 90%={topo_row['p2_90pct_ft']}ft -> official_P={topo_row['official_competition_score']} ft/g")
 
     # Stage 4: Build Unified Master Competition Leaderboard combining Phase 1, Phase 2, Phase 3 & Phase 4
     leaderboard = _build_master_leaderboard(verified_finalists)
@@ -371,7 +391,7 @@ def main() -> int:
     _write_leaderboard_csv(leaderboard, OUT_OPT / "master_leaderboard.csv")
     _plot_phase4_results(evo["candidates"], verified_finalists, leaderboard, feas_curve)
 
-    print(f"\nCompleted Phase 4 Win-First Campaign in {summary['generated_elapsed_s']}s. Top Leaderboard Entry: {leaderboard[0]['design_id']} ({leaderboard[0]['predicted_stage3_assy_ft_g']} ft/g)")
+    print(f"\nCompleted Phase 4 Win-First Campaign in {summary['generated_elapsed_s']}s. Top Leaderboard Entry: {leaderboard[0]['design_id']} (official_P={leaderboard[0]['official_competition_score']} ft/g)")
     return 0
 
 
@@ -393,10 +413,15 @@ def _build_master_leaderboard(p4_rows: list[dict[str, Any]]) -> list[dict[str, A
                     "p1_cap_kgf": r["p1_est_capacity_kgf"],
                     "p1_specific_kgf_g": r["p1_specific_kgf_g"],
                     "p1_source": r["p1_cap_source"],
+                    "protector_mass_g": r["p2_assy_g"],
+                    "egg_mass_g": 50.0,
+                    "total_assembly_mass_g": round(r["p2_assy_g"] + 50.0, 2),
                     "p2_assy_g": r["p2_assy_g"],
                     "p2_worst_or_90_ft": r["p2_max_single_drop_90pct_ft"],
-                    "predicted_stage3_assy_ft_g": r["stage3_score_ft_per_g_single"],
+                    "official_competition_score": round(r["p2_max_single_drop_90pct_ft"] / (r["p2_assy_g"] + 50.0), 4),
+                    "cage_only_efficiency": round(r["p2_max_single_drop_90pct_ft"] / max(1.0, r["p2_assy_g"]), 4),
                     "predicted_stage3_with_egg_ft_g": round(r["p2_max_single_drop_90pct_ft"] / (r["p2_assy_g"] + 50.0), 4),
+                    "predicted_stage3_assy_ft_g": r["stage3_score_ft_per_g_single"],
                     "mc_p10_ft": None,
                     "measured_physical": "Not printed yet",
                 })
@@ -411,16 +436,21 @@ def _build_master_leaderboard(p4_rows: list[dict[str, Any]]) -> list[dict[str, A
             "p1_cap_kgf": r["p1_cap_kgf"],
             "p1_specific_kgf_g": r["p1_specific_kgf_g"],
             "p1_source": r["p1_cap_source"],
+            "protector_mass_g": r["p2_assy_g"],
+            "egg_mass_g": r.get("egg_mass_g", 50.0),
+            "total_assembly_mass_g": r.get("total_assembly_mass_g", round(r["p2_assy_g"] + 50.0, 2)),
             "p2_assy_g": r["p2_assy_g"],
             "p2_worst_or_90_ft": r["p2_90pct_ft"],
-            "predicted_stage3_assy_ft_g": r["score_assy_90pct_ft_g"],
+            "official_competition_score": r.get("official_competition_score", r["score_with_50g_egg_90pct_ft_g"]),
+            "cage_only_efficiency": r.get("cage_only_efficiency", r["score_assy_90pct_ft_g"]),
             "predicted_stage3_with_egg_ft_g": r["score_with_50g_egg_90pct_ft_g"],
+            "predicted_stage3_assy_ft_g": r["score_assy_90pct_ft_g"],
             "mc_p10_ft": r["p2_mc_p10_ft"],
             "measured_physical": r["physical_validation_status"],
         })
 
-    # Rank primarily by dual-stage eligibility (P1 >= 350 kgf & P1 < 200g) + predicted Stage 3 ft/g!
-    board.sort(key=lambda b: (1 if (b["p1_cap_kgf"] >= 350.0 and b["p1_mass_g"] < 200.0) else 0, float(b["predicted_stage3_assy_ft_g"]), float(b["p1_specific_kgf_g"])), reverse=True)
+    # Rank strictly by dual-stage eligibility (P1 >= 350 kgf & P1 < 200g) + OFFICIAL competition score (incl egg mass)!
+    board.sort(key=lambda b: (1 if (b["p1_cap_kgf"] >= 350.0 and b["p1_mass_g"] < 200.0) else 0, float(b["official_competition_score"]), float(b["p1_specific_kgf_g"])), reverse=True)
     for rank, item in enumerate(board, start=1):
         item["rank"] = rank
     return board
@@ -441,38 +471,38 @@ def _plot_phase4_results(cands: list[dict], finalists: list[dict], board: list[d
     feas = [c for c in cands if c["feasible"]]
     infeas = [c for c in cands if not c["feasible"]]
     if infeas:
-        ax1.scatter([c["p1_specific_kgf_g"] for c in infeas], [c["score_assy_90pct_ft_g"] for c in infeas], s=18, c="#cccccc", alpha=0.5, label="Rejected / Infeasible")
+        ax1.scatter([c["p1_specific_kgf_g"] for c in infeas], [c["official_competition_score_90pct"] for c in infeas], s=18, c="#cccccc", alpha=0.5, label="Rejected / Infeasible")
     if feas:
-        ax1.scatter([c["p1_specific_kgf_g"] for c in feas], [c["score_assy_90pct_ft_g"] for c in feas], s=32, c="#4c72b0", alpha=0.65, label="Feasible Evolutionary Pool")
+        ax1.scatter([c["p1_specific_kgf_g"] for c in feas], [c["official_competition_score_90pct"] for c in feas], s=32, c="#4c72b0", alpha=0.65, label="Feasible Evolutionary Pool")
     for idx_b, b in enumerate(board):
         if b["phase"] == "Phase 4 Opt":
-            ax1.scatter(b["p1_specific_kgf_g"], b["predicted_stage3_assy_ft_g"], s=145, c="crimson", marker="*", edgecolor="black", zorder=5)
+            ax1.scatter(b["p1_specific_kgf_g"], b["official_competition_score"], s=145, c="crimson", marker="*", edgecolor="black", zorder=5)
             dy_off = 5 if (idx_b % 2 == 0) else -10
-            ax1.annotate(b["design_id"].replace("P4-", ""), (b["p1_specific_kgf_g"], b["predicted_stage3_assy_ft_g"]), fontsize=6.5, xytext=(5, dy_off), textcoords="offset points")
+            ax1.annotate(b["design_id"].replace("P4-", ""), (b["p1_specific_kgf_g"], b["official_competition_score"]), fontsize=6.5, xytext=(5, dy_off), textcoords="offset points")
         else:
-            ax1.scatter(b["p1_specific_kgf_g"], b["predicted_stage3_assy_ft_g"], s=80, c="#2ca02c", marker="D", edgecolor="black", zorder=4)
-            ax1.annotate(b["design_id"], (b["p1_specific_kgf_g"], b["predicted_stage3_assy_ft_g"]), fontsize=6.5, xytext=(4, -9), textcoords="offset points")
-    ax1.axhline(0.40, color="darkorange", ls="--", lw=1.2, label="0.40 ft/g Target (Cage+Cradle)")
+            ax1.scatter(b["p1_specific_kgf_g"], b["official_competition_score"], s=80, c="#2ca02c", marker="D", edgecolor="black", zorder=4)
+            ax1.annotate(b["design_id"], (b["p1_specific_kgf_g"], b["official_competition_score"]), fontsize=6.5, xytext=(4, -9), textcoords="offset points")
+    ax1.axhline(0.20, color="darkorange", ls="--", lw=1.2, label="0.20 ft/g Official Benchmark")
     ax1.axvline(5.0, color="green", ls=":", lw=1.2, label="5.0 kgf/g P1 Target")
     ax1.set_xlabel("Prototype 1 Specific Compression Load (kgf / g)")
-    ax1.set_ylabel("Prototype 2 Efficiency (ft / g Assembly Mass)")
-    ax1.set_title("Phase 1–4 Evolutionary Pareto Frontier\n(Stars = Verified Phase 4 Champions | Diamonds = Ph 1–3 Ref)")
+    ax1.set_ylabel("Official Competition Score (ft / g Total Assembly w/ 50g Egg)")
+    ax1.set_title("Phase 1–4 Evolutionary Pareto Frontier (Official Score)\n(Stars = Verified Phase 4 | Diamonds = Ph 1–3 Ref)")
     ax1.grid(True, alpha=0.3)
     ax1.legend(fontsize=7.5, loc="upper left")
 
     top_b = board[:10]
     y = np.arange(len(top_b))
     cols = ["crimson" if b["phase"] == "Phase 4 Opt" else "#2ca02c" for b in top_b]
-    bars = ax2.barh(y, [b["predicted_stage3_assy_ft_g"] for b in top_b], color=cols, alpha=0.88)
+    bars = ax2.barh(y, [b["official_competition_score"] for b in top_b], color=cols, alpha=0.88)
     for bar, b in zip(bars, top_b):
-        ax2.text(bar.get_width() + 0.008, bar.get_y() + bar.get_height() / 2, f"{b['predicted_stage3_assy_ft_g']:.3f} ({b['p2_assy_g']:.0f}g, {b['p2_worst_or_90_ft']:.0f}ft)", va="center", fontsize=7.5)
-    ax2.axvline(0.40, color="darkorange", ls="--", lw=1.2)
+        ax2.text(bar.get_width() + 0.003, bar.get_y() + bar.get_height() / 2, f"{b['official_competition_score']:.4f} ({b['total_assembly_mass_g']:.0f}g tot, {b['p2_worst_or_90_ft']:.0f}ft)", va="center", fontsize=7.5)
+    ax2.axvline(0.20, color="darkorange", ls="--", lw=1.2)
     ax2.set_yticks(y)
     ax2.set_yticklabels([f"#{b['rank']} {b['design_id']}" for b in top_b], fontsize=8)
     ax2.invert_yaxis()
-    ax2.set_xlim(0.0, max(0.48, max(b["predicted_stage3_assy_ft_g"] for b in top_b) * 1.32))
-    ax2.set_xlabel("Predicted Stage 3 Efficiency (ft / g Cage+Cradle Mass)")
-    ax2.set_title("ICAMC 2027 Top-10 Master Leaderboard")
+    ax2.set_xlim(0.0, max(0.24, max(b["official_competition_score"] for b in top_b) * 1.35))
+    ax2.set_xlabel("Official Competition Score (ft / g Total Assembly Incl. 50g Egg)")
+    ax2.set_title("ICAMC 2027 Top-10 Official Competition Leaderboard")
     ax2.grid(True, axis="x", alpha=0.3)
     plt.tight_layout()
     plt.savefig(OUT_PLOT / "phase4_pareto_leaderboard.png")
@@ -493,7 +523,7 @@ def _plot_phase4_results(cands: list[dict], finalists: list[dict], board: list[d
     ax1.legend(fontsize=7.5)
 
     # RF Surrogate Sensitivity & 100-Orient Stability of Top 5 Finalists
-    top5 = sorted(finalists, key=lambda r: float(r["score_assy_90pct_ft_g"]), reverse=True)[:6]
+    top5 = sorted(finalists, key=lambda r: float(r.get("official_competition_score", r["score_with_50g_egg_90pct_ft_g"])), reverse=True)[:6]
     names = [r["design_id"].replace("P4-", "") for r in top5]
     x = np.arange(len(names))
     ax2.bar(x - 0.2, [r["p2_worst100_ft"] for r in top5], width=0.25, label="Worst of 100 Orient (ft)", color="#1f77b4")

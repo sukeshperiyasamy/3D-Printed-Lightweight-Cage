@@ -96,6 +96,9 @@ def evaluate_dual_stage_candidate(
     x_dict: dict[str, Any],
     mats: dict[str, Any],
     n_mc: int = 12,
+    egg_mass_g: float = 50.0,
+    fittings_mass_g: float = 0.0,
+    adhesive_mass_g: float = 0.0,
 ) -> dict[str, Any]:
     """Fast physics evaluation of a dual-stage candidate using 3D P1 beam FEA + 3D P2 frame crush law + 100-orient UQ."""
     arch = str(x_dict["arch"])
@@ -176,7 +179,7 @@ def evaluate_dual_stage_candidate(
     # Internal cradle: PA11/PA12/MJF use SLS/MJF elastomer (TPU_SLS_MJF 1.11 g/cm^3 or PEBA_SLS 1.01), FDM uses TPU_95A (1.21)
     cradle_rho = 1.01 if ("SLS" in proc or "MJF" in proc) else 1.21
     p2_cradle_g = float(st2["tpu_cradle_volume_mm3"]) * 1e-3 * cradle_rho * fill
-    p2_assy_g = p2_cage_g + p2_cradle_g
+    p2_assy_g = p2_cage_g + p2_cradle_g + fittings_mass_g + adhesive_mass_g
 
     crush_law = derive_structural_crush_law_from_graph(
         g_p2, r_cradle=p2_r_cradle, r_outer=p2_r_out, E_mpa=E_z, poisson=nu,
@@ -189,12 +192,13 @@ def evaluate_dual_stage_candidate(
         m_cage_g=p2_cage_g, m_cushion_g=p2_cradle_g, crush_law=crush_law,
         bay_clear_mm=max(12.0, p2_r_cradle - 24.5), k_tpu_n_mm=k_tpu,
         tpu_plateau_n=tpu_plat_n, egg_g_limit=egg_g_lim, n_mc=n_mc,
+        egg_mass_g=egg_mass_g, fittings_mass_g=fittings_mass_g, adhesive_mass_g=adhesive_mass_g,
     )
 
-    p2_mass_ok = bool(22.0 <= p2_assy_g <= 52.0)
+    p2_mass_ok = bool(22.0 <= p2_assy_g <= 56.0)
     feasible = bool(mfg_ok and p1_mass_ok and p1_cap_ok and p2_mass_ok)
 
-    inv_tgt = solve_inverse_tpu_impedance_target(p2_cage_g, p2_cradle_g, 50.0, tpu_plat_n)
+    inv_tgt = solve_inverse_tpu_impedance_target(p2_cage_g + fittings_mass_g + adhesive_mass_g, p2_cradle_g, egg_mass_g, tpu_plat_n)
 
     return {
         **x_dict,
@@ -205,6 +209,13 @@ def evaluate_dual_stage_candidate(
         "p1_stiffness_N_mm": round(float(bfea["effective_stiffness_n_per_mm"]), 1),
         "p1_est_cap_kgf": round(p1_est_cap_kgf, 1),
         "p1_specific_kgf_g": round(p1_specific, 2),
+        "outer_cage_mass_g": uq["outer_cage_mass_g"],
+        "cushion_mass_g": uq["cushion_mass_g"],
+        "fittings_mass_g": uq["fittings_mass_g"],
+        "adhesive_mass_g": uq["adhesive_mass_g"],
+        "egg_mass_g": uq["egg_mass_g"],
+        "protector_mass_g": uq["protector_mass_g"],
+        "total_assembly_mass_g": uq["total_assembly_mass_g"],
         "p2_cage_g": round(p2_cage_g, 2),
         "p2_cradle_g": round(p2_cradle_g, 2),
         "p2_assy_g": round(p2_assy_g, 2),
@@ -214,6 +225,10 @@ def evaluate_dual_stage_candidate(
         "p2_90pct_ft": uq["safe_90pct_all_orient_ft"],
         "p2_repeated_1cage_ft": uq["repeated_1cage_cumulative_ft"],
         "p2_mc_p10_ft": uq["mc_p10_conservative_ft"],
+        "official_competition_score": uq["official_competition_score_90pct"],
+        "official_competition_score_90pct": uq["official_competition_score_90pct"],
+        "official_competition_score_worst100": uq["official_competition_score_worst100"],
+        "cage_only_efficiency": uq["cage_only_efficiency_90pct"],
         "score_assy_90pct_ft_g": uq["score_cage_cushion_90pct_ft_g"],
         "score_assy_worst100_ft_g": uq["score_cage_cushion_worst100_ft_g"],
         "score_egg50_90pct_ft_g": uq["score_with_50g_egg_90pct_ft_g"],
@@ -264,15 +279,15 @@ def run_evolutionary_and_inverse_codesign(
                 res["eval_source"] = "NSGA2"
                 all_records.append(res)
 
-                # Objectives (minimize): -P1 specific, -P2 worst100 ft/g, +P2 assy mass
+                # Objectives (minimize): -P1 specific, -P2 official competition score, +total assembly mass g
                 F[idx_row, 0] = -float(res["p1_specific_kgf_g"])
-                F[idx_row, 1] = -float(res["score_assy_worst100_ft_g"])
-                F[idx_row, 2] = float(res["p2_assy_g"])
+                F[idx_row, 1] = -float(res["official_competition_score_worst100"])
+                F[idx_row, 2] = float(res["total_assembly_mass_g"])
 
                 # Inequality constraints (<= 0 satisfied):
                 G[idx_row, 0] = 400.0 - float(res["p1_est_cap_kgf"])           # P1 >= 400 kgf
                 G[idx_row, 1] = abs(float(res["p1_mass_g"]) - 85.0) - 18.0     # P1 inside ~67..103 g
-                G[idx_row, 2] = float(res["p2_assy_g"]) - 50.0                 # P2 <= 50 g
+                G[idx_row, 2] = float(res["p2_assy_g"]) - 55.0                 # P2 protector <= 55 g
                 G[idx_row, 3] = 23.0 - float(res["p2_assy_g"])                 # P2 >= 23 g (printable)
                 G[idx_row, 4] = 0.0 if res["mfg_ok"] else 5.0                  # Mfg gate
             out["F"] = F
@@ -301,20 +316,20 @@ def run_evolutionary_and_inverse_codesign(
         res["eval_source"] = "Optuna_Inverse"
         all_records.append(res)
         if not res["feasible"]:
-            pen = max(0.0, 400.0 - res["p1_est_cap_kgf"]) * 0.01 + max(0.0, res["p2_assy_g"] - 50.0) * 0.05
-            return res["score_assy_worst100_ft_g"] - 2.0 - pen
-        mc_bonus = 0.025 * float(res["p2_mc_p10_ft"])
-        return float(res["score_assy_worst100_ft_g"] + mc_bonus + 0.012 * res["p1_specific_kgf_g"])
+            pen = max(0.0, 400.0 - res["p1_est_cap_kgf"]) * 0.01 + max(0.0, res["p2_assy_g"] - 55.0) * 0.05
+            return float(res["official_competition_score_worst100"]) - 2.0 - pen
+        mc_bonus = 0.010 * float(res["p2_mc_p10_ft"])
+        return float(res["official_competition_score_worst100"] + mc_bonus + 0.004 * res["p1_specific_kgf_g"])
 
     study = optuna.create_study(direction="maximize", sampler=optuna.samplers.TPESampler(seed=seed))
     study.optimize(_optuna_obj, n_trials=n_optuna, show_progress_bar=False)
 
-    # Stage C: Fit Random Forest surrogate to quantify feature sensitivity driving Stage 3 score
+    # Stage C: Fit Random Forest surrogate targeting Official Competition Score (with egg mass!)
     rf_importance = {}
     if len(all_records) >= 20:
         feat_names = ["d_vert_mm", "d_sec_mm", "hollow_ratio", "p2_d_out_mm", "p2_d_in_mm", "p2_r_out_mm", "p2_r_cradle_mm", "bow_amp_mm", "tpu_plateau_n"]
         X_rf = np.array([[r[k] for k in feat_names] for r in all_records], dtype=np.float64)
-        y_rf = np.array([r["score_assy_90pct_ft_g"] for r in all_records], dtype=np.float64)
+        y_rf = np.array([r["official_competition_score_90pct"] for r in all_records], dtype=np.float64)
         rf = RandomForestRegressor(n_estimators=120, random_state=seed)
         rf.fit(X_rf, y_rf)
         rf_importance = {k: round(float(v), 4) for k, v in sorted(zip(feat_names, rf.feature_importances_), key=lambda kv: -kv[1])}

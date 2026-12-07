@@ -439,14 +439,17 @@ def main() -> int:
             "p2_max_single_drop_90pct_ft": ana["max_single_drop_90pct_all_orient_ft"],
             "p2_slack_cradle_drop_ft": ana_slack["max_single_drop_90pct_all_orient_ft"],
             "p2_max_repeated_drop_ft": ana["max_repeated_progressive_drop_ft"],
-            "stage3_score_ft_per_g_single": round(ana["p_score_cage_only_single"], 4),
-            "stage3_score_ft_per_g_repeated": round(ana["p_score_cage_only_repeated"], 4),
+            "official_competition_score": ana["official_competition_score_single"],
+            "official_competition_score_repeated": ana["official_competition_score_repeated"],
+            "cage_only_efficiency_diagnostic": ana["cage_only_efficiency"],
+            "stage3_score_ft_per_g_single": ana["official_competition_score_single"],
+            "stage3_score_ft_per_g_repeated": ana["official_competition_score_repeated"],
             "opencourant_verification": oc_summary,
             "dfam_audit": dfam,
         }
         results.append(row)
         print(f"  P1: mass={row['p1_mass_g']}g, cap={row['p1_est_capacity_kgf']} kgf ({row['p1_specific_kgf_g']} kgf/g), qual={stage2_top10_qual} | "
-              f"P2: assy={row['p2_assy_g']}g, drop={row['p2_max_single_drop_90pct_ft']} ft, Stage3={row['stage3_score_ft_per_g_single']} ft/g")
+              f"P2: assy={row['p2_assy_g']}g (+50g egg), drop={row['p2_max_single_drop_90pct_ft']} ft, Official_P={row['official_competition_score']} ft/g")
 
     # Save master JSON
     payload = {
@@ -484,8 +487,8 @@ def _make_charts(results: list[dict]) -> None:
     ax.set_xlim(-60, 1580)
     ax.set_ylim(-0.008, 0.145)
     ax.set_xlabel("Prototype 1 Compression Capacity (kgf)")
-    ax.set_ylabel("Stage 3 Score: Single Drop Height / Assy Mass (ft/g)")
-    ax.set_title("Dual-Stage ICAMC Objective Space\n(Top-Right = Qualify Stage 2 & Win Stage 3)")
+    ax.set_ylabel("Official Competition Score: Height / Total Mass w/ 50g Egg (ft/g)")
+    ax.set_title("Dual-Stage ICAMC Official Objective Space\n(Top-Right = Qualify Stage 2 & Win Stage 3)")
     ax.grid(True, alpha=0.3)
     ax.legend(fontsize=8)
 
@@ -504,7 +507,7 @@ def _make_charts(results: list[dict]) -> None:
     ax.set_ylim(0.0, max(vals) * 1.24)
     ax.set_xticks(x)
     ax.set_xticklabels(names, rotation=22, ha="right")
-    ax.set_ylabel("Stage 3 Performance Score (ft / g)")
+    ax.set_ylabel("Official Competition Score (ft / g Incl. Egg)")
     ax.set_title("AEGIS Across AM Processes & Polymers\n(Q = Qualifies Stage 2 Top-10, DQ = Fails Comp)")
     ax.grid(True, axis="y", alpha=0.3)
 

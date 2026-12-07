@@ -25,6 +25,7 @@ def build_cushion_specimen(
     cushion_type: str,
     outer_radius_mm: float = 42.0,
     wall_mm: float = 1.65,
+    arm_scale: float = 1.0,
 ) -> tuple[manifold3d.Manifold, dict[str, Any]]:
     """Build watertight standalone/insertable TPU cushion specimen around [22.5, 22.5, 29.0] egg bay."""
     box = 2.0 * outer_radius_mm + 8.0
@@ -33,7 +34,7 @@ def build_cushion_specimen(
     inner_egg = manifold3d.Manifold.sphere(1.0, 36).scale([22.5, 22.5, 29.0]).translate(center.tolist())
 
     if cushion_type == "serpentine":
-        m = build_ultralight_serpentine_cradle(center, r_cradle=outer_radius_mm, d_arm_mm=1.65, wall_mm=wall_mm)
+        m = build_ultralight_serpentine_cradle(center, r_cradle=outer_radius_mm, d_arm_mm=1.65 * arm_scale, wall_mm=wall_mm)
         meta = {
             "cushion_type": "serpentine",
             "contact_patch_radius_mm": 15.5,
@@ -157,8 +158,8 @@ def build_cushion_specimen(
                     r_base = 1.0 / math.sqrt((d_u[0] / 23.2) ** 2 + (d_u[1] / 23.2) ** 2 + (d_u[2] / 29.8) ** 2)
                     p0 = center + (r_base - 0.3) * d_u
                     p1 = center + (outer_radius_mm + 0.5) * d_u
-                    parts.append(_strut_manifold(p0, p1, radius=0.80, segments=8))
-                    parts.append(manifold3d.Manifold.sphere(1.4, 8).translate(p1.tolist()))
+                    parts.append(_strut_manifold(p0, p1, radius=0.80 * arm_scale, segments=10))
+                    parts.append(manifold3d.Manifold.sphere(1.4 * min(1.3, arm_scale), 10).translate(p1.tolist()))
         m = manifold3d.Manifold.batch_boolean(parts, manifold3d.OpType.Add) - inner_egg
         comps = m.decompose()
         if len(comps) > 1:

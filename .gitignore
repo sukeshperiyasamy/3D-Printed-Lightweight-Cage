@@ -57,6 +57,9 @@ simulations/compression/audit_fcc/
 simulations/impact/phase3_rank1_oc/
 simulations/impact/p4_cal/
 simulations/impact/phase4_oc/
+simulations/impact/official_opt_oc/
+simulations/impact/cad_reconciled_oc/
+simulations/impact/diag_z06/
 simulations/impact/_smoke*/
 research/papers/*.pdf
 research/papers/*.xml

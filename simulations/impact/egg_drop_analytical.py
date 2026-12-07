@@ -5,6 +5,8 @@ from __future__ import annotations
 import math
 from typing import Any
 
+from optimization.official_scoring import compute_competition_metrics
+
 G_ACCEL = 9.80665
 FT_TO_M = 0.3048
 
@@ -14,14 +16,23 @@ def analyze_egg_drop_case(
     cage_mass_g: float,
     cushion_mass_g: float = 10.0,
     egg_mass_g: float = 50.0,
+    fittings_mass_g: float = 0.0,
+    adhesive_mass_g: float = 0.0,
     effective_crush_stroke_mm: float = 20.0,
     rebound_coeff_e: float = 0.25,
     triangular_pulse_factor: float = 2.0,
 ) -> dict[str, Any]:
-    """Compute free-fall impact kinematics, required energy absorption, and ICAMC 2027 P-score."""
+    """Compute free-fall impact kinematics, required energy absorption, and official ICAMC 2027 P-score."""
     h_m = drop_height_ft * FT_TO_M
-    m_assy_incl_egg_g = cage_mass_g + cushion_mass_g + egg_mass_g
-    m_cage_only_g = cage_mass_g + cushion_mass_g
+    metrics = compute_competition_metrics(
+        outer_cage_mass_g=cage_mass_g,
+        cushion_mass_g=cushion_mass_g,
+        fittings_mass_g=fittings_mass_g,
+        adhesive_mass_g=adhesive_mass_g,
+        egg_mass_g=egg_mass_g,
+        survived_drop_height_ft=drop_height_ft,
+    )
+    m_assy_incl_egg_g = metrics["total_assembly_mass_g"]
     m_total_kg = m_assy_incl_egg_g / 1000.0
 
     v_impact = math.sqrt(2.0 * G_ACCEL * h_m)
@@ -41,9 +52,8 @@ def analyze_egg_drop_case(
         "drop_height_m": round(h_m, 3),
         "impact_velocity_m_s": round(v_impact, 3),
         "cage_mass_g": cage_mass_g,
-        "cushion_mass_g": cushion_mass_g,
-        "egg_mass_g": egg_mass_g,
         "assembly_mass_incl_egg_g": m_assy_incl_egg_g,
+        **metrics,
         "total_impact_energy_J": round(energy_total_j, 3),
         "egg_kinetic_energy_J": round(energy_egg_j, 3),
         "impulse_with_rebound_Ns": round(momentum_kg_m_s, 3),
@@ -52,8 +62,9 @@ def analyze_egg_drop_case(
         "estimated_peak_deceleration_G": round(a_peak_g, 1),
         "estimated_peak_egg_contact_force_N": round(f_peak_egg_n, 1),
         "estimated_peak_cage_ground_force_N": round(f_peak_total_n, 1),
-        "score_P_ft_per_g_incl_egg": round(drop_height_ft / m_assy_incl_egg_g, 5),
-        "score_P_ft_per_g_cage_only": round(drop_height_ft / m_cage_only_g, 5),
+        "score_P_official_ft_per_g": metrics["official_competition_score"],
+        "score_P_ft_per_g_incl_egg": metrics["official_competition_score"],
+        "cage_only_efficiency_diagnostic_ft_per_g": metrics["cage_only_efficiency"],
     }
 
 

@@ -58,5 +58,25 @@ C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/task7_rank_candidate
 - `docs/PHYSICAL_TEST_PLAN.md` - Stage 1 UTM/15s-hold & Stage 2 concrete drop tower SOPs
 - `docs/PROTOTYPE_MANUFACTURING_GUIDE.md` - Complete STL/STEP/3MF build parameters for all 13 parts (`outputs/manufacturing_packages/`)
 - `docs/PHASE3_REPORT.md` - Master Phase 3 Mission Rank #1 report (`COMMON_ARCHITECTURE_RANKING.csv`, `IMPACT_OPTIMIZATION_RESULTS.csv`)
-- `simulations/eggshell_model.py`, `cad/cushion_specimens.py`, `simulations/impact/explicit_audit.py` - Mechanistic Weibull egg model, 4 TPU cushions (`serpentine`, `gyroid`, `honeycomb`, `tensegrity`), and OpenCourant `/FUNCT/1` multi-height explicit sweep engine
+- `simulations/eggshell_model.py`, `cad/cushion_specimens.py`, `simulations/impact/explicit_audit.py` - Mechanistic Weibull egg model (calibrated Reissner patch attenuation + elastomer $\zeta=0.06$), 4 TPU cushions (`serpentine`, `gyroid`, `honeycomb`, `tensegrity`), and OpenCourant `/FUNCT/1` multi-height explicit sweep engine
 - `tests/test_aegis_architectures.py` & `tests/test_phase3_rank1.py` - Automated unit and deliverable verification tests
+
+## 6. Official Competition Scoring & Autonomous Resume Workflow (Phase 4)
+- **Canonical Official Score (`optimization/official_scoring.py`):** Always evaluate and optimize strictly on:
+  `official_competition_score = survived_drop_height_ft / (outer_cage_mass_g + cushion_mass_g + fittings_mass_g + adhesive_mass_g + egg_mass_g)` across egg masses `{40, 45, 50, 55, 60} g`. Never use `cage_only_efficiency` as an optimizer objective or primary rank key.
+- **Persistent Optimization & Recovery Commands:**
+```powershell
+# Recalculate historical leaderboards cleanly
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/recalculate_official_leaderboard.py
+
+# Start or resume persistent Optuna SQLite official-score optimization + checkpoints (max 2 workers)
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/run_official_score_optimization.py --resume --n-trials 45 --verify-top 5 --n-jobs 2
+
+# Skip Optuna search and resume directly at Stage 2 multi-egg + credibility verification
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/run_official_score_optimization.py --resume --skip-opt --verify-top 5
+
+# Full regression & official-score unit suite
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe scripts/smoke_test.py
+C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe -m unittest tests/test_baseline_pipeline.py tests/test_phase2_pipeline.py tests/test_aegis_architectures.py tests/test_phase3_rank1.py tests/test_official_scoring.py -v
+```
+- **Checkpoint Artifacts:** `optimization/optuna_official_score.db` (SQLite Optuna study), `optimization/official_score_trials.jsonl` (append-only deduplicated trial cache by `config_hash`), `optimization/official_score_checkpoint.json`, and `simulations/impact/official_opt_logs/`.

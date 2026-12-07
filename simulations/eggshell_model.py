@@ -75,10 +75,10 @@ class EggshellFractureModel:
         a_eff = max(1.6, float(contact_patch_radius_mm))
         mu = a_eff / max(0.5, l_c)
 
-        # Reissner / P53 calibrated outer-surface crack-driving hoop stress (reproduces P54 ~27 N equator & P53 17.3 MPa @ 49 N dome):
-        # Conforming cushion wrap radius a_eff attenuates localized bending strongly by dist_atten
+        # Reissner / P53 calibrated outer-surface crack-driving hoop stress (reproduces P54 ~27 N equator & P53 17.3-19.9 MPa dome):
+        # Conforming cushion wrap radius a_eff attenuates localized bending conservatively (floored >= 0.24 because curved cellular pads cannot distribute load uniformly like hydrostatic fluid)
         geom_orient_factor = 1.0 if orientation == "equator" else 0.64
-        dist_atten = 1.0 / (1.0 + 0.58 * (max(0.0, mu - 0.55) ** 1.15))
+        dist_atten = max(0.24, 1.0 / (1.0 + 0.42 * (max(0.0, mu - 0.55) ** 0.90)))
         sigma_shell_bend = geom_orient_factor * cushion_distribution_factor * (0.108 * peak_contact_force_n / (t**2)) * dist_atten
 
         # Internal albumen + yolk hydrodynamic pressure surge during deceleration:
