@@ -23,6 +23,9 @@ Run **before** full-scale P1/P2 destructive tests using witness coupons printed 
 
 ---
 
+> [!WARNING]
+> **Phase 5 correction (2026-12-13):** Stage B/C values below were updated to the reconciled CAD/FEA numbers. The earlier `P1_TOPO_DUAL_PA12` hold ladder (`4,000 -> 10,000 N`) exceeded its reconciled NL peak (`3,739 N`) at the first step. See [PHASE5_P1_SWEEP_RESULTS.md](PHASE5_P1_SWEEP_RESULTS.md).
+
 ## Stage B — Prototype 1 UTM Compression & Mandatory 15-Second Hold Test
 
 **Rule Target:** Cube fits `≤ 100 × 100 × 100 mm`, contains an intact raw chicken egg inside its central removable cavity, and sustains peak compression load cleanly for **`15.0 seconds`** without shattering the egg (`>= 1.6–2.0 mm` safety clearance above egg).
@@ -31,7 +34,8 @@ Run **before** full-scale P1/P2 destructive tests using witness coupons printed 
 | :--- | :---: | :--- | :--- |
 | **`OCT-BASE-001` (PLA Control)** | `2` (`#1` dummy wax/wooden egg, `#2` real egg) | Step hold: `2,500 N -> 4,000 N -> 5,500 N` (`15 s` per plateau) | Log crosshead disp, `RF` vs time creep relaxation over `15 s`, acoustic crack onset, post-test cavity clearance check. |
 | **`PARETO-150G-BCCZ` (PLA High-Load)** | `2` (`#1` instrumented w/ dummy egg + clay gauge, `#2` real egg) | Step hold: `6,000 N -> 10,000 N -> 13,500 N -> peak` (`15 s` holds) | Measure plasticine/clay top/bottom cavity pinch depth (`<= 1.0 mm` egg-safe gate), check interlayer Z-split near horizontal ties. |
-| **`P1_TOPO_DUAL_PA12` (`TOPO_DUAL` Winner Pair)** | `2` (`PA12_MJF`) | Step hold: `4,000 N -> 7,000 N -> 9,000 N -> 10,000 N` (`15 s` holds) | Validate `K_exp` vs `6,035.8 N/mm` (`C3D8I`), `P99_lin = 10,395.9 N`, and `cav_def <= 0.905 mm` at `1.0 mm` stroke; verify unbroken egg post-hold. |
+| **`P1_TOPO_DUAL_PA12`** (frozen, 71.36 g) | `1` (calibration only) | Step hold: `1,000 N -> 2,000 N -> 2,800 N -> 3,300 N` (`15 s` holds), then load to failure | Reconciled exact-STL values (Phase 5): `K = 3,138–3,418 N/mm`, NL peak `3,739–4,358 N` (mesh 1.25 / 1.0 mm), Z-interlayer onset `~3,179 N`. Verify egg intact after each hold. |
+| **`P1-TD-012`** (Phase 5 G1 candidate, 147.41 g, same density field) | `2` (`PA12_MJF`) | Step hold: `4,000 -> 8,000 -> 12,000 -> 15,000 N` (`15 s` holds; claim ceiling `15 kN` = `0.8x` conservative Z-interlayer onset); calibration specimen continues to failure | Predicted `K = 13,380–13,640 N/mm`; NL plastic peak `27.6–29.3 kN` (mesh-converged ±3 %); Z-interlayer onset `18.1–19.0 kN` (governs, conservative). Requires a **>= 50 kN UTM**. Pending G1 and the organizer Stage 2 load answer. |
 | **`P1_PAIR_AEGIS_V2` (`AEGIS_V2` Alt Pair)** | `1–2` (`PA12_MJF` / `ASA_FDM`) | Step hold: `5,000 N -> 8,500 N -> 11,500 N` (`15 s` holds) | Compare against `13,023.2 N` `P99_lin` and inspect hollow rib buckling vs powder drainage quality. |
 
 **Mandatory Video Evidence (`Stage 2 Deadline`):** Continuous single-take camera framing both the specimen cavity + digital UTM load readout during the entire `15 s` dwell, followed immediately by opening the plug and cracking the raw egg into a clean beaker.
@@ -49,9 +53,9 @@ Run **before** full-scale P1/P2 destructive tests using witness coupons printed 
 
 | Unit | Config (`P2` + Cushion + Hardware) | Target Egg Masses | Progressive Heights & Orientations | Pass Gate / Calibration Decision |
 | :--- | :--- | :---: | :--- | :--- |
-| **`P2_TOPO_DUAL_SERP_FINAL`** (`n=2`) | `45.65 g` PA12 + `8.19 g` Serp Tuned + `1.0 g` = `54.84 g` prot | Dummy `50 g` accel -> Real `50 g` -> Real `42 g` & `58 g` | `8 -> 12 -> 16 -> 18 -> 20 ft` across **Face, Edge, Corner** (`2+` drops per cage if plastic damage `< 5%`) | Confirm peak dummy `G <= 115 G`, `corner` crush `< 60 mm` (no `shell_overshoot`), and intact raw egg at **`>= 16–20 ft`**. Check critical `corner` bottoming onset predicted near `24 ft` (`259.4 G` / `1.33 mm` overshoot). |
-| **`P2_TOPO_DUAL_TENS_FINAL`** (`n=2`) | `50.96 g` PA12 + `4.84 g` Tens Tuned + `1.0 g` = `56.80 g` prot | Dummy `50 g` accel -> Real `50 g` -> Real `58–60 g` heavy egg | `8 -> 12 -> 16 -> 18 -> 20 ft` across **Face, Edge, Corner** | Test predicted superior `60 g` robustness (`20 ft` across all `40–60 g` bins in sim: `P_mean = 0.1900`, `P60 = 0.1604`). Verify whether tuned tensegrity avoids bottoming on `58–60 g` eggs. |
-| **`P2_AEGIS_V2_ALT`** (`n=1`) | `35.24 g` PA12 + `4.60 g` Tens + `1.0 g` = `40.84 g` prot | Dummy `50 g` accel -> Real `50 g` | `8 -> 10 -> 12 -> 14 ft` (**Face, Edge, Corner**) | Benchmark real egg survival at **`90.7 G`** predicted `14 ft` ceiling (`0.1541 ft/g`) and compare lightweight stiffness retention vs `TOPO_DUAL`. |
+| **`P2_TOPO_DUAL_SERP_FINAL`** (`n=2`) | `56.40 g` PA12 + `8.19 g` Serp Tuned + `1.0 g` = `65.59 g` prot (reconciled) | Dummy `50 g` accel -> Real `50 g` -> Real `42 g` & `58 g` | `8 -> 12 -> 16 -> 18 -> 20 ft` across **Face, Edge, Corner** (`2+` drops per cage if plastic damage `< 5%`) | Confirm peak dummy `G <= 115 G`, `corner` crush `< 60 mm` (no `shell_overshoot`), and intact raw egg at **`>= 16–20 ft`**. Check critical `corner` bottoming onset predicted near `24 ft` (`259.4 G` / `1.33 mm` overshoot). |
+| **`P2_TOPO_DUAL_TENS_FINAL`** (`n=2`) | `61.53 g` PA12 + `4.84 g` Tens Tuned + `1.0 g` = `67.37 g` prot (reconciled) | Dummy `50 g` accel -> Real `50 g` -> Real `58–60 g` heavy egg | `8 -> 12 -> 16 -> 18 -> 20 ft` across **Face, Edge, Corner** | Test predicted superior `60 g` robustness (`20 ft` across all `40–60 g` bins in sim: `P_mean = 0.1900`, `P60 = 0.1604`). Verify whether tuned tensegrity avoids bottoming on `58–60 g` eggs. |
+| **`P2_AEGIS_V2_ALT`** (`n=1`) | `41.66 g` PA12 + `4.60 g` Tens + `1.0 g` = `47.26 g` prot (reconciled) | Dummy `50 g` accel -> Real `50 g` | `8 -> 10 -> 12 -> 14 ft` (**Face, Edge, Corner**) | Benchmark real egg survival at **`90.7 G`** predicted `14 ft` ceiling (`0.1541 ft/g`) and compare lightweight stiffness retention vs `TOPO_DUAL`. |
 | **`P2_BCCZ_SERP_FINAL`** (`n=1`) | `34.28 g` PA11 + `8.06 g` Serp + `1.0 g` = `43.34 g` prot | Dummy `50 g` accel -> Real `50 g` | `6 -> 8 -> 10 -> 12 ft` (**Face, Edge, Corner**) | Benchmark empirical PA11 ductility (`elongation 35%`) vs PA12 MJF and check `-15%` cushion soft sensitivity noted in audit (`80.55%` when `-15%`). |
 
 ---

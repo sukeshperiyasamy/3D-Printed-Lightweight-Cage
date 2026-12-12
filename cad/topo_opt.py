@@ -446,8 +446,15 @@ def build_topo_dual_solids(
     vol_frac_target: float = 0.082,
     out_grid_n: int = 91,
     rho_full: np.ndarray | None = None,
+    min_layer_fill_ratio: float | None = None,
 ) -> tuple[manifold3d.Manifold, manifold3d.Manifold | None, np.ndarray, dict[str, Any]]:
-    """Build Prototype 1 overhang-aware SIMP dual-stage topology-optimized cube + plug."""
+    """Build Prototype 1 overhang-aware SIMP dual-stage topology-optimized cube + plug.
+
+    ``min_layer_fill_ratio`` (Phase 5, opt-in): z-graded threshold. Any horizontal layer whose
+    solid fill falls below ``ratio * median interior layer fill`` gets a locally lowered threshold,
+    thickening the *existing* features of that layer (same density field / topology) so the
+    compressive load path has no necked slice. ``None`` keeps the frozen uniform-threshold behaviour.
+    """
     if rho_full is None:
         rho_full, meta = run_dual_stage_overhang_simp(cfg, vol_frac_target=vol_frac_target)
     else:
@@ -456,6 +463,19 @@ def build_topo_dual_solids(
     rho_hi = ndimage.gaussian_filter(ndimage.zoom(rho_full, zoom_f, order=1), sigma=0.72)
     thresh = float(np.clip(np.quantile(rho_hi, 1.0 - min(0.95, vol_frac_target * 1.08)), 0.25, 0.60))
     sdf = rho_hi - thresh
+    if min_layer_fill_ratio is not None:
+        nzh = rho_hi.shape[2]
+        fill = (rho_hi >= thresh).mean(axis=(0, 1))
+        k_lo, k_hi = int(0.05 * nzh), int(0.95 * nzh)
+        f_target = float(min_layer_fill_ratio) * float(np.median(fill[k_lo:k_hi]))
+        t_z = np.full(nzh, thresh)
+        for k in range(k_lo, k_hi):
+            if fill[k] < f_target:
+                t_z[k] = max(0.08, min(thresh, float(np.quantile(rho_hi[:, :, k], 1.0 - f_target))))
+        t_z = np.minimum(thresh, ndimage.gaussian_filter1d(t_z, sigma=1.5, mode="nearest"))
+        sdf = rho_hi - t_z[None, None, :]
+        meta["graded_threshold"] = {"ratio": float(min_layer_fill_ratio), "f_target": round(f_target, 4),
+                                    "min_thresh": round(float(t_z.min()), 4), "n_layers_lowered": int((t_z < thresh - 1e-6).sum())}
 
     occ = sdf >= 0.0
     labeled, n_comp = ndimage.label(occ)

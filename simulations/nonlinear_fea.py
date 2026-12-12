@@ -218,6 +218,7 @@ def run_solid_linear_and_nonlinear_fea(
     max_comp_disp_mm: float = 4.0,
     imperfection_amp_mm: float = 0.18,
     n_threads: int = 12,
+    nl_timeout_s: float = 360.0,
 ) -> dict[str, Any]:
     """Run 3D CalculiX linear elastic + imperfection-seeded *NLGEOM + *PLASTIC compression FEA."""
     work_dir.mkdir(parents=True, exist_ok=True)
@@ -382,7 +383,7 @@ def run_solid_linear_and_nonlinear_fea(
 
         t1 = time.perf_counter()
         try:
-            proc_nl = subprocess.run([ccx_exe, "-i", nl_job], cwd=str(work_dir), env=_ccx_env(n_threads), capture_output=True, text=True, timeout=360)
+            proc_nl = subprocess.run([ccx_exe, "-i", nl_job], cwd=str(work_dir), env=_ccx_env(n_threads), capture_output=True, text=True, timeout=nl_timeout_s)
             nl_time = time.perf_counter() - t1
             nl_pairs = _parse_nonlinear_step_reactions(work_dir / f"{nl_job}.dat")
             if nl_pairs:

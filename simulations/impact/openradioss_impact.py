@@ -15,7 +15,20 @@ from cad.octet_truss import LatticeGraph
 
 G_ACCEL = 9.80665
 FT_TO_M = 0.3048
-OC_ROOT = Path(r"C:\Users\LOKIKENDE\tools\OpenCourant\OpenCourant")
+def _find_oc_root() -> Path:
+    candidates = [
+        Path(os.environ["OPENCOURANT_ROOT"]) if os.environ.get("OPENCOURANT_ROOT") else None,
+        Path(r"C:\tools\OpenCourant\OpenCourant"),
+        Path(r"C:\tools\OpenCourant"),
+        Path.home() / "tools" / "OpenCourant" / "OpenCourant",
+    ]
+    for cand in candidates:
+        if cand is not None and (cand / "exec" / "starter_win64.exe").exists():
+            return cand
+    return Path(r"C:\tools\OpenCourant\OpenCourant")
+
+
+OC_ROOT = _find_oc_root()
 
 
 def _orient_modifier(vec: np.ndarray, crush_axis_factors: tuple[float, float, float]) -> tuple[float, float, str]:

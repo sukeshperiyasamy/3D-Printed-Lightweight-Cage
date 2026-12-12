@@ -44,6 +44,21 @@ C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe -m unittest tests/test_basel
 
 ---
 
+## 2b. Phase 5 (Started 2026-12-13) — Post-Freeze Competition Readiness
+
+- **Plan:** [PHASE5_NEXT_DESIGN_PLAN.md](docs/PHASE5_NEXT_DESIGN_PLAN.md). The review found that the frozen P1 cube was the weakest compression design (52 N/g), that the P2 ranking depends on the venue drop height, and that the experimental plan was stale.
+- **WS-B P1 redesign (simulation done, G1 pending):** [PHASE5_P1_SWEEP_RESULTS.md](docs/PHASE5_P1_SWEEP_RESULTS.md).
+  - The diagnosis was bending of the lower corner columns.
+  - The z-graded threshold on the frozen density field (same architecture) gives **`P1-TD-012`** at 147.4 g: NL peak 27.6–29.3 kN (mesh-converged), with conservative Z-interlayer onset at about 18 kN, i.e. **123–193 N/g (solid FEA, uncalibrated)**.
+  - Needs a ≥ 50 kN UTM.
+- **Docs corrected:** [FINAL_EXPERIMENTAL_PLAN.md](docs/FINAL_EXPERIMENTAL_PLAN.md) Stage B/C now use the reconciled loads and masses.
+- **Organizer questions:** drafted in [ORGANIZER_QUESTIONS_DRAFT.md](docs/ORGANIZER_QUESTIONS_DRAFT.md), not yet sent.
+- **Open:**
+  - user actions: registration, organizer answers (Stage 2 load cap, venue height, egg supply), UTM booking, vendor quotes
+  - WS-C height-capped P2 re-rank
+  - WS-D egg calibration
+  - regenerating the manufacturing package for P1-TD-012
+
 ## 3. Next Physical Action
 
 Proceed to physical fabrication and Gate 1–3 testing per [FINAL_EXPERIMENTAL_PLAN.md](docs/FINAL_EXPERIMENTAL_PLAN.md). All computational values await empirical coupon calibration, `15 s` UTM holds, and drop-tower confirmation.

@@ -1,0 +1,97 @@
+{
+  "data_class": "solid FEA post-processing (uncalibrated material, PA12_MJF nominal)",
+  "mesh": {
+    "pitch_mm": [
+      1.258,
+      1.25,
+      1.25
+    ],
+    "n_hex_quarter": 9618,
+    "elements_across_2mm_feature": 1.59
+  },
+  "peak_nl_load_N": 3738.8,
+  "sigma_y_comp_mpa": 50.0,
+  "weakest_interior_slice": {
+    "z_mm": 9.38,
+    "area_mm2": 125.8,
+    "yield_load_sigma_y_x_Amin_N": 6288.5
+  },
+  "peak_over_slice_yield_load": 0.595,
+  "mean_interior_slice_area_mm2": 331.2,
+  "slice_area_cov": 0.47,
+  "final_increment_plastic_node_frac": 0.05,
+  "max_lateral_disp_mm_at_4mm_stroke": 6.206,
+  "z_bands": [
+    {
+      "z_band_mm": "0-10",
+      "nodes": 4791,
+      "plastic_frac": 0.047,
+      "p95_vm_mpa": 36.1,
+      "max_lateral_disp_mm": 1.922,
+      "min_slice_area_mm2": 125.8
+    },
+    {
+      "z_band_mm": "10-30",
+      "nodes": 660,
+      "plastic_frac": 0.555,
+      "p95_vm_mpa": 53.0,
+      "max_lateral_disp_mm": 6.206,
+      "min_slice_area_mm2": 125.8
+    },
+    {
+      "z_band_mm": "30-50",
+      "nodes": 1115,
+      "plastic_frac": 0.067,
+      "p95_vm_mpa": 42.4,
+      "max_lateral_disp_mm": 6.017,
+      "min_slice_area_mm2": 226.4
+    },
+    {
+      "z_band_mm": "50-70",
+      "nodes": 1337,
+      "plastic_frac": 0.001,
+      "p95_vm_mpa": 18.9,
+      "max_lateral_disp_mm": 3.994,
+      "min_slice_area_mm2": 339.6
+    },
+    {
+      "z_band_mm": "70-90",
+      "nodes": 1258,
+      "plastic_frac": 0.034,
+      "p95_vm_mpa": 38.6,
+      "max_lateral_disp_mm": 1.489,
+      "min_slice_area_mm2": 339.6
+    },
+    {
+      "z_band_mm": "90-100",
+      "nodes": 5564,
+      "plastic_frac": 0.003,
+      "p95_vm_mpa": 12.7,
+      "max_lateral_disp_mm": 0.065,
+      "min_slice_area_mm2": 490.5
+    }
+  ],
+  "regions": {
+    "cavity_ring_r<30": {
+      "nodes": 2029,
+      "plastic_frac": 0.0,
+      "share_of_all_plastic": 0.0
+    },
+    "corner_column": {
+      "nodes": 4888,
+      "plastic_frac": 0.148,
+      "share_of_all_plastic": 0.992
+    },
+    "mid_web": {
+      "nodes": 5248,
+      "plastic_frac": 0.001,
+      "share_of_all_plastic": 0.007
+    },
+    "outer_face_wall": {
+      "nodes": 2560,
+      "plastic_frac": 0.0,
+      "share_of_all_plastic": 0.001
+    }
+  },
+  "verdict": "STABILITY/BENDING-GOVERNED (peak << sigma_y*A_min): members bend/buckle before the section yields; raise member slenderness margin (thicker, shorter, straighter vertical load paths)"
+}
