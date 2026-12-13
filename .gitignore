@@ -57,7 +57,7 @@ simulations/compression/audit_fcc/
 simulations/impact/phase3_rank1_oc/
 simulations/impact/p4_cal/
 simulations/impact/phase4_oc/
-simulations/impact/official_opt_oc/
+simulations/impact/official_opt_oc*/
 simulations/impact/cad_reconciled_oc/
 simulations/impact/diag_z06/
 simulations/impact/_diag_parity/
@@ -73,3 +73,5 @@ research/papers/*.xml
 *.log
 .DS_Store
 Thumbs.db
+simulations/impact/official_opt_logs/
+simulations/impact/p2_light_verify_oc/

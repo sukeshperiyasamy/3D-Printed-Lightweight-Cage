@@ -148,11 +148,25 @@ def run_optuna_official_score_search(
     n_jobs: int,
     seed: int,
     resume: bool,
+    height_cap_ft: float | None = None,
 ) -> list[dict[str, Any]]:
-    """Run checkpointed Optuna TPE search maximizing official_competition_score."""
+    """Run checkpointed Optuna TPE search maximizing official_competition_score.
+
+    With ``height_cap_ft`` (WS-C light-cage mode) the study, trial log and objective are separate:
+    heights are swept only up to the venue cap, scores use min(H, cap), the search is limited to the
+    TOPO_DUAL family (keeps the P1-TD-012 pairing) on MJF/SLS nylon, and lighter cages are favoured.
+    """
     storage_url = f"sqlite:///{DB_PATH.as_posix()}"
-    study_name = "icamc2027_official_score_v1"
-    if not resume:
+    capped = height_cap_ft is not None
+    study_name = f"icamc2027_light_cap{int(height_cap_ft)}ft_v1" if capped else "icamc2027_official_score_v1"
+    archs = ["topo_dual"] if capped else SEARCH_ARCHS
+    mats_space = ["PA12_MJF", "PA11_SLS"] if capped else SEARCH_MATS
+    cushions = ["tensegrity", "serpentine"] if capped else SEARCH_CUSHIONS
+    sweep_heights = tuple(float(h) for h in range(4, int(height_cap_ft) + 1, 2)) if capped else (4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 20.0)
+    prot_limit_g = 58.0 if capped else 85.0
+    if capped and not resume and TRIALS_JSONL.exists():
+        TRIALS_JSONL.unlink()
+    if not resume and not capped:
         if DB_PATH.exists():
             DB_PATH.unlink()
         if TRIALS_JSONL.exists():
@@ -170,7 +184,17 @@ def run_optuna_official_score_search(
     records: list[dict[str, Any]] = list(cached_by_hash.values())
 
     # Enqueue anchor seeds only on fresh study creation
-    if len(study.trials) == 0:
+    if len(study.trials) == 0 and capped:
+        # Light TOPO_DUAL anchors around screening trials TR_000 / TR_003 / TR_015 (16 ft @ 46-47 g)
+        for a in (
+            {"architecture": "topo_dual", "material": "PA12_MJF", "cushion_type": "tensegrity", "cage_outer_size_mm": 250.0, "p2_inner_cradle_outer_r_mm": 68.0, "p2_d_inner_mm": 2.30, "p2_d_outer_mm": 2.00, "tpu_plateau_scale": 1.30},
+            {"architecture": "topo_dual", "material": "PA11_SLS", "cushion_type": "tensegrity", "cage_outer_size_mm": 255.0, "p2_inner_cradle_outer_r_mm": 69.0, "p2_d_inner_mm": 2.30, "p2_d_outer_mm": 1.95, "tpu_plateau_scale": 1.28},
+            {"architecture": "topo_dual", "material": "PA12_MJF", "cushion_type": "tensegrity", "cage_outer_size_mm": 245.0, "p2_inner_cradle_outer_r_mm": 66.0, "p2_d_inner_mm": 2.20, "p2_d_outer_mm": 1.90, "tpu_plateau_scale": 1.32},
+            {"architecture": "topo_dual", "material": "PA12_MJF", "cushion_type": "tensegrity", "cage_outer_size_mm": 240.0, "p2_inner_cradle_outer_r_mm": 64.0, "p2_d_inner_mm": 2.25, "p2_d_outer_mm": 1.95, "tpu_plateau_scale": 1.34},
+            {"architecture": "topo_dual", "material": "PA12_MJF", "cushion_type": "serpentine", "cage_outer_size_mm": 250.0, "p2_inner_cradle_outer_r_mm": 67.0, "p2_d_inner_mm": 2.20, "p2_d_outer_mm": 1.90, "tpu_plateau_scale": 1.25},
+        ):
+            study.enqueue_trial(a)
+    elif len(study.trials) == 0:
         anchors = [
             # Buckling-resolved anchors (000 000 rigid joints + subdivide=2): medium/thick & hollow struts that avoid toothpick collapse
             {"architecture": "topo_dual", "material": "PA12_MJF", "cushion_type": "tensegrity", "cage_outer_size_mm": 250.0, "p2_inner_cradle_outer_r_mm": 68.0, "p2_d_inner_mm": 2.30, "p2_d_outer_mm": 2.00, "p2_hollow_ratio": 0.0, "tpu_plateau_scale": 1.30},
@@ -191,7 +215,7 @@ def run_optuna_official_score_search(
 
     remaining = max(0, n_trials - len([t for t in study.trials if t.state == optuna.trial.TrialState.COMPLETE]))
     # On resume up to >=46 trials, enqueue lightweight hollow BCCZ seeds so BCCZ ceiling is fairly tested
-    if resume and len(study.trials) <= 40 and n_trials >= 44:
+    if resume and not capped and len(study.trials) <= 40 and n_trials >= 44:
         for bccz_seed in (
             {"architecture": "bccz", "material": "PA12_MJF", "cushion_type": "tensegrity", "cage_outer_size_mm": 275.0, "p2_inner_cradle_outer_r_mm": 66.0, "p2_d_inner_mm": 1.85, "p2_d_outer_mm": 1.55, "p2_hollow_ratio": 0.0, "tpu_plateau_scale": 1.32},
             {"architecture": "bccz", "material": "PA12_MJF", "cushion_type": "serpentine", "cage_outer_size_mm": 295.0, "p2_inner_cradle_outer_r_mm": 71.0, "p2_d_inner_mm": 1.95, "p2_d_outer_mm": 1.65, "p2_hollow_ratio": 0.34, "tpu_plateau_scale": 1.32},
@@ -205,9 +229,9 @@ def run_optuna_official_score_search(
         return records
 
     def objective(trial: optuna.Trial) -> float:
-        arch = trial.suggest_categorical("architecture", SEARCH_ARCHS)
-        mat_id = trial.suggest_categorical("material", SEARCH_MATS)
-        cush = trial.suggest_categorical("cushion_type", SEARCH_CUSHIONS)
+        arch = trial.suggest_categorical("architecture", archs)
+        mat_id = trial.suggest_categorical("material", mats_space)
+        cush = trial.suggest_categorical("cushion_type", cushions)
         od_mm = trial.suggest_float("cage_outer_size_mm", 215.0, 335.0)
         # Keep bay_r <= 0.245*od_mm for bccz so 4x4x4 inner cell nodes remain connected cleanly
         max_bay_r = min(80.0, 0.245 * od_mm) if arch == "bccz" else min(78.0, 0.31 * od_mm)
@@ -253,7 +277,7 @@ def run_optuna_official_score_search(
             cradle_m = cs["mass_peba_g"] if is_sls else cs["mass_tpu_g"]
             prot_m = cage_mass_g + cradle_m + DEFAULT_FITTINGS_G + DEFAULT_ADHESIVE_G
 
-            if len(graph.edges) < 16 or cage_mass_g < 10.0 or prot_m > 85.0 or bay_clear < 18.0:
+            if len(graph.edges) < 16 or cage_mass_g < 10.0 or prot_m > prot_limit_g or bay_clear < 18.0:
                 rec_fail = {
                     "trial_id": trial.number, "config_hash": chash, "status": "REJECTED_GEOM",
                     **cfg, "material": mat_id, "cushion_type": cush,
@@ -270,7 +294,7 @@ def run_optuna_official_score_search(
                 work_dir=OC_DIR / f"tr{trial.number:03d}_50g", design_tag=f"TR{trial.number:03d}_50g",
                 outer_diam_mm=cfg["cage_outer_size_mm"], bay_radial_clearance_mm=bay_clear,
                 outer_shell_stroke_mm=shell_stroke,
-                heights_ft=(4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 20.0),
+                heights_ft=sweep_heights,
                 egg_mass_g=50.0, fittings_mass_g=DEFAULT_FITTINGS_G, adhesive_mass_g=DEFAULT_ADHESIVE_G,
                 tpu_plateau_scale=p_scale, damping_ratio_zeta=0.06,
                 repeated_drop_check=False, stop_on_all_orient_fail=True,
@@ -291,7 +315,7 @@ def run_optuna_official_score_search(
                     work_dir=OC_DIR / f"tr{trial.number:03d}_60g", design_tag=f"TR{trial.number:03d}_60g",
                     outer_diam_mm=cfg["cage_outer_size_mm"], bay_radial_clearance_mm=bay_clear,
                     outer_shell_stroke_mm=shell_stroke,
-                    heights_ft=tuple(h for h in (4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0) if h <= h50),
+                    heights_ft=tuple(h for h in sweep_heights if h <= h50 and (capped or h <= 16.0)),
                     orientations=(("face", (0.0, 0.0, 0.0)), ("corner", (54.735, 45.0, 0.0))),
                     egg_mass_g=60.0, fittings_mass_g=DEFAULT_FITTINGS_G, adhesive_mass_g=DEFAULT_ADHESIVE_G,
                     tpu_plateau_scale=p_scale, damping_ratio_zeta=0.06,
@@ -299,10 +323,14 @@ def run_optuna_official_score_search(
                 )
                 h60 = float(sw60["max_verified_all_orient_ft"])
 
-            m50 = compute_competition_metrics(cage_mass_g, cradle_m, DEFAULT_FITTINGS_G, DEFAULT_ADHESIVE_G, 50.0, h50)
-            m60 = compute_competition_metrics(cage_mass_g, cradle_m, DEFAULT_FITTINGS_G, DEFAULT_ADHESIVE_G, 60.0, h60)
+            m50 = compute_competition_metrics(cage_mass_g, cradle_m, DEFAULT_FITTINGS_G, DEFAULT_ADHESIVE_G, 50.0, h50, height_cap_ft=height_cap_ft)
+            m60 = compute_competition_metrics(cage_mass_g, cradle_m, DEFAULT_FITTINGS_G, DEFAULT_ADHESIVE_G, 60.0, h60, height_cap_ft=height_cap_ft)
 
             obj_val = (
+                0.6 * float(m50["official_competition_score"])
+                + 0.4 * float(m60["official_competition_score"])
+                + 0.0005 * min_mc_50
+            ) if capped and h50 >= 4.0 else (
                 float(m50["official_competition_score"])
                 + 0.20 * float(m60["official_competition_score"])
                 + 0.0005 * min_mc_50
@@ -320,6 +348,7 @@ def run_optuna_official_score_search(
                 "h_60g_ft": h60,
                 "h_best_orient_ft": h_best,
                 "official_score_60g": m60["official_competition_score"],
+                "height_cap_ft": height_cap_ft,
                 "min_mc_pct": round(min_mc_50, 2),
                 "worst_G_at_max": round(worst_g_50, 1),
                 "opt_objective": round(obj_val, 5),
@@ -610,7 +639,18 @@ def main() -> int:
     parser.add_argument("--verify-top", type=int, default=5, help="Number of diverse finalists to audit in high-fidelity")
     parser.add_argument("--skip-opt", action="store_true", help="Skip Optuna search and reuse saved trials")
     parser.add_argument("--seed", type=int, default=2027)
+    parser.add_argument("--height-cap", type=float, default=None,
+                        help="WS-C light-cage mode: venue cap in ft (separate study + trials_cap<N>ft.jsonl; implies --opt-only)")
+    parser.add_argument("--opt-only", action="store_true", help="Stop after the Optuna stage (no high-fidelity verification)")
     args = parser.parse_args()
+
+    global TRIALS_JSONL, CHECKPOINT_JSON, OC_DIR
+    if args.height_cap is not None:
+        tag = f"cap{int(args.height_cap)}ft"
+        OC_DIR = ROOT / "simulations" / "impact" / f"official_opt_oc_{tag}"
+        TRIALS_JSONL = OUT_OPT / f"official_score_trials_{tag}.jsonl"
+        CHECKPOINT_JSON = OUT_OPT / f"official_score_checkpoint_{tag}.json"
+        args.opt_only = True
 
     t0 = time.perf_counter()
     for d in (OUT_OPT, LOGS_DIR, OC_DIR):
@@ -624,7 +664,8 @@ def main() -> int:
     if args.skip_opt:
         trials = list(_load_existing_trial_cache().values())
     else:
-        trials = run_optuna_official_score_search(mats, args.n_trials, args.n_jobs, args.seed, args.resume)
+        trials = run_optuna_official_score_search(mats, args.n_trials, args.n_jobs, args.seed, args.resume,
+                                                  height_cap_ft=args.height_cap)
 
     valid_trials = [r for r in trials if r.get("status") == "OK"]
     valid_trials.sort(key=lambda r: (float(r.get("official_competition_score", 0.0)), float(r.get("official_score_60g", 0.0))), reverse=True)
@@ -638,6 +679,9 @@ def main() -> int:
             f"H60={r['h_60g_ft']}ft -> Official_P50={r['official_competition_score']}",
             flush=True,
         )
+    if args.opt_only:
+        print(f"--opt-only: stopping after Optuna stage ({time.perf_counter() - t0:.0f}s) -> {TRIALS_JSONL.name}", flush=True)
+        return 0
 
     # Select diverse finalists (Best per top architecture + historic champions under calibrated audit)
     shortlist_specs: list[tuple[str, dict[str, Any]]] = []

@@ -1,0 +1,1030 @@
+{
+  "caps_ft": [
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0
+  ],
+  "n_verified": 9,
+  "n_screening": 49,
+  "by_cap": {
+    "12": {
+      "best_verified_det_score_mean_40_60": {
+        "id": "P2-LT-04",
+        "score": 0.1348,
+        "protector_g": 36.94,
+        "h50": 14.0,
+        "h60": 10.0
+      },
+      "best_verified_exp_score_mean_sim": {
+        "id": "P2-LT-04",
+        "score": 0.1331,
+        "protector_g": 36.94,
+        "h50": 14.0,
+        "h60": 10.0
+      },
+      "best_verified_exp_score_mean_p93": {
+        "id": "P2-LT-04",
+        "score": 0.1123,
+        "protector_g": 36.94,
+        "h50": 14.0,
+        "h60": 10.0
+      },
+      "best_any_det_score_mean_40_60": {
+        "id": "TR_cap18ft_027",
+        "score": 0.1432,
+        "protector_g": 34.384,
+        "h50": 12.0,
+        "h60": 12.0
+      },
+      "best_any_exp_score_mean_sim": {
+        "id": "TR_cap18ft_027",
+        "score": 0.1405,
+        "protector_g": 34.384,
+        "h50": 12.0,
+        "h60": 12.0
+      },
+      "best_any_exp_score_mean_p93": {
+        "id": "TR_cap18ft_027",
+        "score": 0.1187,
+        "protector_g": 34.384,
+        "h50": 12.0,
+        "h60": 12.0
+      },
+      "verified_table": [
+        {
+          "candidate_id": "P2-LT-04",
+          "protector_g": 36.94,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.138,
+          "det_score_mean_40_60": 0.1348,
+          "exp_score_mean_sim": 0.1331,
+          "exp_score_mean_p97": 0.1247,
+          "exp_score_mean_p93": 0.1123
+        },
+        {
+          "candidate_id": "P2-LT-03",
+          "protector_g": 41.62,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 12.0,
+          "det_score_50g": 0.131,
+          "det_score_mean_40_60": 0.1318,
+          "exp_score_mean_sim": 0.1254,
+          "exp_score_mean_p97": 0.1216,
+          "exp_score_mean_p93": 0.1092
+        },
+        {
+          "candidate_id": "P2-LT-01",
+          "protector_g": 37.76,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 8.0,
+          "det_score_50g": 0.1367,
+          "det_score_mean_40_60": 0.1251,
+          "exp_score_mean_sim": 0.1233,
+          "exp_score_mean_p97": 0.1162,
+          "exp_score_mean_p93": 0.1052
+        },
+        {
+          "candidate_id": "P2_AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1234,
+          "det_score_mean_40_60": 0.124,
+          "exp_score_mean_sim": 0.1032,
+          "exp_score_mean_p97": 0.1145,
+          "exp_score_mean_p93": 0.1028
+        },
+        {
+          "candidate_id": "CTRL-AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1234,
+          "det_score_mean_40_60": 0.124,
+          "exp_score_mean_sim": 0.0865,
+          "exp_score_mean_p97": 0.1145,
+          "exp_score_mean_p93": 0.1028
+        },
+        {
+          "candidate_id": "P2_BCCZ_SERP_FINAL",
+          "protector_g": 43.34,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.1286,
+          "det_score_mean_40_60": 0.1214,
+          "exp_score_mean_sim": 0.1132,
+          "exp_score_mean_p97": 0.1125,
+          "exp_score_mean_p93": 0.1017
+        },
+        {
+          "candidate_id": "P2-LT-02",
+          "protector_g": 53.48,
+          "h50_sim_ft": 18.0,
+          "h60_sim_ft": 16.0,
+          "det_score_50g": 0.116,
+          "det_score_mean_40_60": 0.1165,
+          "exp_score_mean_sim": 0.1135,
+          "exp_score_mean_p97": 0.1075,
+          "exp_score_mean_p93": 0.0966
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_SERP_FINAL",
+          "protector_g": 65.59,
+          "h50_sim_ft": 24.0,
+          "h60_sim_ft": 20.0,
+          "det_score_50g": 0.1038,
+          "det_score_mean_40_60": 0.1042,
+          "exp_score_mean_sim": 0.0989,
+          "exp_score_mean_p97": 0.0962,
+          "exp_score_mean_p93": 0.0864
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_TENS_FINAL",
+          "protector_g": 67.37,
+          "h50_sim_ft": 22.0,
+          "h60_sim_ft": 18.0,
+          "det_score_50g": 0.1022,
+          "det_score_mean_40_60": 0.1026,
+          "exp_score_mean_sim": 0.0978,
+          "exp_score_mean_p97": 0.0947,
+          "exp_score_mean_p93": 0.0851
+        }
+      ]
+    },
+    "14": {
+      "best_verified_det_score_mean_40_60": {
+        "id": "P2-LT-03",
+        "score": 0.1498,
+        "protector_g": 41.62,
+        "h50": 14.0,
+        "h60": 12.0
+      },
+      "best_verified_exp_score_mean_sim": {
+        "id": "P2-LT-04",
+        "score": 0.1474,
+        "protector_g": 36.94,
+        "h50": 14.0,
+        "h60": 10.0
+      },
+      "best_verified_exp_score_mean_p93": {
+        "id": "P2-LT-04",
+        "score": 0.1218,
+        "protector_g": 36.94,
+        "h50": 14.0,
+        "h60": 10.0
+      },
+      "best_any_det_score_mean_40_60": {
+        "id": "TR_cap18ft_026",
+        "score": 0.1618,
+        "protector_g": 37.101,
+        "h50": 14.0,
+        "h60": 14.0
+      },
+      "best_any_exp_score_mean_sim": {
+        "id": "TR_cap18ft_026",
+        "score": 0.1594,
+        "protector_g": 37.101,
+        "h50": 14.0,
+        "h60": 14.0
+      },
+      "best_any_exp_score_mean_p93": {
+        "id": "TR_cap18ft_026",
+        "score": 0.1299,
+        "protector_g": 37.101,
+        "h50": 14.0,
+        "h60": 14.0
+      },
+      "verified_table": [
+        {
+          "candidate_id": "P2-LT-03",
+          "protector_g": 41.62,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 12.0,
+          "det_score_50g": 0.1528,
+          "det_score_mean_40_60": 0.1498,
+          "exp_score_mean_sim": 0.1416,
+          "exp_score_mean_p97": 0.1366,
+          "exp_score_mean_p93": 0.1209
+        },
+        {
+          "candidate_id": "P2-LT-04",
+          "protector_g": 36.94,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.161,
+          "det_score_mean_40_60": 0.1495,
+          "exp_score_mean_sim": 0.1474,
+          "exp_score_mean_p97": 0.1369,
+          "exp_score_mean_p93": 0.1218
+        },
+        {
+          "candidate_id": "P2_AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1439,
+          "det_score_mean_40_60": 0.1447,
+          "exp_score_mean_sim": 0.1193,
+          "exp_score_mean_p97": 0.1317,
+          "exp_score_mean_p93": 0.1162
+        },
+        {
+          "candidate_id": "CTRL-AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1439,
+          "det_score_mean_40_60": 0.1447,
+          "exp_score_mean_sim": 0.0985,
+          "exp_score_mean_p97": 0.1317,
+          "exp_score_mean_p93": 0.1162
+        },
+        {
+          "candidate_id": "P2-LT-02",
+          "protector_g": 53.48,
+          "h50_sim_ft": 18.0,
+          "h60_sim_ft": 16.0,
+          "det_score_50g": 0.1353,
+          "det_score_mean_40_60": 0.136,
+          "exp_score_mean_sim": 0.1318,
+          "exp_score_mean_p97": 0.1237,
+          "exp_score_mean_p93": 0.1091
+        },
+        {
+          "candidate_id": "P2-LT-01",
+          "protector_g": 37.76,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 8.0,
+          "det_score_50g": 0.1367,
+          "det_score_mean_40_60": 0.1351,
+          "exp_score_mean_sim": 0.1329,
+          "exp_score_mean_p97": 0.1245,
+          "exp_score_mean_p93": 0.1116
+        },
+        {
+          "candidate_id": "P2_BCCZ_SERP_FINAL",
+          "protector_g": 43.34,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.1286,
+          "det_score_mean_40_60": 0.1262,
+          "exp_score_mean_sim": 0.1172,
+          "exp_score_mean_p97": 0.1165,
+          "exp_score_mean_p93": 0.1048
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_SERP_FINAL",
+          "protector_g": 65.59,
+          "h50_sim_ft": 24.0,
+          "h60_sim_ft": 20.0,
+          "det_score_50g": 0.1211,
+          "det_score_mean_40_60": 0.1216,
+          "exp_score_mean_sim": 0.1143,
+          "exp_score_mean_p97": 0.1106,
+          "exp_score_mean_p93": 0.0976
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_TENS_FINAL",
+          "protector_g": 67.37,
+          "h50_sim_ft": 22.0,
+          "h60_sim_ft": 18.0,
+          "det_score_50g": 0.1193,
+          "det_score_mean_40_60": 0.1197,
+          "exp_score_mean_sim": 0.1131,
+          "exp_score_mean_p97": 0.109,
+          "exp_score_mean_p93": 0.0961
+        }
+      ]
+    },
+    "16": {
+      "best_verified_det_score_mean_40_60": {
+        "id": "P2_AEGIS_V2_ALT",
+        "score": 0.1617,
+        "protector_g": 47.26,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "best_verified_exp_score_mean_sim": {
+        "id": "P2-LT-04",
+        "score": 0.1525,
+        "protector_g": 36.94,
+        "h50": 14.0,
+        "h60": 10.0
+      },
+      "best_verified_exp_score_mean_p93": {
+        "id": "P2-LT-03",
+        "score": 0.1266,
+        "protector_g": 41.62,
+        "h50": 14.0,
+        "h60": 12.0
+      },
+      "best_any_det_score_mean_40_60": {
+        "id": "TR_cap18ft_019",
+        "score": 0.1749,
+        "protector_g": 37.87,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "best_any_exp_score_mean_sim": {
+        "id": "TR_cap18ft_019",
+        "score": 0.1695,
+        "protector_g": 37.87,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "best_any_exp_score_mean_p93": {
+        "id": "TR_cap18ft_019",
+        "score": 0.1375,
+        "protector_g": 37.87,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "verified_table": [
+        {
+          "candidate_id": "P2_AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1617,
+          "exp_score_mean_sim": 0.1318,
+          "exp_score_mean_p97": 0.1454,
+          "exp_score_mean_p93": 0.1264
+        },
+        {
+          "candidate_id": "CTRL-AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1617,
+          "exp_score_mean_sim": 0.1067,
+          "exp_score_mean_p97": 0.1454,
+          "exp_score_mean_p93": 0.1264
+        },
+        {
+          "candidate_id": "P2-LT-03",
+          "protector_g": 41.62,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 12.0,
+          "det_score_50g": 0.1528,
+          "det_score_mean_40_60": 0.1593,
+          "exp_score_mean_sim": 0.1501,
+          "exp_score_mean_p97": 0.1443,
+          "exp_score_mean_p93": 0.1266
+        },
+        {
+          "candidate_id": "P2-LT-02",
+          "protector_g": 53.48,
+          "h50_sim_ft": 18.0,
+          "h60_sim_ft": 16.0,
+          "det_score_50g": 0.1546,
+          "det_score_mean_40_60": 0.1554,
+          "exp_score_mean_sim": 0.1499,
+          "exp_score_mean_p97": 0.1394,
+          "exp_score_mean_p93": 0.1208
+        },
+        {
+          "candidate_id": "P2-LT-04",
+          "protector_g": 36.94,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.161,
+          "det_score_mean_40_60": 0.1547,
+          "exp_score_mean_sim": 0.1525,
+          "exp_score_mean_p97": 0.1411,
+          "exp_score_mean_p93": 0.1249
+        },
+        {
+          "candidate_id": "P2-LT-01",
+          "protector_g": 37.76,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 8.0,
+          "det_score_50g": 0.1367,
+          "det_score_mean_40_60": 0.1451,
+          "exp_score_mean_sim": 0.1425,
+          "exp_score_mean_p97": 0.1326,
+          "exp_score_mean_p93": 0.1176
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_SERP_FINAL",
+          "protector_g": 65.59,
+          "h50_sim_ft": 24.0,
+          "h60_sim_ft": 20.0,
+          "det_score_50g": 0.1384,
+          "det_score_mean_40_60": 0.1389,
+          "exp_score_mean_sim": 0.1294,
+          "exp_score_mean_p97": 0.1247,
+          "exp_score_mean_p93": 0.1081
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_TENS_FINAL",
+          "protector_g": 67.37,
+          "h50_sim_ft": 22.0,
+          "h60_sim_ft": 18.0,
+          "det_score_50g": 0.1363,
+          "det_score_mean_40_60": 0.1368,
+          "exp_score_mean_sim": 0.1281,
+          "exp_score_mean_p97": 0.1228,
+          "exp_score_mean_p93": 0.1064
+        },
+        {
+          "candidate_id": "P2_BCCZ_SERP_FINAL",
+          "protector_g": 43.34,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.1286,
+          "det_score_mean_40_60": 0.1262,
+          "exp_score_mean_sim": 0.1172,
+          "exp_score_mean_p97": 0.1165,
+          "exp_score_mean_p93": 0.1048
+        }
+      ]
+    },
+    "18": {
+      "best_verified_det_score_mean_40_60": {
+        "id": "P2-LT-02",
+        "score": 0.1712,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_verified_exp_score_mean_sim": {
+        "id": "P2-LT-02",
+        "score": 0.1646,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_verified_exp_score_mean_p93": {
+        "id": "P2_AEGIS_V2_ALT",
+        "score": 0.1314,
+        "protector_g": 47.26,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "best_any_det_score_mean_40_60": {
+        "id": "TR_cap18ft_019",
+        "score": 0.1749,
+        "protector_g": 37.87,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "best_any_exp_score_mean_sim": {
+        "id": "TR_cap18ft_019",
+        "score": 0.1695,
+        "protector_g": 37.87,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "best_any_exp_score_mean_p93": {
+        "id": "TR_cap18ft_019",
+        "score": 0.1375,
+        "protector_g": 37.87,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "verified_table": [
+        {
+          "candidate_id": "P2-LT-02",
+          "protector_g": 53.48,
+          "h50_sim_ft": 18.0,
+          "h60_sim_ft": 16.0,
+          "det_score_50g": 0.1739,
+          "det_score_mean_40_60": 0.1712,
+          "exp_score_mean_sim": 0.1646,
+          "exp_score_mean_p97": 0.1519,
+          "exp_score_mean_p93": 0.1297
+        },
+        {
+          "candidate_id": "P2_AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1706,
+          "exp_score_mean_sim": 0.1404,
+          "exp_score_mean_p97": 0.1524,
+          "exp_score_mean_p93": 0.1314
+        },
+        {
+          "candidate_id": "CTRL-AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1706,
+          "exp_score_mean_sim": 0.111,
+          "exp_score_mean_p97": 0.1524,
+          "exp_score_mean_p93": 0.1314
+        },
+        {
+          "candidate_id": "P2-LT-03",
+          "protector_g": 41.62,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 12.0,
+          "det_score_50g": 0.1528,
+          "det_score_mean_40_60": 0.1642,
+          "exp_score_mean_sim": 0.1544,
+          "exp_score_mean_p97": 0.1482,
+          "exp_score_mean_p93": 0.1293
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_SERP_FINAL",
+          "protector_g": 65.59,
+          "h50_sim_ft": 24.0,
+          "h60_sim_ft": 20.0,
+          "det_score_50g": 0.1557,
+          "det_score_mean_40_60": 0.1563,
+          "exp_score_mean_sim": 0.1443,
+          "exp_score_mean_p97": 0.1383,
+          "exp_score_mean_p93": 0.1178
+        },
+        {
+          "candidate_id": "P2-LT-04",
+          "protector_g": 36.94,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.161,
+          "det_score_mean_40_60": 0.1547,
+          "exp_score_mean_sim": 0.1525,
+          "exp_score_mean_p97": 0.1411,
+          "exp_score_mean_p93": 0.1249
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_TENS_FINAL",
+          "protector_g": 67.37,
+          "h50_sim_ft": 22.0,
+          "h60_sim_ft": 18.0,
+          "det_score_50g": 0.1534,
+          "det_score_mean_40_60": 0.1539,
+          "exp_score_mean_sim": 0.1429,
+          "exp_score_mean_p97": 0.1362,
+          "exp_score_mean_p93": 0.116
+        },
+        {
+          "candidate_id": "P2-LT-01",
+          "protector_g": 37.76,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 8.0,
+          "det_score_50g": 0.1367,
+          "det_score_mean_40_60": 0.1502,
+          "exp_score_mean_sim": 0.1474,
+          "exp_score_mean_p97": 0.1366,
+          "exp_score_mean_p93": 0.1205
+        },
+        {
+          "candidate_id": "P2_BCCZ_SERP_FINAL",
+          "protector_g": 43.34,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.1286,
+          "det_score_mean_40_60": 0.1262,
+          "exp_score_mean_sim": 0.1172,
+          "exp_score_mean_p97": 0.1165,
+          "exp_score_mean_p93": 0.1048
+        }
+      ]
+    },
+    "20": {
+      "best_verified_det_score_mean_40_60": {
+        "id": "P2-LT-02",
+        "score": 0.1796,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_verified_exp_score_mean_sim": {
+        "id": "P2-LT-02",
+        "score": 0.1723,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_verified_exp_score_mean_p93": {
+        "id": "P2-LT-02",
+        "score": 0.134,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_any_det_score_mean_40_60": {
+        "id": "P2-LT-02",
+        "score": 0.1796,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_any_exp_score_mean_sim": {
+        "id": "P2-LT-02",
+        "score": 0.1723,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_any_exp_score_mean_p93": {
+        "id": "TR_cap18ft_019",
+        "score": 0.1375,
+        "protector_g": 37.87,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "verified_table": [
+        {
+          "candidate_id": "P2-LT-02",
+          "protector_g": 53.48,
+          "h50_sim_ft": 18.0,
+          "h60_sim_ft": 16.0,
+          "det_score_50g": 0.1739,
+          "det_score_mean_40_60": 0.1796,
+          "exp_score_mean_sim": 0.1723,
+          "exp_score_mean_p97": 0.1582,
+          "exp_score_mean_p93": 0.134
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_SERP_FINAL",
+          "protector_g": 65.59,
+          "h50_sim_ft": 24.0,
+          "h60_sim_ft": 20.0,
+          "det_score_50g": 0.173,
+          "det_score_mean_40_60": 0.1737,
+          "exp_score_mean_sim": 0.1588,
+          "exp_score_mean_p97": 0.1515,
+          "exp_score_mean_p93": 0.1268
+        },
+        {
+          "candidate_id": "P2_AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1706,
+          "exp_score_mean_sim": 0.1404,
+          "exp_score_mean_p97": 0.1524,
+          "exp_score_mean_p93": 0.1314
+        },
+        {
+          "candidate_id": "CTRL-AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1706,
+          "exp_score_mean_sim": 0.111,
+          "exp_score_mean_p97": 0.1524,
+          "exp_score_mean_p93": 0.1314
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_TENS_FINAL",
+          "protector_g": 67.37,
+          "h50_sim_ft": 22.0,
+          "h60_sim_ft": 18.0,
+          "det_score_50g": 0.1704,
+          "det_score_mean_40_60": 0.1679,
+          "exp_score_mean_sim": 0.1547,
+          "exp_score_mean_p97": 0.1468,
+          "exp_score_mean_p93": 0.1232
+        },
+        {
+          "candidate_id": "P2-LT-03",
+          "protector_g": 41.62,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 12.0,
+          "det_score_50g": 0.1528,
+          "det_score_mean_40_60": 0.1642,
+          "exp_score_mean_sim": 0.1544,
+          "exp_score_mean_p97": 0.1482,
+          "exp_score_mean_p93": 0.1293
+        },
+        {
+          "candidate_id": "P2-LT-04",
+          "protector_g": 36.94,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.161,
+          "det_score_mean_40_60": 0.1547,
+          "exp_score_mean_sim": 0.1525,
+          "exp_score_mean_p97": 0.1411,
+          "exp_score_mean_p93": 0.1249
+        },
+        {
+          "candidate_id": "P2-LT-01",
+          "protector_g": 37.76,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 8.0,
+          "det_score_50g": 0.1367,
+          "det_score_mean_40_60": 0.1502,
+          "exp_score_mean_sim": 0.1474,
+          "exp_score_mean_p97": 0.1366,
+          "exp_score_mean_p93": 0.1205
+        },
+        {
+          "candidate_id": "P2_BCCZ_SERP_FINAL",
+          "protector_g": 43.34,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.1286,
+          "det_score_mean_40_60": 0.1262,
+          "exp_score_mean_sim": 0.1172,
+          "exp_score_mean_p97": 0.1165,
+          "exp_score_mean_p93": 0.1048
+        }
+      ]
+    },
+    "22": {
+      "best_verified_det_score_mean_40_60": {
+        "id": "P2_TOPO_DUAL_SERP_FINAL",
+        "score": 0.1878,
+        "protector_g": 65.59,
+        "h50": 24.0,
+        "h60": 20.0
+      },
+      "best_verified_exp_score_mean_sim": {
+        "id": "P2-LT-02",
+        "score": 0.1723,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_verified_exp_score_mean_p93": {
+        "id": "P2-LT-02",
+        "score": 0.134,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_any_det_score_mean_40_60": {
+        "id": "P2_TOPO_DUAL_SERP_FINAL",
+        "score": 0.1878,
+        "protector_g": 65.59,
+        "h50": 24.0,
+        "h60": 20.0
+      },
+      "best_any_exp_score_mean_sim": {
+        "id": "P2-LT-02",
+        "score": 0.1723,
+        "protector_g": 53.48,
+        "h50": 18.0,
+        "h60": 16.0
+      },
+      "best_any_exp_score_mean_p93": {
+        "id": "TR_cap18ft_019",
+        "score": 0.1375,
+        "protector_g": 37.87,
+        "h50": 16.0,
+        "h60": 14.0
+      },
+      "verified_table": [
+        {
+          "candidate_id": "P2_TOPO_DUAL_SERP_FINAL",
+          "protector_g": 65.59,
+          "h50_sim_ft": 24.0,
+          "h60_sim_ft": 20.0,
+          "det_score_50g": 0.1903,
+          "det_score_mean_40_60": 0.1878,
+          "exp_score_mean_sim": 0.1705,
+          "exp_score_mean_p97": 0.1619,
+          "exp_score_mean_p93": 0.1337
+        },
+        {
+          "candidate_id": "P2-LT-02",
+          "protector_g": 53.48,
+          "h50_sim_ft": 18.0,
+          "h60_sim_ft": 16.0,
+          "det_score_50g": 0.1739,
+          "det_score_mean_40_60": 0.1796,
+          "exp_score_mean_sim": 0.1723,
+          "exp_score_mean_p97": 0.1582,
+          "exp_score_mean_p93": 0.134
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_TENS_FINAL",
+          "protector_g": 67.37,
+          "h50_sim_ft": 22.0,
+          "h60_sim_ft": 18.0,
+          "det_score_50g": 0.1874,
+          "det_score_mean_40_60": 0.1786,
+          "exp_score_mean_sim": 0.1637,
+          "exp_score_mean_p97": 0.1547,
+          "exp_score_mean_p93": 0.1284
+        },
+        {
+          "candidate_id": "P2_AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1706,
+          "exp_score_mean_sim": 0.1404,
+          "exp_score_mean_p97": 0.1524,
+          "exp_score_mean_p93": 0.1314
+        },
+        {
+          "candidate_id": "CTRL-AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1706,
+          "exp_score_mean_sim": 0.111,
+          "exp_score_mean_p97": 0.1524,
+          "exp_score_mean_p93": 0.1314
+        },
+        {
+          "candidate_id": "P2-LT-03",
+          "protector_g": 41.62,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 12.0,
+          "det_score_50g": 0.1528,
+          "det_score_mean_40_60": 0.1642,
+          "exp_score_mean_sim": 0.1544,
+          "exp_score_mean_p97": 0.1482,
+          "exp_score_mean_p93": 0.1293
+        },
+        {
+          "candidate_id": "P2-LT-04",
+          "protector_g": 36.94,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.161,
+          "det_score_mean_40_60": 0.1547,
+          "exp_score_mean_sim": 0.1525,
+          "exp_score_mean_p97": 0.1411,
+          "exp_score_mean_p93": 0.1249
+        },
+        {
+          "candidate_id": "P2-LT-01",
+          "protector_g": 37.76,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 8.0,
+          "det_score_50g": 0.1367,
+          "det_score_mean_40_60": 0.1502,
+          "exp_score_mean_sim": 0.1474,
+          "exp_score_mean_p97": 0.1366,
+          "exp_score_mean_p93": 0.1205
+        },
+        {
+          "candidate_id": "P2_BCCZ_SERP_FINAL",
+          "protector_g": 43.34,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.1286,
+          "det_score_mean_40_60": 0.1262,
+          "exp_score_mean_sim": 0.1172,
+          "exp_score_mean_p97": 0.1165,
+          "exp_score_mean_p93": 0.1048
+        }
+      ]
+    },
+    "24": {
+      "best_verified_det_score_mean_40_60": {
+        "id": "P2_TOPO_DUAL_SERP_FINAL",
+        "score": 0.1987,
+        "protector_g": 65.59,
+        "h50": 24.0,
+        "h60": 20.0
+      },
+      "best_verified_exp_score_mean_sim": {
+        "id": "P2_TOPO_DUAL_SERP_FINAL",
+        "score": 0.1794,
+        "protector_g": 65.59,
+        "h50": 24.0,
+        "h60": 20.0
+      },
+      "best_verified_exp_score_mean_p93": {
+        "id": "P2_TOPO_DUAL_SERP_FINAL",
+        "score": 0.1386,
+        "protector_g": 65.59,
+        "h50": 24.0,
+        "h60": 20.0
+      },
+      "best_any_det_score_mean_40_60": {
+        "id": "P2_TOPO_DUAL_SERP_FINAL",
+        "score": 0.1987,
+        "protector_g": 65.59,
+        "h50": 24.0,
+        "h60": 20.0
+      },
+      "best_any_exp_score_mean_sim": {
+        "id": "P2_TOPO_DUAL_SERP_FINAL",
+        "score": 0.1794,
+        "protector_g": 65.59,
+        "h50": 24.0,
+        "h60": 20.0
+      },
+      "best_any_exp_score_mean_p93": {
+        "id": "P2_TOPO_DUAL_SERP_FINAL",
+        "score": 0.1386,
+        "protector_g": 65.59,
+        "h50": 24.0,
+        "h60": 20.0
+      },
+      "verified_table": [
+        {
+          "candidate_id": "P2_TOPO_DUAL_SERP_FINAL",
+          "protector_g": 65.59,
+          "h50_sim_ft": 24.0,
+          "h60_sim_ft": 20.0,
+          "det_score_50g": 0.2076,
+          "det_score_mean_40_60": 0.1987,
+          "exp_score_mean_sim": 0.1794,
+          "exp_score_mean_p97": 0.1697,
+          "exp_score_mean_p93": 0.1386
+        },
+        {
+          "candidate_id": "P2_TOPO_DUAL_TENS_FINAL",
+          "protector_g": 67.37,
+          "h50_sim_ft": 22.0,
+          "h60_sim_ft": 18.0,
+          "det_score_50g": 0.1874,
+          "det_score_mean_40_60": 0.1823,
+          "exp_score_mean_sim": 0.1667,
+          "exp_score_mean_p97": 0.1573,
+          "exp_score_mean_p93": 0.1301
+        },
+        {
+          "candidate_id": "P2-LT-02",
+          "protector_g": 53.48,
+          "h50_sim_ft": 18.0,
+          "h60_sim_ft": 16.0,
+          "det_score_50g": 0.1739,
+          "det_score_mean_40_60": 0.1796,
+          "exp_score_mean_sim": 0.1723,
+          "exp_score_mean_p97": 0.1582,
+          "exp_score_mean_p93": 0.134
+        },
+        {
+          "candidate_id": "P2_AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1706,
+          "exp_score_mean_sim": 0.1404,
+          "exp_score_mean_p97": 0.1524,
+          "exp_score_mean_p93": 0.1314
+        },
+        {
+          "candidate_id": "CTRL-AEGIS_V2_ALT",
+          "protector_g": 47.26,
+          "h50_sim_ft": 16.0,
+          "h60_sim_ft": 14.0,
+          "det_score_50g": 0.1645,
+          "det_score_mean_40_60": 0.1706,
+          "exp_score_mean_sim": 0.111,
+          "exp_score_mean_p97": 0.1524,
+          "exp_score_mean_p93": 0.1314
+        },
+        {
+          "candidate_id": "P2-LT-03",
+          "protector_g": 41.62,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 12.0,
+          "det_score_50g": 0.1528,
+          "det_score_mean_40_60": 0.1642,
+          "exp_score_mean_sim": 0.1544,
+          "exp_score_mean_p97": 0.1482,
+          "exp_score_mean_p93": 0.1293
+        },
+        {
+          "candidate_id": "P2-LT-04",
+          "protector_g": 36.94,
+          "h50_sim_ft": 14.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.161,
+          "det_score_mean_40_60": 0.1547,
+          "exp_score_mean_sim": 0.1525,
+          "exp_score_mean_p97": 0.1411,
+          "exp_score_mean_p93": 0.1249
+        },
+        {
+          "candidate_id": "P2-LT-01",
+          "protector_g": 37.76,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 8.0,
+          "det_score_50g": 0.1367,
+          "det_score_mean_40_60": 0.1502,
+          "exp_score_mean_sim": 0.1474,
+          "exp_score_mean_p97": 0.1366,
+          "exp_score_mean_p93": 0.1205
+        },
+        {
+          "candidate_id": "P2_BCCZ_SERP_FINAL",
+          "protector_g": 43.34,
+          "h50_sim_ft": 12.0,
+          "h60_sim_ft": 10.0,
+          "det_score_50g": 0.1286,
+          "det_score_mean_40_60": 0.1262,
+          "exp_score_mean_sim": 0.1172,
+          "exp_score_mean_p97": 0.1165,
+          "exp_score_mean_p93": 0.1048
+        }
+      ]
+    }
+  }
+}

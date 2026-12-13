@@ -51,11 +51,15 @@ C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe -m unittest tests/test_basel
   - The diagnosis was bending of the lower corner columns.
   - The z-graded threshold on the frozen density field (same architecture) gives **`P1-TD-012`** at 147.4 g: NL peak 27.6–29.3 kN (mesh-converged), with conservative Z-interlayer onset at about 18 kN, i.e. **123–193 N/g (solid FEA, uncalibrated)**.
   - Needs a ≥ 50 kN UTM.
+- **WS-C P2 height-cap re-rank (simulation done):** [PHASE5_P2_HEIGHT_CAP_RESULTS.md](docs/PHASE5_P2_HEIGHT_CAP_RESULTS.md).
+  - Two new exact-CAD-verified TOPO_DUAL cages: **`P2-LT-03`** (41.6 g, PA11 SLS), best for a venue cap of 16 ft or less, and **`P2-LT-02`** (53.5 g, PA11 SLS), best for 18–20 ft (0.180 ft/g at 20 ft). `P2_TOPO_DUAL_SERP_FINAL` stays best at 22 ft or more.
+  - AEGIS_V2 is dropped as the backup pair: it would force P1 off TOPO_DUAL and it fails the −15 % audit at 18 ft. The AEGIS reproducibility control matched the frozen leaderboard.
+  - If there's no venue answer by G2, order LT-02 + SERP_FINAL.
 - **Docs corrected:** [FINAL_EXPERIMENTAL_PLAN.md](docs/FINAL_EXPERIMENTAL_PLAN.md) Stage B/C now use the reconciled loads and masses.
 - **Organizer questions:** drafted in [ORGANIZER_QUESTIONS_DRAFT.md](docs/ORGANIZER_QUESTIONS_DRAFT.md), not yet sent.
 - **Open:**
   - user actions: registration, organizer answers (Stage 2 load cap, venue height, egg supply), UTM booking, vendor quotes
-  - WS-C height-capped P2 re-rank
+  - PA11 (P2) vs PA12 (P1) material question (organizer Q8)
   - WS-D egg calibration
   - regenerating the manufacturing package for P1-TD-012
 

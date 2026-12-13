@@ -27,14 +27,21 @@ def compute_competition_metrics(
     adhesive_mass_g: float = 0.0,
     egg_mass_g: float = NOMINAL_EGG_MASS_G,
     survived_drop_height_ft: float = 0.0,
+    height_cap_ft: float | None = None,
 ) -> dict[str, float]:
-    """Compute canonical ICAMC 2027 mass breakdown and official competition score."""
+    """Compute canonical ICAMC 2027 mass breakdown and official competition score.
+
+    ``height_cap_ft`` (optional) models a venue maximum drop height: the scored
+    height becomes min(survived, cap). Default None keeps the uncapped behaviour.
+    """
     outer_cage = max(0.0, float(outer_cage_mass_g))
     cushion = max(0.0, float(cushion_mass_g))
     fittings = max(0.0, float(fittings_mass_g))
     adhesive = max(0.0, float(adhesive_mass_g))
     egg = max(0.0, float(egg_mass_g))
     height_ft = max(0.0, float(survived_drop_height_ft))
+    if height_cap_ft is not None:
+        height_ft = min(height_ft, max(0.0, float(height_cap_ft)))
 
     protector_mass_g = outer_cage + cushion + fittings + adhesive
     total_assembly_mass_g = protector_mass_g + egg
@@ -63,6 +70,7 @@ def evaluate_egg_mass_grid(
     adhesive_mass_g: float = 0.0,
     height_by_egg_mass_g: dict[float, float] | float = 0.0,
     egg_masses_g: tuple[float, ...] = EGG_MASS_GRID_G,
+    height_cap_ft: float | None = None,
 ) -> dict[str, Any]:
     """Evaluate official competition score across egg masses {40, 45, 50, 55, 60} g."""
     per_egg: dict[str, dict[str, float]] = {}
@@ -87,6 +95,7 @@ def evaluate_egg_mass_grid(
             adhesive_mass_g=adhesive_mass_g,
             egg_mass_g=float(m_e),
             survived_drop_height_ft=h_ft,
+            height_cap_ft=height_cap_ft,
         )
         key = f"{int(m_e)}g"
         per_egg[key] = metrics
@@ -103,7 +112,11 @@ def evaluate_egg_mass_grid(
         adhesive_mass_g=adhesive_mass_g,
         egg_mass_g=NOMINAL_EGG_MASS_G,
         survived_drop_height_ft=float(heights[0] if heights else 0.0),
+        height_cap_ft=height_cap_ft,
     )
+    if height_cap_ft is not None:
+        heights = [min(h, float(height_cap_ft)) for h in heights]
+    worst_height = min(heights) if heights else 0.0
     return {
         "nominal_50g": nominal,
         "per_egg_mass": per_egg,
