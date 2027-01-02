@@ -63,6 +63,22 @@ C:\Users\LOKIKENDE\miniconda3\envs\icamc\python.exe -m unittest tests/test_basel
   - WS-D egg calibration
   - regenerating the manufacturing package for P1-TD-012
 
+## 2c. Stage 1 Report Draft & P1 FEA Correction (2027-01-01)
+
+- **P1 FEA bug:** `scripts/p1_topo_dual_sweep.py` and `scripts/audit_cad_fea_reconciliation.py` passed a quarter grid that the solver sampled as a full cube, so the solved shape was not the candidate (voxel IoU 0.35 for P1-TD-012). **All earlier TOPO_DUAL P1 FEA loads are superseded**, including 3,739 N for the frozen cube and 18–28 kN / 123–193 N/g for P1-TD-012 in section 2b.
+- **Corrected solid FEA (uncalibrated):** `scripts/p1_topo_dual_sweep_corrected.py` -> `optimization/p1_topo_dual_sweep_corrected.jsonl`.
+  - P1-TD-012: NL collapse 17.0–17.8 kN (115–121 N/g, three meshes); lowest Z-interlayer onset 12.7 kN (86 N/g, not mesh-converged).
+  - Frozen cube: about 2.6 kN (37 N/g). P1-TD-013: 20.2 kN (130 N/g, one mesh only) and is now the sweep leader.
+- **Stage 1 draft:** `docs/stage1_report/` (3 pages, built on P1-TD-012 and P2-LT-02).
+- **Open risk, REQ-A01:** P1 is a column frame between plates; the P2 cage is a geodesic strut sphere that only takes its strut diameters from the P1 density field. Confirm with the organizers or redesign P2.
+- **Open gap, P2 cushion:** the tensegrity cushion CAD (outer radius 43 mm) does not reach the P2-LT-02 inner ring (69.4 mm); minimum gap 21.5 mm. The drop simulation assumes a connection. Design the mount and re-verify before ordering.
+- **P2 drop heights overstated:** the explicit drop model has no strut-to-egg contact. `scripts/p2_egg_strut_clearance.py` shows that for P2-LT-02 with a 50 g egg, struts stay clear in all six directions only up to **14 ft (0.135 ft/g)**, not 18 ft. Other egg masses and the other P2 cages are unchecked and may have the same problem.
+- **Design data for both prototypes:** `docs/design_data/DESIGN_DATA.md` (export: `scripts/export_stage1_design_data.py`).
+- **FDM cube (user request: print on the institute FDM printer):** `PARETO-150G-BCCZ` in PLA, print files and guide in `docs/fdm_cube/`. Exact-STL PLA FEA (`scripts/p1_fdm_cube_fea.py`): collapse 20.0–23.5 kN, lowest layer-crack onset 10.7 kN; not mesh-converged, uncalibrated. Stage 1 draft rewritten around this cube and the PETG strap cage; the cage is now sized to a 6.9% stretch limit from one published study; spool test bars still come before the cage print.
+- **FDM egg cage filament (superseded, coarse strut mesh; PLA also passes 4 ft in the redesigned cage):** PETG chosen over PLA from simulation (`docs/fdm_cube/EGG_CAGE_PLA_VS_PETG.md`). On the same 242 mm cube-lattice cage, PLA struts pass their typical breaking strain at 4 ft; PETG struts do not up to 8 ft. Best is only 0.061 ft/g, under half of P2-LT-02, so the lattice needs redesign before CAD release.
+- **Filament test bars:** flat and upright plates, guide and results sheet in `docs/test_bars/` (`cad/test_bars.py`). Cage gate: lowest flat and upright bar at least 6.9% stretch (PETG) or 3.5% (PLA). Cube planning load scales down if upright PLA is below 30 MPa. Not printed yet.
+- **PETG strap cage (A1-printable P2), redesigned 2027-01-02:** the first version's 8 ft pass was a mesh artefact (15 mm beam elements; refined stretch reaches 32% at 4 ft and 44% at 8 ft). Replacement in `docs/petg_cage/`: 178 mm, 120 struts of 3.8-5.2 mm, 103.9 g + egg = 153.9 g, passes 4 ft in 12/12 directions with at most 4.9% stretch (limit 6.9%, mesh-steady), 0.026 ft/g. Fails 6 ft (1/12). Open: layer splitting (peak stress above 32 MPa), TPU +25% gives 84.6% egg survival, no physical test. Earlier P2 cages, including P2-LT-02, have not had this strut mesh check.
+
 ## 3. Next Physical Action
 
 Proceed to physical fabrication and Gate 1–3 testing per [FINAL_EXPERIMENTAL_PLAN.md](docs/FINAL_EXPERIMENTAL_PLAN.md). All computational values await empirical coupon calibration, `15 s` UTM holds, and drop-tower confirmation.

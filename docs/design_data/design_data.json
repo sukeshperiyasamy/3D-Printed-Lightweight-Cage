@@ -1,0 +1,92 @@
+{
+  "P1-TD-012": {
+    "body": {
+      "file": "P1-TD-012_body.stl",
+      "size_mm": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "volume_mm3": 145146.8,
+      "mass_g": 145.13,
+      "watertight": true,
+      "bodies": 1
+    },
+    "lid": {
+      "file": "P1-TD-012_lid.stl",
+      "size_mm": [
+        56.3,
+        56.3,
+        2.4
+      ],
+      "volume_mm3": 2278.8,
+      "mass_g": 2.28,
+      "watertight": true,
+      "bodies": 1
+    }
+  },
+  "P2-LT-02": {
+    "cage": {
+      "file": "P2-LT-02_cage.stl",
+      "size_mm": [
+        269.74,
+        269.78,
+        270.04
+      ],
+      "volume_mm3": 46891.5,
+      "mass_g": 47.82,
+      "watertight": true,
+      "bodies": 1
+    },
+    "cushion": {
+      "file": "P2-LT-02_cushion_UNATTACHED.stl",
+      "size_mm": [
+        53.16,
+        53.16,
+        53.16
+      ],
+      "volume_mm3": 4494.5,
+      "mass_g": 4.49,
+      "watertight": true,
+      "bodies": 1
+    },
+    "strut_groups": {
+      "outer shell": {
+        "count": 120,
+        "diameter_mm": [
+          2.01,
+          2.53
+        ],
+        "length_mm": [
+          73.1,
+          82.7
+        ]
+      },
+      "brace": {
+        "count": 36,
+        "diameter_mm": [
+          1.91,
+          2.07
+        ],
+        "length_mm": [
+          64.4,
+          83.2
+        ]
+      },
+      "inner ring": {
+        "count": 30,
+        "diameter_mm": [
+          2.44,
+          2.44
+        ],
+        "length_mm": [
+          73.0,
+          73.0
+        ]
+      }
+    },
+    "nodes": 54,
+    "cushion_max_radius_mm": 45.0,
+    "min_gap_cushion_to_cage_mm": 21.5
+  }
+}

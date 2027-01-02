@@ -1,0 +1,41 @@
+{
+ "note": "worst of face, corner and obl_37_73 landings at 4 ft, 50 g egg, PETG",
+ "pieces_per_strut": [
+  3,
+  6,
+  10,
+  15
+ ],
+ "old_209mm_pct": [
+  9.51,
+  15.69,
+  23.48,
+  32.21
+ ],
+ "new_178mm_pct": [
+  2.87,
+  3.6,
+  4.7,
+  4.83
+ ],
+ "old_design": {
+  "size": 209.0,
+  "d": [
+   3.0,
+   2.8,
+   2.2,
+   3.0
+  ],
+  "area": 1.9
+ },
+ "new_design": {
+  "size": 178.0,
+  "d": [
+   5.2,
+   3.8,
+   5.0,
+   5.0
+  ],
+  "area": 1.4
+ }
+}
