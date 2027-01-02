@@ -4,6 +4,8 @@ Design `PARETO-150G-BCCZ`, a lattice of vertical columns with diagonal braces th
 
 **Simulated only.** No cube has been printed or tested yet.
 
+For dates, the trial test and the Stage 2 video, follow [CUBE_PRINT_AND_TEST_STEPS.md](CUBE_PRINT_AND_TEST_STEPS.md).
+
 ## Files
 
 | Print order | File | Size (mm) | Solid PLA mass |
